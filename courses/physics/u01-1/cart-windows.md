@@ -8,31 +8,25 @@ credit: ours
 
 # One clock, two records
 
-Name ______________    Date __________    Invented for practice.
+Name ____________________   Date __________
 
-A cart moves right past a post. Circle the moving object in the scene below. On the first graph label time (s) and velocity (m/s).
+Invented for practice.
 
-<pre>
- [cart] →      post
- ___
- 3 |      •──• 
- 2 |     ╱
- 1 |•──• 
- 0 +-----------
-    0  1  2  3  ___
-</pre>
+A cart rolls right along a straight track past a post. Right is positive. The graph shows the first cart’s velocity. Underline the name of the moving object in this paragraph. Then label both axes, with units.
 
-Right is positive. Join successive velocities with straight segments.
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="146" viewBox="0 0 290 146" role="img" aria-label="Velocity graph for the first cart. Points at 1, 1, 3 and 3 at times 0, 1, 2 and 3, joined by straight lines." font-family="sans-serif" font-size="14"><path d="M70 30L70 106" stroke="black" stroke-width="0.5" fill="none"/><path d="M136.7 30L136.7 106" stroke="black" stroke-width="0.5" fill="none"/><path d="M203.3 30L203.3 106" stroke="black" stroke-width="0.5" fill="none"/><path d="M270 30L270 106" stroke="black" stroke-width="0.5" fill="none"/><path d="M70 106L270 106" stroke="black" stroke-width="0.5" fill="none"/><path d="M70 87L270 87" stroke="black" stroke-width="0.5" fill="none"/><path d="M70 68L270 68" stroke="black" stroke-width="0.5" fill="none"/><path d="M70 49L270 49" stroke="black" stroke-width="0.5" fill="none"/><path d="M70 30L270 30" stroke="black" stroke-width="0.5" fill="none"/><text x="70" y="123" text-anchor="middle">0</text><text x="136.7" y="123" text-anchor="middle">1</text><text x="203.3" y="123" text-anchor="middle">2</text><text x="270" y="123" text-anchor="middle">3</text><text x="63" y="111" text-anchor="end">0</text><text x="63" y="92" text-anchor="end">1</text><text x="63" y="73" text-anchor="end">2</text><text x="63" y="54" text-anchor="end">3</text><text x="63" y="35" text-anchor="end">4</text><path d="M70 30L70 106" stroke="black" stroke-width="2" fill="none"/><path d="M70 106L270 106" stroke="black" stroke-width="2" fill="none"/><path d="M70 87L136.7 87" stroke="black" stroke-width="2.5" fill="none"/><path d="M136.7 87L203.3 49" stroke="black" stroke-width="2.5" fill="none"/><path d="M203.3 49L270 49" stroke="black" stroke-width="2.5" fill="none"/><circle cx="70" cy="87" r="4"/><circle cx="136.7" cy="87" r="4"/><circle cx="203.3" cy="49" r="4"/><circle cx="270" cy="49" r="4"/><path d="M110 141L230 141" stroke="black" stroke-width="1" fill="none"/><path d="M5 18L62 18" stroke="black" stroke-width="1" fill="none"/></svg>
 
 | Time (s) | 0 | 1 | 2 | 3 |
 |---|---|---|---|---|
-| First position (m) | 0 | 1 | 3 | 6 |
-| First velocity (m/s) | 1 | 1 | 3 | 3 |
-| Second position (m) | 0 | 4 | 7 | 9 |
-| Second velocity (m/s) | 4 | 4 | 2 | 2 |
+| First cart position (m) | 0 | 1 | 3 | 6 |
+| First cart velocity (m/s) | 1 | 1 | 3 | 3 |
+| Second cart position (m) | 0 | 4 | 7 | 9 |
+| Second cart velocity (m/s) | 4 | 4 | 2 | 2 |
 
-Underline each steady interval. On squared paper align both records by time. Cross out the false caption and cite an interval to correct it.
+Plot the second cart’s position and velocity on the grids. Join the velocity points with straight lines. Then underline every steady interval in the table, for both carts.
 
-The first cart moves throughout. The second cart stops when its velocity line slopes down.
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="300" viewBox="0 0 420 300" role="img" aria-label="Two empty grids with the same time axis from 0 to 3 seconds. The top grid is position from 0 to 10 meters. The bottom grid is velocity from 0 to 5 meters per second." font-family="sans-serif" font-size="14"><path d="M60 28L60 128" stroke="black" stroke-width="0.5" fill="none"/><path d="M115 28L115 128" stroke="black" stroke-width="0.5" fill="none"/><path d="M170 28L170 128" stroke="black" stroke-width="0.5" fill="none"/><path d="M225 28L225 128" stroke="black" stroke-width="0.5" fill="none"/><path d="M280 28L280 128" stroke="black" stroke-width="0.5" fill="none"/><path d="M335 28L335 128" stroke="black" stroke-width="0.5" fill="none"/><path d="M390 28L390 128" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 128L390 128" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 118L390 118" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 108L390 108" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 98L390 98" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 88L390 88" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 78L390 78" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 68L390 68" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 58L390 58" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 48L390 48" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 38L390 38" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 28L390 28" stroke="black" stroke-width="0.5" fill="none"/><text x="60" y="145" text-anchor="middle">0</text><text x="170" y="145" text-anchor="middle">1</text><text x="280" y="145" text-anchor="middle">2</text><text x="390" y="145" text-anchor="middle">3</text><text x="53" y="133" text-anchor="end">0</text><text x="53" y="113" text-anchor="end">2</text><text x="53" y="93" text-anchor="end">4</text><text x="53" y="73" text-anchor="end">6</text><text x="53" y="53" text-anchor="end">8</text><text x="53" y="33" text-anchor="end">10</text><path d="M60 28L60 128" stroke="black" stroke-width="2" fill="none"/><path d="M60 128L390 128" stroke="black" stroke-width="2" fill="none"/><text x="26" y="18" text-anchor="start">Position (m)</text><path d="M60 172L60 262" stroke="black" stroke-width="0.5" fill="none"/><path d="M115 172L115 262" stroke="black" stroke-width="0.5" fill="none"/><path d="M170 172L170 262" stroke="black" stroke-width="0.5" fill="none"/><path d="M225 172L225 262" stroke="black" stroke-width="0.5" fill="none"/><path d="M280 172L280 262" stroke="black" stroke-width="0.5" fill="none"/><path d="M335 172L335 262" stroke="black" stroke-width="0.5" fill="none"/><path d="M390 172L390 262" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 262L390 262" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 244L390 244" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 226L390 226" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 208L390 208" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 190L390 190" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 172L390 172" stroke="black" stroke-width="0.5" fill="none"/><text x="60" y="279" text-anchor="middle">0</text><text x="170" y="279" text-anchor="middle">1</text><text x="280" y="279" text-anchor="middle">2</text><text x="390" y="279" text-anchor="middle">3</text><text x="53" y="267" text-anchor="end">0</text><text x="53" y="249" text-anchor="end">1</text><text x="53" y="231" text-anchor="end">2</text><text x="53" y="213" text-anchor="end">3</text><text x="53" y="195" text-anchor="end">4</text><text x="53" y="177" text-anchor="end">5</text><path d="M60 172L60 262" stroke="black" stroke-width="2" fill="none"/><path d="M60 262L390 262" stroke="black" stroke-width="2" fill="none"/><text x="225" y="298" text-anchor="middle">Time (s)</text><text x="26" y="162" text-anchor="start">Velocity (m/s)</text></svg>
+
+One caption is false. Cross it out. Write a true one about the same interval, and name that interval. “The first cart moves the whole time.” “The second cart stops when its velocity line slopes down.”
 
 Correction __________________________________________

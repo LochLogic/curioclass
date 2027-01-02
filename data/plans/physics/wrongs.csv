@@ -22,7 +22,7 @@ s01-X12,The buffer keeps +0.40 m/s throughout.,,,H,Each object's momentum stays 
 s01-X13,Belt contact is internal to the trays.,,,I,The boundary makes no difference to external forces.
 s01-X14,The parcel gets a larger force.,,,B,Unequal motion means unequal interaction forces.
 s01-X15,Repeated small changes prove exact conservation.,,,M,Repeated agreement proves a law exactly.
-s01-X16,The faster float requires more force.,,,B,Unequal motion means unequal interaction forces.
+s01-X16,The float whose velocity changes more needs the greater force.,,,B,Unequal motion means unequal interaction forces.
 s01-X16,Final total is +1.35 from magnitudes.,,,G,Total momentum adds speed magnitudes.
 s01-E1,B has acceleration 8 from its final velocity.,,,C,Acceleration equals a velocity reading.
 s01-E1,Double mass doubles acceleration.,,,D,Greater mass gives greater acceleration at fixed net force.
@@ -44,3 +44,36 @@ s01-X18h,The brush is internal.,,,I,The boundary makes no difference to external
 s01-X18i,Total +1.2 kg·m/s from adding magnitudes.,,,G,Total momentum adds speed magnitudes.
 s01-X18j,Neither cart changes momentum.,,,H,Each object's momentum stays constant during contact.
 s01-X18k,The momentum disappears.,,,J,Momentum disappears during braking.
+s01-P1-4,The marks prove that the 45 kg skater got the bigger push.,,,B,Use only for the reasoning shown. Keep other gaps in words.
+s01-P2-2,"The sliding runner stops, because the forces balance.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s01-P2-3,"The 4 kg block, because more mass gives more push.",,,D,Use only for the reasoning shown. Keep other gaps in words.
+s01-P2-4,The 5 kg block gives the longer arrow.,,,B,Use only for the reasoning shown. Keep other gaps in words.
+s01-P2-6,The slope is the height of the last point.,,,C,Use only for the reasoning shown. Keep other gaps in words.
+s01-P2-7,The cost is n + 3.,,,L,Use only for the reasoning shown. Keep other gaps in words.
+s01-P3-2,"The 3 kg box gets more than 20 N, because it is lighter.",,,B,Use only for the reasoning shown. Keep other gaps in words.
+s01-P3-7,"It is 2 m/s, because that is the last velocity.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s01-P4-1,"The change is +1 m/s, because that is the last height.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s01-P4-5,"W has slopes of 7, 7 and 4.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s01-P6-2,"0.45 N, because the pull is the net force.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s01-P6-4,"The heavier cart had more acceleration, because it has more force.",,,D,Use only for the reasoning shown. Keep other gaps in words.
+s01-P7-2,"No, because 0.60 N is more than 0.50 N.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s01-P7-4,"Ramp: 0.14 m/s², because that is its velocity.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s01-P8-1,"0.60 m/s², because the line ends there.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s01-P8-2,"The net force is the cause, because it went up.",,,F,Use only for the reasoning shown. Keep other gaps in words.
+s01-P8-4,"The pull is longer than the friction, because the cart is moving.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s01-P8-5,"Yes, after enough tests it becomes a theory.",,,K,Use only for the reasoning shown. Keep other gaps in words.
+s01-P9-2,"The fan, because it was on when the load sped up more.",,,F,Use only for the reasoning shown. Keep other gaps in words.
+s01-P9-3,"+4 N, because drag always subtracts.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s01-P5-1,"9 ÷ 10 = 0.9 m/s², so I divide the top point by its time.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s01-P10-1,9 ÷ 2 = 4.5 m/s²,,,E,Use only for the reasoning shown. Keep other gaps in words.
+s01-P10-4,22.5 + 22.5 = 45 kg·m/s,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s01-P11-6,"Cart A lost momentum, so momentum is not conserved.",,,H,Use only for the reasoning shown. Keep other gaps in words.
+s01-P12-3,Each puck keeps its own momentum.,,,H,Use only for the reasoning shown. Keep other gaps in words.
+s01-P12-5,"It is true, because momentum is conserved.",,,H,Use only for the reasoning shown. Keep other gaps in words.
+s01-P13-2,"The 2 kg puck stays at 0, because it had no momentum.",,,H,Use only for the reasoning shown. Keep other gaps in words.
+s01-P13-6,The 0.28 kg·m/s is used up by braking.,,,J,Use only for the reasoning shown. Keep other gaps in words.
+s01-P13-7,"No push crosses, because pushes are always internal.",,,I,Use only for the reasoning shown. Keep other gaps in words.
+s01-P14-2,"The momentum comes from nowhere, because the hand stays still.",,,J,Use only for the reasoning shown. Keep other gaps in words.
+s01-P14-5,"45 kg: −0.50 m/s², because that is its velocity.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s01-P14-6,"The 45 kg skater has a longer push arrow, because it moves faster.",,,B,Use only for the reasoning shown. Keep other gaps in words.
+s01-P11-2,10 + 12 = 22 kg·m/s,,,G,Use only for the reasoning shown. Keep other gaps in words.
