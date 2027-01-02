@@ -8,13 +8,13 @@ credit: ours
 
 # Following an energy transfer
 
-Keep this text through day 51. Read one part at a time.
+Class set, one for two students. Please don’t write on it. Read one part at a time.
 
 ## Part 1. Look for the crossing (day 49)
 
 A cart rolls through a valley and turns around lower than it started. Did it lose energy? That depends on the loop you draw.
 
-Draw a loop around Earth and the cart. At the turn the cart is at rest for a moment, and it is not as high. So the energy inside the loop is smaller. Now look outside the loop. If rubbing warmed the axle or the track, energy crossed the loop and went there.
+Draw a loop around Earth and the cart, but leave out the axle, its bearing and the track. At the turn the cart is at rest for a moment, and it is not as high. So the energy inside this loop is smaller. Now look outside the loop. If rubbing warmed the axle or the track, energy crossed the loop and went there. A wider loop that takes them in still holds all the energy.
 
 A lower turn does not tell you what got warmer. For that you need another record. Spinning wheels hold some motion energy too, so a cart’s speed along the track is not its whole story.
 
@@ -32,4 +32,4 @@ Neighbors also pull and push on each other, a little like balls joined by spring
 
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="90" viewBox="0 0 560 90" role="img" aria-label="Two neighboring particles joined by a spring, at three moments. They are close, then far apart, then at their usual spacing." font-family="sans-serif" font-size="14"><circle cx="78" cy="40" r="9" fill="#bbb" stroke="black" stroke-width="2"/><circle cx="122" cy="40" r="9" fill="#bbb" stroke="black" stroke-width="2"/><path d="M87 40L88.3 35L90.9 45L93.5 35L96.1 45L98.7 35L101.3 45L103.9 35L106.5 45L109.1 35L111.7 45L113 40" stroke="black" stroke-width="2" fill="none"/><text x="100" y="78" text-anchor="middle">moment 1: close</text><circle cx="234" cy="40" r="9" fill="#bbb" stroke="black" stroke-width="2"/><circle cx="326" cy="40" r="9" fill="#bbb" stroke="black" stroke-width="2"/><path d="M243 40L246.7 35L254.1 45L261.5 35L268.9 45L276.3 35L283.7 45L291.1 35L298.5 45L305.9 35L313.3 45L317 40" stroke="black" stroke-width="2" fill="none"/><text x="280" y="78" text-anchor="middle">moment 2: far</text><circle cx="417" cy="40" r="9" fill="#bbb" stroke="black" stroke-width="2"/><circle cx="483" cy="40" r="9" fill="#bbb" stroke="black" stroke-width="2"/><path d="M426 40L428.4 35L433.2 45L438 35L442.8 45L447.6 35L452.4 45L457.2 35L462 45L466.8 35L471.6 45L474 40" stroke="black" stroke-width="2" fill="none"/><text x="450" y="78" text-anchor="middle">moment 3: between</text></svg>
 
-**Thermal energy** is both parts together: the random motion of the particles and the energy between them. The change from motion of the whole cart to thermal energy is an **energy conversion**. The energy is now spread over huge numbers of particles. Nothing makes them all push the cart the same way, so it doesn’t climb back up by itself.
+**Thermal energy** is both parts together: the random motion of the particles and the energy between them. The change from motion of the whole cart to thermal energy is an **energy conversion**. The energy is now spread over huge numbers of particles.

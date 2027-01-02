@@ -8,9 +8,7 @@ credit: ours
 
 # Energy guide
 
-Name ____________________   Date __________
-
-Keep this guide through day 51.
+Class set, one for two students. Please don’t write on it.
 
 A **system** is what you choose to study. Draw a loop around it. The loop is the **system boundary**. Inside the loop, energy can change from one form to another. An arrow that crosses the loop shows a transfer in or out.
 
@@ -32,8 +30,4 @@ Energy is measured in **joules (J)**.
 | h | height above the level you chose | meters (m) |
 | Δ | the change: the end minus the start | |
 
-Square the speed first. Going up makes ΔU positive. Going down makes it negative.
-
-**My examples**
-
-{tall}
+Square the speed first. Going up makes ΔU positive. Going down makes it negative. For something that starts from rest and goes up, total gain = K + ΔU.

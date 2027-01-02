@@ -20,7 +20,7 @@ Invented for practice. Here are three records.
 | B. Block that gets warmer | <br> | <br> | <br> |
 | C. Light in an empty gap | <br> | <br> | <br> |
 
-**A.** Pick one particle of air. Draw where it is at four moments in a row.
+**A.** Pick a particle of air that is as far to the right as it goes. Draw it at four moments in a row, starting there.
 
 {small}
 

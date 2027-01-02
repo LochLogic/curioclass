@@ -34,19 +34,19 @@ Draw a loop on each picture around what holds the stored energy. Then fill in th
 
 ## Look inside the spring
 
-Draw six particles in a row, first in the relaxed spring and then in the stretched one. Mark what changed.
+Now a hand pushes the same spring shorter and holds it there. Draw six particles in a row, first in the relaxed spring and then in the pushed one. Mark what changed.
 
-| Relaxed | Stretched |
+| Relaxed | Pushed shorter |
 |---|---|
 | <br><br><br><br> | <br><br><br><br> |
 
-The spring is let go. Draw how it can start the block moving. Show where that energy was before.
-
-<div style="height:1.9in;border:1px solid black"></div>
-
-Nothing moves while the spring is held. Is there any energy stored? How do you know?
+Nothing moves while the spring is held shorter. Is there any energy stored? How do you know?
 
 {work}
+
+Go back to the stretched spring on side 1. It is let go. Draw how it can start the block moving. Show where that energy was before.
+
+<div style="height:1.9in;border:1px solid black"></div>
 
 Does a spring need to drop to give out energy? Use your drawing.
 

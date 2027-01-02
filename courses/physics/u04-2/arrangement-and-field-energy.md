@@ -8,7 +8,7 @@ credit: ours
 
 # Arrangement and field energy
 
-Keep this text through day 57. Read one part at a time.
+Class set, one for two students. Please don’t write on it. Read one part at a time.
 
 ## Part 1. Springs (day 52)
 

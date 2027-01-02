@@ -78,7 +78,7 @@ survey orbits sheet,45,45 46,private file,student,"One sheet, both sides. Issue 
 craft 2 log,45,45 46,private file,student,Two halves. Take in the first before the card goes out,no
 scout record slip,45,45,private file,student,Issue after both survey sheets are in,no
 unit 3 repair sheet,46,46,folder,student,,no
-graph grid,46,46,private file,student,For the first of the two questions,no
+graph grid,46,46 47,private file,student,For the first of the two questions,no
 unit 4 readiness check,46,46 47 48,private file,student,,no
 spacecraft question board,31,31 35 40 43,wall,room,,no
 section 3.1 teacher key,31,31 32 33 34 35,private file,teacher,teacher only. Never post or print for students,no
@@ -89,33 +89,33 @@ survey in words,45,45,private file,teacher,"One teacher copy, to read a question
 class strip,37,37 39,room,room,One long strip of paper with the day 37 lengths,no
 two things that moved sheet,47,47 48 51 56 58,folder,student,Side 2 is the first model. Keep it for the revisions on days 51 and 56,no
 "two things that moved, next",47,47,private file,room,Teacher copy. Show only after both predictions are marked,no
-energy guide,48,48 49 50 51,folder,student,Hand out after the height repair. May stay out for the day 50 ticket,no
+energy guide,48,48 50 51,group box,pair,Class set of 15. Hand out after the height repair and collect each day. Put away for the day 50 ticket,no
 motion and height sheet,48,48 49,folder,student,Side 2 holds the two new attempts,no
 track record sheet,49,49 51 59,folder,student,,no
 channel record,49,49 51 59,group folder,group,Invented for practice. Keep apart from class readings,no
-energy transfer text,49,49 50 51,folder,student,One part each day,no
+energy transfer text,49,49 50 51,group box,pair,"Class set of 18, three to a group of five on day 49. One part each day, collected each day",no
 one thing at a time sheet,50,50 51,folder,student,,no
 cart turned lower sheet,51,51 52 58 59,folder,student,,no
 two stores sheet,52,52 53,folder,student,,no
-field energy text,52,52 54 55 56 57,folder,student,One part each day. Students predict on days 55 and 57 before they read,no
+field energy text,52,52 54 55 57,group box,pair,"Class set of 18, three to a group of five on day 55. One part each day, collected each day. Students predict on days 55 and 57 before they read",no
 spring record sheet,53,53 54,folder,student,,no
 spring strip,53,53,group folder,group,Invented for practice. Keep apart from class readings,no
 plate stages sheet,54,54 55,folder,student,,no
 magnet record sheet,55,55 56 59,folder,student,,no
-magnet strip,55,55 56,group folder,group,Invented for practice. Keep apart from class readings,no
+magnet strip,55,55 56 59,group folder,group,Invented for practice. Keep apart from class readings,no
 both magnets sheet,56,56 57,folder,student,,no
 two charged balls sheet,57,57 58,folder,student,,no
 "two charged balls, next",57,57,private file,room,Teacher copy. Show only after every prediction is drawn,no
 what carries the energy sheet,58,58 59,folder,student,,no
 tables and drawings sheet,59,59 60,folder,student,Side 2 is the unscored draft. Comment written after day 59,no
-comments and revision sheet,60,60 61 62,private file,student,Side 2 is the revised explanation. Scored on day 61 only after comments and time to revise,yes 61
-signal box sheets,61,61 62,private file,student,Two sides of two sheets. Issue face down,no
-charged pucks sheets,61,61 62,private file,student,Two sides of two sheets. Issue face down,no
+signal box sheets,61,61 62,private file,student,"One stapled packet of two sheets, both sides. Issue face down",no
+charged pucks sheets,61,61 62,private file,student,"One stapled packet of two sheets, both sides. Issue face down",no
 unit 4 check in words,61,61,private file,teacher,teacher only. Read aloud in the same words,no
-unit 4 repair sheet,62,62,folder,student,,no
-energy question board,47,47 51 56 58 59,wall,room,,no
+energy question board,47,47 51 52 56 58 59,wall,room,,no
 section 4.1 teacher key,47,47 48 49 50 51,private file,teacher,teacher only. Never post or print for students,no
 section 4.2 teacher key,52,52 53 54 55 56,private file,teacher,teacher only. Never post or print for students,no
 section 4.3 teacher key,57,57 58 59 60 61 62,private file,teacher,teacher only. Never post or print for students,no
 first hill record,47,47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62,private file,teacher,teacher only,no
 paired loops sheet,60,60 61 62,private file,student,Side 2 is the first draft of the day 60 explanation,no
+unit 4 two-sided ticket,62,62,folder,student,"One of eleven, chosen by letter. The front mends an idea and the back is a new case",no
+comments page and revised explanation,60,60 61 62,private file,student,Two sheets of plain paper. Scored on day 61 only after comments and time to revise,yes 61

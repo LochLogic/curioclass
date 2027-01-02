@@ -28,7 +28,7 @@ The field energy went down by more than the two carts gained in motion energy. W
 
 {work}
 
-**Before the release.** Someone set the carts close together. Why does that matter for the energy?
+**Before the release.** Someone starts the carts at 1 cm and not 2 cm. What changes in the energy, before and after the release?
 
 {work}
 

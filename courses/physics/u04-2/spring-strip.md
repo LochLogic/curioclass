@@ -16,7 +16,7 @@ One spring pulls one cart to the left. The cart, spring and tray are the same bo
 
 | | Stretch (mm) | Speed at relaxed length (m/s) | Rolled past the relaxed mark (cm) |
 |---|---|---|---|
-| Release 1 | 8 | 0.12 | 4 |
-| Release 2 | 16 | 0.24 | 15 |
+| Release 1 | 8 | 0.10 | 3 |
+| Release 2 | 16 | 0.20 | 14 |
 
-Stretch was read to 1 mm, speed to 0.01 m/s and rolling distance to 1 cm. While the spring pulls, only a little energy goes to rubbing. The cart is still moving when the spring reaches its relaxed length.
+Stretch was read to 1 mm, speed to 0.01 m/s and rolling distance to 1 cm. While the spring pulls, a small part of the energy goes to rubbing. The cart is still moving when the spring reaches its relaxed length.

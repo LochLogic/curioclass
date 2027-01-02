@@ -76,10 +76,8 @@ from_day,to_day,what,where,minutes,error,note
 57,58,s04-X57,Warm-up,5,E,"Return privately, then repair the leading missed point."
 58,59,s04-X58,Warm-up,5,B,"Return privately, then repair the leading missed point."
 59,60,s04-X59,Warm-up,1,A,Return privately with the draft.
-59,60,"tables and drawings sheet, draft cue",Warm-up,3,,One written cue on each draft. Students use it on the new records.
+59,60,"tables and drawings sheet, draft cue",Warm-up,2,,One written cue on each draft. Students use it on the new records.
 60,61,s04-X60,Set-up,1,A,Return face down and put away before the sheets go out. Help waits for day 62.
-61,62,s04-E1,Groups: warm-up and feedback,2,,Private cue and assigned line.
-61,62,s04-E2,Groups: warm-up and feedback,2,,Private cue.
-61,62,s04-E3,Groups: warm-up and feedback,1,,Private cue on the day 60 explanation.
 62,62,s04-X62,Exit ticket,3,,"Students compare with the uncovered key. The teacher sorts by the destination arrow, and students keep the paper."
-62,62,s04-X62a s04-X62b s04-X62c s04-X62d s04-X62e s04-X62f s04-X62g s04-X62h s04-X62i s04-X62j s04-X62k,Groups: return and repair,2,,Checked in class against the unit’s answer key. Students keep the slip.
+62,62,s04-X62a s04-X62b s04-X62c s04-X62d s04-X62e s04-X62f s04-X62g s04-X62h s04-X62i s04-X62j s04-X62k,Groups: return and repair,2,,Students check against an answer strip in class. The teacher writes a word only on wrong ones. Students keep the ticket.
+61,62,s04-E1 s04-E2 s04-E3,Groups: warm-up and feedback,2,,"Private cue and assigned ticket. The three come back together, in about a minute and a half."

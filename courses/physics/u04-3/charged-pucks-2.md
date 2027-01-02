@@ -10,7 +10,7 @@ credit: ours
 
 Name ____________________   Date __________
 
-Keep sheet 1 beside you. Use its record.
+Turn back to sheet 1 for the record.
 
 **2b. 7 minutes, 6 points**
 
@@ -30,7 +30,7 @@ Keep sheet 1 beside you. Use its record.
 
 <div style="page-break-before:always"></div>
 
-**2c. 7 minutes, 6 points**
+**2c. 5½ minutes, 6 points**
 
 **2c.i** Later, someone pulls the pucks slowly apart. The charges stay the same. Say which way the electric force on each puck points now. Say what happens to its size as the gap grows.
 

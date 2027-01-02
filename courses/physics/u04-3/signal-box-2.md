@@ -10,7 +10,7 @@ credit: ours
 
 Name ____________________   Date __________
 
-Keep sheet 1 beside you. Use its record.
+Turn back to sheet 1 for the record.
 
 **1b. 7 minutes, 6 points**
 
@@ -26,7 +26,7 @@ Keep sheet 1 beside you. Use its record.
 
 <div style="page-break-before:always"></div>
 
-**1c. 8 minutes, 6 points**
+**1c. 7 minutes, 6 points**
 
 **1c.i** Write one equation that accounts for all 36 J. Mark each amount at the end as inside or outside your loop.
 
