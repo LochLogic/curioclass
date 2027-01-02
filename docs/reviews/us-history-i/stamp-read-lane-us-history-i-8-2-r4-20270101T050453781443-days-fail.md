@@ -27,9 +27,9 @@ The recurring supply-list finding is counted once on day 129.
 
 Data fixes for the lead:
 
-- `materials.csv:301`, `Reform chain`, change `used_days` from `123 128 135` to `123 128 129 135`.
-- `materials.csv:335`, `Who could act?`, change `used_days` from `123 125 128 135` to `123 125 128 129 135`.
-- `materials.csv:300`, `Unit 8 record, board and opaque covers`, append to `note` the sentence “For days 129 to 132 supply a board marker and an adult-operated stack cutter for the regular print route.”
+- `materials.csv:301`, `Reform chain` — change `used_days` from `123 128 135` to `123 128 129 135`.
+- `materials.csv:335`, `Who could act?` — change `used_days` from `123 125 128 135` to `123 125 128 129 135`.
+- `materials.csv:300`, `Unit 8 record, board and opaque covers` — append to `note` the sentence “For days 129 to 132 supply a board marker and an adult-operated stack cutter for the regular print route.”
 
 For the layer above: none. Both FIRM fixes preserve the section plan's minutes, tasks and repair allocations.
 

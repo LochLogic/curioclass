@@ -28,8 +28,8 @@ The peer-work finding affecting days 129 and 132 is counted in the section repor
 
 **Data fixes for the lead:**
 
-- `materials.csv:344`, Change `used_days` for `What could a group do?` from `130 137` to `130 131 137`.
-- `materials.csv:300`, Include the board marker and stack cutter in the Unit 8 room supplies. Specify numbered reusable ticket covers and the classroom display for day 130.
+- `materials.csv:344` — Change `used_days` for `What could a group do?` from `130 137` to `130 131 137`.
+- `materials.csv:300` — Include the board marker and stack cutter in the Unit 8 room supplies. Specify numbered reusable ticket covers and the classroom display for day 130.
 - Add the alternative paper-set row specified in the section report.
 - Retain the two-minute allocation in `handbacks.csv:287` if the revised checking sequence fits it.
 

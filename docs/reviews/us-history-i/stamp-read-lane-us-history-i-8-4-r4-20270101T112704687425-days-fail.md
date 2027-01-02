@@ -61,8 +61,8 @@ Section-origin findings affecting these days are counted only in the section rep
 
 **Data fixes for the lead:**
 
-- `items.csv:1165`, `s08-P136-5`, replace the required geographic comparison in `steps` with “Connect one investigative move to Progressive practice and explain one supported difference.” Move the geographic example to `Extra, never required`. Update `answer`, `samples` and `wrongs.csv:1269` consistently.
-- `items.csv:1174`, `s08-P139-3`, use the expanded stem above. Add the causal explanation to `answer` and `samples`. Retain the existing reasoning requirement in `steps` and `wrongs.csv:1278`.
+- `items.csv:1165`, `s08-P136-5` — replace the required geographic comparison in `steps` with “Connect one investigative move to Progressive practice and explain one supported difference.” Move the geographic example to `Extra, never required`. Update `answer`, `samples` and `wrongs.csv:1269` consistently.
+- `items.csv:1174`, `s08-P139-3` — use the expanded stem above. Add the causal explanation to `answer` and `samples`. Retain the existing reasoning requirement in `steps` and `wrongs.csv:1278`.
 - Optional clarification to `s08-P136-4` and `s08-P136-6` as described above, keeping the two questions on the same directory entry.
 
 **For the layer above:** None beyond the section report.
