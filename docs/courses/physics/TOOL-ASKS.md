@@ -34,7 +34,7 @@ Run offline without accounts. All controls must work by keyboard and show their 
 
 ## Orbit step model tool
 
-Unit 3 (s03.md field 8). Light, spec only, does not exist. The supplied orbit spreadsheet (light, to make) and its printed step table do the job until then. Day 41: run the supplied update rules, change one input and compare with reference positions, practice with feedback. Day 42: vary inputs to show where a two-body forecast fails after an encounter, practice with feedback. Verdict: partly fits, because programmed output needs an outside comparison.
+Unit 3 (s03.md field 8). Light, spec only, does not exist. The printed step table does the job until then. Day 41: run the supplied update rules, change one input and compare with reference positions, practice with feedback. Day 42: vary inputs to show where a two-body forecast fails after an encounter, practice with feedback. Verdict: partly fits, because programmed output needs an outside comparison.
 
 1. Keep two bodies, a fixed central body and the supplied update rules; no vector components, calculus or fractional exponents (s03.md field 2).
 2. Show the same table the printed step table shows, so a room with paper loses nothing; label reference positions as model output, not measurements (s03.md field 10).
