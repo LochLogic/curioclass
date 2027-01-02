@@ -1275,127 +1275,127 @@ chemistry,u08-3,112,case,cold day against thirty rising annual averages,Day 112 
 chemistry,u08-3,112,case,upper and lower orbit positions with north ends aimed upper right,Day 112 readiness R4 only.; Readiness only.,written,
 chemistry,u08-3,112,case,opaque surfaces returning different shares of equal light,Day 112 readiness R5 only.; Readiness only.,written,
 chemistry,u09-1,,model,particle-model,review of chemistry u08-1. planned only. Relate warmth to motion in a supplied sketch.,planned,
-chemistry,u09-1,,model,energy-transfer,review of chemistry u08-1. planned only. Trace incoming and escaping energy.,planned,
-chemistry,u09-1,,model,scale-proportion,review of chemistry u08-1. planned only. Use common areas for the ice comparison.,planned,
-chemistry,u09-1,,model,data-graph,review of chemistry u08-2. planned only. Supply axes for year and extent.,planned,
-chemistry,u09-1,,routine,question board,review of chemistry u08-1. planned only. Keep individual ideas beside grouped questions.,planned,
+chemistry,u09-1,113,model,energy-transfer,review of chemistry u08-1. planned only. Trace incoming and escaping energy.; Energy crosses from motor to water.,written,
+chemistry,u09-1,113,model,scale-proportion,review of chemistry u08-1. planned only. Use common areas for the ice comparison.; Two ice squares on one scale.,written,
+chemistry,u09-1,113,model,data-graph,review of chemistry u08-2. planned only. Supply axes for year and extent.; Axes supplied for year and extent.,written,
+chemistry,u09-1,113,routine,question board,"review of chemistry u08-1. planned only. Keep individual ideas beside grouped questions.; Scraps sorted under in, out and not sure.",written,
 chemistry,u09-1,,model,"water, spoon and cup energy ledger",review of chemistry u05-3. planned only. Supply the thermal account before changing its boundary.,planned,
-chemistry,u09-1,,term,energy budget,"review of chemistry u05-3. planned only. Give the balance of energy entering, leaving and staying.",planned,no
-chemistry,u09-1,,term,system boundary,review of chemistry u08-1. planned only. Draw the edge around the selected parts.,planned,no
+chemistry,u09-1,113,term,energy budget,"review of chemistry u05-3. planned only. Give the balance of energy entering, leaving and staying.; Arrows in and out of the water.",written,no
+chemistry,u09-1,113,term,system boundary,review of chemistry u08-1. planned only. Draw the edge around the selected parts.; The edge of the motor jacket.,written,no
 chemistry,u09-1,,routine,trace every contribution inside the boundary,review of chemistry u05-3. planned only. Review the contribution of each transfer.,planned,
 chemistry,u09-1,,term,circulation,review of chemistry u03-3. planned only. Give the heated water path on day 114.,planned,no
-chemistry,u09-1,,term,efficiency,review of chemistry u07-1. planned only. Supply a useful output fraction on day 116.,planned,no
-chemistry,u09-1,,term,coevolution,review of biology unit 8. planned only. Supply a sketch of connected living and environmental changes.,planned,no
-chemistry,u09-1,,term,"air pressure, read in hectopascals",review of science-grade-6 u03-1 day 55. Day 114 inland section.,planned,no
-chemistry,u09-1,,term,moist air: air containing water,review of science-grade-6 u03-4 day 68. Day 114 cooling air.,planned,no
-chemistry,u09-1,,term,water vapor: water as an invisible gas,review of science-grade-6 u03-3 day 63. Distinguish vapor from cloud droplets.,planned,no
+chemistry,u09-1,116,term,efficiency,"review of chemistry u07-1. planned only. Supply a useful output fraction on day 116.; One fifth delivered, four fifths not.",written,no
+chemistry,u09-1,113,term,coevolution,review of biology unit 8. planned only. Supply a sketch of connected living and environmental changes.; The reef calms the water.,written,no
+chemistry,u09-1,114,term,"air pressure, read in hectopascals",review of science-grade-6 u03-1 day 55. Day 114 inland section.; Round 1.,written,no
+chemistry,u09-1,114,term,moist air: air containing water,review of science-grade-6 u03-4 day 68. Day 114 cooling air.; Together.,written,no
+chemistry,u09-1,114,term,water vapor: water as an invisible gas,review of science-grade-6 u03-3 day 63. Distinguish vapor from cloud droplets.; Together.,written,no
 chemistry,u09-1,,term,"precipitation: water falling from clouds as rain, snow or hail",review of science-grade-6 u03-3 day 64. Possible after droplet formation.,planned,no
-chemistry,u09-1,,term,expansion cooling: rising air expands under lower pressure and cools,review of science-grade-6 u03-4 day 69. Trace rising air on day 114.,planned,no
-chemistry,u09-1,,term,circulation: movement around a returning path,review of science-grade-6 u03-4 day 71. Trace the return through cooler air.,planned,no
-chemistry,u09-1,,term,"climate: the range of weather a place usually has over many years, and how much it changes year to year",review of science-grade-6 u03-7 day 84. Compare daily and long observations.,planned,no
-chemistry,u09-1,,term,ocean current: persistent flow of ocean water,review of science-grade-6 u03-7 day 86. Redistribute stored energy.,planned,no
-chemistry,u09-1,,model,ocean current carries stored solar energy; rotation turns the flow and is not a heat source,review of science-grade-6 u03-7 day 86. Compare global and regional boundaries.,planned,
+chemistry,u09-1,114,term,expansion cooling: rising air expands under lower pressure and cools,review of science-grade-6 u03-4 day 69. Trace rising air on day 114.; Launch and Round 1.,written,no
+chemistry,u09-1,114,term,circulation: movement around a returning path,review of science-grade-6 u03-4 day 71. Trace the return through cooler air.; Round 2.,written,no
+chemistry,u09-1,114,term,"climate: the range of weather a place usually has over many years, and how much it changes year to year",review of science-grade-6 u03-7 day 84. Compare daily and long observations.; Round 3.,written,no
+chemistry,u09-1,114,term,ocean current: persistent flow of ocean water,review of science-grade-6 u03-7 day 86. Redistribute stored energy.; A warm current under cool air.,written,no
+chemistry,u09-1,116,model,ocean current carries stored solar energy; rotation turns the flow and is not a heat source,review of science-grade-6 u03-7 day 86. Compare global and regional boundaries.; The arrow stays inside the big boundary.,written,
 chemistry,u09-1,,term,climate change,review of science-grade-7 unit 6. planned only. Supply complete time records.,planned,no
-chemistry,u09-1,,term,orbit: a path around another object,review of science-grade-5 u04-3 day 72. Day 115 annual path.,planned,no
-chemistry,u09-1,,model,earth-sun-moon extended with yearly Earth orbit,review of science-grade-5 u04-3 day 72. Extend the annual path to seasonal heating.,planned,
-chemistry,u09-1,,term,tilt,review of science-grade-8 u04-2. planned only. Reconstruct seasonal lighting with a fixed axis.,planned,no
-chemistry,u09-1,,model,wave-model,review of science-grade-8 unit 4. planned only. Supply incident and outgoing paths.,planned,
-chemistry,u09-1,,term,reflect: light bounces off a surface,review of science-grade-6 u01-2 day 8. Separate returning rays.,planned,no
-chemistry,u09-1,,term,transmit: light passes through a material,review of science-grade-6 u01-2 day 9. Trace light through a layer.,planned,no
-chemistry,u09-1,,term,absorb: the light's energy goes into the material and does not pass through,review of science-grade-6 u01-2 day 10. Identify where light transfers energy.,planned,no
-chemistry,u09-1,,term,greenhouse gas: a gas that absorbs infrared energy from the ground and sends part back down,review of science-grade-7 u06-3 day 140. Add emission in multiple directions.,planned,no
-chemistry,u09-1,,term,sea-ice extent,Day 113. Count all cells meeting the ice threshold.,planned,yes
-chemistry,u09-1,,term,albedo,Day 115. Fraction of incident sunlight reflected.,planned,yes
-chemistry,u09-1,,term,infrared radiation,Day 115. Radiation emitted by the warm surface outside visible light.,planned,yes
-chemistry,u09-1,,model,surface and global budgets with transfers between regions,Day 113 to 116. Revise personal and class accounts.,planned,
-chemistry,u09-1,,model,rising parcel and returning air cell,"Day 114. Label pressure, moisture and heating separately.",planned,
-chemistry,u09-1,,model,parallel axes and seasonal beam footprints,Day 115. Keep the year separate from slow orbital change.,planned,
-chemistry,u09-1,,case,northern September extent with 1979 and 2024 squares and 2026 update,Day 113. Use the full credited series.,planned,
-chemistry,u09-1,,case,motor cooling jacket,Day 113. Invented opening.,planned,
-chemistry,u09-1,,case,dark bay growing from two to three area units,E113 only. Invented.,planned,
-chemistry,u09-1,,case,ridge cloud and inland pressure section,Day 114. Invented comparisons.,planned,
-chemistry,u09-1,,case,heated strip and wind chronology,Day 114. Invented comparisons.,planned,
-chemistry,u09-1,,case,warm current and linked air histories,Day 114. Invented comparisons.,planned,
-chemistry,u09-1,,case,"coastal front, equatorial heating and rainfall history",E114 only. Invented.,planned,
-chemistry,u09-1,,case,90 incoming and 84 released,Day 115. Invented comparisons.,planned,
-chemistry,u09-1,,case,diagonal orbit and translucent layer,Day 115. Invented comparisons.,planned,
-chemistry,u09-1,,case,north leaning right above a changing opaque surface and gas,E115 only. Invented.,planned,
-chemistry,u09-1,,case,collector delivering one fifth,Day 116. Invented comparison.,planned,
-chemistry,u09-1,,case,two regional outlines inside one system,Day 116. Invented comparison.,planned,
-chemistry,u09-1,,case,"global 110 input, 32 reflected, 74 emitted and eight transported",E116 only. Invented.,planned,
-chemistry,u09-1,,investigation,ice extent and boundary accounting,Days 113 to 116. Use observations and separate simplified comparisons.,planned,
-chemistry,u09-1,,routine,predict before revealing storage and label the evidence for a revision,Day 116. Change only one path at first.,planned,
-chemistry,u09-1,,text,September monthly means and extent definition,Day 113. Credit the complete northern series.,planned,
-chemistry,u09-2,,term,correlation and mechanism,review of science-grade-7 u06-3 day 141. Require an independent comparison. review of biology u05-3. planned only. Supply a coincident change on day 117.,planned,no
-chemistry,u09-2,,term,oxygenation,review of biology unit 8. planned only. Supply an early atmosphere sketch.,planned,no
-chemistry,u09-2,,term,concentration,review of chemistry u06-1. planned only. Supply a mixing confound.,planned,no
-chemistry,u09-2,,model,computational-model,review of chemistry u05-3. planned only. Cancel an internal exchange between two containers.,planned,
-chemistry,u09-2,,term,absorb,review of chemistry u03-3. planned only. Supply a depth diagram.,planned,no
-chemistry,u09-2,,term,weathering,review of chemistry u03-2. planned only. Supply fresh silicate surfaces.,planned,no
+chemistry,u09-1,115,term,orbit: a path around another object,review of science-grade-5 u04-3 day 72. Day 115 annual path.; First round of independent work.,written,no
+chemistry,u09-1,115,model,earth-sun-moon extended with yearly Earth orbit,review of science-grade-5 u04-3 day 72. Extend the annual path to seasonal heating.; A pencil axis walked around a book.,written,
+chemistry,u09-1,115,term,tilt,review of science-grade-8 u04-2. planned only. Reconstruct seasonal lighting with a fixed axis.; The axis keeps its direction.,written,no
+chemistry,u09-1,115,model,wave-model,"review of science-grade-8 unit 4. planned only. Supply incident and outgoing paths.; Arrows for light that is reflected, absorbed or let through.",written,
+chemistry,u09-1,115,term,reflect: light bounces off a surface,review of science-grade-6 u01-2 day 8. Separate returning rays.; Teach and the second round.,written,no
+chemistry,u09-1,115,term,transmit: light passes through a material,review of science-grade-6 u01-2 day 9. Trace light through a layer.; The second round.,written,no
+chemistry,u09-1,115,term,absorb: the light's energy goes into the material and does not pass through,review of science-grade-6 u01-2 day 10. Identify where light transfers energy.; Teach and the second round.,written,no
+chemistry,u09-1,115,term,greenhouse gas: a gas that absorbs infrared energy from the ground and sends part back down,review of science-grade-7 u06-3 day 140. Add emission in multiple directions.; Infrared goes out in all directions.,written,no
+chemistry,u09-1,113,term,sea-ice extent,Day 113. Count all cells meeting the ice threshold.; Squares with at least 15 percent ice are added up.,written,yes
+chemistry,u09-1,115,term,albedo,Day 115. Fraction of incident sunlight reflected.; Worked at 0.6 and 0.1.,written,yes
+chemistry,u09-1,115,term,infrared radiation,Day 115. Radiation emitted by the warm surface outside visible light.; Infrared for short.,written,yes
+chemistry,u09-1,113,model,surface and global budgets with transfers between regions,"Day 113 to 116. Revise personal and class accounts.; First drawing on day 113, changed on day 116.",written,
+chemistry,u09-1,114,model,rising parcel and returning air cell,"Day 114. Label pressure, moisture and heating separately.; Launch and Rounds 1 and 2.",written,
+chemistry,u09-1,115,model,parallel axes and seasonal beam footprints,Day 115. Keep the year separate from slow orbital change.; Three positions around the Sun.,written,
+chemistry,u09-1,113,case,northern September extent with 1979 and 2024 squares and 2026 update,Day 113. Use the full credited series.; The full graph from 1979 to 2026.,written,
+chemistry,u09-1,113,case,motor cooling jacket,Day 113. Invented opening.; Warm-up.,written,
+chemistry,u09-1,113,case,dark bay growing from two to three area units,E113 only. Invented.; Exit only.,written,
+chemistry,u09-1,114,case,ridge cloud and inland pressure section,Day 114. Invented comparisons.; Launch and Round 1.,written,
+chemistry,u09-1,114,case,heated strip and wind chronology,Day 114. Invented comparisons.; Rounds 2 and 3.,written,
+chemistry,u09-1,114,case,warm current and linked air histories,Day 114. Invented comparisons.; Independent work.,written,
+chemistry,u09-1,114,case,"coastal front, equatorial heating and rainfall history",E114 only. Invented.; Exit only.,written,
+chemistry,u09-1,115,case,90 incoming and 84 released,Day 115. Invented comparisons.; Teach.,written,
+chemistry,u09-1,115,case,diagonal orbit and translucent layer,Day 115. Invented comparisons.; Independent work.,written,
+chemistry,u09-1,115,case,north leaning right above a changing opaque surface and gas,E115 only. Invented.; Exit only.,written,
+chemistry,u09-1,116,case,collector delivering one fifth,Day 116. Invented comparison.; Warm-up.,written,
+chemistry,u09-1,116,case,two regional outlines inside one system,Day 116. Invented comparison.; Together.,written,
+chemistry,u09-1,116,case,"global 110 input, 32 reflected, 74 emitted and eight transported",E116 only. Invented.; Exit only.,written,
+chemistry,u09-1,113,investigation,ice extent and boundary accounting,Days 113 to 116. Use observations and separate simplified comparisons.; Runs to day 116.,written,
+chemistry,u09-1,116,routine,predict before revealing storage and label the evidence for a revision,Day 116. Change only one path at first.; The covered reflection table.,written,
+chemistry,u09-1,113,text,September monthly means and extent definition,Day 113. Credit the complete northern series.; Credited on the sheet.,written,
+chemistry,u09-2,117,term,correlation and mechanism,review of science-grade-7 u06-3 day 141. Require an independent comparison. review of biology u05-3. planned only. Supply a coincident change on day 117.; A fair comparison and a way it could work.,written,no
+chemistry,u09-2,120,term,oxygenation,review of biology unit 8. planned only. Supply an early atmosphere sketch.; Warm-up.,written,no
+chemistry,u09-2,117,term,concentration,"review of chemistry u06-1. planned only. Supply a mixing confound.; Warm-up, with more stirring.",written,no
+chemistry,u09-2,118,model,computational-model,review of chemistry u05-3. planned only. Cancel an internal exchange between two containers.; The covered gas table.,written,
+chemistry,u09-2,119,term,absorb,"review of chemistry u03-3. planned only. Supply a depth diagram.; Warm-up, light stops at the dark bed.",written,no
+chemistry,u09-2,120,term,weathering,review of chemistry u03-2. planned only. Supply fresh silicate surfaces.; Silicate rock takes carbon out of the air.,written,no
 chemistry,u09-2,,term,half-life,review of chemistry u08-2. planned only. Supply a time interval on day 121.,planned,no
-chemistry,u09-2,,routine,independent revision after written advice,review of chemistry u05-4. planned only. Day 121 product returns on day 124.,planned,
-chemistry,u09-2,,term,sediment: loose pieces of rock or soil,review of science-grade-6 u04-1 day 94. Read a dated layer.,planned,no
-chemistry,u09-2,,term,weathering: breaking rock material down,review of science-grade-6 u04-1 day 94. Extend to slow carbon removal.,planned,no
-chemistry,u09-2,,term,glacier: a slowly moving mass of land ice,review of science-grade-6 u04-5 day 113. Separate land ice from sea ice.,planned,no
-chemistry,u09-2,,term,timescale,Day 117. Duration characteristic of a change.,planned,yes
-chemistry,u09-2,,term,aerosol,Day 117. Tiny suspended particles or droplets in air.,planned,yes
-chemistry,u09-2,,term,transmission,Day 118. Fraction of incident radiation passing through the sample.,planned,yes
-chemistry,u09-2,,term,sea level,Day 119. Height of the ocean surface relative to a stated reference.,planned,yes
-chemistry,u09-2,,term,uplift,Day 120. Land rises and fresh rock can become exposed.,planned,yes
-chemistry,u09-2,,term,silicate weathering,Day 120. Chemical breakdown of silicate rock contributes to long-term removal.,planned,yes
-chemistry,u09-2,,case,concentration trial with altered mixing,Day 117. Invented records.,planned,
-chemistry,u09-2,,case,eruption at year zero and temporary reflection,Day 117. Invented records.,planned,
-chemistry,u09-2,,case,horizontal current shift between two regions,Day 117. Invented records.,planned,
-chemistry,u09-2,,case,two-year surface cooling with unchanged reflection and deep transfer,E117 only. Invented.,planned,
-chemistry,u09-2,,case,gas sample near 2350 and 2000 inverse centimeters,Day 118. Use the measured spectrum.,planned,
-chemistry,u09-2,,case,"human emissions, atmosphere, temperature, solar input and ocean storage in separate records",Day 118. Observed comparisons.,planned,
-chemistry,u09-2,,case,century strip and gas regions near 667 and 1000,E118 only. Pair the measured sample with an invented history.,planned,
-chemistry,u09-2,,case,stronger summer heating and retreating margin,Day 119. Constructed comparison.,planned,
-chemistry,u09-2,,case,cold sediment sequence and a modern timing claim,E119 only. Invented.,planned,
-chemistry,u09-2,,case,early oxygen from life,Day 120. Supplied histories.,planned,
-chemistry,u09-2,,case,upland exposing new rock with faster removal,Day 120. Supplied histories.,planned,
-chemistry,u09-2,,case,three million years of falling exposure with steady volcanic supply,E120 only. Invented.,planned,
-chemistry,u09-2,,case,four dated causes and five effects on the personal ice drawing,Day 121. Earlier product.,planned,
-chemistry,u09-2,,case,four mixed signals from brief reflection to prolonged drawdown,E121 only. Invented.,planned,
-chemistry,u09-2,,model,gas absorption and initial escape,Day 118. Hold temperature fixed before adjusting it.,planned,
-chemistry,u09-2,,model,"summer heating, land storage and habitat",Day 119. Separate yearly and long changes.,planned,
-chemistry,u09-2,,model,uplift and slow carbon removal,Day 120. Distinguish sustained supply from a reflective pulse.,planned,
-chemistry,u09-2,,model,one budget with four clocks and five effects,Day 121. Revise on day 124.,planned,
-chemistry,u09-2,,routine,align durations and test against independent energy evidence,Days 117 to 121. Compare causes.,planned,
-chemistry,u09-2,,investigation,"timescales of altered absorption, transport and escape",Days 117 to 121. Read existing data and constructed comparisons.,planned,
-chemistry,u09-2,,text,gas transmission spectrum and sample conditions,Day 118. Numerical extract only.,planned,
-chemistry,u09-2,,text,orbital evidence and seasonal sunlight,Days 119 and 120. Original summaries.,planned,
-chemistry,u09-2,,text,slow carbon and rock exposure,Days 119 and 120. Original summaries.,planned,
-chemistry,u09-3,,term,reef,"review of biology unit 8. planned only. Supply the sequence of waves, habitat and growth.",planned,no
-chemistry,u09-3,,term,feedback,review of biology unit 8. planned only. Supply the initial cause and return path.,planned,no
-chemistry,u09-3,,model,stability-change,review of chemistry u06-2. planned only. Give a steady system with continuing changes.,planned,
-chemistry,u09-3,,investigation,fresh paired stream beds at two starting moistures,review of chemistry u03-2. planned only. Use the supplied bed and trap sketch only.,planned,
-chemistry,u09-3,,term,runoff,review of chemistry u03-2. planned only. Trace the supplied surface route.,planned,no
-chemistry,u09-3,,term,control,review of chemistry u07-2. planned only. Supply both plots.,planned,no
-chemistry,u09-3,,term,runoff (rain that runs over the ground),review of science-grade-5 u06-1 day 102. Follow surface water.,planned,no
-chemistry,u09-3,,term,groundwater: water in spaces below the land surface,review of science-grade-6 u04-5 day 113. Compare reservoir effects.,planned,no
-chemistry,u09-3,,term,sediment: loose pieces of rock or soil,review of science-grade-6 u04-1 day 94. Compare transport downstream.,planned,no
-chemistry,u09-3,,term,control: a matched comparison that leaves out the tested change,review of science-grade-6 u02-1 day 21. Compare regrowth under matched rain.,planned,no
-chemistry,u09-3,,term,Earth system,"Day 122. Interacting parts such as air, water, ice, land and life.",planned,yes
-chemistry,u09-3,,term,positive feedback,Day 122. A response strengthens the initial change.,planned,yes
-chemistry,u09-3,,term,stabilizing feedback,Day 122. A response opposes the initial change.,planned,yes
-chemistry,u09-3,,term,forcing,Day 122. An influence that initiates the change.,planned,yes
-chemistry,u09-3,,term,reservoir,Day 123. A body of stored water behind a dam.,planned,yes
-chemistry,u09-3,,case,"reef growth, wave conditions and habitat",Day 122. Supplied comparison.,planned,
-chemistry,u09-3,,case,September ice and annual global temperature by year,Day 122. Real series and separate invented trials.,planned,
-chemistry,u09-3,,case,equal-light trials at different ice cover,Day 122. Real series and separate invented trials.,planned,
-chemistry,u09-3,,case,summer site and polar darkness after warming,E122 only. Invented.,planned,
-chemistry,u09-3,,case,vegetation thinning and soil loss under matched rainfall,Day 123. Invented sequences.,planned,
-chemistry,u09-3,,case,"stored water, groundwater and a sediment-starved coast",Day 123. Invented sequences.,planned,
-chemistry,u09-3,,case,"soil barrier, unchanged reservoir operation and greater radiation",E123 only. Invented.,planned,
-chemistry,u09-3,,case,"ice argument with opposing response, alternative and proposed test",Day 124. Earlier product.,planned,
-chemistry,u09-3,,case,cloud compensation in an ice basin,E124 only. Invented.,planned,
-chemistry,u09-3,,model,ice reflection amplification and opposing infrared loss,Day 122. Test the return to warming.,planned,
-chemistry,u09-3,,model,"plant cover, runoff and soil return path",Day 123. Trace the influence on regrowth.,planned,
-chemistry,u09-3,,model,"coupled air, ice, water and land model",Day 124. Distinguish observed and inferred links.,planned,
-chemistry,u09-3,,routine,mark evidence and gaps for each proposed return,Days 122 to 124. Read aligned years.,planned,
-chemistry,u09-3,,investigation,surface changes that amplify or oppose an initial change,Days 122 to 124. Compare available records.,planned,
-chemistry,u09-3,,text,sediment and groundwater mechanism notes,Day 123. Use original panels with invented site data.,planned,
+chemistry,u09-2,121,routine,independent revision after written advice,"review of chemistry u05-4. planned only. Day 121 product returns on day 124.; Question written after day 121, change on day 124.",written,
+chemistry,u09-2,119,term,sediment: loose pieces of rock or soil,review of science-grade-6 u04-1 day 94. Read a dated layer.; The record on the exit page.,written,no
+chemistry,u09-2,120,term,weathering: breaking rock material down,"review of science-grade-6 u04-1 day 94. Extend to slow carbon removal.; Warm-up, a chip against a chemical change.",written,no
+chemistry,u09-2,119,term,glacier: a slowly moving mass of land ice,review of science-grade-6 u04-5 day 113. Separate land ice from sea ice.; The ice edge strip.,written,no
+chemistry,u09-2,117,term,timescale,Day 117. Duration characteristic of a change.; How long a process takes to matter.,written,yes
+chemistry,u09-2,117,term,aerosol,Day 117. Tiny suspended particles or droplets in air.; Tiny particles or droplets that float in the air.,written,yes
+chemistry,u09-2,118,term,transmission,Day 118. Fraction of incident radiation passing through the sample.; The fraction that gets through.,written,yes
+chemistry,u09-2,119,term,sea level,"Day 119. Height of the ocean surface relative to a stated reference.; The height of the surface of the ocean, measured against a fixed mark.",written,yes
+chemistry,u09-2,120,term,uplift,Day 120. Land rises and fresh rock can become exposed.; Land rises.,written,yes
+chemistry,u09-2,120,term,silicate weathering,Day 120. Chemical breakdown of silicate rock contributes to long-term removal.; Rock reacts with water and carbon dioxide.,written,yes
+chemistry,u09-2,117,case,concentration trial with altered mixing,Day 117. Invented records.; Warm-up.,written,
+chemistry,u09-2,117,case,eruption at year zero and temporary reflection,Day 117. Invented records.; Together.,written,
+chemistry,u09-2,117,case,horizontal current shift between two regions,Day 117. Invented records.; Together and independent work.,written,
+chemistry,u09-2,117,case,two-year surface cooling with unchanged reflection and deep transfer,E117 only. Invented.; Exit only.,written,
+chemistry,u09-2,118,case,gas sample near 2350 and 2000 inverse centimeters,Day 118. Use the measured spectrum.; Teach.,written,
+chemistry,u09-2,118,case,"human emissions, atmosphere, temperature, solar input and ocean storage in separate records",Day 118. Observed comparisons.; Independent work with four records.,written,
+chemistry,u09-2,118,case,century strip and gas regions near 667 and 1000,E118 only. Pair the measured sample with an invented history.; Exit only.,written,
+chemistry,u09-2,119,case,stronger summer heating and retreating margin,Day 119. Constructed comparison.; The ice edge strip and the chain.,written,
+chemistry,u09-2,119,case,cold sediment sequence and a modern timing claim,E119 only. Invented.; Exit only.,written,
+chemistry,u09-2,120,case,early oxygen from life,Day 120. Supplied histories.; Warm-up.,written,
+chemistry,u09-2,120,case,upland exposing new rock with faster removal,Day 120. Supplied histories.; Launch and independent work.,written,
+chemistry,u09-2,120,case,three million years of falling exposure with steady volcanic supply,E120 only. Invented.; Exit only.,written,
+chemistry,u09-2,121,case,four dated causes and five effects on the personal ice drawing,Day 121. Earlier product.; The model sheet has four rows and five effects.,written,
+chemistry,u09-2,121,case,four mixed signals from brief reflection to prolonged drawdown,E121 only. Invented.; Exit only.,written,
+chemistry,u09-2,118,model,gas absorption and initial escape,Day 118. Hold temperature fixed before adjusting it.; Less gets out at first.,written,
+chemistry,u09-2,119,model,"summer heating, land storage and habitat",Day 119. Separate yearly and long changes.; Chain drawn alone.,written,
+chemistry,u09-2,120,model,uplift and slow carbon removal,Day 120. Distinguish sustained supply from a reflective pulse.; A store that shrinks.,written,
+chemistry,u09-2,121,model,one budget with four clocks and five effects,Day 121. Revise on day 124.; First draft alone.,written,
+chemistry,u09-2,117,routine,align durations and test against independent energy evidence,Days 117 to 121. Compare causes.; Runs to day 121.,written,
+chemistry,u09-2,117,investigation,"timescales of altered absorption, transport and escape",Days 117 to 121. Read existing data and constructed comparisons.; Runs to day 121.,written,
+chemistry,u09-2,118,text,gas transmission spectrum and sample conditions,Day 118. Numerical extract only.; A tube 10 centimeters long.,written,
+chemistry,u09-2,119,text,orbital evidence and seasonal sunlight,Days 119 and 120. Original summaries.; Launch.,written,
+chemistry,u09-2,120,text,slow carbon and rock exposure,Days 119 and 120. Original summaries.; Opening of the sheet.,written,
+chemistry,u09-3,122,term,reef,"review of biology unit 8. planned only. Supply the sequence of waves, habitat and growth.; Calm water helps more coral to grow.",written,no
+chemistry,u09-3,122,term,feedback,review of biology unit 8. planned only. Supply the initial cause and return path.; A result that comes back and acts on the start.,written,no
+chemistry,u09-3,122,model,stability-change,"review of chemistry u06-2. planned only. Give a steady system with continuing changes.; Steady amounts, both reactions going on.",written,
+chemistry,u09-3,123,investigation,fresh paired stream beds at two starting moistures,"review of chemistry u03-2. planned only. Use the supplied bed and trap sketch only.; Warm-up, sand in the trap.",written,
+chemistry,u09-3,123,term,runoff,review of chemistry u03-2. planned only. Trace the supplied surface route.; The hillside record.,written,no
+chemistry,u09-3,124,term,control,"review of chemistry u07-2. planned only. Supply both plots.; Warm-up, a slope with no straw.",written,no
+chemistry,u09-3,123,term,runoff (rain that runs over the ground),review of science-grade-5 u06-1 day 102. Follow surface water.; The hillside record.,written,no
+chemistry,u09-3,123,term,groundwater: water in spaces below the land surface,review of science-grade-6 u04-5 day 113. Compare reservoir effects.; The dam views.,written,no
+chemistry,u09-3,123,term,sediment: loose pieces of rock or soil,review of science-grade-6 u04-1 day 94. Compare transport downstream.; Sand held behind the dam.,written,no
+chemistry,u09-3,123,term,control: a matched comparison that leaves out the tested change,review of science-grade-6 u02-1 day 21. Compare regrowth under matched rain.; The unchanged plot.,written,no
+chemistry,u09-3,122,term,Earth system,"Day 122. Interacting parts such as air, water, ice, land and life.; Air, water, ice, land and living things act on each other.",written,yes
+chemistry,u09-3,122,term,positive feedback,Day 122. A response strengthens the initial change.; Makes the first change stronger. It does not mean good.,written,yes
+chemistry,u09-3,122,term,stabilizing feedback,Day 122. A response opposes the initial change.; Also called negative feedback.,written,yes
+chemistry,u09-3,122,term,forcing,Day 122. An influence that initiates the change.; The change that starts things off.,written,yes
+chemistry,u09-3,123,term,reservoir,Day 123. A body of stored water behind a dam.; The water stored behind a dam.,written,yes
+chemistry,u09-3,122,case,"reef growth, wave conditions and habitat",Day 122. Supplied comparison.; Warm-up.,written,
+chemistry,u09-3,122,case,September ice and annual global temperature by year,Day 122. Real series and separate invented trials.; Together.,written,
+chemistry,u09-3,122,case,equal-light trials at different ice cover,Day 122. Real series and separate invented trials.; Together.,written,
+chemistry,u09-3,122,case,summer site and polar darkness after warming,E122 only. Invented.; Exit only.,written,
+chemistry,u09-3,123,case,vegetation thinning and soil loss under matched rainfall,Day 123. Invented sequences.; Teach and independent work.,written,
+chemistry,u09-3,123,case,"stored water, groundwater and a sediment-starved coast",Day 123. Invented sequences.; Together.,written,
+chemistry,u09-3,123,case,"soil barrier, unchanged reservoir operation and greater radiation",E123 only. Invented.; Exit only.,written,
+chemistry,u09-3,124,case,"ice argument with opposing response, alternative and proposed test","Day 124. Earlier product.; First draft alone, question back on day 128.",written,
+chemistry,u09-3,124,case,cloud compensation in an ice basin,E124 only. Invented.; Exit only.,written,
+chemistry,u09-3,122,model,ice reflection amplification and opposing infrared loss,Day 122. Test the return to warming.; Drawn alone with solid and dashed lines.,written,
+chemistry,u09-3,123,model,"plant cover, runoff and soil return path",Day 123. Trace the influence on regrowth.; Drawn alone.,written,
+chemistry,u09-3,124,model,"coupled air, ice, water and land model",Day 124. Distinguish observed and inferred links.; The time model is changed in a second color.,written,
+chemistry,u09-3,122,routine,mark evidence and gaps for each proposed return,"Days 122 to 124. Read aligned years.; A class table, used again on day 123.",written,
+chemistry,u09-3,122,investigation,surface changes that amplify or oppose an initial change,Days 122 to 124. Compare available records.; Runs to day 124.,written,
+chemistry,u09-3,123,text,sediment and groundwater mechanism notes,Day 123. Use original panels with invented site data.; Two paths traced aloud.,written,
 chemistry,u09-4,,model,data-graph,review of chemistry u05-2. planned only. Reconstruct a time axis and temperature change. review of chemistry u08-2. planned only. Supply a noisy count comparison.,planned,
 chemistry,u09-4,,term,efficiency,review of chemistry u07-1. planned only. Give output over different elapsed intervals.,planned,no
 chemistry,u09-4,,model,computational-model,review of chemistry u05-3. planned only. Supply the stored amount and two changes.,planned,

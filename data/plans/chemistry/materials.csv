@@ -306,9 +306,9 @@ unit 8 exit tickets,110,110 111 112,folder,student,"The day 110 full-page ticket
 unit nine question board,113,113 114 116 121 128,class file,room,Cover for exits and the check.,no
 ice record sheet,113,113 116 128,folder,student,ice-record.md. Print on both sides. Side two stays down until every prediction is drawn.,no
 ice budget sheet,113,113 116 122 128,folder,student,ice-budget.md. Print on both sides. The first drawing stays unchanged. Day 116 uses side two.,no
-moving air sheet,114,114 115,folder,student,moving-air.md. Print on both sides.,no
+moving air sheet,114,114,folder,student,moving-air.md. Print on both sides.,no
 air repair strips,115,115,class file,student,air-repair.md. Mark one part from the day 114 ticket.,no
-sun and light sheet,115,115 116,folder,student,sun-and-light.md. Print on both sides.,no
+sun and light sheet,115,115,folder,student,sun-and-light.md. Print on both sides.,no
 reflection table,116,116,class file,room,reflection-table.md. Paper path for the energy display. Cover the last columns and rows 2 and 3.,no
 short causes sheet,117,117 121,folder,student,short-causes.md. Print on both sides.,no
 warming records sheet,118,118 121 124,folder,student,warming-records.md. Measured data only. Print on both sides.,no
@@ -317,7 +317,7 @@ summer sun and ice sheet,119,119 121,folder,student,summer-sun-and-ice.md. Print
 slow carbon sheet,120,120 121,folder,student,slow-carbon.md. Print on both sides.,no
 change cards,121,121,class file,room,change-cards.md. Paper path for the energy display. Cover every answer.,no
 time model sheet,121,121 124 129,folder,student,"time-model.md. Advice after day 121, change on day 124, two points after day 129.",yes 129
-ice and temperature sheet,122,122 124 128,folder,student,ice-and-temperature.md. Print on both sides.,no
+ice and temperature sheet,122,122 123 124 128,folder,student,ice-and-temperature.md. Print on both sides.,no
 hillside and dam sheet,123,123 124,folder,student,hillside-and-dam.md. Print on both sides.,no
 feedback argument sheet,124,124 128 129,folder,student,"feedback-argument.md. Advice after day 124, change on day 128, two points after day 129.",yes 129
 past and future sheet,125,125 127,folder,student,past-and-future.md. Print on both sides.,no
