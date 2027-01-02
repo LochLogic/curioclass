@@ -46,3 +46,8 @@ HS-ESS3-5,forecast,forecast,"Join a measured rate, published output and an impac
 HS-ESS3-5,rate,analyze,Find a warming rate with its years and units.,9,9.4
 HS-ESS3-5,scenarios,analyze,Compare published ranges for two emissions paths.,9,9.4
 HS-ESS3-5,evidence,explain,"State local and reversal limits, and how separate tools make a result stronger.",9,9.4
+HS-ESS2-6,product,model,"Build a numerical account of carbon in air, ocean, soil, rock and life, with people in it.",10,10.1
+HS-ESS2-6,accounting,model,Find a missing change in a closed account and say where fuel carbon went.,10,10.1
+HS-ESS3-6,model,model,"Set a boundary and starting conditions, and join emissions and uptake to the gain in the air.",10,10.2
+HS-ESS3-6,claim,explain,"Support each link among air, land, ice, water and life with a result or a mechanism.",10,10.2
+HS-ESS3-6,compare,analyze,"Compare world and regional output on two emissions paths, with its range and its assumptions.",10,10.2

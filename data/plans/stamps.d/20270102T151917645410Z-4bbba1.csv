@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:chemistry:10,docs/courses/chemistry/s10.md,6784a229e164027b,2027-01-02,docs/reviews/chemistry/stamp-read-chem-u10-unit.md,Claude contributor read,pass,delta,,"ss:chemistry=docs/courses/chemistry/scope-and-sequence.md@1896faaf9f0de106; data/plans/chemistry/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on@6050388480a865d1",,
