@@ -18,19 +18,29 @@ Teacher copy. Never post or print for students. Full samples and look-fors are i
 
 **Design record.** Just after the change, 13 X₂, 4 Y₂ and 4 XY. At the new equilibrium, 12, 3 and 6. Both have 30 X and 12 Y atoms. For the 30 X₂ option, 34, 4, 4 and then 32, 2, 8, with 72 X and 12 Y atoms.
 
-**Card for day 87.** Copy this card, cut it out and keep it face down. It is the only part of this page that students see.
+**Cards for day 87.** Copy these two cards, cut them out and keep them face down. They are the only part of this page that students see.
+
+**Row check card**
 
 | Row | Answer |
 |---|---|
-| 1 | There are more dots, so more collisions. The average arrow length stays the same. |
-| 2 | Only firm and the right way round works. Gentle tries lack energy. Wrong-way tries lack the right position. |
+| 1 | Skaters bump into each other more often. Nobody skates faster. |
+| 2 | Only the firm push the right way round works. One try was too gentle. One faced the wrong way. |
 | 3 | Three minutes is a time. The rate is 2 L each minute. |
-| 4 | Pulling apart takes energy in. Forming the stronger pair gives more out. |
+| 4 | Pulling the magnets apart needs your effort. The strong snap is the bigger move. Now ask the same of each arrow on your own paper. |
 | 5 | No. Change only the light in one test, and only the water in another. |
 | 6 | The count stays at ten. People are still moving. |
 | 7 | No. Equal moves keep both counts steady. |
 | 8 | Count each place by itself. The bowl can end with fewer berries than it had at first. |
-| 9 | The wait got shorter. The final amount stayed the same. |
-| 10 | The warmer line starts faster and ends lower. |
-| 11 | Only plan N fits. Compare sizes after the limit. |
+| 9 | Both lines end at 40 units. The waits are 16 and 8 minutes. |
+| 10 | The warmer line is ahead at first. The heights at the end are 30 and 40 units. |
+| 11 | Plan N. Plan M would leave 12 people behind. |
 | 12 | Write the missing part beside your first answer. |
+| 13 | Two Q atoms and four J atoms on each side. |
+
+**Boundary check card**
+
+| Question | Answer |
+|---|---|
+| 1 | Nitrogen crosses the line around the vessel. Nothing crosses the wider line. The reactions stay inside both. |
+| 2 | Check your own numbers. One change breaks a limit, one adds nothing, and one passes and adds product. |

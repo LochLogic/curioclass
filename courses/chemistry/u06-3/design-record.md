@@ -24,13 +24,13 @@ It starts at equilibrium with 4 X₂, 4 Y₂ and 4 XY groups. Each option change
 
 The catalyst run reaches equilibrium soonest.
 
-**Choice.** [[s06-T2b]]
+**Choice.** Use the Design record. Test every option for safety, then cost, then product. Keep the three tests separate. Choose one option and give the product before and after it. Say why each of the other two options loses. Explain why the limits come before the product ranking. Name two conditions you would hold fixed. Last, name one cost or burden of feed that stays unreacted.
 
 {work}
 
 {small}
 
-**Accounts.** [[s06-T2c]]
+**Accounts.** Use the option you chose. Draw one X₂ and one Y₂ regrouping into XY. Fill in the table on the sheet for the moment just after the change and for the new equilibrium. Compare the forward and reverse rates at each moment. Then use your final amounts to say whether all amounts must match at equilibrium.
 
 {small}
 

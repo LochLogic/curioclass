@@ -717,3 +717,24 @@ s06-T2b,"The catalyst is fastest, so it ends with the most product.",,,H,Use onl
 s06-T2b,"Choose 30 X₂, because it makes the most XY.",,,,Use only for this reasoning. Count a carried error once.
 s06-T2c,Both reactions stop at equilibrium.,,,E,Use only for this reasoning. Count a carried error once.
 s06-T2c,All three amounts must match at equilibrium.,,,F,Use only for this reasoning. Count a carried error once.
+s06-P75-2,"The line is flat, so the reaction has stopped.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s06-P76-2,Every collision in the warm cup will react.,,,B,Use only for the reasoning shown. Keep other gaps in words.
+s06-P78-1,Breaking the bonds gives off energy.,,,D,Use only for the reasoning shown. Keep other gaps in words.
+s06-P78-3,Every collision is now past the line.,,,B,Use only for the reasoning shown. Keep other gaps in words.
+s06-P78-4,"The share goes up, because the crowded particles move faster.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s06-P78-5,"It hit hard, so it must have made product.",,,B,Use only for the reasoning shown. Keep other gaps in words.
+s06-P78-8,The warm time is the rate constant.,,,C,Use only for the reasoning shown. Keep other gaps in words.
+s06-P79-2,"The stronger one, because its particles move faster.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s06-P79-5,The arrows in the stronger box are longer.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s06-P80-6,Warm and strong both make particles faster.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s06-P81-4,Nothing reacts once the amounts stay the same.,,,E,Use only for the reasoning shown. Keep other gaps in words.
+s06-P81-6,The reactions stop when the line goes flat.,,,E,Use only for the reasoning shown. Keep other gaps in words.
+s06-P82-4,Ammonia in the vessel ends above where it began.,,,I,Use only for the reasoning shown. Keep other gaps in words.
+s06-P83-3,A slow start means less product in the end.,,,H,Use only for the reasoning shown. Keep other gaps in words.
+s06-P83-5,"Higher, because the catalyst makes more ammonia.",,,G,Use only for the reasoning shown. Keep other gaps in words.
+s06-P83-7,"The catalyst gives 55, because faster always means more.",,,H,Use only for the reasoning shown. Keep other gaps in words.
+s06-P83-8,A faster start always means more at the end.,,,H,Use only for the reasoning shown. Keep other gaps in words.
+s06-P84-6,At the new equilibrium the reactions have stopped.,,,E,Use only for the reasoning shown. Keep other gaps in words.
+s06-P85-4,Nothing reacts on the flat part.,,,E,Use only for the reasoning shown. Keep other gaps in words.
+s06-P85-7,The line is flat because the reactions stopped.,,,E,Use only for the reasoning shown. Keep other gaps in words.
+s06-X87,I changed it because the teacher told me to.,,,,Use only for the reasoning shown. Keep other gaps in words.

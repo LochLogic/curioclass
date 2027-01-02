@@ -204,20 +204,19 @@ warm and cool packs family letter,57,57,folder,student,family.md. Both languages
 unit five record,57,57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74,class file,room,record.md. Private. One thirty-point scale.,no
 check cards,74,74,class file,group,"Cut from key-check.md and kept face down. Two Row check cards per group. Three Boundary check cards, handed only to students on the boundary task.",no
 two clocks,75,75 85,class file,room,two-clocks.md. Use when there is no original recording. Uncover one cup at a time.,no
-factory shelf,75,75 81 85,folder,student,shelf.md. Keep for the equilibrium days.,no
-first collision model,75,75 76 80 85,folder,student,first-model.md. The dated first drawing goes with the synthesis on day 80.,no
+factory shelf,75,75 76 81 85 87,folder,student,shelf.md. Display on day 75. Each student gets a copy on the back of the Temperature plan on day 76. Used again on the equilibrium days and for the day 87 boundary task.,no
+first collision model,75,75 80 85,folder,student,first-model.md. The dated first drawing goes with the synthesis on day 80.,no
 temperature plan,76,76 77,folder,student,temp-plan.md. The team agrees one plan on day 77.,no
-temperature log,77,77 78 79 80 82 86,folder,student,temp-log.md. Copy from the washable board before it is wiped. Keep raw readings.,yes 86
+temperature log,77,77 78 79 80 82 83 86,folder,student,temp-log.md. Copy from the washable board before it is wiped. Keep raw readings.,yes 86
 clock strip,77,77 78,class file,room,clock-strip.md. Backup rows for a whole team. They never count as personal readings.,no
 equal finish,78,78,folder,student,"equal-finish.md. Use in Teach, Together and On your own.",no
 collision frames,78,78 79 80,class file,room,collision-frames.md. Show one frame at a time.,no
 vinegar log,79,79 80 82 86,folder,student,acid-log.md. Copy from the washable board before it is wiped. Keep raw readings.,yes 86
 acid clock,79,79 80,class file,room,acid-clock.md. Backup pairs. Use when the live gap cannot be trusted.,no
 progress records,80,80,folder,student,progress.md. Two printed grids.,no
-rate synthesis,80,80 82 86,folder,student,"synthesis.md. Each student’s own. Written advice, then a dated day 82 revision.",yes 86
 steady amounts,81,81 84,folder,student,steady.md. Counters for two LM groups in each pair.,no
 event frames,81,81,class file,room,event-frames.md. Show one strip at a time.,no
-crossing sheet,82,82,folder,student,crossings.md. Predict before each change frame opens.,no
+crossing sheet,82,82 83,folder,student,crossings.md. Predict before each change frame opens.,no
 change frames,82,82,class file,room,change-frames.md. Show one strip at a time.,no
 ammonia traces,83,83 84 85 87,folder,student,traces.md. Open one graph at a time. Used again for repair rows 9 and 10.,no
 exit back 83,83,83,class file,student,exit-83.md. Print behind the day 83 half slips. Keep covered until the exit.,no
@@ -227,7 +226,7 @@ exit back 84,84,84,class file,student,exit-84.md. Print behind the day 84 half s
 rate record,86,86 87,folder,student,rate-record.md. First sheet. Collect before the second opens.,no
 design record,86,86 87,folder,student,design-record.md. Second sheet.,no
 transfer drafts,86,86 87,folder,student,"Student answers on both records. Row numbers after day 86, scored after the day 87 revision.",yes 87
-rate and balance strips,87,87,folder,student,"parallel.md. One strip per learner, folded.",no
+rate and balance strips,87,87,folder,student,"parallel.md. One strip per learner, with the day 87 half slip behind it.",no
 rate and balance repair cues,87,87,class file,group,repair.md. Students find the row named on their own paper.,no
 warm cups sheet,87,87 89,folder,student,readiness.md. Second sheet. No help on insulation before it.,no
 advice slips for rates,78,78 80 82 85,folder,student,"Use the Advice slip from section 5.2, one for each piece of returned work.",no
@@ -236,5 +235,7 @@ pressed soda and diluted vinegar,79,79,class file,group,Pressed on day 78 and we
 protection for rate practicals,77,77 79,class file,student,"Splash goggles, nonlatex aprons and nitrile gloves from set-up through cleanup, for adults too.",no
 faster and more family letter,75,75,folder,student,family.md. Both languages together.,no
 unit six folder,75,75 76 77 78 79 80 81 82 83 84 85 86 87,folder,student,"Dated models, sheets and tickets. Close during checks.",no
-unit six question board,75,75 76 77 78 79 80 81 82 83 84 85,class file,room,Cover for exits and the check.,no
+unit six question board,75,75 76 77 78 79 80 81 82 83 84 85 86,class file,room,Cover for exits and the check.,no
 unit six record,75,75 76 77 78 79 80 81 82 83 84 85 86 87,class file,room,record.md. Private. One twenty-eight-point scale.,no
+check cards,87,87,class file,group,"Cut from key-design.md and kept face down. Two row check cards per group. Three boundary check cards, handed only to students on the boundary task.",no
+rate synthesis,79,79 80 82 86,folder,student,"synthesis.md. Printed on the back of the Vinegar log on day 79. Written on day 80. Written advice, then a dated day 82 revision.",yes 86

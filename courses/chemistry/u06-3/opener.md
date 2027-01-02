@@ -28,7 +28,7 @@ Ask “Which change gives more product, and is it worth what it costs?” All fa
 
 Read any line aloud on request without explaining it. That evening, score the four saved-work points. On the two records, number each place that misses a point with a row from the repair cues. Give no transfer points yet.
 
-**Day 87.** Return both records, the saved-work scores and the day 85 ticket. Each student starts with the lowest row number on the page. Collect the cues, cards and drafts before the strips. Each route has its own strip for a second try. Score the twenty-four transfer points after the revision. Then give Warm cups with no help on insulation, and keep the answers for day 89.
+**Day 87.** Return both records, the saved-work scores and the day 85 ticket. Each student starts with the lowest row number on the page. Collect the cues and cards, and have the papers closed, before the strips. Each route has its own strip for a second try, with the unscored exit question behind it. Score the twenty-four transfer points after class. Then give Warm cups with no help on insulation, and keep the answers for day 89.
 
 **After.** Return the scored folder privately before day 88.
 
