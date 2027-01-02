@@ -18,7 +18,7 @@ Days 10 to 14. Return to Two trails on the rink. Ask “What could we add up tha
 
 **If the result is not clear,** look at the windows first. Each should be at least 0.20 s and start just clear of contact. Next check that the track is level and the wheels turn freely. Then run again a little faster, never above a walking pace. If the pair still loses more than a quarter, use the records for every trial.
 
-**Share the reading.** Three trials need twelve velocities. Each person works out two or three from the frames, and the team checks the signs together.
+**Share the reading.** Three trials need nine velocities, because cart B starts at rest. Each person works out one or two from the frames, and the team checks the signs together.
 
 **Records.** The invented carts are lighter and A bounces back a little. Keep the fourth reading, +0.25 m/s for B, private until a group asks. Never adjust a class total to make it agree.
 

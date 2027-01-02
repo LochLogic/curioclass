@@ -171,71 +171,71 @@ physics,s10,,term,radiometric dating,progression row phys-early-earth-history (H
 physics,s10,,term,solar system formation,progression row phys-early-earth-history (HS-ESS1-6),planned,
 physics,s10,,term,4.6 billion years,progression row phys-early-earth-history (HS-ESS1-6),planned,
 physics,s10,,term,zircon,progression row phys-early-earth-history (HS-ESS1-6),planned,
-physics,u01-1,,term,force: a push or a pull on one object,review of science-grade-3 u01-1 day 1,planned,no
-physics,u01-1,,term,"force arrow: starts on the thing pushed, points the way the push goes",review of science-grade-8 u01-1 day 2,planned,no
-physics,u01-1,,term,newton: the unit of force,review of science-grade-8 u01-2 day 8,planned,no
-physics,u01-1,,term,net force: what is left when pushes both ways are put together,review of science-grade-8 u01-2 day 8,planned,no
-physics,u01-1,,term,"balanced forces: two equal and opposite forces on one object, net force 0, motion stays the same",review of science-grade-8 u01-2 day 9,planned,no
-physics,u01-1,,term,Newton's third law: two touching objects push each other with equal and opposite forces,review of science-grade-8 u01-2 day 10,planned,no
-physics,u01-1,,term,mass: how much matter is in a system,review of science-grade-6 u02-2 day 25,planned,no
-physics,u01-1,,term,"system boundary: the edge of the system you choose, where things can cross in or out",review of science-grade-7 u02-1 day 25,planned,no
-physics,u01-1,,skill,circle the object studied and restore the graph axes,"review of chemistry s05 (system boundary), planned only",planned,
-physics,u01-1,,routine,"question board: sort by evidence needed for motion, causes and the pair",review of science-grade-8 u01-1 day 4,planned,
-physics,u01-1,,model,"force-diagram: one force arrow on each receiver, separate from the motion marks",review of science-grade-8 u01-2 day 11,planned,
-physics,u01-1,,model,system-model: enclose both skaters and name the rink frame,review of science-grade-8 u03-2 day 57,planned,
-physics,u01-1,,case,"unequal skaters initially still, 45 kg and 75 kg, 0.25 m left and 0.15 m right per half second after separation","invented for practice, days 1, 10 and 14",planned,
-physics,u01-1,,case,"readiness: steady trolley, equal-force mass comparison, trolley contact, velocity line, notebook price","invented for practice, day 1 only",planned,
-physics,u01-1,,case,"fresh trolley panels, mirrored contacts, shifted graph origins and new fixed prices","invented for practice, day 2 support",planned,
-physics,u01-1,,case,"one-way cart windows of steady and changing velocity, translated axes and mismatched captions","invented for practice, days 3 and 4",planned,
+physics,u01-1,1,term,force: a push or a pull on one object,review of science-grade-3 u01-1 day 1,written,no
+physics,u01-1,2,term,"force arrow: starts on the thing pushed, points the way the push goes",review of science-grade-8 u01-1 day 2,written,no
+physics,u01-1,2,term,newton: the unit of force,review of science-grade-8 u01-2 day 8,written,no
+physics,u01-1,2,term,net force: what is left when pushes both ways are put together,review of science-grade-8 u01-2 day 8,written,no
+physics,u01-1,2,term,"balanced forces: two equal and opposite forces on one object, net force 0, motion stays the same",review of science-grade-8 u01-2 day 9,written,no
+physics,u01-1,2,term,Newton's third law: two touching objects push each other with equal and opposite forces,review of science-grade-8 u01-2 day 10,written,no
+physics,u01-1,2,term,mass: how much matter is in a system,review of science-grade-6 u02-2 day 25,written,no
+physics,u01-1,1,term,"system boundary: the edge of the system you choose, where things can cross in or out",review of science-grade-7 u02-1 day 25,written,no
+physics,u01-1,3,skill,circle the object studied and restore the graph axes,"review of chemistry s05 (system boundary), planned only",written,
+physics,u01-1,1,routine,"question board: sort by evidence needed for motion, causes and the pair",review of science-grade-8 u01-1 day 4,written,
+physics,u01-1,2,model,"force-diagram: one force arrow on each receiver, separate from the motion marks",review of science-grade-8 u01-2 day 11,written,
+physics,u01-1,1,model,system-model: enclose both skaters and name the rink frame,review of science-grade-8 u03-2 day 57,written,
+physics,u01-1,1,case,"unequal skaters initially still, 45 kg and 75 kg, 0.25 m left and 0.15 m right per half second after separation","invented for practice, days 1, 10 and 14",written,
+physics,u01-1,1,case,"readiness: steady trolley, equal-force mass comparison, trolley contact, velocity line, notebook price","invented for practice, day 1 only",written,
+physics,u01-1,2,case,"fresh trolley panels, mirrored contacts, shifted graph origins and new fixed prices","invented for practice, day 2 support",written,
+physics,u01-1,3,case,"one-way cart windows of steady and changing velocity, translated axes and mismatched captions","invented for practice, days 3 and 4",written,
 physics,u01-1,,case,"E1 to E4: tandem skaters, inspection pad sensor, print head revisiting a mark, lift platform","invented for practice, exits only",planned,
-physics,u01-1,,material,equal-time rink strips and uncut four-panel representation sheet,days 1 and 2,planned,
-physics,u01-1,,term,position: location relative to a chosen zero,day 3,planned,yes
-physics,u01-1,,term,velocity: how fast and which way an object moves in the chosen frame,day 3,planned,yes
-physics,u01-1,,term,acceleration: change in velocity per unit time,"day 3, average across an interval",planned,yes
-physics,u01-1,,notation,"positive right, velocity in m/s and acceleration in m/s², a = (v final − v initial)/(t final − t initial)",days 3 and 4,planned,
-physics,u01-1,,model,"data-graph: align position and signed velocity with time, label a slope triangle",days 3 and 4,planned,
-physics,u01-1,,routine,"match the interval, read the two heights, divide the signed rise by elapsed time and check units",days 3 and 4,planned,
-physics,u01-2,,investigation,"repeat two pulls with mass held fixed, measuring resistance separately",review of science-grade-8 u01-2 day 8,planned,
-physics,u01-2,,investigation,compare two secured loads on a level track at matched net force over repeated runs,review of science-grade-8 u01-2 day 9,planned,
-physics,u01-2,,skill,choose a controlled comparison before seeing the result,review of science-grade-7 u01-2 day 9,planned,
-physics,u01-2,,term,friction: rubbing between two surfaces that passes energy to both,review of science-grade-8 u01-3 day 15,planned,no
-physics,u01-2,,term,air resistance: the push from the air on a moving thing,review of science-grade-8 u01-3 day 15,planned,no
-physics,u01-2,,term,correlation and mechanism,review of science-grade-7 u06-3 day 141,planned,no
-physics,u01-2,,routine,"median and range of three results: put them in order, take the middle one, then highest take away lowest",review of science-grade-8 u01-4 day 20,planned,
-physics,u01-2,,term,resistance: a force opposing the motion along the track,day 5,planned,yes
-physics,u01-2,,term,measurement resolution: the smallest step a reading distinguishes,day 5,planned,yes
-physics,u01-2,,term,uncertainty: how far a measured value might reasonably be off,"day 5, review of chemistry s09 (uncertainty), planned only",planned,yes
-physics,u01-2,,term,calibration error: a scale can be consistently off even when readings agree,days 5 and 7,planned,yes
-physics,u01-2,,routine,"check zero, estimate resistance at each load, measure velocity independently, retain runs and flag failures",days 5 and 6,planned,
-physics,u01-2,,material,scaled position sequences paired with calibrated pull and resistance records,"days 5 and 6, invented fallback labeled separately",planned,
-physics,u01-2,,text,"procedure and measurement note on rounding, shared offsets, limits of repeated results and frame intervals","days 5 to 7, original",planned,
-physics,u01-2,,investigation,"compare independent force and velocity records for fall, ramp and steady pull","day 7, no live drops",planned,
-physics,u01-2,,case,"matched trials, confounded runs, coasting, cable carrier inverse problems and opposite slope signs","days 5 to 9, invented alternative",planned,
+physics,u01-1,1,material,equal-time rink strips and uncut four-panel representation sheet,days 1 and 2,written,
+physics,u01-1,3,term,position: location relative to a chosen zero,day 3,written,yes
+physics,u01-1,3,term,velocity: how fast and which way an object moves in the chosen frame,day 3,written,yes
+physics,u01-1,3,term,acceleration: change in velocity per unit time,"day 3, average across an interval",written,yes
+physics,u01-1,3,notation,"positive right, velocity in m/s and acceleration in m/s², a = (v final − v initial)/(t final − t initial)",days 3 and 4,written,
+physics,u01-1,3,model,"data-graph: align position and signed velocity with time, label a slope triangle",days 3 and 4,written,
+physics,u01-1,4,routine,"match the interval, read the two heights, divide the signed rise by elapsed time and check units",days 3 and 4,written,
+physics,u01-2,5,investigation,"repeat two pulls with mass held fixed, measuring resistance separately",review of science-grade-8 u01-2 day 8,written,
+physics,u01-2,6,investigation,compare two secured loads on a level track at matched net force over repeated runs,review of science-grade-8 u01-2 day 9,written,
+physics,u01-2,6,skill,choose a controlled comparison before seeing the result,review of science-grade-7 u01-2 day 9,written,
+physics,u01-2,6,term,friction: rubbing between two surfaces that passes energy to both,review of science-grade-8 u01-3 day 15,written,no
+physics,u01-2,7,term,air resistance: the push from the air on a moving thing,review of science-grade-8 u01-3 day 15,written,no
+physics,u01-2,8,term,correlation and mechanism,review of science-grade-7 u06-3 day 141,written,no
+physics,u01-2,7,routine,"median and range of three results: put them in order, take the middle one, then highest take away lowest",review of science-grade-8 u01-4 day 20,written,
+physics,u01-2,5,term,resistance: a force opposing the motion along the track,day 5,written,yes
+physics,u01-2,5,term,measurement resolution: the smallest step a reading distinguishes,day 5,written,yes
+physics,u01-2,5,term,uncertainty: how far a measured value might reasonably be off,"day 5, review of chemistry s09 (uncertainty), planned only",written,yes
+physics,u01-2,5,term,calibration error: a scale can be consistently off even when readings agree,days 5 and 7,written,yes
+physics,u01-2,5,routine,"check zero, estimate resistance at each load, measure velocity independently, retain runs and flag failures",days 5 and 6,written,
+physics,u01-2,5,material,scaled position sequences paired with calibrated pull and resistance records,"days 5 and 6, invented fallback labeled separately",written,
+physics,u01-2,7,text,"procedure and measurement note on rounding, shared offsets, limits of repeated results and frame intervals","days 5 to 7, original",written,
+physics,u01-2,7,investigation,"compare independent force and velocity records for fall, ramp and steady pull","day 7, no live drops",written,
+physics,u01-2,9,case,"matched trials, confounded runs, coasting, cable carrier inverse problems and opposite slope signs","days 5 to 9, invented alternative",written,
 physics,u01-2,,case,"E5 to E9: camera cart, tow carts, falling pouch and ramp block, curtain rail and light, leftward parcel","invented for practice, exits only",planned,
-physics,u01-2,,term,Newton's second law: net force equals mass times acceleration,days 7 and 8,planned,yes
-physics,u01-2,,term,law: a statement describing a relationship,day 8,planned,yes
-physics,u01-2,,term,theory: a scientific explanation of phenomena,day 8,planned,yes
-physics,u01-2,,term,free-body diagram: all forces acting on one isolated object,day 8,planned,yes
-physics,u01-2,,notation,"Fnet = ma, with 1 N = 1 kg·m/s²",day 7,planned,
-physics,u01-2,,model,"data-graph: velocity slopes related to separately recorded net force, compare at fixed mass or fixed force",days 5 to 8,planned,
-physics,u01-2,,model,force-diagram: distinguish the force sum from velocity and include support and weight,day 8,planned,
-physics,u01-3,,term,reference frame: what a motion is measured against,review of science-grade-8 u01-2 day 8,planned,no
-physics,u01-3,,term,collision: two things hit each other and push on each other,review of science-grade-8 u01-1 day 1,planned,no
-physics,u01-3,,term,momentum: mass times signed velocity,"day 10, one dimension",planned,yes
-physics,u01-3,,term,conservation: the system total remains unchanged,"days 10 to 12, negligible outside effect",planned,yes
-physics,u01-3,,term,closed system: the same members with negligible net outside impulse along the chosen line,days 11 and 12,planned,yes
-physics,u01-3,,term,internal force: both interacting objects belong to the chosen system,day 13,planned,yes
-physics,u01-3,,term,external force: an outside object exerts it on a member,day 13,planned,yes
-physics,u01-3,,term,impulse: momentum change due to a force acting over time,"day 13, constant net force times duration",planned,yes
-physics,u01-3,,notation,"p = mv in kg·m/s, signed total before equals signed total after for a closed pair",days 10 to 12,planned,
-physics,u01-3,,investigation,test signed products against speed and velocity sums on the rink strips,day 10,planned,
-physics,u01-3,,investigation,"three slow collisions with a stationary target, compare total signed momentum on both sides of contact","day 11, measured or supplied records",planned,
-physics,u01-3,,routine,choose clear windows around contact and check the signed displacement against endpoint rounding,day 11,planned,
-physics,u01-3,,text,collision procedure and note on position resolution and friction,"day 11, original",planned,
-physics,u01-3,,model,"signed momentum table with before and after columns, one row per object and a total",day 11,planned,
-physics,u01-3,,model,"system-model: change the boundary and the constant-speed frame separately, match outside exchange",day 13,planned,
-physics,u01-3,,model,"skater revision: equal interaction arrows, unequal slopes and a signed balance",day 14,planned,
-physics,u01-3,,case,"door catch, rollers, colliding carts viewed from a moving frame, fixed brush slowing one cart","invented for practice or class records, days 11 to 13",planned,
+physics,u01-2,8,term,Newton's second law: net force equals mass times acceleration,days 7 and 8,written,yes
+physics,u01-2,8,term,law: a statement describing a relationship,day 8,written,yes
+physics,u01-2,8,term,theory: a scientific explanation of phenomena,day 8,written,yes
+physics,u01-2,8,term,free-body diagram: all forces acting on one isolated object,day 8,written,yes
+physics,u01-2,7,notation,"Fnet = ma, with 1 N = 1 kg·m/s²",day 7,written,
+physics,u01-2,6,model,"data-graph: velocity slopes related to separately recorded net force, compare at fixed mass or fixed force",days 5 to 8,written,
+physics,u01-2,8,model,force-diagram: distinguish the force sum from velocity and include support and weight,day 8,written,
+physics,u01-3,10,term,reference frame: what a motion is measured against,review of science-grade-8 u01-2 day 8,written,no
+physics,u01-3,11,term,collision: two things hit each other and push on each other,review of science-grade-8 u01-1 day 1,written,no
+physics,u01-3,10,term,momentum: mass times signed velocity,"day 10, one dimension",written,yes
+physics,u01-3,12,term,conservation: the system total remains unchanged,"days 10 to 12, negligible outside effect",written,yes
+physics,u01-3,12,term,closed system: the same members with negligible net outside impulse along the chosen line,days 11 and 12,written,yes
+physics,u01-3,13,term,internal force: both interacting objects belong to the chosen system,day 13,written,yes
+physics,u01-3,13,term,external force: an outside object exerts it on a member,day 13,written,yes
+physics,u01-3,13,term,impulse: momentum change due to a force acting over time,"day 13, constant net force times duration",written,yes
+physics,u01-3,10,notation,"p = mv in kg·m/s, signed total before equals signed total after for a closed pair",days 10 to 12,written,
+physics,u01-3,10,investigation,test signed products against speed and velocity sums on the rink strips,day 10,written,
+physics,u01-3,11,investigation,"three slow collisions with a stationary target, compare total signed momentum on both sides of contact","day 11, measured or supplied records",written,
+physics,u01-3,11,routine,choose clear windows around contact and check the signed displacement against endpoint rounding,day 11,written,
+physics,u01-3,11,text,collision procedure and note on position resolution and friction,"day 11, original",written,
+physics,u01-3,11,model,"signed momentum table with before and after columns, one row per object and a total",day 11,written,
+physics,u01-3,13,model,"system-model: change the boundary and the constant-speed frame separately, match outside exchange",day 13,written,
+physics,u01-3,14,model,"skater revision: equal interaction arrows, unequal slopes and a signed balance",day 14,written,
+physics,u01-3,11,case,"door catch, rollers, colliding carts viewed from a moving frame, fixed brush slowing one cart","invented for practice or class records, days 11 to 13",written,
 physics,u01-3,,case,"E10 to E14: separating test pods, rebounding sliders, incoming buffer, moving belt and trays, backward parcel ejection","invented for practice, exits only",planned,
 physics,u01-4,,model,data-graph: add repeat limits and compare a middle point with the full set,day 15,planned,
 physics,u01-4,,routine,"write a graph comment, revise the claim once and keep one formative record",days 15 and 16,planned,

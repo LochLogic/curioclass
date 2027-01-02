@@ -10,7 +10,7 @@ credit: ours
 
 Days 1 to 4. Send the family note. Ask “How can two skaters push apart and glide at different speeds?” Everything about the skaters is invented for practice. Say so, and leave the forces open until day 14.
 
-**Day 1.** Show Two trails on the rink before you explain anything. Keep three columns on the question board: motion, causes and the pair. File the first drawing unchanged. Collect the ticket before the readiness check opens. Give one minute of directions, then 2, 1, 2, 2 and 2 minutes for the five questions. Students work alone. Keep five separate decisions for each student. They choose tomorrow’s panels. There is no total.
+**Day 1.** Show Two trails on the rink before you explain anything. Keep three columns on the question board: motion, causes and the pair. File the first drawing unchanged. The ticket is printed on the back of Two trails on the rink. Collect it before the readiness check opens. Give one minute of directions, then 2, 1, 2, 2 and 2 minutes for the five questions. Students work alone. Keep five separate decisions for each student. They choose tomorrow’s panels. There is no total.
 
 **Day 2.** Return both records privately. Point each student to the panels they need on Four ways to check a model. Check the fresh try in a panel before a student leaves it.
 
