@@ -766,33 +766,33 @@ chemistry,u05-1,,term,system: parts studied together,review of science-grade-6 u
 chemistry,u05-1,,term,surroundings,Everything outside the selected boundary.,planned,yes
 chemistry,u05-1,,term,closed system,Matter stays inside while energy may cross.,planned,yes
 chemistry,u05-1,,term,reaction system,The reacting substances chosen for the energy account.,planned,yes
-chemistry,u05-1,,term,bond energy,Here the energy needed to separate a bonded pair.,planned,yes
-chemistry,u05-1,,term,energy diagram,Relative levels for different arrangements of the same atoms.,planned,yes
-chemistry,u05-1,,term,endothermic,Net energy uptake in the reaction comparison.,planned,yes
-chemistry,u05-1,,term,exothermic,Net energy release in the reaction comparison.,planned,yes
-chemistry,u05-1,,term,crystallization,Growth of a repeating solid arrangement in the pack.,planned,yes
-chemistry,u05-1,,notation,relative arrangement levels and vertical change arrows,Reference separated atoms without requiring a reaction path.,planned,
+chemistry,u05-1,60,term,bond energy,Here the energy needed to separate a bonded pair.,written,yes
+chemistry,u05-1,61,term,energy diagram,Relative levels for different arrangements of the same atoms.,written,yes
+chemistry,u05-1,60,term,endothermic,Net energy uptake in the reaction comparison.,written,yes
+chemistry,u05-1,60,term,exothermic,Net energy release in the reaction comparison.,written,yes
+chemistry,u05-1,62,term,crystallization,Growth of a repeating solid arrangement in the pack.; Dissolved particles settle into a repeating solid pattern.,written,yes
+chemistry,u05-1,61,notation,relative arrangement levels and vertical change arrows,Reference separated atoms without requiring a reaction path.,written,
 chemistry,u05-1,,model,nested thermal boundaries and collision arrows,Distinguish the observable region from the complete account.,planned,
-chemistry,u05-1,,model,reaction separation and formation compared through a common reference,Use unequal energy gaps and distinguish exchange with motion.,planned,
-chemistry,u05-1,,model,changing neighbors in a sealed pack,Compare urea dissolution with sodium acetate crystallization.,planned,
-chemistry,u05-1,,routine,separate observations from individual conjectures before sorting class questions,Keep the mechanism open on day 57.,planned,
+chemistry,u05-1,60,model,reaction separation and formation compared through a common reference,Use unequal energy gaps and distinguish exchange with motion.,written,
+chemistry,u05-1,62,model,changing neighbors in a sealed pack,Compare urea dissolution with sodium acetate crystallization.; Modeled first with an invented T-T powder that warms water.,written,
+chemistry,u05-1,57,routine,separate observations from individual conjectures before sorting class questions,Keep the mechanism open on day 57.,written,
 chemistry,u05-1,,routine,fade single-stage arrows before connecting levels and molecules,Paper practice.,planned,
-chemistry,u05-1,,investigation,teacher observation of intact urea and sodium acetate packs,Teacher alone activates and measures.,planned,
-chemistry,u05-1,,investigation,open vinegar and baking soda trial beside an intact air-activated iron pouch,"Track surface, solution and control readings separately.",planned,
-chemistry,u05-1,,case,closed urea and sodium acetate packs and Quiet packs backup,Temperature observations and composition evidence.,planned,
-chemistry,u05-1,,case,two violet pairs and a missing atom,Day 57 recall.,planned,
-chemistry,u05-1,,case,plant and cell accounts with a separate 100 in and 70 onward flow,Day 57 retrieval.,planned,
+chemistry,u05-1,57,investigation,teacher observation of intact urea and sodium acetate packs,Teacher alone activates and measures.,written,
+chemistry,u05-1,59,investigation,open vinegar and baking soda trial beside an intact air-activated iron pouch,"Track surface, solution and control readings separately.",written,
+chemistry,u05-1,57,case,closed urea and sodium acetate packs and Quiet packs backup,Temperature observations and composition evidence.; Temperature observations only.,written,
+chemistry,u05-1,57,case,two violet pairs and a missing atom,Day 57 recall.,written,
+chemistry,u05-1,57,case,plant and cell accounts with a separate 100 in and 70 onward flow,Day 57 retrieval.; Day 57 retrieval. The model flow is 10 in and 6 onward.,written,
 chemistry,u05-1,,case,cooling solid block and warming air inside a sealed container,E57 only.,planned,
-chemistry,u05-1,,case,equal average motion with a triple portion and a separate ceramic bead in sand,Day 58 repairs.,planned,
+chemistry,u05-1,58,case,equal average motion with a triple portion and a separate ceramic bead in sand,Day 58 repairs.,written,
 chemistry,u05-1,,case,liquid samples at 18 and 34 across a wall with a size comparison,E58 only.,planned,
-chemistry,u05-1,,case,"Open cup record with surface, solution and water control",Day 59 live or backup data.,planned,
+chemistry,u05-1,59,case,"Open cup record with surface, solution and water control",Day 59 live or backup data.,written,
 chemistry,u05-1,,case,surroundings of R and S with opposite trends,E59 only.,planned,
-chemistry,u05-1,,case,doubled triangle-circle clusters and single-stage energy strips,Day 60 practice.,planned,
+chemistry,u05-1,60,case,doubled triangle-circle clusters and single-stage energy strips,Day 60 practice.,written,
 chemistry,u05-1,,case,rising rearrangement and unfinished motion sketch,E60 only.,planned,
-chemistry,u05-1,,case,faded single stages and a missing bonded fragment,Day 61 practice.,planned,
+chemistry,u05-1,61,case,faded single stages and a missing bonded fragment,Day 61 practice.,written,
 chemistry,u05-1,,case,P-Q and R-S exchange with measured bath gain,E61 only.,planned,
 chemistry,u05-1,,case,sealed water pouch freezing with unchanged identity and outside warming,E62 only.,planned,
-chemistry,u05-1,,text,pack identity and composition records,Original comparisons of substances before and after.,planned,
+chemistry,u05-1,62,text,pack identity and composition records,Original comparisons of substances before and after.,written,
 chemistry,u05-2,,term,thermal equilibrium: equal temperatures with no net heat transfer between the objects,review of science-grade-6 u02-5 day 41. Bound the claim by probe steps.,planned,no
 chemistry,u05-2,,term,uncertainty: what the evidence cannot settle yet,review of science-grade-6 u02-1 day 18. Distinguish uncertainty from display step.,planned,no
 chemistry,u05-2,,term,control: a matched comparison that leaves out the tested change,review of science-grade-6 u02-1 day 21. Choose controlled conditions.,planned,no
@@ -804,7 +804,7 @@ chemistry,u05-2,,model,"data-graph: temperature against time, two cups on one fi
 chemistry,u05-2,,routine,"plan table with one change, controls and repeated trials",review of science-grade-6 u03-4 day 71. Record the chosen conditions and times.,planned,
 chemistry,u05-2,,routine,zero and verify scale with unchanged dry check object,review of science-grade-6 u02-5 day 42. Use before the spoon comparison.,planned,
 chemistry,u05-2,,case,"warmer spoon and cooler water, two paper shade designs",review of science-grade-6 u02-1 day 18. Revisit only the spoon relationship through new practical measurements.,planned,
-chemistry,u05-2,,term,heat capacity,review of chemistry u03-3. planned only. Define the sample quantity locally.,planned,no
+chemistry,u05-2,63,term,heat capacity,review of chemistry u03-3. planned only. Define the sample quantity locally.; Energy a whole sample needs for each degree.,written,no
 chemistry,u05-2,,term,precision,review of chemistry u04-3. planned only. Restate agreement across repeats.,planned,no
 chemistry,u05-2,,term,resolution,review of chemistry u02-2. planned only. Review the smallest display step.,planned,no
 chemistry,u05-2,,term,independent trial,review of chemistry u04-3. planned only. Restart the procedure.,planned,no
@@ -814,27 +814,27 @@ chemistry,u05-2,,term,proportion,review of chemistry u04-2. planned only. Show u
 chemistry,u05-2,,routine,personal records from rotating reading jobs,review of chemistry u03-2. planned only. Use simultaneous displays and timed changes.,planned,
 chemistry,u05-2,,routine,keep the original measurement and attach a separate fallback,review of chemistry u02-2. planned only. Do not fill real gaps.,planned,
 chemistry,u05-2,,routine,individual plan and investigation revision from private advice,review of chemistry u02-2. planned only. Keep both attempts until selection.,planned,
-chemistry,u05-2,,term,specific heat,Capacity per unit mass.,planned,yes
+chemistry,u05-2,63,term,specific heat,Capacity per unit mass.,written,yes
 chemistry,u05-2,,term,effective heat capacity,Capacity used for a component over the selected temperature range.,planned,yes
-chemistry,u05-2,,term,insulation,A barrier that slows energy transfer.,planned,yes
-chemistry,u05-2,,term,isolated system,An ideal boundary with neither matter nor energy exchange.,planned,yes
-chemistry,u05-2,,term,convergence,The gap between readings gets smaller.,planned,yes
+chemistry,u05-2,63,term,insulation,A barrier that slows energy transfer.,written,yes
+chemistry,u05-2,67,term,isolated system,An ideal boundary with neither matter nor energy exchange.,written,yes
+chemistry,u05-2,64,term,convergence,The gap between readings gets smaller.,written,yes
 chemistry,u05-2,,notation,?E = C?T and C = mass times specific heat,Use final minus initial and track joules and degrees Celsius.,planned,
-chemistry,u05-2,,model,capacity-weighted common temperature,Compare equal water portions with the ideal midpoint.,planned,
-chemistry,u05-2,,model,cup and room added to the thermal boundary,A difference alone does not locate a loss.,planned,
-chemistry,u05-2,,routine,five timed reader rotations at two probe positions,All five record both displays and read directly.,planned,
+chemistry,u05-2,67,model,capacity-weighted common temperature,Compare equal water portions with the ideal midpoint.,written,
+chemistry,u05-2,67,model,cup and room added to the thermal boundary,A difference alone does not locate a loss.,written,
+chemistry,u05-2,64,routine,five timed reader rotations at two probe positions,All five record both displays and read directly.,written,
 chemistry,u05-2,,routine,"compare gap, display step and spread across runs",Protect actual limits.,planned,
-chemistry,u05-2,,investigation,equal water portions at different temperatures with two probe positions,Day 64 first trial.,planned,
-chemistry,u05-2,,investigation,two matched water runs after a justified improvement,Day 65 individual portfolio.,planned,
-chemistry,u05-2,,investigation,smooth metal spoon cooling in measured water,Day 66 compare the signed changes.,planned,
+chemistry,u05-2,64,investigation,equal water portions at different temperatures with two probe positions,Day 64 first trial.,written,
+chemistry,u05-2,65,investigation,two matched water runs after a justified improvement,Day 65 individual portfolio.,written,
+chemistry,u05-2,66,investigation,smooth metal spoon cooling in measured water,Day 66 compare the signed changes.,written,
 chemistry,u05-2,,material,paired contact and immersion probes with a smooth identified spoon,Hold by the handle and check the material.,planned,
-chemistry,u05-2,,case,"new paper surfaces and drops, capacity 8 with four-degree rise",Day 63 planning.,planned,
+chemistry,u05-2,63,case,"new paper surfaces and drops, capacity 8 with four-degree rise",Day 63 planning.,written,
 chemistry,u05-2,,case,unequal water amounts on whole-degree displays,E63 only.,planned,
-chemistry,u05-2,,case,100 mL portions with first gap six and two positions,Day 64 alternate run.,planned,
+chemistry,u05-2,64,case,100 mL portions with first gap six and two positions,Day 64 alternate run.,written,
 chemistry,u05-2,,case,two 80 g water portions and a single falling series after the midpoint,E64 only.,planned,
-chemistry,u05-2,,case,90 mL repeats with different first gaps,Day 65 alternate runs.,planned,
+chemistry,u05-2,65,case,90 mL repeats with different first gaps,Day 65 alternate runs.,written,
 chemistry,u05-2,,case,one missing start in an unequal mixing record,E65 only.,planned,
-chemistry,u05-2,,case,30.0 g model spoon with 16 J per degree and unresolved balance,Day 66 numerical backup.,planned,
+chemistry,u05-2,66,case,30.0 g model spoon with 16 J per degree and unresolved balance,Day 66 numerical backup.,written,
 chemistry,u05-2,,case,smooth object and water with capacities 10 and 60 and exact balance,E66 only.,planned,
 chemistry,u05-2,,case,equal final temperatures and a separately metered 140 J outward,E67 only.,planned,
 chemistry,u05-3,,model,computational-model,review of biology unit 5. planned only. Provide the whole update rule and explain it again.,planned,
@@ -847,21 +847,21 @@ chemistry,u05-3,,model,data-graph,review of chemistry u02-2. planned only. Label
 chemistry,u05-3,,routine,rearrange a proportion and verify the unit,review of chemistry u04-2. planned only. Give the unit check again.,planned,
 chemistry,u05-3,,routine,trace every contribution inside the boundary,review of chemistry u04-1. planned only. Rebuild the outline before extending the sum.,planned,
 chemistry,u05-3,,routine,verify a reference before interpreting a discrepancy,review of chemistry u04-3. planned only. Revisit possible drift.,planned,
-chemistry,u05-3,,term,output,The energy sent out across the chosen boundary.,planned,yes
+chemistry,u05-3,68,term,output,"The energy sent out across the chosen boundary.; Energy that leaves the boundary, as an amount that is never negative.",written,yes
 chemistry,u05-3,,term,component,One part of a modeled system.,planned,yes
-chemistry,u05-3,,term,energy budget,The signed changes of parts together with net boundary flow.,planned,yes
-chemistry,u05-3,,term,energy conservation,Energy is accounted for across the complete system and surroundings.,planned,yes
-chemistry,u05-3,,term,computational model,Rules that use inputs to calculate predictions and test changes.,planned,yes
-chemistry,u05-3,,term,spreadsheet,A table whose cells can calculate with other cells.,planned,yes
-chemistry,u05-3,,term,cell reference,An address that links a formula to an entry.,planned,yes
-chemistry,u05-3,,term,donor,A part whose energy decreases.,planned,yes
-chemistry,u05-3,,notation,component sum equals input minus output,Use signed changes and nonnegative crossing amounts in joules.,planned,
-chemistry,u05-3,,notation,qualitative motion and height expressions,Compare speed or height at fixed mass.,planned,
+chemistry,u05-3,68,term,energy budget,"The signed changes of parts together with net boundary flow.; What comes in, what leaves and what changes inside. Biology word used for a boundary in joules.",written,yes
+chemistry,u05-3,68,term,energy conservation,Energy is accounted for across the complete system and surroundings.; Changes inside add up to input minus output.,written,yes
+chemistry,u05-3,68,term,computational model,Rules that use inputs to calculate predictions and test changes.; A rule a computer can follow. Taught fresh with the whole update rule.,written,yes
+chemistry,u05-3,69,term,spreadsheet,"A table whose cells can calculate with other cells.; Blank offline file, one per author.",written,yes
+chemistry,u05-3,69,term,cell reference,An address that links a formula to an entry.; The address of one cell. Review from Biology.,written,yes
+chemistry,u05-3,70,term,donor,A part whose energy decreases.; A part whose energy goes down.,written,yes
+chemistry,u05-3,68,notation,component sum equals input minus output,"Use signed changes and nonnegative crossing amounts in joules.; Supplied rule, rearranged for the input and the output.",written,
+chemistry,u05-3,68,notation,qualitative motion and height expressions,Compare speed or height at fixed mass.; Half m v squared and m g h compared in words only.,written,
 chemistry,u05-3,,model,two thermal components with signed changes and boundary flows,Isolate one unknown and test a linked cell.,planned,
-chemistry,u05-3,,model,"water, spoon and cup energy ledger",Include measured storage and constrain gains.,planned,
-chemistry,u05-3,,model,independent lining prediction checked against an uncertainty interval,Keep assumptions and mismatches visible.,planned,
-chemistry,u05-3,,routine,"predict on paper, author a formula, change an input and save the test",Use a separate file per learner.,planned,
-chemistry,u05-3,,routine,cover the independent measurement until the prediction is saved,Retain original and revised explanations.,planned,
+chemistry,u05-3,70,model,"water, spoon and cup energy ledger",Include measured storage and constrain gains.; Three changes inside one boundary.,written,
+chemistry,u05-3,71,model,independent lining prediction checked against an uncertainty interval,Keep assumptions and mismatches visible.; Agreement within a range is not exactness.,written,
+chemistry,u05-3,69,routine,"predict on paper, author a formula, change an input and save the test",Use a separate file per learner.; Days 69 to 71 device turns.,written,
+chemistry,u05-3,71,routine,cover the independent measurement until the prediction is saved,Retain original and revised explanations.; Fold stays shut until both predictions are in pen.,written,
 chemistry,u05-3,,case,"update 40 with 12 in and 7 out, then reconstruct thermal input",Day 68 practice.,planned,
 chemistry,u05-3,,case,"60 in, 15 out and 20 gained with a measurement link",E68 only.,planned,
 chemistry,u05-3,,case,zero boundary estimate from the earlier spoon log,Day 69 authoring.,planned,
@@ -871,7 +871,7 @@ chemistry,u05-3,,case,holder gain 140 with proposed 90 and a 210 donor,E70 only.
 chemistry,u05-3,,case,"warm tile, pad and lining with hidden second record and overlapping ranges",Day 71 individual file.,planned,
 chemistry,u05-3,,case,prediction 160 versus 145 with uncertainty 3,E71 only.,planned,
 chemistry,u05-4,,model,claim-evidence-reasoning,review of science-grade-7 u01-4 day 18. Use the identity records in the final explanation.,planned,
-chemistry,u05-4,,routine,independent revision after written advice,review of biology u03-4. planned only. Give the full revision sequence locally.,planned,
+chemistry,u05-4,72,routine,independent revision after written advice,review of biology u03-4. planned only. Give the full revision sequence locally.; First formula stays beside the change.,written,
 chemistry,u05-4,,routine,personal evidence selection and revision,review of chemistry u04-3. planned only. Keep earlier points distinct from revised transfer evidence.,planned,
 chemistry,u05-4,,model,particle arrangement and attraction,review of chemistry u02-2. planned only. Review a lattice without supplying the check diagram.,planned,
 chemistry,u05-4,,routine,follow one atom through regrouping,review of chemistry u04-1. planned only. Give a new starred cluster.,planned,
@@ -887,13 +887,13 @@ chemistry,u05-4,,case,symbolic chain opening into stable fragments,Day 74 parall
 chemistry,u05-4,,case,sealed compartments with a fourfold amount contrast,Day 74 parallel temperature.,planned,
 chemistry,u05-4,,case,cooling drum and jacket with incomplete recovery,Day 74 parallel boundary.,planned,
 chemistry,u05-4,,case,"tray, insert and a third part with unknown outward amount",Day 74 parallel computation.,planned,
-chemistry,u05-4,,text,remote laboratory and sample carrier records,Original paper records released in sequence.,planned,
-chemistry,u05-1,,text,reaction identity records for carbon dioxide and iron reacting with oxygen,Separate evidence of identity from temperature.,planned,
-chemistry,u05-2,,case,equal energy supplied to equal masses with different specific heats,Day 64 recall.,planned,
-chemistry,u05-2,,case,new pour beside two checks of the same pour,Day 65 recall.,planned,
+chemistry,u05-4,73,text,remote laboratory and sample carrier records,Original paper records released in sequence.; Invented assessment records.,written,
+chemistry,u05-1,59,text,reaction identity records for carbon dioxide and iron reacting with oxygen,Separate evidence of identity from temperature.; Read aloud on day 59 and written on day 62.,written,
+chemistry,u05-2,64,case,equal energy supplied to equal masses with different specific heats,Day 64 recall.,written,
+chemistry,u05-2,65,case,new pour beside two checks of the same pour,Day 65 recall.,written,
 chemistry,u05-3,,case,unrelated spreadsheet sum with the second entry raised by one,Day 69 cell reference demonstration.,planned,
 chemistry,u05-3,,case,time axis on a cooling trace and a missing gas region in a flask,Days 69 and 70 retrieval.,planned,
-chemistry,u05-4,,case,starred atom in a cluster split,Day 74 independent sort.,planned,
+chemistry,u05-4,74,case,starred atom in a cluster split,Day 74 independent sort.; Day 74 recall.,written,
 chemistry,u06-1,,term,temperature: a reading of the average motion of a sample's particles,review of science-grade-7 u02-1 day 24. Match the substance before comparing motion.,planned,no
 chemistry,u06-1,,term,kinetic energy: the energy of motion,review of science-grade-8 u01-3 day 12. Keep average energy distinct from crowding.,planned,no
 chemistry,u06-1,,term,collision: two things hit each other and push on each other,review of science-grade-8 u01-1 day 1. Extend contact to reacting partners.,planned,no
@@ -1808,3 +1808,21 @@ chemistry,u04-3,55,case,disputed C₅H₁₂ burn ledger for 27 g and 54 g,"Revi
 chemistry,u04-3,56,routine,three private repairs after the first course check,"Review day 13 detector limits, main-group models, atom conservation and mass ratios. Correct beside originals.",written,
 chemistry,u04-3,56,case,group 1 metal and 0.65 mol bromine pairs,Use an electron model to derive the reacting mass. Keep the first mark and separate retry.,written,
 chemistry,u04-3,56,case,equal-temperature liquid portions and a cooling stone,Readiness only. Return both records for separate day 58 repairs.,written,
+chemistry,u05-3,68,term,input,"Energy that comes into the boundary, as an amount that is never negative. Review.",written,yes
+chemistry,u05-3,68,term,effective heat capacity,"One joules-per-degree number for a whole mixed object, treated as constant over a small range.",written,yes
+chemistry,u05-3,68,term,radiation,Energy carried by waves that can cross a boundary. Review.,written,no
+chemistry,u05-3,68,case,"update 40, 12, 7 then reconstruct thermal input","Day 68 practice, with an unknown output of 28 J as the second case.",written,
+chemistry,u05-3,69,case,unrelated spreadsheet sum with second entry raised by one,"6 and 7, then 8.",written,
+chemistry,u05-3,69,case,zero boundary estimate from the supplied spoon record,"224 J, then 240 J for one degree more.",written,
+chemistry,u05-3,69,case,time axis on a cooling trace,Day 69 recall.,written,
+chemistry,u05-3,70,case,missing gas region in a flask,Day 70 recall.,written,
+chemistry,u05-3,70,case,cup prediction with two boundary changes,"31 J, then 29 J.",written,
+chemistry,u05-3,71,term,uncertainty,How far the true value could be from the reading. Review.,written,yes
+chemistry,u05-3,71,case,"warm tile, pad and lining",Two runs that fit.,written,
+chemistry,u05-3,71,case,sealed bottle on two balances,Day 71 recall.,written,
+chemistry,u05-4,72,model,consensus pack explanation,"Particle, boundary and account models joined for one story.",written,
+chemistry,u05-4,72,case,alternating ion grid and a warm pack in cloth,Day 72 recall and missing path.,written,
+chemistry,u05-4,73,routine,sequential release of assessment records,Each paper is collected before the next opens.,written,
+chemistry,u05-4,73,routine,personal evidence selection,Six saved places numbered before transfer.,written,
+chemistry,u05-4,74,routine,four repair routes,"Reaction steps, temperature, paths, signs and parts.",written,
+chemistry,u05-4,74,case,four parallel energy strips,"Chain, compartments, drum and jacket, tray and insert.",written,

@@ -591,3 +591,93 @@ c1-P56-10,Two R per iodine pair means 1.70 g R.,,,J,Use only for the reasoning s
 c1-P56-11,Five outer electrons mean five bonds.,,,M,Use only for the reasoning shown. Keep other gaps in words.
 s05-R1,"The temperature gives the total thermal energy, so both totals match.",,,F,Use only for the reasoning shown. Keep other gaps in words.
 s05-R2,The energy the stone lost was destroyed.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-X57,The energy the block lost disappeared.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-X58,"The reading gives the total energy of each sample, so the larger cool sample gets longer arrows.",,,F,Use only for the reasoning shown. Keep other gaps in words.
+s05-X58,"The wall is closed, so no energy can pass.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s05-X59,The surroundings of S lost energy that no longer exists.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-X60,Breaking the old pair releases energy.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-X60,Forming the new pair takes energy in.,,,B,Use only for the reasoning shown. Keep other gaps in words.
+s05-X60,"One bond breaks and one forms, so the energy changes cancel.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s05-X61,"Two bonds break and two form, so no energy moves.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s05-X61,Separating the old pairs releases the energy that warms the bath.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-X61,Forming the new pairs takes energy in.,,,B,Use only for the reasoning shown. Keep other gaps in words.
+s05-X62,Breaking the bonds inside the water molecules releases the warmth.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-X63,Closing the cup stops any energy transfer.,,,E,Use only for the reasoning shown. Keep other gaps in words.
+s05-X63,Use 95 mL of warm water and read the 0.2 °C change.,,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-X64,The missing energy was destroyed.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-X64,"The cup is closed, so no energy could leave.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s05-X65,A final temperature alone gives the total thermal energy.,,,F,Use only for the reasoning shown. Keep other gaps in words.
+s05-X65,Average more final readings to find the start.,,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-X66,Equal final temperatures mean equal energies.,,,D,Use only for the reasoning shown. Keep other gaps in words.
+s05-X66,"The changes add to zero, so zero loss is certain.",,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-X67,140 J was destroyed.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-X67,"The loop is closed, so no energy can cross it.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s05-X68,60 + 15 − 20 = +55 J,,,I,Use only for the reasoning shown. Keep other gaps in words.
+s05-X69,"35 + 5 − 12 = +28 J, then 35 + 9 − 12 = +32 J",,,I,Use only for the reasoning shown. Keep other gaps in words.
+s05-X70,"0 − 30 − (−210) = +180 J, so 90 J is possible",,,H,Use only for the reasoning shown. Keep other gaps in words.
+s05-X70,"0 + 30 − (−210) − 140 = +100 J, so 90 J is possible",,,I,Use only for the reasoning shown. Keep other gaps in words.
+s05-X71,The 15 J difference was destroyed.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-X71,"The values are close, so they agree within 3 J.",,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-X72,The cooling object’s energy is destroyed.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-X72,Forming crystals of the same molecules is a chemical reaction.,,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-X74,The measured holder gain can stay out of the account.,,,H,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-1,Separating the chain releases energy.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-1,Forming the new connections takes energy in.,,,B,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-1,The count of bonds alone settles the energy change.,,,C,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-2,Equal temperatures mean both store the same energy.,,,D,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-2,The temperature is the total energy.,,,F,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-3,"The drum is closed, so energy cannot leave it.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-3,The difference vanished.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-4,"−57 + 27 = −30 J, so 30 J leaves",,,H,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-4,The −17 J total means 17 J enters,,,I,Use only for the reasoning shown. Keep other gaps in words.
+s05-T1,Breaking H–H and Br–Br releases energy.,,,A,Use only for this reasoning. Count a carried error once.
+s05-T1,Forming H–Br takes energy in.,,,B,Use only for this reasoning. Count a carried error once.
+s05-T1,"Two bonds break and two form, so the energy changes cancel.",,,C,Use only for this reasoning. Count a carried error once.
+s05-T2a,A group result copied without the student’s own readings.,,,,Use only for this reasoning. Count a carried error once.
+s05-T2b,All three parts hold equal energy at 24 °C.,,,D,Use only for this reasoning. Count a carried error once.
+s05-T2b,"The carrier is sealed, so no energy can leave.",,,E,Use only for this reasoning. Count a carried error once.
+s05-T2b,The 24 °C reading gives the total energy.,,,F,Use only for this reasoning. Count a carried error once.
+s05-T2b,90 J disappeared.,,,G,Use only for this reasoning. Count a carried error once.
+s05-T2b,"−900 + 720 = −180 J, so 180 J leaves",,,H,Use only for this reasoning. Count a carried error once.
+s05-T3a,A partner’s formula with no expression of the student’s own.,,,,Use only for this reasoning. Count a carried error once.
+s05-T3b,Ledger A is 0 − 60 − 480 = −540 J and ledger B is 0 − 480 = −480 J,,,H,Use only for this reasoning. Count a carried error once.
+s05-T3b,Ledger A is 0 + 60 − 480 − 70 = −490 J,,,I,Use only for this reasoning. Count a carried error once.
+s05-T3c,"The carrier is sealed, so nothing limits the gain.",,,E,Use only for this reasoning. Count a carried error once.
+s05-T3c,Any energy the account misses was destroyed.,,,G,Use only for this reasoning. Count a carried error once.
+s05-P57-4,The other 30 units are gone for good.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-P58-3,"Both have the same temperature, so both have the same total.",,,D,Use only for the reasoning shown. Keep other gaps in words.
+s05-P58-4,"The jar is closed, so no energy can cross it.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s05-P58-4,The energy was destroyed as the bead cooled.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-P59-5,Breaking the bonds sent out the energy.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P60-2,Breaking a pair releases energy.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P60-2,Forming a pair takes energy in.,,,B,Use only for the reasoning shown. Keep other gaps in words.
+s05-P60-4,"The warmer’s long strip is for breaking, which gives off the warmth.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P60-6,"One bond breaks and one forms, so the changes cancel.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s05-P61-2,"One bond breaks and one forms, so the arrows are the same length.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s05-P61-5,Pulling the pair apart lets energy out.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P61-6,Y–Z sits above the separated atoms because forming it takes energy.,,,B,Use only for the reasoning shown. Keep other gaps in words.
+s05-P62-4,Breaking the bonds inside the particles let out the warmth.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P63-6,The Z–Z bonds broke and gave out energy.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P64-4,"The lid is closed, so no energy can cross it.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s05-P65-4,The energy disappeared as the water cooled.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-P66-4,"Both end at the same temperature, so both have the same energy.",,,D,Use only for the reasoning shown. Keep other gaps in words.
+s05-P67-3,"Both warm by 2 °C, so both gain the same energy.",,,D,Use only for the reasoning shown. Keep other gaps in words.
+s05-P67-4,The missing energy was destroyed.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-P68-4,−26 + 38 − 6 = 6 J,,,I,Use only for the reasoning shown. Keep other gaps in words.
+s05-P69-3,"The water changes by −224 J, because the spoon does.",,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-P69-7,24 J was destroyed.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-P69-5,A number typed in the water cell in place of a formula,,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-P70-3,16 + 8 + 96 − 73 = +47 J,,,I,Use only for the reasoning shown. Keep other gaps in words.
+s05-P70-3,Only the spoon and the water are inside the line,,,H,Use only for the reasoning shown. Keep other gaps in words.
+s05-P70-5,96 + 19 = 115 J,,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-P71-3,"11 − 7 + 83 = +87 J, with the pad left out",,,H,Use only for the reasoning shown. Keep other gaps in words.
+s05-P71-5,"Both fit, so my formula is exactly right.",,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-P72-3,The warming shows that a new substance formed.,,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-P72-4,21 J was destroyed.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-P72-7,The heat was destroyed in the cold pack.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-5,Both pairs have a star after the split,,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-P68-3,900 ÷ 3 = 300 J,,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-P59-5,"The bonds broke, and that made the liquid change temperature.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-10,"−600 + 500 = −100 J, with the tray left out",,,H,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-8,It is 90 J for every boundary,,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-3,"The drum is closed, so nothing limits what the jacket can gain.",,,E,Use only for the reasoning shown. Keep other gaps in words.
