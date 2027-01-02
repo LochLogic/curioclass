@@ -15,11 +15,11 @@ Teacher copy. Never post or print for students. Full samples and look-fors are i
 
 **Measured records of warming.** Carbon dioxide 338.76 to 427.35. Temperature 0.26 to 1.18. Ocean heat 10.2 to 32.5, a gain of 22.3. More absorption near 2350. The sample cannot tell the amount in the air or its source.
 
-**Change only the gas.** 0, +6, +3. In row 3 the surface is warmer, so more gets out than in row 2.
+**Change only the gas.** 0, +6, +3. In row 3 the surface is warmer, so more gets out than in row 2. The two trials on paper: with less of the gas, stored energy goes down, and with more sunlight it goes up.
 
 **Summer sunlight and ice.** The sunny field loses more snow. More tilt, stronger summer light in the north, more melt, more rain in place of snow, smaller glaciers, higher sea, plants that like warmth move north. The water from the ice went to the sea. One summer shows nothing about tilt. The gas layer made no energy: 9 + 11 = 20.
 
-**Slow carbon.** The store falls by 6 in each interval. More infrared gets out at first and it cools. Ask for a record of volcanic gas. The mountain belt’s clock fits 10 million years.
+**Slow carbon.** The store falls by 6 in each interval. More infrared gets out at first and it cools. Ask for a record of volcanic gas. Early finishers: with 26 supplied and 26 removed, the store, the infrared and the temperature all stay level. The mountain belt’s clock fits 10 million years.
 
 **Change one thing.** Down, up, up, down.
 

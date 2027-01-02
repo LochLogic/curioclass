@@ -38,7 +38,7 @@ How the dam is different:
 
 {small}
 
-A link that is not proved, and a test:
+A link that is not proved, but not the one from the Launch, and a test:
 
 {small}
 

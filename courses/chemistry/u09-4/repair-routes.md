@@ -33,7 +33,7 @@ Invented for practice. Find the first number your teacher wrote, and start there
 
 ## Forecast
 
-**8. What do both ends say?** Read the low end and the high end. Write what is true at both.
+**8. What do both ends say?** Read the low end and the high end. Write what is true at both. One coast can differ from the world.
 
 **9. Which years does the line cover?**
 

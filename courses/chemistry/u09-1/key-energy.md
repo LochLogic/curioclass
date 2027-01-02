@@ -19,7 +19,7 @@ Teacher copy. Never post or print for students. Full samples and look-fors are i
 
 **Wind and weather repair.** 1. From the valley, 1,012, to the plain, 998. 2. It spreads out and cools, and droplets can form high up. 3. It sinks over the lake and comes back along the ground to the field. 4. The thirty yearly totals.
 
-**Sunlight in, infrared out.** The axis leans to the upper left everywhere. Position 1: south half. Position 2: north half. Position 3: north half. Patch 1 gets more on each square. Absorbed: 40 and 90; 25; 30. Arctic sunlight arrow: large in June, when the north leans toward the Sun, and very small or missing in December. Snow: most of the arrow is reflected. Dark water: most of it is absorbed.
+**Sunlight in, infrared out.** The axis leans to the upper left everywhere. Position 1: south half. Position 2: north half. Position 3: north half. Patch 1 gets more on each square. Absorbed: 40 and 90; 25; 30. Arctic sunlight arrow: large in June, when the north leans toward the Sun, and very small or missing in December. Snow: most of the arrow is reflected. Dark water: most of it is absorbed. Two kinds of line: reflected light may start at the Sun or at the surface or cloud it bounces from. Early finishers: any open question with a measurement that fits it, such as “How much infrared leaves at night?” with an infrared sensor pointed down at the ground.
 
 **Change only the reflection.** +10, +7, +3. More reflection makes the gain smaller.
 

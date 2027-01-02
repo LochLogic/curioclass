@@ -1007,7 +1007,6 @@ s09-P118-3,Row 2 gains because the gas brings 6 units of its own.,,,B,Use only f
 s09-P118-4,"They both go up, so one proves the other.",,,A,Use only for the reasoning shown. Keep other gaps in words.
 s09-P118-5,"It proves the claim, because the Sun is hot.",,,,Use only for the reasoning shown. Keep other gaps in words.
 s09-P118-6,The ocean made 22.3 units of heat.,,,C,Use only for the reasoning shown. Keep other gaps in words.
-s09-P118-7,It goes up in trial 1 because the gas makes energy.,,,B,Use only for the reasoning shown. Keep other gaps in words.
 s09-P118-8,That carbon dioxide absorbs infrared.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s09-P118-9,Nothing is missing.,,,A,Use only for the reasoning shown. Keep other gaps in words.
 s09-P119-1,At the top of the water.,,,,Use only for the reasoning shown. Keep other gaps in words.
@@ -1125,3 +1124,4 @@ s09-T3c,The sea rises exactly 0.25 meters on both paths.,,,G,Use only for the re
 s09-P130-5,"It rises 0.57 every year, and the sea rises exactly 0.76.",,,G,Use only for the reasoning shown. Keep other gaps in words.
 s09-P130-6,"The sea ice, because it is already in the sea.",,,H,Use only for the reasoning shown. Keep other gaps in words.
 s09-T3e,"Thermometers only show the air, so leave them out.",,,,Use only for the reasoning shown. Keep other gaps in words.
+s09-P118-7,It goes down in trial 1 because the gas took its own energy away.,,,B,Use only for the reasoning shown. Keep other gaps in words.
