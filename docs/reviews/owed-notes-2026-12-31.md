@@ -539,6 +539,7 @@ Needs these reads leave for other sections:
 - **World History II days 89 to 92** (course check) passed their first read and sensitivity read: 11 serious faults in 4 days, all fixed. None of their 20 questions has had a blind key read: sC-E89a to f, E90a, E90b, E91a, E91b, sC-P92w, g, h, t, r, s, o, n, u, and sC-X92. Day 93 must return X92 with the Runway retry (P92u). Marking runs to 120, 90 and 105 minutes on three days in a row.
 - **World History II day 91** was compared with the Adams truce study in a browser on 2027-01-01 (row CM91a). One sentence was too broad and now names the Argylls officers, with its key. The blind key read of day 91 uses the corrected page.
 - **Chemistry days 54 to 56** (course check) passed their first read: 4 serious faults in 3 days, all fixed. Days 57 and 58 must return c1-X56 and the readiness answers. Blind key read passed, 13 items. Small wording left for the next edit: c1-E54c should ask how the ions are arranged and held together; c1-E54g should end "and an account of every atom" and say "any other product"; c1-E55c's note should accept a full calculation from 54 g.
+- **Chemistry days 75 to 87** (unit 6) blind key read passed, 19 items. Small scoring wording left for the next edit: s06-T2b should judge the product pair by the option chosen (4 to 8 for 30 X₂, 4 to 4 for the catalyst); s06-X82 should name the collector's 4 at the new equilibrium. The writer of days 88 and 89 must return the day 87 papers and use s07-R1 and s07-R2.
 
 ## Reading by time: checks owed (ruled 2027-01-01, not started)
 
