@@ -1260,8 +1260,8 @@ s10-P143-5,"95, because 90 + 7 − 2 = 95.",,,A,Use only for the reasoning shown
 s10-P143-6,"Yes, because it is one path.",,,H,Use only for the reasoning shown. Keep other gaps in words.
 s10-P143-7,Yes. There will be 12 percent fewer shellfish.,,,I,Use only for the reasoning shown. Keep other gaps in words.
 s10-P143-8,"They are the same, because plants always give it back.",,,J,Use only for the reasoning shown. Keep other gaps in words.
-s11-R1,The path will flood at 6 o’clock.,,,,Use only for the reasoning shown. Keep other gaps in words.
-s11-R2,"Coal is the same everywhere, so dig deeper.",,,,Use only for the reasoning shown. Keep other gaps in words.
+s11-R1,The path will flood at 6 o’clock.,,,C,Use only for the reasoning shown. Keep other gaps in words.
+s11-R2,"Coal is the same everywhere, so dig deeper.",,,B,Use only for the reasoning shown. Keep other gaps in words.
 s10-P136-10,0.2 and 2. 0.3 and 3. 1 and 1.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s10-P143-9,"I circled both arrows, because both of them move carbon.",,,,Use only for the reasoning shown. Keep other gaps in words.
 s10-P143-10,I copied the line from the sheet.,,,,Use only for the reasoning shown. Keep other gaps in words.
@@ -1274,3 +1274,33 @@ s10-P139-11,"Nothing is wrong, because the line shows the carbon dioxide in the 
 s10-P133-11,"Stream 1 brings 30 units, and stream 2 brings 100 units.",,,A,Use only for the reasoning shown. Keep other gaps in words.
 s10-P136-6,"The hydrogen ions stay by themselves, and all five carbonate ions are left.",,,,Use only for the reasoning shown. Keep other gaps in words.
 s10-P140-3,"Air 211, ocean 308, and the total is 1,003.",,,K,Use only for the reasoning shown. Keep other gaps in words.
+s11-X144,"The farms are next to water, so the water made the sales change.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s11-X145,"Both basins are the same, because both get salty water.",,,B,Use only for the reasoning shown. Keep other gaps in words.
+s11-X145,The wind will hit at noon.,,,C,Use only for the reasoning shown. Keep other gaps in words.
+s11-X146,"The town is beside the resources, so they caused all of it.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s11-X147,Good land keeps people safe.,,,D,Use only for the reasoning shown. Keep other gaps in words.
+s11-X148,"Every farm must close, because the sea is higher.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s11-X149,"A is cheaper, because $440 is less than $660.",,,F,Use only for the reasoning shown. Keep other gaps in words.
+s11-X149,The cost decides everything.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s11-X150,"Farm B beats mine C, because $36 is less than $90.",,,F,Use only for the reasoning shown. Keep other gaps in words.
+s11-X150,Only price matters.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s11-X151,Recycling has no problems.,,,H,Use only for the reasoning shown. Keep other gaps in words.
+s11-X151,"Pumping is always cheaper, and a test cannot change that.",,,I,Use only for the reasoning shown. Keep other gaps in words.
+s11-X152,"The terminal is there, so every person moved there for it.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s11-X152,Price settles it.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s11-X153,The drought will make everyone leave.,,,E,Use only for the reasoning shown. Keep other gaps in words.
+s11-X153,The cheapest is always right.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s11-T1a,Every place has the same resources.,,,B,Use only for the reasoning shown. Keep other gaps in words.
+s11-T1b,"The land is worth a lot, so the events did not touch anyone.",,,D,Use only for the reasoning shown. Keep other gaps in words.
+s11-T1c,"The climate changed, so everyone had to go.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s11-T1e,"The dots are beside the water, so water caused every move.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s11-T1f,"Nature makes people move, and they have no choice.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s11-T2a,Divide both yearly costs by the metal that is dug up.,,,F,Use only for the reasoning shown. Keep other gaps in words.
+s11-T2c,"Q recycles, so it uses nothing.",,,H,Use only for the reasoning shown. Keep other gaps in words.
+s11-T2h,A test does not change anything.,,,I,Use only for the reasoning shown. Keep other gaps in words.
+s11-T2j,The cheapest plan is always the right one.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s11-P150-8,"Offer 1, because it is the cheapest.",,,J,Use only for the reasoning shown. Keep other gaps in words.
+s11-P154-1,"Q can go ahead, because it is the cheapest.",,,J,Use only for the reasoning shown. Keep other gaps in words.
+s11-X155,"There was a drought, so everyone had to leave.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s11-X155,The lowest price is the fair one.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s11-T2b,"Q is the cheapest, so it has to pass every limit.",,,J,Use only for the reasoning shown. Keep other gaps in words.
