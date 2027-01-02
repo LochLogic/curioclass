@@ -25,6 +25,12 @@ Teacher copy. Never post or print for students. Full samples and look-fors are i
 
 Only C passes all three limits. It has 60 J to spare. It gives 160 J more than A for 2 more tokens. The rest reaches the surroundings, mostly as thermal energy and a little first as sound.
 
+**Scoring notes.**
+
+- A student who chose D misses the guard once, at the fourth point of the first answer. Give the first point for showing that D’s 5 tokens are within the limit.
+- Another sensible split into four jobs earns all four points when its jobs together catch motion, change it to electrical energy, store it and give light, and guard people. Parts 1 to 4, 5, 6 and 7 is one such split.
+- Count a misread need of 500 J once across both sheets.
+
 **Cards for day 99.** Copy these two cards, cut them out and keep them face down. They are the only part of this page that students see.
 
 **Row check card**
@@ -36,17 +42,17 @@ Only C passes all three limits. It has 60 J to spare. It gives 160 J more than A
 | 3 | Light and thermal energy. |
 | 4 | 600 J. It went to the room and to the air around the pad. |
 | 5 | B gained more, 600 compared with 300. A had the bigger rise. |
-| 6 | M moves 0.3 units for one joule. N moves 0.2. |
+| 6 | M moves 0.4 units for one joule. N moves 0.25. |
 | 7 | It passes, with 20 L to spare. |
 | 8 | Same car, same ramp, same start and same floor. Trust it more if the runs agree. |
 | 9 | Buy, pack, carry, keep cool and hand out are good jobs. Each needs its own pass mark. |
 | 10 | Your test needs an amount of water, a time and a smallest result that passes. |
 | 11 | Run both together and measure the water that comes out of the sprinkler. |
 | 12 | Five. They moved from one person to the other. |
-| 13 | Unchanged and sleeve only. The sleeve adds 60 J. |
+| 13 | Unchanged and longer blade only. The longer blade adds 70 g. |
 | 14 | The one without glare. Compare brightness only among lamps that pass. |
 | 15 | Riders and night workers depend on it. It adds late trips and costs wages and fuel. |
-| 16 | Three more credits buy eight fewer minutes. |
+| 16 | Five more credits buy eight fewer minutes. |
 | 17 | Write the missing part beside your first answer. |
 
 **Boundary check card**

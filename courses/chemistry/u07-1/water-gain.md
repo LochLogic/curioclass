@@ -40,6 +40,8 @@ Name one thing that makes this number uncertain ________________________________
 
 {small}
 
+The input was 9,400 J. Gain ÷ input = ____________
+
 Name a place the rest of the energy could have gone. Mark it on your box model.
 
 ________________________________

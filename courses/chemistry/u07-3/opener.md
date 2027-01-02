@@ -17,9 +17,9 @@ Model four moves on the class results before students write.
 1. Say the need as a number. Use an invented need of 1,000 J for the water. Ask whether each test passes and how much is to spare.
 2. Count the energy once. What leaves the warm floor and enters the water is one amount, not two.
 3. Say what the extra credits buy, in joules.
-4. Test the joint. Ask how the water could stay cool even when the window, the lining and the probe each passed alone.
+4. Test the joint. Ask how the water could stay cool even when the cover, the lining and the probe each passed alone.
 
-Then each student writes the dated day 97 revision on the same Recommendation. A student whose ranking stays the same must give the evidence that kept it. Collect the reports. Keep the day 97 tickets for day 99.
+Then each student finishes any open line on the Retest record and writes the dated day 97 revision on the same Recommendation. The ranking needs a number and a need of the people who use it. A student whose ranking stays the same must give the evidence that kept it. Collect the reports. Keep the day 97 tickets for day 99.
 
 **Before day 98.** Finish any owed build, retest or Recommendation under the section 7.2 rules. A supplied record supports an explanation but is not a student’s own build or test. Cover the board and close the folders.
 

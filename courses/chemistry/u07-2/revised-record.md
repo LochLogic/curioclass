@@ -4,7 +4,7 @@ course: chemistry
 unit: 7.2
 version: draft
 credit: ours
-teacher_note: Keep this hidden until day 96 Groups is over. Use it only for a group with no usable pair of tests.
+teacher_note: Keep this hidden until day 96 Groups is over. Then open it with the Supplied test record for every group with no usable pair of tests. Use the two together, never one of each.
 ---
 
 # Supplied retest record

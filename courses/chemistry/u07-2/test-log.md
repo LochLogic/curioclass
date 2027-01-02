@@ -16,6 +16,14 @@ Sky: ____________   Input cards: box ______, beside ______   Water in each cup: 
 
 The probe shows steps of ______ °C. In the same water, two readings differed by ______ °C.
 
+**The twelve minutes**
+
+1. At minute 0, slide the shade card off the box. At minute 1, slide the card off the cup beside it.
+2. Hold the probe by its dry grip. Slide it in through the gap until the tape stops it. Never open the cover or put a hand inside.
+3. Read and write for 45 seconds. Then draw the probe straight out, and slide it into the other cup until its own tape stops it.
+4. If the probe sticks, let go and signal stop.
+5. In the last minute, slide both shade cards back and step away.
+
 | Minute | Cup | Temperature (°C) | Reader | Flag and reason |
 |---|---|---|---|---|
 | 0 | box | ______ | ______ | ____________ |

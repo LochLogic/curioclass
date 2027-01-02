@@ -31,7 +31,7 @@ Opening, measured inside the edges: ______ cm by ______ cm. Area ______ cm².
 | Foil sits below eye level and faces into the box | ____________ |
 | One more check our group chose: ____________ | ____________ |
 
-Teacher’s check, with initials ____________
+No box goes in the light without your teacher’s initials. One record in each group carries them. Initials ____________
 
 **My part.** I fitted or fixed ________________________________
 

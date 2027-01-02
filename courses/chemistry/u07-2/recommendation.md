@@ -37,7 +37,7 @@ Evidence I am using. Circle one. Our test / The supplied record, invented for pr
 
 **One change I recommend, and the evidence for it**
 
-{small}
+{tall}
 
 It costs ______ more credits. One thing this evidence cannot show ________________________________
 
@@ -45,7 +45,7 @@ It costs ______ more credits. One thing this evidence cannot show ______________
 
 **Day 97 revision.**   Date __________
 
-My ranking now, and the evidence that moved it or kept it
+My ranking now, with a number and a need of the people who use it, and the evidence that moved it or kept it
 
 {small}
 

@@ -25,7 +25,7 @@ Which two runs show what the sleeve does? ____________
 
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="110" viewBox="0 0 560 110" role="img" aria-label="Invented strip of light through a 12 minute test. Steady, then a dip between minutes 5 and 7, then steady." font-family="sans-serif" font-size="15"><path d="M30 85L540 85" stroke="black" stroke-width="2" fill="none"/><path d="M30 30L240 30L255 65L325 65L340 30L540 30" stroke="black" stroke-width="3" fill="none"/><text x="30.0" y="103" text-anchor="middle">0</text><text x="115.0" y="103" text-anchor="middle">2</text><text x="200.0" y="103" text-anchor="middle">4</text><text x="285.0" y="103" text-anchor="middle">6</text><text x="370.0" y="103" text-anchor="middle">8</text><text x="455.0" y="103" text-anchor="middle">10</text><text x="540.0" y="103" text-anchor="middle">12</text><text x="545" y="20" text-anchor="end">light</text></svg>
 
-**3. Our retest**
+**3. Our retest.** Follow the five steps on your Test log.
 
 Circle one. Measured / Invented for practice
 

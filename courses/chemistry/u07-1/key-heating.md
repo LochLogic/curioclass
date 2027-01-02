@@ -36,4 +36,4 @@ Teacher copy. Never post or print for students. Full samples and look-fors are i
 2. 627 ÷ (50 × 4.18) = 3 °C.
 3. 0.03 × 780 × 600 = 14,040 J, or about 14,000 J. The light changes, and the area is a measurement.
 4. No. The ranges overlap from 8,100 to 8,400 J.
-5. 75 × 4.18 × 3 = 940.5 J. The record left out 4.18 J/(g °C). The rest could be in the box, in reflected light or in the room.
+5. 75 × 4.18 × 3 = 940.5 J. The record left out 4.18 J/(g °C). 940.5 ÷ 9,400 = 0.10. The rest could be in the box, in reflected light or in the room.

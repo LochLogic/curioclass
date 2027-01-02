@@ -32,6 +32,6 @@ I expect the water gain to ____________, because this energy path will _________
 
 One risk, and our check ________________________________
 
-Teacher’s check before any light, with initials ____________
+No box goes in the light without your teacher’s initials. One record in each group carries them. Initials ____________
 
 **Advice from my teacher** ________________________________
