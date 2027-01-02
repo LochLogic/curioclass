@@ -1336,8 +1336,8 @@ s09-E12,Only soldiers died.,,,N,"Wartime travel helped spread influenza worldwid
 s09-E12,Peace ended influenza.,,,H,"Wartime travel helped spread influenza worldwide. Estimates of at least 50 million deaths globally and about 675,000 in the US include civilians. Chicago shows illness persisted beyond the armistice into 1920. Incomplete counts and no evidence of a single national origin limit conclusions."
 s09-E13,Reporting guarantees truth.,,,D,The article reports the fire and unknown cause. The editorial presses the editors’ demand for payment. The cartoon argues visually for punishment. The op-ed gives a guest’s call for investigation. Each needs checking.
 s09-E13,The drawing only entertains.,,,K,The article reports the fire and unknown cause. The editorial presses the editors’ demand for payment. The cartoon argues visually for punishment. The op-ed gives a guest’s call for investigation. Each needs checking.
-s09-E14,Two boards prove the company guilty.,,,E,Blame is asserted. Compare independent inspection records against the findings. The burned vessel is evidence. Coal dust and sparks are inferred causes. Even agreement on ignition would not establish responsibility.
-s09-E14,Coal dust ignition was observed.,,,Y,Blame is asserted. Compare independent inspection records against the findings. The burned vessel is evidence. Coal dust and sparks are inferred causes. Even agreement on ignition would not establish responsibility.
+s09-E14,"The newspaper confirms the inspector, so coal dust is proved.",,,E,"The editorial only asserts that the company is to blame. Check it against an independent inspection or the dock’s records. The worst burning beside the boiler was seen. Coal dust and the engine spark were inferred as causes. The newspaper repeats the inspector, so it adds no second source. Nothing here shows who was at fault."
+s09-E14,The inspector saw coal dust start the fire.,,,Y,"The editorial only asserts that the company is to blame. Check it against an independent inspection or the dock’s records. The worst burning beside the boiler was seen. Coal dust and the engine spark were inferred as causes. The newspaper repeats the inspector, so it adds no second source. Nothing here shows who was at fault."
 s09-E15,America fought alone.,,,M,"The returning segregated 369th fought with French forces in 1918. The caption alone identifies return. Penalties for encouraging military refusal could restrict dissent. Supplies, shipping or credit also sustained allies."
 s09-E15,Service ended segregation.,,,G,"The returning segregated 369th fought with French forces in 1918. The caption alone identifies return. Penalties for encouraging military refusal could restrict dissent. Supplies, shipping or credit also sustained allies."
 s09-E16,All proposals became treaty terms.,,,Q,Wilson proposed peace aims including freer seas. Negotiations produced compromises including a League to resist aggression. Some senators sought conditions to preserve national decisions. Others rejected any pact. Wilson resisted compromise and votes fell short. The League operated without US membership.
@@ -1433,5 +1433,40 @@ s09-P153-4,"(a) Yes, both said no. (b) Yes, five is most of them. (c) The league
 s09-P153-5,(a) Both hate parks. (b) It passes. (c) The market closed.,,,S,"(a) One would accept a smaller park and the other wants no park. (b) It fails, because eight are needed. (c) The market can go on with the other nine farms."
 s09-P155-1,I copied the first sentence of the row.,,,J,Use Private retry checks for the letter. The explanation names the contrast and the new case applies it.
 s09-P155-2,I added more dates.,,,J,"The new version corrects the missed link with accurate content, a fitting detail and a reason. A writer with no gap names a specific record and explains what it would change."
-s09-P155-3,The trial proves everyone agreed.,,,J,"Control: the tally shows delegates’ preferences only. Mechanisms: the country’s budget decision is under pressure from the lender. News: find the record behind it or a separate original. War: the convoy came before the troops, and nothing here dates any fighting."
+s09-P155-3,The trial proves everyone agreed.,,,J,"Control: the tally shows delegates’ preferences only. Mechanisms: the country’s budget decision is under pressure from the lender. News: find the record behind it or a separate original. War: the convoy came before the troops. Extra, never required: nothing here dates any fighting."
 s09-P155-4,Everything.,,,J,
+C3-E1,"The Declaration said that all men are equal, so slavery ended in 1776.",,,A,Use the matching cue in the Year-end key.
+C3-E2,"The Choctaw Nation chose the lesser evil, so the move was a free choice.",,,B,Use the matching cue in the Year-end key.
+C3-E3,Only Southern planters made money from slavery. The North had nothing to do with it.,,,C,Use the matching cue in the Year-end key.
+C3-E4,The amendments gave every freed person equal rights from then on.,,,D,Use the matching cue in the Year-end key.
+C3-E5,Inventions alone made industry grow. Nothing else mattered.,,,E,Use the matching cue in the Year-end key.
+C3-E6,The 19th Amendment let every woman in the country vote.,,,F,Use the matching cue in the Year-end key.
+C3-E7,My claim stays the same. The strike won everything that the workers asked for.,,,G,Use the matching cue in the Year-end key.
+C3-E8,"Records A, B and D are all about Lawrence, so my claim is proved.",,,H,Use the matching cue in the Year-end key.
+C3-E9,"Some people disagree, but they are wrong.",,,I,Use the matching cue in the Year-end key.
+C3-E10,"The page has an About section, so it can be trusted.",,,J,Use the matching cue in the Year-end key.
+C3-E11,"The page is biased, so every fact on it is false.",,,K,Use the matching cue in the Year-end key.
+C3-E12,"The page looks finished and has a writer’s name, so its claims are true.",,,J,Use the matching cue in the Year-end key.
+C3-P159-1,Everyone in the town was equal.,,,A,Use the matching cue in the Year-end key.
+C3-P159-2,"Yes, because they signed.",,,B,Use the matching cue in the Year-end key.
+C3-P159-3,"He does not profit, because he forces no one.",,,C,Use the matching cue in the Year-end key.
+C3-P159-4,Every child could now go to school.,,,D,Use the matching cue in the Year-end key.
+C3-P159-5,The kilns did it all.,,,E,Use the matching cue in the Year-end key.
+C3-P159-6,Now every woman can be a member.,,,F,Use the matching cue in the Year-end key.
+C3-P159-7,It gave enslaved people three fifths of a vote.,,,,"Look back at day 24. The count gave seats to states, not votes to enslaved people."
+C3-P159-8,The crews won.,,,G,Use the matching cue in the Year-end key.
+C3-P159-9,The ferry was new.,,,H,Use the matching cue in the Year-end key.
+C3-P159-10,The writer is wrong.,,,I,Use the matching cue in the Year-end key.
+C3-P159-11,"The whole town wanted the dam, because 60 people voted for it.",,,G,Use the matching cue in the Year-end key.
+C3-P159-12,The workers got a school.,,,G,Use the matching cue in the Year-end key.
+C3-P159-13,"1,200 people signed and 300 came.",,,H,Use the matching cue in the Year-end key.
+C3-P159-14,The owner was lying.,,,I,Use the matching cue in the Year-end key.
+C3-P159-15,"They won a lasting school, because it opened.",,,G,Use the matching cue in the Year-end key.
+C3-X159,"The renters won, because the council lit a street.",,,G,Use the matching cue in the Year-end key.
+C3-P160-1,I would read the page again.,,,J,Use the matching cue in the Year-end key.
+C3-P160-2,"The expert works at a museum, so the source is true.",,,J,Use the matching cue in the Year-end key.
+C3-P160-3,"Three sources on a favorite topic, with no link to the question.",,,K,Use the matching cue in the Year-end key.
+C3-P160-4,The most famous one.,,,J,Use the matching cue in the Year-end key.
+C3-P160-5,My question is now fully answered.,,,K,Use the matching cue in the Year-end key.
+C3-P160-6,"It worked, because I sent it.",,,K,Use the matching cue in the Year-end key.
+C3-X160,"The Revolution ended long ago, so the question is settled.",,,K,Use the matching cue in the Year-end key.

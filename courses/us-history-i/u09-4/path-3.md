@@ -7,17 +7,17 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 ---
 # News revision
 
-Invented retries. Read only your letter. Explain the contrast, solve the new case and check privately with the teacher. Revise your original link. If it stands, describe evidence that could overturn it.
+Invented retries. Read only your letter. Explain the contrast, solve the new case and check it against the line your teacher shows. Then mend your own answer.
 
-D A headline can err. A race report names a winner before counting ends. Check.
+D A headline can err. A race report names a winner before counting ends. How would you check?
 
-E Copies share origins. Two notices cite one telegram. Trace confirmation.
+E Copies share origins. Two notices cite one telegram. How many sources is that?
 
-J Explain a detail. A station list omits outer towns. Test a claim of universal coverage.
+J Explain a detail. A station list leaves out the outer towns. Does it support “Trains reach everyone”? Say why.
 
-K Size can argue. A giant purse tilts a ballot box. Interpret.
+K Size can argue. A giant purse tilts a ballot box. What is the artist arguing?
 
-Y A gesture is visible. A witness saw a raised hand and assumed anger. Separate.
+Y A gesture is visible. A witness reports an angry man with a raised hand. Which part was seen?
 
 My corrected link _____________________________________
 

@@ -7,27 +7,27 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 ---
 # War revision
 
-Invented retries. Read only your letter. Explain the contrast, solve the new case and check privately with the teacher. Revise your original link. If it stands, describe evidence that could overturn it.
+Invented retries. Read only your letter. Explain the contrast, solve the new case and check it against the line your teacher shows. Then mend your own answer.
 
-F Separate loss from entry. Loss in May, negotiations in June, declaration in July. Insert the pressure.
+F Separate loss from entry. A ship is lost in May, talks fail in June and war is declared in July. What came between loss and war?
 
-G A uniform cannot show access. A decorated pilot cannot enter an officers’ club. Compare.
+G A uniform cannot show access. A pilot with medals cannot enter the officers’ club. What changed, and what did not?
 
-H Keep two timelines. Truce in March, clinic reports fever in April. Place both.
+H Keep two timelines. A truce comes in March. A clinic reports fever in April. Did the truce end the illness?
 
-I Votes bind their own side. One rejects a pact while others meet. Mark participants.
+I Votes bind their own side. One country rejects a pact and the others still meet. Who is bound?
 
-L Conditions matter. One accepts amendments, one refuses all versions. Compare.
+L Conditions matter. One member would accept a changed plan. Another refuses every version. Who could bargain?
 
-M Trace contributions. One ally lends ships and another moves supplies. Credit both.
+M Trace contributions. One ally lends ships and another loads supplies. Who made the delivery possible?
 
-N Look beyond camps. A factory register lists illness absences. Identify the affected group.
+N Look beyond camps. A factory register lists workers absent with illness. Who was affected?
 
-Q Check the signed text. A proposed fee disappears from the final rule. Compare.
+Q Check the signed text. A draft rule has a fee. The signed rule does not mention it. Must anyone pay?
 
-R Separate clocks. Fighting starts abroad in spring. A neutral joins in winter. Date its entry.
+R Separate clocks. Fighting starts abroad in spring. A neutral country joins in winter. When did its own fighting begin?
 
-S Count consent. Eight of fifteen approve under a two-thirds rule. Test passage.
+S Count consent. Eight of fifteen approve under a two-thirds rule. Does it pass?
 
 My corrected link _____________________________________
 

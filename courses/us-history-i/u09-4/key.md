@@ -10,7 +10,7 @@ audience: teacher
 
 Before class keep this key separate. Use the full federal caption as the accessible replacement for image 533548, War Department RG 165. It identifies the regiment returning from France. No scan or inferred date. A-a uses warrant 301667. A-b uses House RG 233. A-c uses articles I to III with World Bank capital locations. A-j uses the last sentence before the signature, 862.20212/69. A-k uses CDC estimates and the Census Chicago entry. D uses 40 Stat. 219 section 3. E uses Point II, article 10 and the Senate rejection list.
 
-Record content, warranted evidence and reasoning separately. Use one for present and zero for absent. Accept supported alternatives. Judge C independently of B’s format labels. Score the report once, under s09-E1, when its second reading is finished after day 155. Mark the other responses in two sittings of fifteen before 155, four minutes a paper and 120 minutes in all. Do not release answers before makeups.
+Record content, warranted evidence and reasoning separately. Use one for present and zero for absent. Accept supported alternatives. Judge C independently of B’s format labels. Score the report once, under s09-E1, in one five-minute reading after day 155. Mark the other responses in two sittings of fifteen before 155, four minutes a paper, and choose each priority and group in twenty seconds more, 130 minutes in all. Tick an answer that has all three parts. Otherwise write A, E or R for the part that is missing. Keep each priority answer on one class copy of Unit 9 evidence record, and enter its revised marks on 155. Do not release answers before makeups.
 
 **s09-E1** Judge one surveyed decision accurately using four evaluated sources including an official document, community account, opposition and scholarship. Require a credited map and timeline advancing the reasoning, answered counterclaims throughout, source limits and substantive revision.
 
@@ -38,7 +38,7 @@ Record content, warranted evidence and reasoning separately. Use one for present
 
 **s09-E13** The article reports the fire and unknown cause. The editorial presses the editors’ demand for payment. The cartoon argues visually for punishment. The op-ed gives a guest’s call for investigation. Each needs checking.
 
-**s09-E14** Blame is asserted. Compare independent inspection records against the findings. The burned vessel is evidence. Coal dust and sparks are inferred causes. Even agreement on ignition would not establish responsibility.
+**s09-E14** The editorial only asserts that the company is to blame. Check it against an independent inspection or the dock’s records. The worst burning beside the boiler was seen. Coal dust and the engine spark were inferred as causes. The newspaper repeats the inspector, so it adds no second source. Nothing here shows who was at fault.
 
 **s09-E15** The returning segregated 369th fought with French forces in 1918. The caption alone identifies return. Penalties for encouraging military refusal could restrict dissent. Supplies, shipping or credit also sustained allies.
 

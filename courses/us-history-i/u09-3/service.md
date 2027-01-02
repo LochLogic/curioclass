@@ -11,7 +11,7 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 
     United States → Atlantic → France, Western Front
 
-**Fighting.** In 1918 US forces attacked in the Meuse-Argonne offensive alongside wider Allied operations (US Army history). About 200,000 Black American soldiers went to Europe. The Army kept them in segregated units and assigned more than half to labor. The 369th Infantry, the Harlem Hellfighters, fought with French forces and helped repel a German offensive (National Archives).
+**Fighting.** In 1918 US forces attacked in the Meuse-Argonne offensive alongside wider Allied operations (US Army history). About 200,000 Black American soldiers went to Europe during the war. The Army kept them in segregated units and assigned more than half to labor. The 369th Infantry, the Harlem Hellfighters, fought with French forces and helped repel a German offensive (National Archives).
 
 **Service and citizenship.** An estimated 12,000 Native soldiers served, many without US citizenship. Choctaw soldiers in France sent messages in their language in 1918. Puerto Ricans gained citizenship by law in March 1917. The draft law that followed in May included them (National Archives, Library of Congress).
 

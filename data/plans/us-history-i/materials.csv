@@ -349,7 +349,7 @@ Whose priority?,133,133 134 135,numbered folder,student,Original paper sheet. Re
 Three ways to press for rights,134,134 135,numbered folder,student,Original paper sheet. Retain only for listed days.,no
 Where did opportunities open?,135,135,numbered folder,student,"Original paper sheet. Retain only for listed days. Includes the equal-interval timeline, distance inset, migration map and outcomes chart.",no
 What can we tell locally?,136,136 137,numbered folder,student,Original paper sheet. Retain only for listed days.,no
-Earlier action review,136,136 137,numbered folder,student,Original paper sheet. Retain only for listed days.,no
+Earlier action review,136,136 137 160,numbered folder,student,Original paper sheet. Retain only for listed days.,no
 Decision and response log,137,137 160,numbered folder,student,"Retain the original sheet for day 160. Record the adult’s delivery date or pending status. Allow deferral or no action, keep invented requests in class and review prior Government action without new contact.",no
 A second judgment,139,139 140,numbered folder,student,"One duplex sheet each. Rights and Reporting and policy on front, Work, Voting and Action O on back. Use the assigned row and Action O. Retain both sides for day 140. Share one student page by projection or reading aloud.",no
 "Networks of reform, teaching copy",123,123 125,teacher file,room,One unit 4 survey for the hours and ownership contrast.,no
@@ -367,13 +367,12 @@ Custody,145,145,private folder,student,courses/us-history-i/u09-2/case-145.md. S
 Register,146,146,private folder,student,courses/us-history-i/u09-2/case-146.md. Separate until named task.,no
 No change,148,148,private folder,student,courses/us-history-i/u09-3/case-148.md. Separate until named task.,no
 Two contributions,149,149,private folder,student,courses/us-history-i/u09-3/case-149.md. Separate until named task.,no
-Two promises,151,151,private folder,student,courses/us-history-i/u09-3/case-151.md. Separate until named task.,no
 Condition,152,152,private folder,student,courses/us-history-i/u09-3/case-152.md. Separate until named task.,no
 Second file,155,155,private folder,student,courses/us-history-i/u09-4/case-155.md. Separate until named task.,no
-Treaty and war records,154,154,private folder,student,courses/us-history-i/u09-4/records.md. Separate until named task.,no
-After collection,154,154,private folder,student,courses/us-history-i/u09-4/strip.md. Separate until named task.,no
+Treaty and war records,154,154 155,private folder,student,courses/us-history-i/u09-4/records.md. Separate until named task. Returns in the folder on 155 for the rewrite.,no
+After collection,154,154 155,private folder,student,courses/us-history-i/u09-4/strip.md. Separate until named task. Returns with the answers on 155.,no
 Teacher assessment guide,154,154 155,teacher file,room,courses/us-history-i/u09-4/key.md. Teacher only.,no
-Expansion report,153,153 154,private folder,student,"Final submitted 153 and held. Replies and judgment read that evening, full scoring finished after 155. Counted once as s09-E1. Return with the grid on 159.",yes 154
+Expansion report,153,153 154,private folder,student,Final submitted 153 and held. Read and scored once after 155. Counted once as s09-E1. Return with the grid on 159.,yes 154
 Report draft one,147,147 150 153,private folder,student,Written on 147 with written feedback before revision.,no
 Report draft two,150,150 153,private folder,student,Written feedback before final revision.,no
 Unit 9 supplies,140,140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155,private folder,student,"Folder, blank writing paper, pencils, colored pencils, ruler. Half slips except check. Keep notes closed for assessment.",no
@@ -384,7 +383,7 @@ Who held authority?,141,141 142 143 147 150 153,private folder,student,courses/u
 Decisions under pressure,142,142 143 147 150 153,private folder,student,courses/us-history-i/u09-1/policies.md. Separate until named task.,no
 Survey guide for the substitute,142,142,teacher file,room,courses/us-history-i/u09-1/key.md. Teacher only.,no
 Who could speak for whom?,143,143,private folder,student,courses/us-history-i/u09-1/voices.md. Separate until named task.,no
-Source log,143,143 146 147 150 153,private folder,student,courses/us-history-i/u09-1/log.md. Separate until named task.,no
+Source log,143,143 146 147 150 153 159,private folder,student,courses/us-history-i/u09-1/log.md. Separate until named task.,no
 Purchase Alaska,146,146 147 150 153 155,private folder,student,courses/us-history-i/u09-2/folio-1.md. Separate until named task.,no
 Annex Hawaiʻi,146,146 147 150 153 155,private folder,student,courses/us-history-i/u09-2/folio-2.md. Separate until named task.,no
 Claim the Philippines,146,146 147 150 153 155,private folder,student,courses/us-history-i/u09-2/folio-3.md. Separate until named task.,no
@@ -424,3 +423,10 @@ Research packet continuation,146,146 147 150 153,private folder,student,Retrieve
 Saved pair (Nine decisions and Who could speak for whom?),146,146,private folder,student,"Retrieve the saved day 143 duplex sheet with the menu and blank log on one side and the leads on the other. Check the choice, both leads and backup before opening the set. No new copies.",no
 Day 143 question slip,143,147 150 153,private folder,student,"Report question from the day 143 exit ticket, returned on 144. Its question heads draft one. Collected with the drafts.",no
 Section 9.3 and 9.4 teacher equipment,147,147 148 149 150 151 152 153 154 155,teacher file,room,"Board covers, marker, stack cutter, paper clips and one shared copy of each day’s student page for projection or reading aloud.",no
+Unit 9 evidence record,154,154 155,teacher file,room,courses/us-history-i/u09-1/record.md. One class copy holds each priority answer from 154 and its revised marks from 155. Keep individual results private.,no
+Two records,151,151,private folder,student,courses/us-history-i/u09-3/case-151.md. Separate until named task.,no
+Knowledge across the year,156,156 159,locked drawer,student,"Question sheet and courses/us-history-i/u09-4/sources-156.md with numbered answers. Collected on day 156, returned on day 159 and taken home on day 160.",no
+Four records about Lawrence,157,157 159,locked drawer,student,courses/us-history-i/u09-4/sources-157.md. Collected with the task sheet and the argument. Returned on day 159.,no
+A page about the Pacific railroad,158,158 160,locked drawer,student,courses/us-history-i/u09-4/sources-158.md. Invented page with real outside notes. Collected with the task sheet and answers. Returned on day 160.,no
+Year-end key,156,156 157 158 159 160,teacher file,room,"courses/us-history-i/u09-4/key-course-3.md. Teacher only. Record, marking plan, cues and answers.",no
+Portfolio sheet,160,160,numbered folder,student,The day 160 student page. Joins the unit 1 portfolio and goes home.,no

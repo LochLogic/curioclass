@@ -58,4 +58,4 @@ X. Permission and labor.
 
 Y. Anger inferred.
 
-First trials. Only delegate votes count. Renewal pressures budget decisions. Seek an independent original. The convoy precedes arrival without showing combat. Give feedback after the attempt. Compare the new reasoning with the original without erasing it.
+First trials. Only delegate votes count. Renewal pressures budget decisions. Seek an independent original. The convoy came before the troops. Extra, never required: neither date shows combat. Give feedback after the attempt. Compare the new reasoning with the original without erasing it.

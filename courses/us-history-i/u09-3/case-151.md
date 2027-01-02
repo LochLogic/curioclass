@@ -5,7 +5,7 @@ unit: 9.3
 version: draft
 credit: Curio Class. Original summaries and diagrams. See course source list.
 ---
-# Two promises
+# Two records
 
 Summaries. Public Health Reports, January 30, 1920, opening paragraph. State and city officers reported increasing influenza cases.
 

@@ -7,11 +7,11 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 ---
 # Mechanisms revision
 
-Invented retries. Read only your letter. Explain the contrast, solve the new case and check privately with the teacher. Revise your original link. If it stands, describe evidence that could overturn it.
+Invented retries. Read only your letter. Explain the contrast, solve the new case and check it against the line your teacher shows. Then mend your own answer.
 
-C Credit can carry conditions. A bank requires receipts for every draw. Trace control.
+C Credit can carry conditions. A bank wants receipts before every payment. How does it gain control?
 
-W Identify the actor. A warning to visitors changes to a patrol order for local forces. Compare.
+W Identify the actor. An old order warns visitors away. A new one sends local forces on patrol. What changed?
 
 My corrected link _____________________________________
 

@@ -21,7 +21,7 @@ Use each note only on its day.
 ### Answers to the short comparisons
 
 - 147. Underline the distance to the bridge. It cannot show which office handles more mail.
-- 150. Underline the ten visits on Monday. They cannot show how many people came or whether they liked the room.
+- 150. Underline the ten visits on Monday. They cannot show how many people came, since one visitor could return, or whether they liked the room.
 - 153. Underline the line that skips B. It cannot show why the route changed or who gained.
 
 ### Reading thirty reports
@@ -30,5 +30,5 @@ Reading a draft means three jobs. Read for the claim and reply in each section. 
 
 - Draft one. Read ten a night on days 147, 148 and 149. That is thirty minutes a night beside the ten for exit tickets.
 - Draft two. Read only the colored changes and the two replies. Read ten on each of three evenings or weekend days before day 153.
-- Final report, first reading. On the evening of day 153 read the replies and the closing judgment only, two minutes each. Write one priority on the day 153 exit ticket. Return the ticket on day 155.
-- Final report, full scoring. Finish the grid at three minutes each after day 155. Return report and grid on day 159.
+- Final report. Read and score it once, after day 155, at five minutes each. Read for about three and a half minutes and fill the grid in the rest. Judge the revision row from the colored changes only. Read ten on each of three evenings or weekend days. Return report and grid on day 159.
+- Day 153 exit ticket. Write one cue on any miss that same evening. Return the ticket on day 155.
