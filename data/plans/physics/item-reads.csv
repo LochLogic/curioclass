@@ -1,6 +1,6 @@
 item_id,task,key,run,date,pages
-s01-E1,52391e55549d9a0b,4c113a77ef30ed77,physics-u01-20270102-1,2027-01-02,courses/physics/u01-4/sheet-a.md=be3b0c44298fc1c14.54d7eec05c87a5e1
-s01-E2,e65bd3b682245fef,912174261210c541,physics-u01-20270102-1,2027-01-02,courses/physics/u01-4/sheet-b.md=be3b0c44298fc1c14.16f306445ff5ca25
+s01-E1,d4591cd4bff129cf,70d5a06df3bd8ea2,physics-u01-20270102-3,2027-01-02,courses/physics/u01-4/sheet-a.md=be3b0c44298fc1c14.b2cf4b4e567d1df1
+s01-E2,e65bd3b682245fef,d2d9d11a694602e5,physics-u01-20270102-3,2027-01-02,courses/physics/u01-4/sheet-b.md=be3b0c44298fc1c14.16f306445ff5ca25
 s01-R1,bc16d23dd8d4bcf0,9820f9934a4eed40,physics-u01-20270102-1,2027-01-02,courses/physics/u01-1/readiness.md=be3b0c44298fc1c14.e6bb5dfd2f027c55
 s01-R2,c6bbe92d0a200840,b1dd4c1590debe7b,physics-u01-20270102-1,2027-01-02,courses/physics/u01-1/readiness.md=be3b0c44298fc1c14.e6bb5dfd2f027c55
 s01-R3,83e6431b5fbd1a3a,dd8bad46379ac511,physics-u01-20270102-1,2027-01-02,courses/physics/u01-1/readiness.md=be3b0c44298fc1c14.e6bb5dfd2f027c55
@@ -12,19 +12,19 @@ s01-X11,af73c1326ca6b887,f66148172542988f,physics-u01-20270102-1,2027-01-02,cour
 s01-X12,e237f73cab428f41,e0ac0f199d1181e6,physics-u01-20270102-1,2027-01-02,courses/physics/u01-3/pair-balances.md=be3b0c44298fc1c14.0a2e995cfc07bdcd
 s01-X13,ab029284e82d1b2a,49570f635e600254,physics-u01-20270102-1,2027-01-02,courses/physics/u01-3/pair-balances.md=be3b0c44298fc1c14.0a2e995cfc07bdcd
 s01-X14,c8031be78bac3b6f,5d767dc5e3b0ed37,physics-u01-20270102-1,2027-01-02,courses/physics/u01-1/skater-strips.md=be3b0c44298fc1c14.9b7dcc765a7a09ab
-s01-X15,36ee0a761f5f3e6b,47b329c08c20b18c,physics-u01-20270102-1,2027-01-02,courses/physics/u01-4/graph-analysis.md=be3b0c44298fc1c14.3c5284b0f3441a18
+s01-X15,36ee0a761f5f3e6b,08b1d22d2af205f2,physics-u01-20270102-2,2027-01-02,
 s01-X16,eeff0c41befb305b,9b716a639f5e6d26,physics-u01-20270102-1,2027-01-02,courses/physics/u01-4/mount-traces.md=be3b0c44298fc1c14.11c072fb5fe822a4
-s01-X18a,af63fbc5aee737f8,2f98eee19ce29560,physics-u01-20270102-1,2027-01-02,courses/physics/u01-4/repair-panels.md=be3b0c44298fc1c14.99a0f422888ccae0; courses/physics/u01-4/retry-1.md=be3b0c44298fc1c14.d5ad58972945b1eb
-s01-X18b,c84c212b4bb56e55,48066d7d3af56fb4,physics-u01-20270102-1,2027-01-02,courses/physics/u01-4/repair-panels.md=be3b0c44298fc1c14.99a0f422888ccae0; courses/physics/u01-4/retry-2.md=be3b0c44298fc1c14.9dbbf4201a92a6d7
-s01-X18c,2f462f57e2f383ed,94b432adff9c66aa,physics-u01-20270102-1,2027-01-02,courses/physics/u01-4/repair-panels.md=be3b0c44298fc1c14.99a0f422888ccae0; courses/physics/u01-4/retry-3.md=be3b0c44298fc1c14.9301373ad5e96366
-s01-X18d,7b5c60c46fea009c,ce36e4e5b13b8bf3,physics-u01-20270102-1,2027-01-02,courses/physics/u01-4/repair-panels.md=be3b0c44298fc1c14.99a0f422888ccae0; courses/physics/u01-4/retry-4.md=be3b0c44298fc1c14.695b019622e7c025
-s01-X18e,16bbe2827996656c,db438fa902664704,physics-u01-20270102-1,2027-01-02,courses/physics/u01-4/repair-panels.md=be3b0c44298fc1c14.99a0f422888ccae0; courses/physics/u01-4/retry-5.md=be3b0c44298fc1c14.a4095a8cddd2b954
-s01-X18f,887d26bfcb74b033,54d7913ae511376d,physics-u01-20270102-1,2027-01-02,courses/physics/u01-4/repair-panels.md=be3b0c44298fc1c14.99a0f422888ccae0; courses/physics/u01-4/retry-6.md=be3b0c44298fc1c14.3f434c61045a4fb4
-s01-X18g,205afc695ec00e20,7680a90ea705afb6,physics-u01-20270102-1,2027-01-02,courses/physics/u01-4/repair-panels.md=be3b0c44298fc1c14.99a0f422888ccae0; courses/physics/u01-4/retry-7.md=be3b0c44298fc1c14.116d777b50fadf6b
-s01-X18h,6be01d2309176717,2143af10aba09688,physics-u01-20270102-1,2027-01-02,courses/physics/u01-4/repair-panels.md=be3b0c44298fc1c14.99a0f422888ccae0; courses/physics/u01-4/retry-8.md=be3b0c44298fc1c14.f33e116cafb6c615
-s01-X18i,1e65964feac5f65f,fd91a5b9481597f0,physics-u01-20270102-1,2027-01-02,courses/physics/u01-4/repair-panels.md=be3b0c44298fc1c14.99a0f422888ccae0; courses/physics/u01-4/retry-9.md=be3b0c44298fc1c14.039184cff3000307
-s01-X18j,f5a3d1a76c765143,5e05e508538d7838,physics-u01-20270102-1,2027-01-02,courses/physics/u01-4/repair-panels.md=be3b0c44298fc1c14.99a0f422888ccae0; courses/physics/u01-4/retry-10.md=be3b0c44298fc1c14.e5aa2c32c3f1b97d
-s01-X18k,1e5821e4caadd712,82b4215b31258c37,physics-u01-20270102-1,2027-01-02,courses/physics/u01-4/repair-panels.md=be3b0c44298fc1c14.99a0f422888ccae0; courses/physics/u01-4/retry-11.md=be3b0c44298fc1c14.38d0527e5b2057e8
+s01-X18a,af63fbc5aee737f8,2f98eee19ce29560,physics-u01-20270102-1,2027-01-02,courses/physics/u01-4/repair-panels.md=be3b0c44298fc1c14.0c80ade4ca896814; courses/physics/u01-4/retry-1.md=be3b0c44298fc1c14.d5ad58972945b1eb
+s01-X18b,c84c212b4bb56e55,4464e2c99bede0e5,physics-u01-20270102-2,2027-01-02,courses/physics/u01-4/retry-2.md=be3b0c44298fc1c14.9dbbf4201a92a6d7
+s01-X18c,2f462f57e2f383ed,94b432adff9c66aa,physics-u01-20270102-1,2027-01-02,courses/physics/u01-4/repair-panels.md=be3b0c44298fc1c14.0c80ade4ca896814; courses/physics/u01-4/retry-3.md=be3b0c44298fc1c14.9301373ad5e96366
+s01-X18d,7b5c60c46fea009c,ce36e4e5b13b8bf3,physics-u01-20270102-1,2027-01-02,courses/physics/u01-4/repair-panels.md=be3b0c44298fc1c14.0c80ade4ca896814; courses/physics/u01-4/retry-4.md=be3b0c44298fc1c14.695b019622e7c025
+s01-X18e,16bbe2827996656c,f3e128347a8f13e0,physics-u01-20270102-2,2027-01-02,courses/physics/u01-4/retry-5.md=be3b0c44298fc1c14.a4095a8cddd2b954
+s01-X18f,887d26bfcb74b033,54d7913ae511376d,physics-u01-20270102-1,2027-01-02,courses/physics/u01-4/repair-panels.md=be3b0c44298fc1c14.0c80ade4ca896814; courses/physics/u01-4/retry-6.md=be3b0c44298fc1c14.3f434c61045a4fb4
+s01-X18g,205afc695ec00e20,1cfd276eb562ffe1,physics-u01-20270102-3,2027-01-02,courses/physics/u01-4/retry-7.md=be3b0c44298fc1c14.116d777b50fadf6b
+s01-X18h,6be01d2309176717,c8fa2379c8b74afd,physics-u01-20270102-2,2027-01-02,courses/physics/u01-4/retry-8.md=be3b0c44298fc1c14.f33e116cafb6c615
+s01-X18i,1e65964feac5f65f,fd91a5b9481597f0,physics-u01-20270102-1,2027-01-02,courses/physics/u01-4/repair-panels.md=be3b0c44298fc1c14.0c80ade4ca896814; courses/physics/u01-4/retry-9.md=be3b0c44298fc1c14.039184cff3000307
+s01-X18j,f5a3d1a76c765143,b9a328886ab3fb63,physics-u01-20270102-2,2027-01-02,courses/physics/u01-4/retry-10.md=be3b0c44298fc1c14.e5aa2c32c3f1b97d
+s01-X18k,1e5821e4caadd712,73b71ea96df1b98c,physics-u01-20270102-3,2027-01-02,courses/physics/u01-4/retry-11.md=be3b0c44298fc1c14.38d0527e5b2057e8
 s01-X2,83f794ac07217943,a0353b3576fef657,physics-u01-20270102-1,2027-01-02,courses/physics/u01-1/four-panels.md=be3b0c44298fc1c14.f07960400cd0341b
 s01-X3,d79bcddbba8f70aa,ce3475d6b866e171,physics-u01-20270102-1,2027-01-02,courses/physics/u01-1/cart-windows.md=be3b0c44298fc1c14.f4c91d29cc157c3e
 s01-X4,4e34326820b12fb8,752b889603666827,physics-u01-20270102-1,2027-01-02,courses/physics/u01-1/slope-frames.md=be3b0c44298fc1c14.d858949a47c8851f
@@ -33,3 +33,18 @@ s01-X6,106fdf998f0a79a8,f9b24c967ed371e8,physics-u01-20270102-1,2027-01-02,cours
 s01-X7,4232429ac94351e8,2c7dfb5df9656807,physics-u01-20270102-1,2027-01-02,courses/physics/u01-2/path-records.md=be3b0c44298fc1c14.cadbce3943357277
 s01-X8,e4354f72f9e6b3f1,383c1c565e43ad01,physics-u01-20270102-1,2027-01-02,courses/physics/u01-2/force-review.md=be3b0c44298fc1c14.81bb6910211bec50
 s01-X9,62921ba36e2f9308,7800be1449391456,physics-u01-20270102-1,2027-01-02,courses/physics/u01-2/force-review.md=be3b0c44298fc1c14.81bb6910211bec50
+s02-E1,28623184726b59fa,0779a0a53c96639a,physics-u02-20270102-2,2027-01-02,courses/physics/u02-3/seed-carrier-2.md=be3b0c44298fc1c14.ee794cdc9fe756dc; courses/physics/u02-3/seed-carrier-words.md=be3b0c44298fc1c14.e01f062e559f8fb2; courses/physics/u02-3/seed-carrier.md=be3b0c44298fc1c14.d1d118b9df9052ec
+s02-E2,e7cbecdb619c25ea,f490809b8bb63954,physics-u02-20270102-1,2027-01-02,courses/physics/u02-2/build-and-test.md=be3b0c44298fc1c14.e7970d2ecd9b39aa; courses/physics/u02-2/change-and-retest.md=be3b0c44298fc1c14.61dbe34f73138cb8; courses/physics/u02-3/defend.md=be3b0c44298fc1c14.276f0db36d06c99b; courses/physics/u02-3/design-evidence.md=be3b0c44298fc1c14.844af60c44e39d28
+s02-X19,bc918a626325224a,279e6249336676fc,physics-u02-20270102-2,2027-01-02,courses/physics/u02-1/slip-19.md=be3b0c44298fc1c14.29f46855b95fc712; courses/physics/u02-1/two-stops.md=be3b0c44298fc1c14.265168814cc97a6f
+s02-X20,50bac733ae853d59,d74c6a68758fc09c,physics-u02-20270102-1,2027-01-02,
+s02-X21,d10bcf2714c080ff,b89858c65bf6e7c5,physics-u02-20270102-1,2027-01-02,courses/physics/u02-1/slip-21.md=be3b0c44298fc1c14.f261a743e09c096b; courses/physics/u02-1/softer-landings.md=be3b0c44298fc1c14.95a6919f1cef2e09
+s02-X22,7f917707cc89a93c,10ab4a354ac417b3,physics-u02-20270102-1,2027-01-02,courses/physics/u02-1/slip-22.md=be3b0c44298fc1c14.d0731ec4eb604afe; courses/physics/u02-1/softer-landings.md=be3b0c44298fc1c14.95a6919f1cef2e09; courses/physics/u02-1/test-plan.md=be3b0c44298fc1c14.286b8d7f05bb421a
+s02-X23,ceed2908414ccbaf,2f5a50f968c4905b,physics-u02-20270102-1,2027-01-02,courses/physics/u02-2/slip-23.md=be3b0c44298fc1c14.267b3f135ea073d3
+s02-X24,c0c10b7142d66184,6cc0b0be0b46c3c3,physics-u02-20270102-1,2027-01-02,courses/physics/u02-2/slip-24.md=be3b0c44298fc1c14.92cd65e72880e3b2
+s02-X25,91e7b3b02db9995f,6a97a0fd6ce4a2f6,physics-u02-20270102-1,2027-01-02,
+s02-X26,5aa590c01dde124f,fd9e8ea641d4e12f,physics-u02-20270102-1,2027-01-02,courses/physics/u02-2/slip-26.md=be3b0c44298fc1c14.db53c7a2fe472d0b
+s02-X27,51f0df0ec9d29f45,52fb78f7778b4582,physics-u02-20270102-1,2027-01-02,
+s02-X28,7f02a9fe83fbd595,aed4fa600c6f00f6,physics-u02-20270102-1,2027-01-02,courses/physics/u02-3/slip-28.md=be3b0c44298fc1c14.333a97e8255ba024
+s02-X30a,055b6c212b2160d9,95a3b6aaa8ad2b8b,physics-u02-20270102-1,2027-01-02,courses/physics/u02-3/retry-1.md=be3b0c44298fc1c14.7aad95391525ef36
+s02-X30b,a7362105f724aea9,4ea4dca07058ece2,physics-u02-20270102-1,2027-01-02,courses/physics/u02-3/retry-2.md=be3b0c44298fc1c14.4741050e2ce0b8d1
+s02-X30c,712f1bce1044f558,bda8106b972259a9,physics-u02-20270102-1,2027-01-02,courses/physics/u02-3/retry-3.md=be3b0c44298fc1c14.3cc4ec0a8eaca4f5

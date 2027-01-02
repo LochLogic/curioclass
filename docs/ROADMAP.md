@@ -19,7 +19,7 @@ course is finished to the bar; breadth is where the site ends up, not a reason t
 ## Where it stands (2027-01-01)
 
 <!-- progress:begin (scripts/progress.py writes this) -->
-**Lessons written: 6,689 of 16,747 (39.9 percent).** Core courses: 5,257 of 7,544 (69.6 percent). Counted 2027-01-02; the live count is on curioclass.org/ops.
+**Lessons written: 6,705 of 16,747 (40.0 percent).** Core courses: 5,273 of 7,544 (69.8 percent). Counted 2027-01-02; the live count is on curioclass.org/ops.
 <!-- progress:end -->
 
 - **Planning is written and read from the top down** in every active subject but the arts: progressions, frames, scopes
