@@ -20,7 +20,7 @@ Steady or changing? 1. From 3 s to 6 s, because only then is the magnetic field 
 
 | | Near | Far |
 |---|---|---|
-| Whole squares inside | 20 | 20 |
+| Whole squares inside | 20 | 14 |
 | All squares touched | 50 | 54 |
 | Length of the curve | about 8.8 steps | about 4.5 steps |
 

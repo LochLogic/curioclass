@@ -50,7 +50,7 @@ Planet A goes around the Sun. Its major axis is 12 au. Its foci are 7.2 au apart
 
 2a.i On the drawing, draw the Sun where it belongs. Label the semimajor axis with its length. Write the eccentricity.
 
-2a.ii The line from the Sun sweeps two parts with equal areas. One is near the Sun and one is far away. Compare the times. Compare the speeds and give the reason.
+2a.ii The line from the Sun sweeps two parts with equal areas. One is near the Sun and one is far away. Compare the times. Compare the speeds, and use area to give the reason.
 
 2b.i Right now planet A is 3 au from the Sun. Find its period. For orbits around the Sun, T² = a³, with T in years and a in au.
 

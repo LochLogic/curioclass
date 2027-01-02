@@ -41,7 +41,7 @@ Mark the gap. 1. Hour 3 to hour 4, because an engine is pushing. 2. It also need
 **Repair one part.**
 
 - Lines 1 to 4, 16 and 17, letters A, C, D, E, B and the day 44 ticket. 1. 16 and 64, so the force is one fourth. 2. The arrows face each other. 3. Both are 6 N, one east and one west. 4. 2 N and 0.5 N. The ratio is 4 both times. 16. The pull points right, toward the planet. The path starts down the page and bends to the right, and misses the open mark. Gravity turns it, and gravity reaches through empty space. 17. 8 km south of the channel. Steer north. The chart was off by 2 km.
-- Lines 5 to 7, letters F, G, H. 5. Only during the 1 s of change. 6. Power supply, drive, changing magnetic field, electric field, motion. 7. A law, because many results support it.
+- Lines 5 to 7, letters F, G, H. 5. Only during the 1 s of change. 6. Power supply, drive, changing magnetic field, electric field, motion. The pair of charges stored energy, and it becomes motion energy as they come together. 7. A law, because many results support it.
 - Lines 8 and 9, letters O and P. 8. The old forecast left out the jet. The new one needs the time, place and velocity when the jet stops. 9. 10 m/s² and 0.5 m/s².
 - Lines 10 and 11, letters I, L, J. 10. The Sun is one space from one end. The semimajor axis is five spaces long. 11. The slice near the Sun has the longer curve, so the planet is faster there.
 - Lines 12 to 15, letters K, M, N, Q. 12. 8 days. 13. 2 hours and 1 hour. Planet 2 has more mass. 14. T² becomes 1,000,000 times as large, and T becomes 1,000 times as large. 15. 576 hours² per unit³, and 1 day² per unit³.

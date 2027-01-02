@@ -10,7 +10,7 @@ credit: ours
 
 Name ____________________   Date __________
 
-The Galileo spacecraft left Earth in October 1989. It passed Venus once and Earth twice. In December 1992 it flew within 1 km of the point its team had planned. By then a last planned correction had been canceled. It reached Jupiter in December 1995.
+The Galileo spacecraft left Earth in October 1989. It passed Venus once and Earth twice. In December 1992 it flew within 1 km of the point its team had planned. Because it was so close, a correction planned for after the pass was canceled. It reached Jupiter in December 1995.
 
 Explain how the craft could arrive so close to the planned point. Write one or two linked paragraphs for a reader who hasn’t done this unit.
 

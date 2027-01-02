@@ -32,7 +32,7 @@ Invented for practice. Your teacher will tell you which box and which lines are 
 
 **5.** A drive holds a magnetic field steady for 2 s. It changes the field for 1 s and then holds it steady for 2 s. When is there an electric field around the region?
 
-**6.** The drive is plugged into a power supply. A charge near it speeds up. Trace the energy.
+**6.** The drive is plugged into a power supply. A charge near it speeds up. Trace the energy. Then two opposite charges are let go. Where does their motion energy come from?
 
 **7.** Many teams find that a spring stretches twice as far with twice the pull. Is this a guess or a law? What supports it?
 
@@ -44,7 +44,7 @@ Invented for practice. Your teacher will tell you which box and which lines are 
 
 **Work your lines here.** Use plain paper if you need more room.
 
-<div style="height:1.05in;border:1px dashed"></div>
+<div style="height:0.8in;border:1px dashed"></div>
 
 <div style="page-break-before:always"></div>
 
