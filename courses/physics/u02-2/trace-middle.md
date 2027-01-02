@@ -4,7 +4,7 @@ course: physics
 unit: 2.2
 version: draft
 credit: ours
-teacher_note: One of three shared record sheets. Make 15 copies, one for each pair, and use them again on days 24, 26 and 27. Keep a sheet covered until its round.
+teacher_note: One of three shared record sheets. Make 15 copies, one for each pair, and use them on days 27 and 30. Keep a sheet covered until its round.
 ---
 
 # Middle front, opened to 16 mm

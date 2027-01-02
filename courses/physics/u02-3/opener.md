@@ -14,9 +14,9 @@ Days 28 to 30. Students defend a design, apply the model to a new case and repai
 
 **Before day 29.** Give a student who missed a test day the matching supplied records and the full time for that part, under supervision.
 
-**Day 29.** Cover the board and displays. Folders, notes and models go away. Calculators stay out. Return the day 28 ticket, and have students put it away (1 minute). Put both sheets of A carrier for seed samples face down, each printed on both sides. Students keep the limits and the table on the first sheet in view. Say “Invented for practice.” Read any question aloud in the same words, and explain nothing. Give 35 minutes, about 6, 7, 8, 8 and 6 for parts 1a to 1e. Collect every copy. Only then give back each design record with Evidence from my design record (10 minutes). Collect both together.
+**Day 29.** Cover the board and displays. Folders, notes, models and calculators go away. Return the day 28 ticket, and have students put it away (1 minute). Put both sheets of A carrier for seed samples face down, each printed on both sides. Students keep the limits and the table on the first sheet in view. Say “Invented for practice.” Read any question aloud in the same words, and explain nothing. Give 35 minutes, about 6, 7, 8, 8 and 5 for parts 1a to 1e, then one minute to collect every copy. Only then give back each design record with Evidence from my design record (10 minutes). Collect both together.
 
-**Scoring.** The unseen case has 20 points and the record has 4. Give three minutes to each student, 90 minutes for 30. Mark 1a, 1b and the record closely first. Spread the marking if you can, because day 30 needs only the letters and the one cue. Write one cue for each student.
+**Scoring.** The unseen case has 20 points and the record has 4. Give three minutes to each student, 90 minutes for 30. Mark 1a, 1b and the record closely first. Spread the marking if you can, because day 30 needs only the letters and the one cue. Write one cue for each student. One missed idea costs one point, even when two parts ask for it.
 
 **Day 30.** Return both papers privately. Choose the box on Repair one part and the ticket from this table.
 
@@ -27,6 +27,6 @@ Days 28 to 30. Students defend a design, apply the model to a new case and repai
 | 1a, the first lines of 1d, the last line of 1e, letters D, E | Decisions | X2 |
 | The test lines of 1d and 1e, or the record, letters F, G | Testing | X3 |
 
-A student with nothing to repair takes the box that is least like their strongest part. Everyone finishes with Now use it. Take in the sheets before the ticket. Give each student one ticket. Never give out the whole set. Collect it before the next unit’s four questions open.
+A student with nothing to repair takes the box that is least like their strongest part. Everyone finishes with Now use it. Take in the sheets before the ticket. Give each student one ticket. Never give out the whole set. Collect it before the next unit’s four questions open. Return the slips and the first fifteen readiness pages on day 31, and the other fifteen at the start of day 32.
 
 **When something is wrong.** If a student sees a ticket early, give another one. If a student names the seed carrier in class before a make-up, move on and do not work it. A student who is interrupted on day 29 gets the unused minutes under the same conditions before the return.

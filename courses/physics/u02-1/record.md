@@ -13,7 +13,7 @@ rows: 30
 
 For tickets write + for demonstrated, ~ for partial or 0 for missing evidence on a submitted response. Leave absences blank. Add a letter only for a clear method. Record the one assigned slip for day 30.
 
-For day 29 enter the points for each part. Parts 1a to 1e carry four points each, one for each line in the answer key. The record carries four, one for each entry. The total is 24. Follow a student’s own numbers, and count an error once. A missing entry earns no point and no letter.
+For day 29 enter the points for each part. Parts 1a to 1e carry four points each, one for each line in the answer key. The record carries four, one for each entry. The total is 24. Follow a student’s own numbers. One missed idea costs one point, even when two parts ask for it. A missing entry earns no point and no letter.
 
 Keep the next unit’s four questions apart. They earn no points.
 

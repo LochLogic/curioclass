@@ -31,7 +31,7 @@ Name ____________________   Date __________
 
 {small}
 
-I predict that the stopping time will ____________ and the clear space will ____________
+I predict that the stopping time will ____________ and the travel will ____________
 
 The average force will ____________ only if ____________________ stays the same.
 

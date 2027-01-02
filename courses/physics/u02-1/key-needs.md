@@ -11,7 +11,7 @@ credit: ours
 Teacher copy. Never post or print for students. Answers and scoring for the tickets are in the unit’s answer key.
 
 
-**Two stops.** The stop runs from 0 to 20 ms. The box slowed most in the first 10 ms, when speed fell by 20 m/s². Crate: the crate pushes down on the dock and the dock pushes up on the crate, equally. The momentum goes to the dock and Earth. One job is to cushion and the other is to hold the jar in place. More padding takes more space and mass. Graph: damaged parcels fell from 31 to 12 in each batch of 200. Three things changed, so the graph cannot show which one helped.
+**Two stops.** The stop runs from 0 to 20 ms. The box slowed most in the first 10 ms, when it lost 0.20 m/s. In the next 10 ms it lost 0.10 m/s. Crate: the crate pushes down on the dock and the dock pushes up on the crate, equally. The momentum goes to the dock and Earth. One job is to cushion and the other is to hold the jar in place. More padding takes more space and mass. Graph: damaged parcels fell from 31 to 12 in each batch of 200. Three things changed, so the graph cannot show which one helped.
 
 **My first model.** Seen: the front folded and the space behind it stayed the same length. Thought but not seen: force, time of contact and where the momentum went. Two crates: crate 1 should cushion more, but nothing holds the jar. Crate 2 holds the jar and uses less space, but cushions less. Both pass momentum to the dock and Earth.
 
