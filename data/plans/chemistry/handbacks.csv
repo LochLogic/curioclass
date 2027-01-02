@@ -126,3 +126,43 @@ from_day,to_day,what,where,minutes,error,note
 56,58,s05-R1,On your own,10,,Return both papers at the start. Use five guided and five individual minutes on equal-temperature portions. Check new motion labels.
 56,58,s05-R2,On your own,10,,Use the next five guided and five individual minutes for the cooling bead and sand. Check the nested boundaries separately.
 56,57,c1-X56,Warm-up,1,,Return privately with a written cue while teams receive grids. Corrections and a fresh retry occur on day 56 before readiness. Use the cue to restore a boundary on day 57.
+57,58,s05-X57,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+57,58,s05-X57,On your own,5,,"If more help is needed use the last five minutes, the pack annotation, with a boundary cue."
+58,59,s05-X58,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+58,59,s05-X58,On your own,5,,"Five minutes alone on motion arrows, after five guided minutes in Share on a sample log."
+59,60,s05-X59,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+59,60,s05-X59,Together,3,,"The last minute of Teach and round 1, about two minutes. Trace the solvent path into the cup reaction. Students who still miss it trace it with the teacher in the first three minutes of On your own."
+60,61,s05-X60,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+60,61,s05-X60,Together,7,,The last minute of Teach and rounds 1 to 3. Trace one marker through separation and formation. Students who still miss it are first in On your own.
+61,62,s05-X61,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+61,62,s05-X61,On your own,10,,Give gap cues on the same pack record.
+62,63,s05-X62,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+62,63,s05-X62,On your own,10,,"Five guided minutes, raising a marker from a joined pair and then tracing whole groups. Then five alone on a new case. Include anyone who reversed a move on day 61."
+63,64,s05-X63,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+63,64,s05-X63,On your own,10,,Give a spoken cue on the same log. Trace energy through a lid while matter stays.
+64,65,s05-X64,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+64,65,s05-X64,On your own,10,,Give a spoken cue on the same log. Widen the outline to include the cup.
+65,66,s05-X65,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+65,66,s05-X65,On your own,10,,Cover the start in one row beside a complete row and ask which shows a change. For error F compare a cup and a tub of water at one temperature. Keep missing data apart from error F.
+66,67,s05-X66,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+66,67,s05-X66,Together,3,,"The last minute of Teach and round 2, about two minutes. Compare one temperature rise for two capacities. Students who still miss it work their energy rows with the teacher in the first three minutes of On your own."
+67,68,s05-X67,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+67,68,s05-X67,On your own,10,,"Five guided minutes widening the outline, then five silent minutes."
+68,69,s05-X68,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+68,69,s05-X68,On your own,10,,Trace a one-way loss and its sign on paper before device turns.
+69,70,s05-X69,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+69,70,s05-X69,On your own,10,,Check outgoing signs on paper before device turns.
+70,71,s05-X70,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+70,71,s05-X70,On your own,3,,First three minutes. Error H names each part inside the boundary. Error I traces the outgoing path and points to its minus sign.
+71,72,s05-X71,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+71,72,s05-X71,Together,2,,Round 3 models a missing path and a test of it.
+72,74,s05-X72,Groups: return and sort,1,,Give nearly and not yet a private cue in supervised study before day 73 and take the ticket back before the check. Return every ticket here.
+65,66,investigation log,Warm-up,1,,Return for use in the spoon comparison. Collect it again with the tickets.
+70,71,formula record,Warm-up,1,,Return with one written cue. Students outside the repair group apply it in the first ten minutes alone.
+71,72,formula file printout,On your own,10,,Return in Warm-up with one written cue. Keep the first formula and mark the revision.
+73,74,energy drafts s05-T1 s05-T2b s05-T3b s05-T3c,Groups: return and repair,15,,"Return all four records, on three papers, together. A student who missed day 73 takes the assessment then instead. Each missed point carries its repair row number. Corrections go on in On your own and the exit. Score only after revision."
+73,74,scores for s05-T2a s05-T3a,Groups: return and sort,1,,Return the six earlier points privately. They do not change on day 74.
+74,75,s05-P74-1 s05-P74-2 s05-P74-3 s05-P74-4,opening,0,,Read one sentence in place and mark one that does not fit. After class write a cue only where it still does not fit. File with the scored folder and return privately before class.
+74,75,s05-X74,opening,0,,Return in the scored folder privately before class. Send the day 75 teacher file a list that names the link each student still needs.
+66,67,s05-P66-1 s05-P66-2 s05-P66-3 s05-P66-4 s05-P66-5,On your own,10,,"Return the plan, Water log and Spoon log with one written piece of advice on the combined investigation. Students answer it in part 6 of the Thermal report."
+74,75,s05-P74-5 s05-P74-6 s05-P74-7 s05-P74-8 s05-P74-9 s05-P74-10,opening,0,,Checked in class with the check cards. The dated paper goes back in the scored folder privately before class.
