@@ -198,7 +198,7 @@ from_day,to_day,what,where,minutes,error,note
 103,104,s04-X103,Warm-up,1,,Return privately with one written cue.
 103,104,Priority from E103,own,5,N Z P O W X,"Use the first five solo minutes for the cue and cited preparation. Model above a third. Check corrections and write unresolved actor, only, root or separate lamp cues on the Feedback sheet for day 108."
 104,108,s04-X104,Groups,1,,Return with individual media cue. The written cue is on the Feedback sheet.
-108,109,s04-X108,reading,0,,Private folder pickup before the check. Take no assessment time.
+108,109,s04-X108,opening,0,,Private folder pickup before the check. Take no assessment time.
 105,108,s04-A1 s04-A9,Groups,1,,Return component notes privately. Address one priority across records. The written cue is on the Feedback sheet.
 106,108,s04-A2 s04-A3,Groups,1,,Return component notes privately. Address one priority across records. The written cue is on the Feedback sheet.
 107,108,s04-A4 s04-A5 s04-A6 s04-A7 s04-A8 s04-A10 s04-A11 s04-A12 s04-A13 s04-A14 s04-A15 s04-A16 s04-A17 s04-A18 s04-A19 s04-A20 s04-A21 s04-A22,Groups,1,,Return component notes privately. Address one priority across records. The written cue is on the Feedback sheet.
@@ -210,3 +210,7 @@ from_day,to_day,what,where,minutes,error,note
 100,101,first draft,Warm-up,1,,Return with written feedback before revision or reuse.
 101,102,completed draft,Warm-up,1,,Return with written feedback before revision or reuse.
 103,104,sentence record,Warm-up,1,,Return with written feedback before revision or reuse.
+109,111,sC-A109a sC-A109b sC-A109c sC-A109d sC-A109e,Groups,4,,"Return answers and question sheet with both articles, one cue and a group number for the day 111 tasks."
+110,112,sC-A110a sC-A110b sC-A110c sC-A110d sC-A110e sC-A110f sC-A110g sC-A110h sC-A110i,Groups,2,,"Return the sheet, answers and word file with one cue and a group number for the day 112 tasks."
+111,112,sC-X111,Groups,1,,Return in the same folder as the day 110 check. Read one cue and fix one line on the slip.
+112,113,sC-X112 sC-P112-5,warm-up,1,,"Each reader fixes one word clue or one description marked on the slip, inside the day 113 warm-up. The unscored poem notes wait in the same folder for the three-minute poem rereading in Teach and take no warm-up time. If more than a third miss the meaning or the change, the repair is the first ten minutes of day 114."
