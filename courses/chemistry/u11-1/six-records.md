@@ -11,7 +11,7 @@ teacher_note: Day 147. Print on both sides. Students may use the quiet, written 
 
 Name ____________________   Date __________
 
-Invented for practice. Nobody wrote down why people moved. The last column says what was found one year later.
+Invented for practice. The last column says what was found one year later.
 
 | Event | What happened | Home addresses, one year later |
 |---|---|---|

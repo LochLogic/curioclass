@@ -1295,12 +1295,73 @@ s11-T1b,"The land is worth a lot, so the events did not touch anyone.",,,D,Use o
 s11-T1c,"The climate changed, so everyone had to go.",,,E,Use only for the reasoning shown. Keep other gaps in words.
 s11-T1e,"The dots are beside the water, so water caused every move.",,,A,Use only for the reasoning shown. Keep other gaps in words.
 s11-T1f,"Nature makes people move, and they have no choice.",,,E,Use only for the reasoning shown. Keep other gaps in words.
-s11-T2a,Divide both yearly costs by the metal that is dug up.,,,F,Use only for the reasoning shown. Keep other gaps in words.
+s11-T2a,"P costs $120,000 and Q costs $100,000, so divide both by 100.",,,F,Use only for the reasoning shown. Keep other gaps in words.
 s11-T2c,"Q recycles, so it uses nothing.",,,H,Use only for the reasoning shown. Keep other gaps in words.
 s11-T2h,A test does not change anything.,,,I,Use only for the reasoning shown. Keep other gaps in words.
 s11-T2j,The cheapest plan is always the right one.,,,G,Use only for the reasoning shown. Keep other gaps in words.
 s11-P150-8,"Offer 1, because it is the cheapest.",,,J,Use only for the reasoning shown. Keep other gaps in words.
 s11-P154-1,"Q can go ahead, because it is the cheapest.",,,J,Use only for the reasoning shown. Keep other gaps in words.
-s11-X155,"There was a drought, so everyone had to leave.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s11-X155,"The well ran low, so everyone had to leave.",,,E,Use only for the reasoning shown. Keep other gaps in words.
 s11-X155,The lowest price is the fair one.,,,G,Use only for the reasoning shown. Keep other gaps in words.
 s11-T2b,"Q is the cheapest, so it has to pass every limit.",,,J,Use only for the reasoning shown. Keep other gaps in words.
+c3-E156b,"Card D. More infrared is more energy, so the sea warms even more.",,,L,Use only for the reasoning shown. Keep other gaps in words.
+c3-E156b,"Card E, because the sunlight stayed the same.",,,,"A missing link, with no error group. Use the row number."
+c3-E156c,"Card E, because the sunlight warms the sea.",,,,"A missing link, with no error group. Use the row number."
+c3-E156c,Card F. Carbon dioxide lets more sunlight in.,,,,"A missing link, with no error group. Use the row number."
+c3-E156d,"(a) The sheets keep the ice cold. (b) Nothing. (c) Yes, because covered ice melts less.",,,,"A missing link, with no error group. Use the row number."
+c3-E156d,"(a) It reflects 60 and not 30, and loses 1.5 meters and not 3.5. (b) It costs 900 credits for each hectare. (c) Yes, if the summers stay cool.",,,,"A missing link, with no error group. Use the row number."
+c3-E156e,"The pace is 9.4 centimeters per year, because that is the rise.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+c3-E156e,"9.4 ÷ 30 = 0.31 centimeters. It rose faster in 2023, 0.42 and not 0.18.",,,,"A missing link, with no error group. Use the row number."
+c3-E156f,A satellite measured it. The sea will be 1.65 meters higher.,,,W,Use only for the reasoning shown. Keep other gaps in words.
+c3-E156f,It comes from a model. The sea will rise by 1.65 meters by 2150.,,,W,Use only for the reasoning shown. Keep other gaps in words.
+c3-E156h,"The sea would stop, because nothing warms it now.",,,,"A missing link, with no error group. Use the row number."
+c3-E156h,The sea would go on rising for a long time. High water can reach farther inland.,,,,"A missing link, with no error group. Use the row number."
+c3-E156i,"Both of them measure the height of the sea, so one of them is enough.",,,,"A missing link, with no error group. Use the row number."
+c3-E156i,"Radar measures the height of the sea, and the pair measures the ice. The pair is newer, so it is better.",,,,"A missing link, with no error group. Use the row number."
+c3-E157a,"Row 1: nothing. Row 2: nothing. Row 3: nothing, because those parts are gone.",,,Y,Use only for the reasoning shown. Keep other gaps in words.
+c3-E157b,"Row 1 is fusion, row 2 is fission, row 3 is alpha decay, row 4 is beta decay and row 5 is gamma decay.",,,,"A missing link, with no error group. Use the row number."
+c3-E157c,"Before: 38 and 52, 90 in all. After: 39 and 51, 90 in all. One neutron left the nucleus.",,,,"A missing link, with no error group. Use the row number."
+c3-E157d,"A proton leaves, so the total goes down.",,,Y,Use only for the reasoning shown. Keep other gaps in words.
+c3-E157d,"Energy leaves, and the neutrons become fewer.",,,Y,Use only for the reasoning shown. Keep other gaps in words.
+c3-E157e,"Burning, because you can see the flames.",,,,"A missing link, with no error group. Use the row number."
+c3-E157e,"Fission gives out more, because it breaks more bonds between atoms.",,,,"A missing link, with no error group. Use the row number."
+c3-E157h,"Step D is right, because energy that leaves is used up.",,,R,Use only for the reasoning shown. Keep other gaps in words.
+c3-E157h,Step B is right. In D the energy went to the room.,,,,"A missing link, with no error group. Use the row number."
+c3-E157i,"Change of the can = what the stone gave up + what went to the room − what the oil got. 2,300 + 240 − 1,650 = 890 J.",,,Q,Use only for the reasoning shown. Keep other gaps in words.
+c3-E157i,"2,300 − 1,650 = 650 J.",,,,"A missing link, with no error group. Use the row number."
+c3-E158a,"P: 18,000. Q: 50,000. R: 33,600.",,,,"A missing link, with no error group. Use the row number."
+c3-E158b,"P comes first, because it costs the least.",,,X,Use only for the reasoning shown. Keep other gaps in words.
+c3-E158b,"Plan Q breaks the cost limit. R comes first and P second, because R sounds better.",,,,"A missing link, with no error group. Use the row number."
+c3-E158e,"A test can measure how much the meadow matters, so the scientists decide.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+c3-E158f,"Fernhill had a better forest, so it grew from 300 to 1,900.",,,,"A missing link, with no error group. Use the row number."
+c3-E158f,"The river carried wood to buyers. Fernhill grew from 300 to 1,900, and Ashby from 280 to 330.",,,,"A missing link, with no error group. Use the row number."
+c3-E158g,"It is right, because Ashby grew in the end.",,,,"A missing link, with no error group. Use the row number."
+c3-E158g,Ashby did not grow until the railway came. I am sure now.,,,,"A missing link, with no error group. Use the row number."
+c3-P159-1,It was used up by the fire.,,,,"A missing link, with no error group. Use the row number."
+c3-P159-2,The row is copied out with no drawing and no answer.,,,,"A missing link, with no error group. Use the row number."
+c3-P159-3,"Three lines that are all wrong, with no correction.",,,,"A missing link, with no error group. Use the row number."
+c3-P159-4,"The sea holds less gas, so it cools down.",,,L,Use only for the reasoning shown. Keep other gaps in words.
+c3-P159-5,"The pace is 6 centimeters per year, and a gauge measured all the numbers.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+c3-X159,"(a) Warmer air dries the soil. (b) 8 days per year, and everything was measured.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+c3-P160-1,They have the same number of protons.,,,,"A missing link, with no error group. Use the row number."
+c3-P160-2,The rows are copied out with no drawing and no answer.,,,,"A missing link, with no error group. Use the row number."
+c3-P160-3,A problem with no number to start from.,,,,"A missing link, with no error group. Use the row number."
+c3-P160-4,"(a) They disappeared. (b) 0, because two half-lives use up the sample. (c) 30 J is used up.",,,Z,Use only for the reasoning shown. Keep other gaps in words.
+c3-P160-5,"(a) A, because 300 is less than 480. (b) Nothing changes.",,,X,Use only for the reasoning shown. Keep other gaps in words.
+c3-P160-6,It is a good model.,,,,"A missing link, with no error group. Use the row number."
+c3-X160,Done.,,,,"A missing link, with no error group. Use the row number."
+c3-E157f,"(a) 480 → 240 → 0, so none are left. (b) It is right, because its time is up.",,,Z,Use only for the reasoning shown. Keep other gaps in words.
+c3-E157f,"(a) 480 ÷ 3 = 160. (b) It is not sure, because it is chance.",,,,"A missing link, with no error group. Use the row number."
+c3-E156a,"The air warms (B), and there is more water vapor (C), so the loop is good for the sea.",,,L,Use only for the reasoning shown. Keep other gaps in words.
+c3-E156a,"The air warms (B), and the water vapor goes up (C). The loop stops there.",,,,"A missing link, with no error group. Use the row number."
+c3-E156g,Nobody can measure 2150. A rise of 1.2 meters has the same problem.,,,,"A missing link, with no error group. Use the row number."
+c3-E156g,"It is wrong, because the high path goes up to 1.65 meters. A rise of 0.9 meters has the same problem.",,,,"A missing link, with no error group. Use the row number."
+c3-E157a,"Row 1: 3 neutrons, because the free neutron on the left was left out. Row 2: 1 proton. Row 3: 2 protons and 2 neutrons.",,,,"A missing link, with no error group. Use the row number."
+c3-E157c,"Before: 38 protons and 52 neutrons, 90 in all. After: 38 protons and 51 neutrons, 89 in all, because one neutron was lost.",,,Y,Use only for the reasoning shown. Keep other gaps in words.
+c3-E157g,"The sea water changes by +620 J, because both changes are the same.",,,,"A missing link, with no error group. Use the row number."
+c3-E157g,The sea water changes by −620 J. The sign means that the water is below zero degrees.,,,,"A missing link, with no error group. Use the row number."
+c3-E158e,"You could measure the noise. The neighbor is not right, because the test might be wrong.",,,,"A missing link, with no error group. Use the row number."
+c3-E158c,"(a) 4,400. (b) Nothing changes, because we have already ranked the plans. (c) R, then P. (d) P is better. (e) There is no risk.",,,,"A missing link, with no error group. Use the row number."
+c3-E158c,"(a) 4,400. (b) Card 1 puts R out, because it failed the test. Card 2 makes Q allowed, because 4,400 is under 4,500. (c) P, then Q, because P costs less. (d) It has 1 day without power and not 3. (e) The noise bothers the readers.",,,X,Use only for the reasoning shown. Keep other gaps in words.
+c3-E158d,(a) Using less energy makes the turbine spin faster. (b) Old batteries are good. Old batteries get too hot. (c) It makes plan Q cheaper.,,,,"A missing link, with no error group. Use the row number."
+c3-E158d,"(a) A smaller turbine is enough. (b) It saves new metal. There is no problem, because they are free. (c) Less waste goes into the ground.",,,,"A missing link, with no error group. Use the row number."

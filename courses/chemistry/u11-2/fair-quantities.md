@@ -37,7 +37,7 @@ Invented for practice.
 
 {work}
 
-**Our list of what matters.** Copy it from the board. Leave the order open.
+**Our list of what matters.** Copy four ideas from the board, starting with cost. The rows are not an order.
 
 | What matters | How we could check it |
 |---|---|

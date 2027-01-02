@@ -11,7 +11,7 @@ teacher_note: Day 145. Print on both sides. Part 1 and part 3 go with the day 14
 
 Name ____________________   Date __________
 
-Invented for practice. On each side, do the part that your teacher marks.
+Invented for practice. On each side, do the part that you circled.
 
 ## A river is rising
 

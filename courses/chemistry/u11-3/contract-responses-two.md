@@ -17,7 +17,7 @@ Name ____________________   Date __________
 
 **(g)** [[s11-P152-9]]
 
-{small}
+{tall}
 
 **(h)** [[s11-P152-10]]
 
@@ -32,7 +32,7 @@ Name ____________________   Date __________
 | Who wrote it, and when | <br><br> | |
 | One fact that I use | <br><br> | |
 | How this fact helps me choose | <br><br> | |
-| Whose voices are missing | <br><br> | |
+| Whose voices from that place are missing | <br><br> | |
 
 **(j)** [[s11-P152-12]]
 

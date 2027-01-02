@@ -11,13 +11,13 @@ teacher_note: Teacher only.
 
 Teacher copy. Never post or print for students. Full samples and look-fors are in the unit’s answer key.
 
-**Three deltas.** The settlements were found, and the sinking was measured. “May be lost” is a possible future. Any link that fits the table is fine in a first model. We have no rates for one delta, so do not give any.
+**Three deltas.** The settlements were found, and the sinking was measured. High water farther in is a possible future. Any link that fits the table is fine in a first model. We have no rates for one delta, so do not give any.
 
-**Rivers and rocks.** Part 1: may close, no hour. Part 2: past the path, next the field. Part 3: the west layer. Part 4: layer C, and one hole cannot show the whole hill.
+**Rivers and rocks.** Part 1: may close, no hour. Part 2: past the path, next the field. Part 3: the west layer. Part 4: layer C, and one hole cannot show the whole hill. Before a warning changes: a level that is falling, or one much closer to the school mark. First hole: either one, with a reason, such as close to the log to see if the coal goes on, or far away to see where it ends.
 
 **To show with two drawings on the board, day 145.** Two green slopes with the same top. Under one, a dark band of buried plants. Under the other, lava. Keep both covered below the grass until every student has written. For salt, show that a drop of mineral water leaves a white ring when it dries. Do not use a basin or a lake. That case is kept for the exit.
 
-**Places and records.** Soil, plow, truck, market. Stone, workers, train, builders. Gas, truck, kiln, homes. Another cause can be a new buyer, better weather or a higher price. Houses 1930 and railroad 1948 both came before the mine in 1950.
+**Places and records.** Soil, plow, truck, market. Stone, workers, train, builders. Gas, truck, kiln, homes. Another cause can be a new buyer, better weather or a higher price. Houses 1930 and railroad 1948 both came before the mine in 1950, so the mine was not there to bring them.
 
 **Six records.** Some moved: mill and shops. Nobody moved: pasture and wells. Not known: storage building and power lines.
 

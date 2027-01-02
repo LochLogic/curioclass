@@ -35,7 +35,7 @@ Invented for practice. Your teacher reads the headings and the notes aloud.
 | Fresh water that people can use | | less than in year 20 |
 | Land with crops that cannot take salt | | smaller than in year 20 |
 
-**Address record, years 20 to 40.** After floods and storm waves came again and again, 9,000 people moved from the coast to the upland. For all other moves, the space for the reason is empty.
+**Address record, years 20 to 40.** 9,000 people moved from the coast to the upland and gave floods and storm waves as the reason. The other moves are listed with no reason.
 
 **Six events**
 
@@ -48,10 +48,10 @@ Invented for practice. Your teacher reads the headings and the notes aloud.
 | drought | The canals ran very low. |
 | hurricane | Wind broke the cranes at the port. |
 
-Some addresses changed after each event. Nobody wrote down why.
+Some addresses changed after each event.
 
 **How the records were made**
 
-- **Count of people.** It counts every registered person who lives there.
-- **Gauge.** It measures the water against a mark on the land. Nobody measured if the land moved.
-- **Address record.** It compares home addresses before and after an event. Households that are not registered are not in it.
+- **Count of people.** It counts registered people on one day of the year.
+- **Gauge.** It measures the water against a mark on the land.
+- **Address record.** It compares registered home addresses before and after an event.

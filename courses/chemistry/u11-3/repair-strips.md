@@ -4,7 +4,7 @@ course: chemistry
 unit: 11.3
 version: draft
 credit: ours
-teacher_note: Day 155. One for every two students, and two spare. Each student does one letter. Collect all of them before the port case.
+teacher_note: Day 155. One for every two students, and two spare. Each student starts with one letter, and takes another after five minutes. Collect all of them before the revision.
 ---
 
 # Repair strips
@@ -23,13 +23,13 @@ Invented for practice. Find the letter beside your teacher’s question. Work on
 
 **Then try this.** The river falls an hour later. Was the alert wrong?
 
-**D. Good land, safe land?** A field gives the best harvest. In 2011 water stood on it. Draw two arrows to the field, one for each fact.
+**D. Good place, safe place?** A shop by the harbor sells the most. In 2011 sea water stood in it. Draw two arrows to the shop, one for each fact.
 
-**Then try this.** Does a better harvest keep the water out?
+**Then try this.** Do better sales keep the water out?
 
-**E. One way only?** Two farms have the same dry year. One stops. The other plants a crop that needs less water. Draw both paths.
+**E. One way only?** Two ski hills have the same warm winter with no snow. One closes. The other opens paths for walking. Draw both paths.
 
-**Then try this.** What did the people decide?
+**Then try this.** What else could the first hill do?
 
 <div style="break-before:page"></div>
 
@@ -37,9 +37,9 @@ Invented for practice. Find the letter beside your teacher’s question. Work on
 
 **Then try this.** Another mine gets 4 loads for $120. Which one costs less for a load?
 
-**G. Cheapest, so best?** Bus 1 costs $2 less. Bus 2 is quiet. Which one is a number, and which one is a wish?
+**G. Cheapest, so best?** Two paints both keep rust off a gate. Paint 1 costs $4 less. Paint 2 has the color of the old gate. Which one is a number, and which one is a wish?
 
-**Then try this.** Write a good reason for each bus.
+**Then try this.** Write a good reason for each paint.
 
 **H. No problems at all?** Old cans become new cans. Draw the truck, the sorting line and the furnace.
 
@@ -51,4 +51,4 @@ Invented for practice. Find the letter beside your teacher’s question. Work on
 
 **J. Does it meet every limit?** Plan 1 is the cheapest, and its belt has no guard. Plan 2 costs more and has a guard. The rule asks for guards. Which plan may you choose?
 
-**Then try this.** Plan 3 has a guard but delivers too little. May you choose it?
+**Then try this.** A boat trip is the cheapest one, but the boat has no life jackets. The rule asks for them. May you choose it?

@@ -11,14 +11,14 @@ teacher_note: Print behind the day 148 ticket, one to a page. Students draw on i
 
 Name ____________________   Date __________
 
-Invented for practice.
+Invented for practice. The lines in each column are in no special order.
 
 | Shore | Land farther in |
 |---|---|
-| The water is higher against the land than 30 years ago. | It rains more than 30 years ago. |
-| Storm water covered the fields in six of the last ten years. | There is less salt in the soil. |
-| Nobody farms there now. | A crop that lives on rain grew from 50 to 130 hectares. |
-| | The farms hired 40 workers. |
+| Nobody farms there now. | The farms hired 40 workers. |
+| The water is higher against the land than 30 years ago. | There is less salt in the soil. |
+| Storm water covered the fields in six of the last ten years. | A crop that lives on rain grew from 50 to 130 hectares. |
+| | It rains more than 30 years ago. |
 
 **(a) My model**
 
