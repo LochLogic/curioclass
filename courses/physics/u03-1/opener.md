@@ -12,7 +12,7 @@ Days 31 to 35. Send the family note home on day 31. Students predict first, then
 
 **Before day 31.** Write a list from the four questions that students answered on day 30. Hand back the day 30 tickets and the first fifteen question pages on day 31. Hand back the other fifteen at the start of day 32. Put the day 32 groups on a card.
 
-**Day 31.** Give out Where will it be? with side 1 up. Students mark the route before you discuss it. The route drawing uses calculated positions. The inset shows a circle of 1 km and does not show where the craft passed. Keep the first models for day 44.
+**Day 31.** Give out Where will it be? with side 1 up. Students mark the route before you discuss it. The route drawing uses calculated positions. The inset shows a circle of 1 km and does not show where the craft passed. Students keep the first models in their folders for days 35 and 43.
 
 **Day 32.** Fix a prediction has four boxes, one for each question from day 30. Each student starts with the box for their own need. The ticket is words only, so cut it as a half page.
 

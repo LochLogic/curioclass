@@ -10,7 +10,7 @@ credit: ours
 
 Teacher copy. Never post or print for students. Answers and scoring for the tickets are in the unit’s answer key.
 
-**Where will it be?** A prediction was needed at launch, at Venus and at each pass of Earth. Accept a place, a time, a speed or a direction. First models can be wrong. Keep them for day 44.
+**Where will it be?** A prediction was needed at launch, at Venus and at each pass of Earth. Accept a place, a time, a speed or a direction. First models can be wrong. Students keep them in their folders for days 35 and 43.
 
 **Fix a prediction.** 1. Both charges are pushed apart. The push is smaller when the gap is wider. 2. Near the north end of the magnet the needle points away from it, to the right, at both places. The field is weaker at place 2. 3. More mass makes a bigger pull. The left sphere is pulled toward the right one in both pairs. 4. Each arrow points toward the planet. One more: the push is stronger at 3 cm.
 

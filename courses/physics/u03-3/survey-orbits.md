@@ -41,7 +41,7 @@ Invented for practice. A planetary survey. Planet B is a different planet from A
 
 **2c.i** Find craft 2’s period. Explain how the change in radius leads to it.
 
-<div style="height:0.75in"></div>
+<div style="height:0.68in"></div>
 
 **2c.ii** Craft 2 starts at the top at time 0. Complete its log of times and markers on the strip. Hand in the strip and keep your copy.
 
@@ -53,7 +53,7 @@ Invented for practice. A planetary survey. Planet B is a different planet from A
 
 **2c.iv** Someone spaces marks equally along an ellipse and uses them as a clock. Will it work? Explain.
 
-<div style="height:0.45in"></div>
+<div style="height:0.40in"></div>
 
 **2d** A craft is on a planned route. A moon passes close and bends it. Later, dust hits the craft and slows it.
 
@@ -64,11 +64,11 @@ Invented for practice. A planetary survey. Planet B is a different planet from A
 
 **2d.ii** Explain why a rule for one pair can’t calculate the moon’s pass.
 
-<div style="height:0.5in"></div>
+<div style="height:0.40in"></div>
 
 **2d.iii** Compare the planet’s pull on the craft with the craft’s pull on the planet. Explain why it is the craft’s path that bends.
 
-<div style="height:0.6in"></div>
+<div style="height:0.50in"></div>
 
 **2d.iv** Explain how trackers, scientists and engineers each help with the next forecast.
 

@@ -24,7 +24,7 @@ Days 41 to 46. Students step a position forward, compare it, and say when the ru
 
 **Before day 45.** A student who missed day 43 or 44 does the record first, with the full time, under supervision. Cut the Craft 2 log and the cards. Print each survey sheet on both sides.
 
-**Day 45.** Clear the displays and put away folders, notes and models. Calculators are allowed. Say “Invented for practice.” Read any question aloud in the same words, and explain nothing. Give 20 minutes for the force sheet, about 7, 6, 4 and 3 for parts 1a to 1d. Collect it. Give 23 minutes for the orbit sheet, about 4, 8, 7 and 4 for parts 2a to 2d. In 2c, take in the first half of the Craft 2 log before you hand over a card. Students compare with their own copy. Collect the orbit sheet. Only then give back each scout record with the slip for 1e (2 minutes).
+**Day 45.** Clear the displays and put away folders, notes and models. Calculators are allowed. Say “Invented for practice.” Read any question aloud in the same words, and explain nothing. Give 20 minutes for the force sheet, about 7, 6, 3 and 4 for parts 1a to 1d. Collect it. Give 23 minutes for the orbit sheet, about 4, 7, 6 and 6 for parts 2a to 2d. In 2c, take in the first half of the Craft 2 log before you hand over a card. Students compare with their own copy. Collect the orbit sheet. Only then give back each scout record with the slip for 1e (2 minutes).
 
 **Scoring.** The check has 48 points. Allow four minutes for each student, in two sittings of an hour. Mark each point on its own line of the answer key. Write one cue for each student.
 

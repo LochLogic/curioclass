@@ -71,7 +71,7 @@ ephemeris rows,41,41,private file,room,Keep covered. Uncover one row at a time,n
 day 41 cards,41,41,covered envelope,student,Eight to a page. Hand over only after the student has written a forecast,no
 day 44 cards,44,44,covered envelope,student,Eight to a page. Hand over only after the student has written a forecast,no
 day 45 cards,45,45,covered envelope,student,Eight to a page. Hand over only after the student has written a forecast,no
-scout record,43,43 44 45,private file,student,"Two sides, days 43 and 44. Comment written after day 43. The revised entries are scored on day 45",yes 45
+scout record,43,43 44 45 46,private file,student,"Two sides, days 43 and 44. Comment written after day 43. The revised entries are scored on day 45",yes 45
 arrival sheet,43,43,folder,student,Comments in class only,no
 survey forces sheet,45,45 46,private file,student,"One sheet, both sides. Issue face down",no
 survey orbits sheet,45,45 46,private file,student,"One sheet, both sides. Issue face down",no
@@ -83,5 +83,6 @@ unit 4 readiness check,46,46 47 48,private file,student,,no
 spacecraft question board,31,31 35 40 43,wall,room,,no
 section 3.1 teacher key,31,31 32 33 34 35,private file,teacher,teacher only. Never post or print for students,no
 section 3.2 teacher key,36,36 37 38 39 40,private file,teacher,teacher only. Never post or print for students,no
-section 3.3 teacher key,41,41 42 43 44 46,private file,teacher,teacher only. Never post or print for students,no
+section 3.3 teacher key,41,41 42 43 44 45 46,private file,teacher,teacher only. Never post or print for students,no
 spacecraft record,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46,private file,teacher,teacher only,no
+survey in words,45,45,private file,teacher,"One teacher copy, to read a question aloud in the same words",no
