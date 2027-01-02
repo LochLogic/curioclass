@@ -423,7 +423,7 @@ physics,u04-1,,routine,expand a squared factor before substitution,"review of ph
 physics,u04-1,,term,field strength for a mass measured in newtons per kilogram,"review of physics u03-1, planned only",planned,no
 physics,u04-1,,term,possible error in a timing or a turning mark,"review of physics u01-2, planned only",planned,no
 physics,u04-1,,routine,distinguish observed change from proposed cause on a pull record,"review of physics u01-2, planned only",planned,
-physics,u04-1,,term,kinetic energy: the energy of motion,review of science-grade-8 u01-3 day 12,planned,no
+physics,u04-1,47,term,kinetic energy: the energy of motion,review of science-grade-8 u01-3 day 12,written,no
 physics,u04-1,,term,joule: the unit of energy,review of science-grade-8 u01-3 day 12,planned,no
 physics,u04-1,,term,mass: how much matter is in a system,review of science-grade-6 u02-2 day 25,planned,no
 physics,u04-1,,term,"system boundary: what is inside, and where energy crosses",review of science-grade-8 u03-2 day 57,planned,no
@@ -436,7 +436,7 @@ physics,u04-1,,model,"friction close up: bumps catch, and particles of wheel and
 physics,u04-1,,model,"Earth and a book at two heights: loop, force arrows, hand arrow and stored energy bars",review of science-grade-8 u03-5 day 71,planned,
 physics,u04-1,,case,speed and energy table at 0.20 kilogram for graph repair,review of science-grade-8 u01-3 day 13,planned,
 physics,u04-1,,routine,"cart lane: goggles on, one student releases, others behind the side tape, stop on the word Stop",review of science-grade-8 u01-1 day 5,planned,
-physics,u04-1,,term,potential energy associated with relative positions,"review of science-grade-8 s03 (potential energy), planned only",planned,no
+physics,u04-1,,term,potential energy associated with relative positions,"taught on day 48 as gravitational potential energy; grade 8 taught the idea as stored energy (Earth and a book at two heights, science-grade-8 u03-5 day 71) and never used this term",planned,no
 physics,u04-1,,term,energy conversion: changing form within an energy account,"review of chemistry s07 (energy conversion), planned only",planned,no
 physics,u04-1,,routine,balance what enters against what leaves to find the net gain,"review of chemistry s05 (energy conservation), planned only",planned,
 physics,u04-1,,model,particle-model for the warming solid inside a chosen loop,"review of chemistry s05 (particle-model), planned only",planned,
@@ -463,7 +463,7 @@ physics,u04-1,,case,R48 finished energy graph and lowering theater backdrop,"inv
 physics,u04-1,,case,E48 polishing pad transfers to a base,"invented for practice, exit only",planned,
 physics,u04-1,,case,E49 sliding capsule still moving above a warming lining,"invented for practice, exit only",planned,
 physics,u04-1,,case,"E50 Pine, Oak and Elm release rankings","invented for practice, exit only",planned,
-physics,u04-1,,case,E51 powered rotor and warming bearing,"invented for practice, exit only",planned,
+physics,u04-1,,case,E51 powered rotor and warming brake pad,"invented for practice, exit only",planned,
 physics,u04-2,,model,system-model with both partners in the gravitational arrangement,"review of physics u01-3, planned only",planned,
 physics,u04-2,,model,force-diagram for magnetic forces on distinct carts,"review of physics u03-1, planned only",planned,
 physics,u04-2,,model,field-model linking a changed gap and the work supplied earlier,"review of physics u03-2, planned only",planned,
@@ -476,7 +476,7 @@ physics,u04-2,,term,"stored energy of a pair: belongs to both magnets together, 
 physics,u04-2,,term,stored energy of a pair at two distances: goes up when a hand moves a magnet against the force,review of science-grade-8 u03-3 day 60,planned,no
 physics,u04-2,,term,"charge: two kinds, same kinds repel and different kinds attract",review of science-grade-8 u03-3 day 63,planned,no
 physics,u04-2,,term,electric field: the space around a charged thing where it can push or pull other charged things,review of science-grade-8 u03-4 day 64,planned,no
-physics,u04-2,,term,"magnetic field: the space around a magnet where it can push or pull another magnet, or pull iron and steel",review of science-grade-8 u03-2 day 53,planned,no
+physics,u04-2,55,term,"magnetic field: the space around a magnet where it can push or pull another magnet, or pull iron and steel","review of science-grade-8 u03-2 day 53; day 55, review of science-grade-8 u03-3",written,yes
 physics,u04-2,,term,"force arrow: starts on the thing pushed, points the way the push goes",review of science-grade-8 u01-1 day 2,planned,no
 physics,u04-2,,model,"Earth and a book at two heights: loop, force arrows, hand arrow and stored energy bars",review of science-grade-8 u03-5 day 71,planned,
 physics,u04-2,,model,"model with four parts: loop round the pair, field, energy bars, another cause with a test",review of science-grade-8 u03-2 day 58,planned,
@@ -503,7 +503,7 @@ physics,u04-2,,case,E55 vertical magnets with a separate force sensor report,"in
 physics,u04-2,,case,E56 clamped magnet and warming sled runners,"invented for practice, exit only",planned,
 physics,u04-3,,term,"charge: two kinds, same kinds repel and different kinds attract",review of science-grade-8 u03-3 day 63,planned,no
 physics,u04-3,,term,"vibration: a motion to one side of a rest position, back, to the other side and back again",review of science-grade-8 u02-1 day 31,planned,no
-physics,u04-3,,term,medium: the material that a sound travels through,review of science-grade-8 u02-3 day 38,planned,no
+physics,u04-3,58,term,medium: the material that a sound travels through,"review of science-grade-8 u02-3 day 38; day 58, review of science-grade-8 u02-3 day 38",written,no
 physics,u04-3,,term,"radiation: energy carried by waves, here light",review of science-grade-6 u02-6 day 46,planned,no
 physics,u04-3,,model,"sunlight across empty space, beside a sound that needs particles to push",review of science-grade-8 u04-4 day 95,planned,
 physics,u04-3,,routine,"ask a source three questions, and join two sources in one explanation",review of science-grade-8 u02-4 day 42,planned,
@@ -1343,3 +1343,46 @@ physics,u10-2,,case,"parallel vein, two metal-rich fragments, 352 to 22 parents 
 physics,u10-2,,case,"E155 original asteroid crust, impact melt and cutting crater",Day 155. Invented for practice. Fresh exit only.,planned,
 physics,u02-1,22,routine,"lane signals ready, go, rest and stop with the five jobs operator, watcher, reader, recorder and inspector","day 22, used on days 24 and 27",written,
 physics,u02-2,24,routine,"one signal for six lanes, four minutes a round: fit, go, read, copy a supplied run and reset",days 24 and 27,written,
+physics,u04-1,47,case,"the cart that turns lower than it started, and two magnets that move apart","anchor for unit 4, invented records",written,
+physics,u04-1,47,term,"system boundary: the edge of the system you choose, where things can cross in or out",review of science-grade-7 u02-1 day 25,written,no
+physics,u04-1,47,model,first bounded energy model of a cart and a magnet pair,"day 47, revised on days 51 and 56",written,
+physics,u04-1,48,term,gravitational potential energy: energy stored by Earth and an object together because of the height between them,"day 48, named after the position repair; grade 8 said stored energy",written,yes
+physics,u04-1,48,notation,"K = ½mv² and ΔU = mgΔh, with Δ as the end minus the start","day 48, supplied and not derived",written,
+physics,u04-1,48,skill,"keep an energy account across a boundary: in, out and gained","day 48, taught as new here; the chemistry unit 5 row is planned only",written,
+physics,u04-1,48,model,Earth and a raised object in one loop,"review of science-grade-8 u03-5 day 71, now with the name",written,
+physics,u04-1,49,investigation,return height and travel time of a cart on a dipped track,"day 49, class numbers kept apart from the invented channel record",written,
+physics,u04-1,49,text,"Following an energy transfer, part 1",day 49,written,
+physics,u04-1,49,model,drawn energy bars at two matched marks,day 49,written,
+physics,u04-1,49,routine,spread across repeated runs,"day 49, looks back to day 15",written,
+physics,u04-1,50,skill,compare kinetic energy and height energy by changing one factor,"day 50, g = 10 N/kg on the sheet",written,
+physics,u04-1,50,text,"Following an energy transfer, part 2",day 50,written,
+physics,u04-1,50,routine,square a factor as two equal factors,review of physics u03-1 day 33,written,
+physics,u04-1,51,term,thermal energy: the random motion of particles and the energy between them,"day 51, extends the grade 7 and 8 use to the energy between neighbors",written,yes
+physics,u04-1,51,term,energy conversion: a change of energy from one form to another,"day 51, review of science-grade-4 u02-2",written,yes
+physics,u04-1,51,model,"particles of a warm solid at two moments, with changing gaps",day 51,written,
+physics,u04-1,51,text,"Following an energy transfer, part 3",day 51,written,
+physics,u04-2,52,term,potential energy of a spring: energy that belongs to the arrangement of its particles,"day 52, extends the day 48 term from height to shape",written,yes
+physics,u04-2,52,model,neighboring particles in a relaxed and a stretched spring,"day 52, review of science-grade-6 u04-3 day 102, shape change",written,
+physics,u04-2,52,text,"Arrangement and field energy, part 1",day 52,written,
+physics,u04-2,53,investigation,rolling distance of one cart after two small spring stretches,"day 53, class readings kept apart from the invented spring strip",written,
+physics,u04-2,53,model,drawn energy bars for a spring held and at its relaxed length,day 53,written,
+physics,u04-2,54,term,field energy: the energy of an arrangement of charges or magnets that act through a field,"day 54, counted once",written,yes
+physics,u04-2,54,model,charged plates with the supply joined and then taken away,"day 54, paper only",written,
+physics,u04-2,54,text,"Arrangement and field energy, part 2",day 54,written,
+physics,u04-2,54,routine,draw a field from positive to negative,day 54,written,
+physics,u04-2,55,investigation,motion of two magnet carts from a 2 cm and a 4 cm gap,"day 55, class readings kept apart from the invented magnet strip",written,
+physics,u04-2,55,text,"Arrangement and field energy, part 3",day 55,written,
+physics,u04-2,56,model,"both magnets, their field, two motion gains and one transfer out in one loop","day 56, revises the day 47 magnet page",written,
+physics,u04-2,56,routine,"same net force, smaller mass speeds up more",review of physics u01-2 day 7,written,
+physics,u04-3,57,model,"two like charges released from rest, with one shared store","day 57, invented record, no amounts",written,
+physics,u04-3,57,text,"Arrangement and field energy, part 4",day 57,written,
+physics,u04-3,57,routine,a force can point against the motion,"day 57, a box that slows on a floor",written,
+physics,u04-3,58,term,"electromagnetic radiation: field energy that travels through space, such as light","day 58, review of science-grade-8 and new as field energy",written,yes
+physics,u04-3,58,model,"three ways energy is carried or kept: ordered vibration, disordered vibration and a field",day 58,written,
+physics,u04-3,58,model,energy in when bonds are pulled apart and out when bonds form,"day 58, taught here in full",written,
+physics,u04-3,59,notation,"an energy table with start, in, out and end, and one column for a shared store","day 59, taught here in full",written,
+physics,u04-3,59,skill,link a number from a table and a fact from a drawing in joined sentences,day 59,written,
+physics,u04-3,60,skill,reconcile two incomplete records by naming each loop,day 60,written,
+physics,u04-3,60,routine,"written partner comments on five rows, and then a revision alone",day 60,written,
+physics,u04-3,61,none,"assessment day, nothing new",day 61,written,
+physics,u04-3,62,none,"repair day, nothing new",day 62,written,
