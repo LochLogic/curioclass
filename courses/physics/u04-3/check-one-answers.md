@@ -29,6 +29,6 @@ Show a row only after students have tried it.
 | 15 | 25 inside and 5 outside. 25 + 5 = 30, so none is missing. |
 | 16 | Marching is like a rolling ball. Dancing on the spot is like a warm solid. The gaps between neighbors change too, and they hold some of the energy. |
 | 17 | The whisper stops. The lamp is like light, which needs no particles. |
-| 18 | In the squeezed cushions. Your push put it there. It belongs to both. For charged things, the field between them holds it. |
+| 18 | In the squeezed cushions. Your push put it there. It belongs to both. For charged things or magnets, the field between them holds it. |
 | 19 | Your added part answers the words you underlined. |
 | Boundary task | (a) −0.8 − 1.6 = −2.4 kg·m/s. (b) The cube of 4 is 64, and its root is 8. 40 × 8 = 320 hours. |
