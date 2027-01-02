@@ -149,14 +149,16 @@ s06-X85,ecbdb99a8e47c453,f89099c40f23962c,chemistry-u06-20270102-1,2027-01-02,
 s06-X87,e0858c6dc3f508e0,f736b98f9a64f903,chemistry-u06-20270102-1,2027-01-02,courses/chemistry/u06-3/design-record.md=be3b0c44298fc1c14.bd528cf43c8cb652; courses/chemistry/u06-3/repair.md=be3b0c44298fc1c14.a24d41f5d514f2b2
 s07-R1,a3a2519e09619dd7,94570b9dcf6aa769,chemistry-u07-20270102-1,2027-01-02,courses/chemistry/u06-3/readiness.md=be3b0c44298fc1c14.2d9ceb31eeb384d9
 s07-R2,c64987c82c1d0d5d,e8069b3ea997889c,chemistry-u07-20270102-1,2027-01-02,courses/chemistry/u06-3/readiness.md=be3b0c44298fc1c14.2d9ceb31eeb384d9
+s07-T1a,bf0c6d754752632c,4e5536bcb784cbb9,chemistry-u07-20270102-2,2027-01-02,courses/chemistry/u07-2/change-record.md=be3b0c44298fc1c14.53c593f93bdc3c79; courses/chemistry/u07-2/retest-record.md=be3b0c44298fc1c14.2ffc72ad772729ba; courses/chemistry/u07-3/d098.md=be3b0c44298fc1c14.8770558605437f1e
 s07-T1b,3a22deba6141f319,eb9558466f498889,chemistry-u07-20270102-1,2027-01-02,courses/chemistry/u07-3/signal-record.md=be3b0c44298fc1c14.c1b40dfdaa149fdf
 s07-T1c,786df0d939e59bd3,93bf09e367d13768,chemistry-u07-20270102-1,2027-01-02,courses/chemistry/u07-3/signal-record.md=be3b0c44298fc1c14.407c64ac214ead76
 s07-T1d,1cdbfb3628b782be,cb4506c81f6a7a93,chemistry-u07-20270102-1,2027-01-02,courses/chemistry/u07-3/signal-record.md=be3b0c44298fc1c14.03953917c1c8b804
+s07-T2a,507e63bdebeaaa0f,0ac44ac83d5cdf83,chemistry-u07-20270102-2,2027-01-02,courses/chemistry/u07-2/recommendation.md=be3b0c44298fc1c14.c30e307130269fa0; courses/chemistry/u07-3/d098.md=be3b0c44298fc1c14.8770558605437f1e
 s07-T2b,1d030751b746ef5f,742a90de558c58ca,chemistry-u07-20270102-1,2027-01-02,courses/chemistry/u07-3/signal-plan.md=be3b0c44298fc1c14.745f691e6566056c
 s07-T2c,ad129e3c9e58cdc5,df15f7a329f8875f,chemistry-u07-20270102-1,2027-01-02,courses/chemistry/u07-3/signal-plan.md=be3b0c44298fc1c14.05504e5d8ac32556
 s07-X88,652ecbf934bbd240,1732a637c10f53ba,chemistry-u07-20270102-1,2027-01-02,courses/chemistry/u07-1/two-scenes.md=be3b0c44298fc1c14.d5b41691209eece9
 s07-X89,e6c9973599f0c5fd,bb52d987a7137a44,chemistry-u07-20270102-1,2027-01-02,courses/chemistry/u07-1/cooling-pairs.md=be3b0c44298fc1c14.14d332acfd746738; courses/chemistry/u07-1/heating-plan.md=be3b0c44298fc1c14.2bf0a5c879bcbfe7
-s07-X90,3f94ed0541f5af8f,773108dc8903150d,chemistry-u07-20270102-1,2027-01-02,courses/chemistry/u07-1/box-choice.md=be3b0c44298fc1c14.bd4b4d0e5ff83761; courses/chemistry/u07-1/covering-frames.md=be3b0c44298fc1c14.ed1992e851dc9f3f
+s07-X90,f2c057e594af7490,773108dc8903150d,chemistry-u07-20270102-2,2027-01-02,courses/chemistry/u07-1/box-choice.md=be3b0c44298fc1c14.bd4b4d0e5ff83761; courses/chemistry/u07-1/covering-frames.md=be3b0c44298fc1c14.ed1992e851dc9f3f
 s07-X91,2037a7af3f34020e,70587c3fe208ac39,chemistry-u07-20270102-1,2027-01-02,courses/chemistry/u07-1/water-gain.md=be3b0c44298fc1c14.8bc0a636738614c8
 s07-X92,1830b5775b331a67,768cde35d42c01a0,chemistry-u07-20270102-1,2027-01-02,courses/chemistry/u07-2/build-log.md=be3b0c44298fc1c14.e03ffe2cdc9698a3; courses/chemistry/u07-2/exit-92.md=be3b0c44298fc1c14.6b36a7eb2f09a7fd
 s07-X93,20e1cc0d8abf569a,d3ab77be59566bd3,chemistry-u07-20270102-1,2027-01-02,courses/chemistry/u07-2/input-cards.md=be3b0c44298fc1c14.815f6bf2b278d3dc; courses/chemistry/u07-2/test-log.md=be3b0c44298fc1c14.d2293bb21489a83b
@@ -164,3 +166,4 @@ s07-X94,fcbd8d4020bac56b,240daae947d498b3,chemistry-u07-20270102-1,2027-01-02,co
 s07-X95,4a4d53377f29ac21,f1599bba5ecb42a9,chemistry-u07-20270102-1,2027-01-02,courses/chemistry/u07-2/change-record.md=be3b0c44298fc1c14.53c593f93bdc3c79
 s07-X96,ba9e76813dc47de7,89aefb48361a3cc3,chemistry-u07-20270102-1,2027-01-02,courses/chemistry/u07-2/retest-record.md=be3b0c44298fc1c14.2ffc72ad772729ba; courses/chemistry/u07-2/revised-record.md=be3b0c44298fc1c14.b16f864ea72da469
 s07-X97,f926c14cd4087d55,85db10cf97105246,chemistry-u07-20270102-1,2027-01-02,courses/chemistry/u07-2/recommendation.md=be3b0c44298fc1c14.c30e307130269fa0
+s07-X99,38999a20b22da5a9,5b3ba31b7fcd7dac,chemistry-u07-20270102-2,2027-01-02,courses/chemistry/u07-3/parallel.md=be3b0c44298fc1c14.4a906d24115470e8
