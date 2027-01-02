@@ -1062,7 +1062,7 @@ chemistry,u07-1,,term,reflect: light bounces off a surface,review of science-gra
 chemistry,u07-1,,term,absorb: the light's energy goes into the material and does not pass through,review of science-grade-6 u01-2 day 10. Distinguish the receiver from foil.,planned,no
 chemistry,u07-1,,term,convection: moving air or water carries energy,review of science-grade-6 u02-6 day 46. Connect covering and reduced air exchange.,planned,no
 chemistry,u07-1,,term,generator: a device converting motion energy to electrical energy,review of science-grade-4 u02-2 day 23. Review the direction only.,planned,no
-chemistry,u07-1,,term,efficiency,review of chemistry unit 5 (efficiency). planned only. Define the useful fraction locally.,planned,yes
+chemistry,u07-1,,term,efficiency,"Taught new here on day 91: the useful share of the supplied energy, useful output divided by input. No earlier built day teaches the word.",planned,yes
 chemistry,u07-1,,term,uncertainty: what the evidence cannot settle yet,review of science-grade-6 u05-2 day 123. Read supplied ranges.,planned,no
 chemistry,u07-1,,term,sub-problem,A smaller job within a need that can be tested.,planned,yes
 chemistry,u07-1,,term,energy conversion,Energy changes form.,planned,yes
@@ -1097,7 +1097,7 @@ chemistry,u07-2,,term,control: a matched comparison that leaves out the tested c
 chemistry,u07-2,,term,trial: one test under stated conditions,review of science-grade-6 u05-2 day 121. Separate successive readings from a restart.,planned,no
 chemistry,u07-2,,term,refine: make a change intended to improve a design,review of science-grade-5 u05-4 day 99. Physically alter one feature.,planned,no
 chemistry,u07-2,,term,retest: repeat the test under comparable conditions after a change,review of science-grade-6 u05-3 day 126. Compare documented input windows.,planned,no
-chemistry,u07-2,,term,iterate,review of science-grade-7 unit 2 (iterate). planned only. Supply the meaning locally with the second build.,planned,yes
+chemistry,u07-2,,term,iterate,Taught new here: to iterate is to repeat a design cycle using evidence from the last attempt. No earlier built day teaches the word.,planned,yes
 chemistry,u07-2,,term,resolution,review of chemistry u05-2. planned only. Give each instrument step.,planned,no
 chemistry,u07-2,,term,independent trial,review of chemistry u06-1. planned only. Show a fresh start.,planned,no
 chemistry,u07-2,,model,"data-graph: temperature against time, two cups on one first-quadrant grid with a key",review of science-grade-6 u02-1 day 19. Align elapsed time on offset windows.,planned,
@@ -1826,3 +1826,28 @@ chemistry,u05-4,73,routine,sequential release of assessment records,Each paper i
 chemistry,u05-4,73,routine,personal evidence selection,Six saved places numbered before transfer.,written,
 chemistry,u05-4,74,routine,four repair routes,"Reaction steps, temperature, paths, signs and parts.",written,
 chemistry,u05-4,74,case,four parallel energy strips,"Chain, compartments, drum and jacket, tray and insert.",written,
+chemistry,u06-1,75,term,concentration: how much of one substance there is in a volume,Defined on day 75. Used for more partners on days 78 to 80.,written,yes
+chemistry,u06-1,75,term,reaction rate: how much a reactant or product changes in each unit of time,"Defined on day 75, told apart from a stop time on day 76.",written,yes
+chemistry,u06-1,75,case,Two clocks and Factory shelf opened,"A cool and a warm tablet and an ammonia record that levels off. Invented, printed frames.",written,
+chemistry,u06-1,76,routine,"temperature plan with one change, controls, an endpoint and three trials each",Each student plans. The Factory shelf copy is on the back.,written,
+chemistry,u06-1,76,term,rate constant named only as a number that no stopwatch shows,No value is given.,written,no
+chemistry,u06-1,77,investigation,"six open tablet trials, three cool and three warm","Hot tap water only, teacher checks the temperature. Clock strip is the supplied record.",written,
+chemistry,u06-1,78,term,activation energy: the energy a collision needs before it can make product,Shown as a dashed line on Collision frames.,written,yes
+chemistry,u06-1,78,model,collision frames with misses for too little energy or a poor orientation,Warming gives more collisions and a larger share past the line. More partners gives more collisions and the same share.,written,
+chemistry,u06-1,79,investigation,six open vinegar trials at two strengths and one temperature,"Pressed soda pieces, 20 mL, teacher dilutes. Acid clock is the supplied record.",written,
+chemistry,u06-1,80,model,two product traces that meet at one final amount,Plotted for temperature and for concentration. Both end at 30 units.,written,
+chemistry,u06-1,80,routine,rate synthesis from two logs with a dated change,Advice comes back on day 82. Scored on day 86.,written,
+chemistry,u06-2,81,term,reversible reaction: a reaction that can go both ways,Forward and reverse read from the two arrows.,written,yes
+chemistry,u06-2,81,term,"dynamic equilibrium: forward and reverse reactions go on at the same rate, so the amounts stay the same","Equal rates, not equal amounts.",written,yes
+chemistry,u06-2,81,notation,⇌ read as forward and reverse,First used with N₂ + 3H₂ ⇌ 2NH₃.,written,
+chemistry,u06-2,81,model,event frames with amount bars and reaction ticks,Predict each strip before it opens.,written,
+chemistry,u06-2,82,term,Le Chatelier’s principle: a mixture at equilibrium shifts in the direction that undoes part of a change,"Part of it, not all of it.",written,yes
+chemistry,u06-2,82,term,yield: the amount of product in the vessel at equilibrium,Kept apart from product in a collector.,written,yes
+chemistry,u06-2,82,model,vessel and collector as two separate counts,Adding nitrogen and taking ammonia out at fixed temperature and volume.,written,
+chemistry,u06-2,83,term,"catalyst: gives an easier path both ways, so the wait is shorter and the balance stays","Ammonia traces, graph 3.",written,yes
+chemistry,u06-2,83,model,ammonia traces read for final height and for wait separately,"Cooler, compressed, catalyst and warmer, each against an unchanged run.",written,
+chemistry,u06-3,84,routine,design test with limits before preferences and one condition changed,"Cooling or compression. Safe, at most 50 credits and 70 energy units.",written,
+chemistry,u06-3,85,routine,dated design revision after a price change,"The reaction does not change, only the bill.",written,
+chemistry,u06-3,85,case,ammonia needs nitrogen from air and supplied hydrogen,Most hydrogen made in the United States comes from natural gas.,written,
+chemistry,u06-3,86,routine,personal evidence numbered 1 to 4 before two unseen records,"Folders in first, then one record at a time.",written,
+chemistry,u06-3,87,routine,"four repair routes, a fresh case strip and one unscored explanation",Cues and cards come back before the strips. R1 and R2 stay for day 89.,written,
