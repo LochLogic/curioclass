@@ -166,3 +166,40 @@ from_day,to_day,what,where,minutes,error,note
 74,75,s05-X74,opening,0,,Return in the scored folder privately before class. Send the day 75 teacher file a list that names the link each student still needs.
 66,67,s05-P66-1 s05-P66-2 s05-P66-3 s05-P66-4 s05-P66-5,On your own,10,,"Return the plan, Water log and Spoon log with one written piece of advice on the combined investigation. Students answer it in part 6 of the Thermal report."
 74,75,s05-P74-5 s05-P74-6 s05-P74-7 s05-P74-8 s05-P74-9 s05-P74-10,opening,0,,Checked in class with the check cards. The dated paper goes back in the scored folder privately before class.
+75,76,s06-X75,Warm-up,2,,"Return privately with a written cue. Reading it, mending a line and repairing it with the class take up to two minutes. If more than a third of the class miss one link, everyone also gets the first two minutes of the group's time."
+75,76,s06-X75,On your own,5,,Match space and particle count only. Leave collisions for day 78.
+76,77,s06-X76,Warm-up,2,,"Return privately with a written cue. Reading it, mending a line and repairing it with the class take up to two minutes. If more than a third of the class miss one link, everyone also gets the first two minutes of the group's time."
+76,77,s06-X76,Share,4,,"Match the changed condition to the controls. Three and a half minutes, after the readings are copied."
+77,78,s06-X77,Warm-up,2,,"Return privately with a written cue. Reading it, mending a line and repairing it with the class take up to two minutes. If more than a third of the class miss one link, everyone also gets the first two minutes of the group's time."
+77,78,s06-X77,On your own,5,,Separate elapsed time from amount of product.
+78,79,s06-X78,Warm-up,2,,"Return privately with a written cue. Reading it, mending a line and repairing it with the class take up to two minutes. If more than a third of the class miss one link, everyone also gets the first two minutes of the group's time."
+78,79,s06-X78,Share,4,,"Use the paper lift for error D, or sort failed collisions for error B. If both arise take collisions in Warm-up. Three and a half minutes, after the readings are copied."
+79,80,s06-X79,Warm-up,2,,"Return privately with a written cue. Reading it, mending a line and repairing it with the class take up to two minutes. If more than a third of the class miss one link, everyone also gets the first two minutes of the group's time."
+79,80,s06-X79,On your own,5,,Count neighbors at one speed.
+80,81,s06-X80,Warm-up,2,,"Return privately with a written cue. Reading it, mending a line and repairing it with the class take up to two minutes. If more than a third of the class miss one link, everyone also gets the first two minutes of the group's time."
+80,81,s06-X80,On your own,5,,Separate early progress from the final amount.
+81,82,s06-X81,Warm-up,2,,"Return privately with a written cue. Reading it, mending a line and repairing it with the class take up to two minutes. If more than a third of the class miss one link, everyone also gets the first two minutes of the group's time."
+81,82,s06-X81,On your own,5,,Keep amount bars apart from event ticks.
+82,83,s06-X82,Warm-up,2,,"Return privately with a written cue. Reading it, mending a line and repairing it with the class take up to two minutes. If more than a third of the class miss one link, everyone also gets the first two minutes of the group's time."
+82,83,s06-X82,On your own,5,,"Track the collector, or restore continuing reactions."
+83,84,s06-X83,Warm-up,2,,"Return privately with a written cue. Reading it, mending a line and repairing it with the class take up to two minutes. If more than a third of the class miss one link, everyone also gets the first two minutes of the group's time."
+83,84,s06-X83,On your own,5,,Trace where the catalyst curves end.
+84,85,s06-X84,Warm-up,2,,"Return privately with a written cue. Reading it, mending a line and repairing it with the class take up to two minutes. If more than a third of the class miss one link, everyone also gets the first two minutes of the group's time."
+84,85,s06-X84,On your own,5,,Separate a limit from a preference.
+85,87,s06-X85,Groups: return and sort,1,,Give a private cue in supervised study before day 86 and take the ticket back before the check. Return the ticket here.
+77,78,temperature log,On your own,5,,Return with written advice. Revise beside the first version and keep the raw readings.
+79,80,vinegar log,On your own,5,,"Return with written advice. Revise beside the first version, then use both logs for the synthesis."
+80,82,rate synthesis,On your own,5,,"Return with private written advice. Date one change to an evidence link, then file for day 86."
+84,85,design test,On your own,10,,Return in Launch with written advice. Date the revision after the new price opens.
+86,87,scores for s06-T1a s06-T2a,Groups: return and sort,1,,Return the four earlier points privately. They do not change on day 87.
+86,87,rate and design drafts s06-T1b s06-T1c s06-T1d s06-T2b s06-T2c,Groups: return and repair,10,,A number beside an answer names a repair row. Give no points yet.
+86,87,rate and design drafts s06-T1b s06-T1c s06-T1d s06-T2b s06-T2c,On your own: revision,10,,Revise beside the first answer. Close in the folder before the fresh case opens. Score once after class.
+87,88,s06-P87-1 s06-P87-2 s06-P87-3 s06-P87-4,opening,0,,"Return in the scored folder privately before class, with a cue for any link that is still missing. No points."
+87,88,scores for s06-T1b s06-T1c s06-T1d s06-T2b s06-T2c,opening,0,,Return the scored folder privately before class.
+87,89,s07-R1,Warm-up,5,,Use for the insulation repair.
+87,89,s07-R2,Teach,5,,Use for the comparison repair.
+77,78,s06-P77-4 s06-P77-5,On your own,5,,Return the temperature log with one written piece of advice. Students answer it under Day 78 revision.
+79,80,s06-P79-4 s06-P79-5,On your own,5,,Return the vinegar log with one written piece of advice. Students answer it under After the advice.
+80,82,s06-P80-6,On your own,5,,Return the clipped set with private advice. Students make one dated revision.
+87,88,s06-X87,opening,0,,Return in the scored folder privately before class. Unscored.
+87,88,s06-P87-5 s06-P87-6 s06-P87-7 s06-P87-8 s06-P87-9,opening,0,,The dated paper goes back in the scored folder privately before class. No points.
