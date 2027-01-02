@@ -30,5 +30,5 @@ Reading a draft means three jobs. Read for the claim and reply in each section. 
 
 - Draft one. Read ten a night on days 147, 148 and 149. That is thirty minutes a night beside the ten for exit tickets.
 - Draft two. Read only the colored changes and the two replies. Read ten on each of three evenings or weekend days before day 153.
-- Final report. Read and score each one once, at five minutes, 150 minutes in all. Read for about three and a half minutes and fill the grid in the rest. Judge the revision row from the colored changes only. The readings are spread from the evening of day 155 to the evening before day 159, as the marking table in Year-end key lays out. Return report and grid on day 159.
+- Final report. Read and score each one once, at five minutes, 150 minutes in all. Read for about three and a half minutes and fill the grid in the rest, with one priority in a few words on its last line. Judge the revision row from the colored changes only. The readings are spread from the evening of day 155 to the evening before day 159, as the marking table in Year-end key lays out. Return report and grid on day 159.
 - Day 153 exit ticket. Write one cue on any miss that same evening. Return the ticket on day 155.

@@ -7,7 +7,7 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 ---
 # Treaty and war records
 
-Summaries except caption. Fire and findings invented for practice.
+Summaries except caption. Fire and findings invented.
 
 **A-a** US Treasury, August 1, 1868. Canceled Alaska payment.
 
@@ -33,7 +33,7 @@ A huge fine flattens the dock office.
 
 Guest column (modern comparison), J. Vale. Investigate before charging anyone.
 
-**C** In 1900 an inspector recorded worst burning beside the boiler and proposed coal dust. A 1910 newspaper repeated this. A later engineer favored an engine spark.
+**C** 1900. An inspector recorded worst burning beside the boiler and proposed coal dust. A 1910 newspaper repeated this. A later engineer favored an engine spark.
 
 **D** War Department. New York's famous 369th regiment arrives home from France
 

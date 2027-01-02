@@ -26,7 +26,7 @@ Record content, warranted evidence and reasoning separately. Use one for present
 
 **s09-E7** Platt intervention and naval base provisions limited Cuban sovereignty. The renewed US occupation of 1906 to 1909 shows that intervention power in use.
 
-**s09-E8** A shorter Atlantic-Pacific route mattered for shipping. US backing for Panama’s separation from Colombia and control over the zone enabled construction by workers from several countries. Black West Indian workers got lower pay and worse housing. Residents were forced from their towns. Credit either point as the unequal condition.
+**s09-E8** A shorter Atlantic-Pacific route mattered for shipping. US backing for Panama’s separation from Colombia and control over the zone enabled construction that relied on Black West Indian workers, who got lower pay and worse housing. Residents were forced from their towns. Credit either point as the unequal condition.
 
 **s09-E9** Loans or investments extended commercial and political leverage, sometimes backed by armed force.
 
