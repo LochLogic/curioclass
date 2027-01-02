@@ -35,7 +35,7 @@ Teacher copy. Never post or print for students. Full samples and look-fors are i
 | reflected, absorbed or infrared, 2 | 1 | Where does each part of the sunlight go? |
 | gas as a source, 3 | 1 | Where was this energy before? |
 | current as a source, 2 | 2 | Does this arrow cross the outside edge? |
-| sea level, 5 or 12 | 3 | Was that water already in the sea? |
+| sea level, 5 | 3 | Was that water already in the sea? |
 | rain, glacier or trees, 5 | 1 | What does warmer air do here? |
 | cause, 4 | 4 | What do you have besides a match? |
 | orbit or rock, 1 or 4 | 5 | How long does this take? |
@@ -54,15 +54,16 @@ Numbers 1 to 14 in the first column are the record’s look-for numbers.
 **Scoring notes, after the revision.**
 
 - The energy drawing: one labeled arrow each. A store with no transfer, or the other way round, does not earn the third point.
-- Cause: the level Sun record and two others. “They match” alone does not earn it.
+- Cause: fuel, with evidence for it, and the level Sun and volcano records against the other two. “They match” alone does not earn it.
 - Carbon: 60, 30, then 20 and 50. If one subtraction slips, take one point only.
 - Loop: the second point needs the way back to thaw. Do not take the first point as well.
 - Plants: “weakens, but does not cancel it” is extra.
 - Rate: 0.72 ÷ 30 = 0.024. A wrong rise costs the first point only.
-- Ranges: any number from 0.17 to 0.25 fits both paths. Students do not have to name one.
+- Ranges: any number from 0.17 to 0.25 fits both paths. Students do not have to name one. For both ranges, “the sea rises” earns the point. It rises by at least 0.16 meters on both paths.
+- Three records, (b): the satellites with their reach, and the gauge’s one place. A missing thermometer reason does not lose the point.
 - Count a carried mistake once across both sheets.
 
-**Fresh cases.** 1: +5, the gas. 2: +5, an orbit change is too slow. 3: +5, rock change is too slow. 4: two returns, stronger and weaker. 5 and 6: 0.63 ÷ 30 = 0.021.
+**Fresh cases.** 1: +5, the gas. 2: +5, an orbit change is too slow. 3: +5, rock change is too slow. 4: two returns, stronger and weaker. 5 and 6: 0.57 ÷ 30 = 0.019.
 
 **Looking ahead.** 1: 100 times. 2: 10 times larger. Write shown or revisit beside each part. They go back on day 136. Do not correct them today.
 

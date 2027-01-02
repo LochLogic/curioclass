@@ -13,7 +13,7 @@ Name ____________________   Date __________
 
 Invented for practice.
 
-**The memo**
+**The memo.** You may cross out words and mend each claim here.
 
 1. “All of the extra energy is in the air, the land and the ice.”
 2. “The curves for carbon dioxide and temperature match. The match alone proves the cause.”
@@ -22,8 +22,9 @@ Invented for practice.
 **Facts**
 
 - Earth takes in 6 units more energy than it sends out. Air, land and ice together gain 1 of them.
-- Carbon dioxide absorbs infrared. The added gas came mostly from burning fuel.
-- There is less ice, and less sunlight is reflected. Warmer surfaces send out more infrared.
+- Carbon dioxide absorbs infrared.
+- **Hillside.** On a cold hillside, warmer summers let dark bushes grow over pale ground. Warmer surfaces send out more infrared.
+- **Village.** A village heats its homes with sunlight in place of oil.
 
 | In 45 years | Rise of the whole world’s sea |
 |---|---|

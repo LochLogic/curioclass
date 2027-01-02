@@ -23,7 +23,7 @@ Ask “How fast is the change, and what could follow?” Days 125 to 128 read me
 
 **Day 126.** Two fits of the same record: 0.0208 degrees Celsius per year for 1980 to 2025, and 0.0264 for 2000 to 2025. The later years are faster. Two fits do not prove that the pace will keep growing. A yearly average can be off by about 0.05 degrees. If warming stops, the sea goes on rising for centuries or longer.
 
-**Day 127.** Satellites have measured the height of the sea since 1993. Tide gauges go back farther at some places. Land can sink or rise under a gauge, so one gauge can differ from the world.
+**Day 127.** Satellites have measured the height of the sea since 1993. At some places, tide gauges go back more than a century. Land can sink or rise under a gauge, so one gauge can differ from the world.
 
 **Day 128.** People’s influence on recent warming is established. The size of future change is not fixed. Lower emissions mean less warming. Examples are burning less fossil fuel and protecting forests and soils that store carbon. Students defend an action with evidence. They do not promise one, and they do not say what their family does.
 

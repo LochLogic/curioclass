@@ -957,7 +957,6 @@ s09-X127,A range cannot be used for a forecast.,,,F,Use only for the reasoning s
 s09-X127,The sea rises exactly the same amount every year until 2100.,,,G,Use only for the reasoning shown. Keep other gaps in words.
 s09-X128,"The curves match, so the cause is proved.",,,A,Use only for the reasoning shown. Keep other gaps in words.
 s09-X128,The ranges show that nobody knows anything.,,,F,Use only for the reasoning shown. Keep other gaps in words.
-s09-X128,"The ice melts, and the drawing stops there.",,,I,Use only for the reasoning shown. Keep other gaps in words.
 s09-P113-1,The arrow goes from the water into the motor.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s09-P113-2,One dot at 4.35.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s09-P113-3,They are the same size.,,,,Use only for the reasoning shown. Keep other gaps in words.
@@ -1075,7 +1074,6 @@ s09-P126-8,They all mean that we know nothing.,,,F,Use only for the reasoning sh
 s09-P126-9,0.36 ÷ 24 = 0.015.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s09-P126-10,The steep one warms faster.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s09-P127-1,"Yes, 12 and 12.",,,,Use only for the reasoning shown. Keep other gaps in words.
-s09-P127-2,"It is higher up, so it is more exact.",,,,Use only for the reasoning shown. Keep other gaps in words.
 s09-P127-3,"Sea ice, because it is in the sea.",,,H,Use only for the reasoning shown. Keep other gaps in words.
 s09-P127-4,One warm year proves the future rate is exact. Floating ice will raise every coast equally.,,,G,Use only for the reasoning shown. Keep other gaps in words.
 s09-P127-5,"They agree, so one of them is not needed.",,,,Use only for the reasoning shown. Keep other gaps in words.
@@ -1092,8 +1090,6 @@ s09-P130-1,91 + 11 − 86 = 16. The gas made the energy.,,,C,Use only for the re
 s09-P130-2,"The claim is right, because the orbit controls sunlight.",,,D,Use only for the reasoning shown. Keep other gaps in words.
 s09-P130-3,"The claim is right, because weathering changes carbon dioxide.",,,J,Use only for the reasoning shown. Keep other gaps in words.
 s09-P130-4,Both are positive because snow melting is nice. The chain ends when the ground is dark.,,,I,Use only for the reasoning shown. Keep other gaps in words.
-s09-P130-5,"It rises 0.63 every year, and the sea rises exactly 0.76.",,,G,Use only for the reasoning shown. Keep other gaps in words.
-s09-P130-6,Floating ice adds the most water.,,,H,Use only for the reasoning shown. Keep other gaps in words.
 s09-P130-7,Plants breathe in oxygen and make carbon.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s09-P130-8,45 − 12 + 9 = 42.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s09-P130-9,I copied the cue.,,,,Use only for the reasoning shown. Keep other gaps in words.
@@ -1101,7 +1097,6 @@ s09-T1a,All climate changes happen at the same speed.,,,D,Use only for the reaso
 s09-T1b,The current adds new energy to Earth.,,,C,Use only for the reasoning shown. Keep other gaps in words.
 s09-T1c,The gas makes extra energy.,,,B,Use only for the reasoning shown. Keep other gaps in words.
 s09-T1d,"The two graphs match, so that proves it.",,,A,Use only for the reasoning shown. Keep other gaps in words.
-s09-T1d,A slow change in the orbit did it.,,,D,Use only for the reasoning shown. Keep other gaps in words.
 s09-T1e,Melting sea ice raised the sea.,,,H,Use only for the reasoning shown. Keep other gaps in words.
 s09-T2a,Every result of the dam is a feedback.,,,I,Use only for the reasoning shown. Keep other gaps in words.
 s09-T2a,It is positive because it is good.,,,E,Use only for the reasoning shown. Keep other gaps in words.
@@ -1112,9 +1107,7 @@ s09-T2d,The road is feedback because it changes the ground.,,,I,Use only for the
 s09-T3a,The fitted rate is exact for the future.,,,G,Use only for the reasoning shown. Keep other gaps in words.
 s09-T3b,The rise is 1.03 degrees over 34 years.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s09-T3c,"A range is useless, so neither path tells us anything.",,,F,Use only for the reasoning shown. Keep other gaps in words.
-s09-T3c,Floating ice raises the sea on both paths.,,,H,Use only for the reasoning shown. Keep other gaps in words.
 s09-T3d,The town’s level will be exactly the global number.,,,G,Use only for the reasoning shown. Keep other gaps in words.
-s09-T3e,"If the tools agree, the future rate is exact.",,,G,Use only for the reasoning shown. Keep other gaps in words.
 s10-R1,2 times as large.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s10-R2,"It got smaller, because 6 is less than 7.",,,,Use only for the reasoning shown. Keep other gaps in words.
 s09-P114-11,The ice grew because of the cold air. Both are facts.,,,A,Use only for the reasoning shown. Keep other gaps in words.
@@ -1125,3 +1118,10 @@ s09-P119-8,"It made 11 units, the ones that go down.",,,B,Use only for the reaso
 s09-P121-5,Every record covers about one year.,,,J,Use only for the reasoning shown. Keep other gaps in words.
 s09-X123,The sea wall is a loop because it changes the beach.,,,I,Use only for the reasoning shown. Keep other gaps in words.
 s09-X123,"Losing more sand is a benefit, because the feedback is positive.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s09-P127-2,"There are more of them, so each one is more exact.",,,,Use only for the reasoning shown. Keep other gaps in words.
+s09-X128,"The bushes grow, and the drawing stops there.",,,I,Use only for the reasoning shown. Keep other gaps in words.
+s09-T1d,"Volcanoes did it, because they give off gas too.",,,,Use only for the reasoning shown. Keep other gaps in words.
+s09-T3c,The sea rises exactly 0.25 meters on both paths.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s09-P130-5,"It rises 0.57 every year, and the sea rises exactly 0.76.",,,G,Use only for the reasoning shown. Keep other gaps in words.
+s09-P130-6,"The sea ice, because it is already in the sea.",,,H,Use only for the reasoning shown. Keep other gaps in words.
+s09-T3e,"Thermometers only show the air, so leave them out.",,,,Use only for the reasoning shown. Keep other gaps in words.

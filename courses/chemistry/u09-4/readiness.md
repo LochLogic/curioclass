@@ -8,6 +8,8 @@ credit: ours
 
 # Looking ahead
 
+Invented for practice.
+
 Name ____________________   Date __________
 
 [[s10-R1]]

@@ -4,7 +4,7 @@ course: chemistry
 unit: 9.4
 version: draft
 credit: ours
-teacher_note: Print one for every three students. Students write on blank paper. Collect every copy before the fresh cases.
+teacher_note: Print one for every two students. Students write on blank paper. Collect every copy before the fresh cases.
 ---
 
 # Repair routes
@@ -13,7 +13,7 @@ Invented for practice. Find the first number your teacher wrote, and start there
 
 ## Budget
 
-**1. Where did the energy start?** A gas passes on energy that it took in. Trace it back: gas, ground, sunlight.
+**1. Where did the energy start?** A gas passes on energy that it took in. Trace it back: gas, ground, sunlight. If your question is about rain, ice or trees, ask what warmer air does to each one.
 
 **2. Is the arrow inside?** Region 1 loses 15 and region 2 gains 15. Draw one edge around both. Nothing crosses it.
 
@@ -29,7 +29,7 @@ Invented for practice. Find the first number your teacher wrote, and start there
 
 **6. Does it come back?** Put a finger on the start. Follow the arrows. If you cannot get back to the start, it is a chain and not a loop.
 
-**7. Stronger or weaker?** Positive means that the first change gets stronger. It does not mean good.
+**7. Stronger or weaker?** Positive means that the first change gets stronger. It does not mean good. To find a change, take the first number from the second.
 
 ## Forecast
 
