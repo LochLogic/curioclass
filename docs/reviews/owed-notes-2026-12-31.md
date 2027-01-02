@@ -577,3 +577,7 @@ what does not fit.
 - **ELA 7 days 113 and 114 must return** the sC-X112 slip and the sC-P112-5 notes. Section 5.1 has no read on record.
 - **ELA 7 days 111 to 114** fall under the 40 percent floor for work alone in the day shape report.
 - **US History I, year-end check, small points left:** E2, E4, E6, E9, E12, X159 and X160, listed in docs/reviews/us-history-i/key-read-uC-20270101-yearend.md.
+
+## Left unsaved in a lane, second case (2027-01-01, late evening)
+
+- **World History II, unit 7:** 29 prepared error rows sit uncommitted in the sd-world-history-ii lane copy, in data/plans/world-history-ii/errors.csv. Keep them; whoever writes unit 7 starts from them. The lane has no new signed copies until they are saved.
