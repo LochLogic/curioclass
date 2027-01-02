@@ -32,7 +32,7 @@ The strike committee reached these terms with a large mill company. Most striker
 
 John Bruce McPherson published an account that defended the mill owners. He agreed that many people in Lawrence had “sympathized with their desire for higher wages.” He wrote that the strikers had “largely forfeited” that sympathy through violence. Forfeited means lost by one’s own actions. McPherson also described raises of at least 5 percent that several mills announced at the start of March, before the agreement.
 
-Other accounts show that force was used against strikers too. One woman was shot dead, and a soldier’s bayonet killed a youth. In February police clubbed mothers at the train station.
+Other accounts show that force was used against strikers too. One woman was shot dead, and accounts differ on who fired. A soldier’s bayonet killed a youth. In February police clubbed mothers at the train station.
 
 ## D. Later years
 

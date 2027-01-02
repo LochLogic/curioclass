@@ -31,7 +31,7 @@ The Summit Line Jubilee Committee runs this page. Jubilee Train Tours pays for i
 
 ## Outside notes
 
-*These notes follow the National Park Service. It cares for the place in Utah where the two rail lines met in 1869.*
+*These notes follow the National Park Service. It cares for the place in Utah where the two rail lines met in 1869. The note on names also follows the Chinese Railroad Workers in North America Project at Stanford University.*
 
 - The railroad building east from California ran short of workers. In 1864 its managers began to look for new ones, and they turned to Chinese workers. About 10,000 Chinese laborers worked on the line.
 - On April 28, 1869, crews laid ten miles and 56 feet of track. Eight Irish track layers moved the rails into place. Behind them, at least 400 Chinese laborers laid ties, spiked and bolted the rails and packed the stone.

@@ -30,24 +30,24 @@ The thirty empire reports share these days. They take five minutes each, 150 in 
 
 | Day | That evening | Minutes |
 |---|---|---|
-| 155 | Closing claims and tickets (40), 8 empire reports (40) | 80 |
+| 155 | Closing claims and tickets (40), filing them (3), 8 empire reports (40) | 83 |
 | 156 | 16 empire reports (80) | 80 |
 | 157 | 25 day 156 sets (50), 6 empire reports (30) | 80 |
-| 158 | 5 day 156 sets (10), 30 day 157 arguments (60), filing (5) | 75 |
-| 159 | 30 exit tickets (10), 30 day 158 sets (60), filing (5) | 75 |
+| 158 | 5 day 156 sets (10), 30 day 157 arguments (60), filing (5), copying the day 159 cues (3) | 78 |
+| 159 | 30 exit tickets (10), 30 day 158 sets (60), filing (5), list of replies (2) | 77 |
 
-This is a heavy week, 390 minutes in all. If an evening runs short, the check sets come first. Write the priority on any report you have not read by day 159, and send that report back in the day 160 folder.
+This is a heavy week, 398 minutes in all. If an evening runs short, the check sets come first. Write the priority on any report you have not read by day 159, and send that report back in the day 160 folder. Ask those students to read the priority before they choose sources.
 
 **A lighter plan.** It works only when a weekend falls between days 155 and 156, as it does when the course keeps to five days a week from the start.
 
 | Day | That evening | Minutes |
 |---|---|---|
-| 155 | Closing claims and tickets (40) | 40 |
+| 155 | Closing claims and tickets (40), filing them (3) | 43 |
 | Weekend | 30 empire reports (150) | 150 |
 | 156 | 30 day 156 sets (60) | 60 |
 | 157 | 30 day 157 arguments (60) | 60 |
-| 158 | 30 day 158 sets (60), filing (5) | 65 |
-| 159 | 30 exit tickets (10), filing (5) | 15 |
+| 158 | 30 day 158 sets (60), filing (5), copying the day 159 cues (3) | 68 |
+| 159 | 30 exit tickets (10), filing (5), list of replies (2) | 17 |
 
 Owed papers are in neither table. Each takes two to three minutes to mark, and about a minute to label the sheets that go with it.
 
@@ -62,13 +62,13 @@ Owed papers are in neither table. Each takes two to three minutes to mark, and a
 
 Day 159 shows answers from days 156 and 157 only, so a student who owes one of the other papers stays in class that day. Keep back any returned paper that shows answers the student still owes. Mark papers from day 159 that evening. Mark papers from day 160 before the student leaves school.
 
-**Missed the day 159 lesson,** for an owed paper or an absence. The day 160 folder holds the marked papers, the scored empire report with its priority, and the Day 159 practice sheet. Write the letter (or the circled part) with its cue, and the group number with its cue, at the top of that sheet. Clip on a copy of the day 159 answers, which start on a page of their own below.
+**Missed the day 159 lesson,** for an owed paper or an absence. The day 160 folder holds the marked papers, the scored empire report with its priority, and the Day 159 practice sheet. Write the letter (or the circled part) with its cue, and the group number with its cue, at the top of that sheet. Clip on a copy of the day 159 answers, which start on a page of their own below. For a circled part, clip on the day 156 answers too, and leave the source sheet in the folder.
 
-- On day 160 the student uses Partners, five minutes. Read the cue, answer the case for the letter in three minutes and check it in the last one.
+- On day 160 the student uses Partners, five minutes. Read the cue, answer the case for the letter in three minutes and check it in the last one. A student with a circled part adds what is missing from it and checks it against the day 156 answers.
 - The group case and Marrow Bridge go home with the answers. In a 45-minute period the whole sheet goes home.
 - Leave Exit 159 blank on the class list.
 
-**Missed the day 160 lesson,** for an owed paper or an absence. Everything goes home that day, through the office if the student is away. The folder holds every marked paper, the practice sheet if day 159 was missed too, the portfolio sheet with the day 158 mark written at the top, and a copy of the day 159 and day 160 answers.
+**Missed the day 160 lesson,** for an owed paper or an absence. Everything goes home that day, through the office if the student is away. The folder holds every marked paper, the practice sheet if day 159 was missed too, the portfolio sheet with the day 158 mark written at the top, and a copy of the day 159 and day 160 answers. “Invented by Curio Class” goes across the Jubilee web page before the folder leaves.
 
 **Day 154 or the closing claim.** Write one cue. Add the matching day 155 group sheet for a day 154 letter. For the claim, write one question to answer, such as “What would the other side say first?”
 
@@ -84,37 +84,40 @@ Tick a question when every needed part is there. For a part that is missing or w
 
 ## Cues for day 156
 
-Write only the letter on the paper. The cues go on the board before class on day 159. Look at these parts in order and use the first that fell short.
+Write only the letter on the paper. Copy the cues large the evening before, and put them on the board before class on day 159. Look at these parts in order and use the first that fell short.
 
 - **A, part 1b.** Put the words on one line and what people lived on the next.
 - **B, part 2b.** Ask what would have happened if they had said no.
 - **C, part 3b.** Follow one bale of cotton or one bolt of cloth and name who was paid.
 - **D, part 4b.** Say what each amendment changed, one at a time.
-- **E, part 5b.** Write one link each for war orders, railroads, technology and people.
+- **E, part 5b.** Write one link each for war orders, railroads and one person.
 - **F, part 6c.** Ask which rules still stood after 1920 and whom they stopped.
 
-If all six of these held but another part fell short, circle the first such part in place of a letter. Add two or three words of help, such as “name a second figure.” On day 159 the student adds what is missing from that part, with the source sheet open. Write “Secure” when all six questions scored 2.
+If all six of these held but another part fell short, circle the first such part in place of a letter. Add two or three words of help, such as “name a second figure.” On day 159 the student adds what is missing from that part, with the source sheet open, and then checks it against a copy of the answers below. Write “Secure” when all six questions scored 2.
 
 ## Groups for day 159
 
 Circle the first number that fits. Read the cues aloud on day 159.
 
-1. **Claim and evidence.** The claim is missing or does not say how far, or the evidence is wrong or comes from fewer than three records. “Say how far. Then point to two facts.”
+1. **Claim and evidence.** A claim is missing, the new claim does not say how far, or the evidence is wrong or comes from fewer than three records. “Say how far. Then point to two facts.”
 2. **Reasons.** Records are named without a link to the claim. “Finish the sentence. This matters to my claim because...”
 3. **The other side.** The opposing case is missing, weak or unanswered, or the weakness in the evidence is missing. “Give the other side its best fact. Then say what that fact cannot show.”
-4. **Refine.** The second claim did not change, or does not say which evidence changed it. Secure writers join this group too. “Find the fact that your claim leaves out. Then change the claim.”
+4. **Refine.** The second claim did not change, still conflicts with a record, or does not say which evidence changed it. Secure writers join this group too. “Find the fact that your claim leaves out. Then change the claim.”
 
 ## Marks and cues for day 158
 
 Write one mark and its cue on the paper. Use the first that fits. The mark picks the second try on day 160.
 
 - **3.** An answer throws out the whole page because it is biased (error K), whichever question it is in. “Check one claim at a time against a fact.”
-- **1.** Any part of question 1, or part 3a. “Find who pays. Then ask what they gain.”
+- **1.** Any part of question 1. “Find who pays. Then ask what they gain.”
 - **2a.** The evidence, or how strong it is. “Ask what the proof rests on.”
 - **2b.** The sentence that shows bias. “Find the word that pushes.”
 - **2c.** The missing view. “Ask whose voice would tell this differently.”
+- **3a.** What the page wants readers to believe or do. “Ask what it wants you to think, and then what it wants you to do.”
 - **3.** Part 3b or 3c. “Check one claim at a time against a fact.”
 - **Secure.** All three questions scored 2.
+
+<div style="page-break-before:always"></div>
 
 ## Day 156
 
@@ -132,7 +135,7 @@ Extra, never required: dates, or the name of a treaty.
 
 **3, cotton and cloth.** (a) Cotton growing spread from the older coastal states into the Deep South, such as Mississippi and Alabama. Traders and enslavers sold or marched people there by force, which broke up families. (b) Rhode Island mill owners made rough cloth and sold it to enslavers, who made the people they enslaved wear it. Insurance companies collected payments on policies that covered enslaved people. Also accept bankers, shippers, slave traders or British mill owners.
 
-Needed for full credit: (a) slavery spreading into new cotton lands, with forced sale, forced movement or harder forced labor. (b) Northern mill owners tied to cotton or cloth, and one more group with the way it made money.
+Needed for full credit: (a) slavery spreading into new cotton lands, with forced sale, forced movement or harder forced labor. (b) how Northern mill owners made money from cotton or cloth, as the notes show, and one more group besides planters with the way it made money.
 
 Extra, never required: figures from the notes, or other crops such as rice, sugar and tobacco.
 
@@ -144,7 +147,7 @@ Extra, never required: limits such as violence, unpaid wages or later loss of th
 
 **5, patents.** (a) Patents rose from 4,363 in 1860 to 25,308 in 1890. That suggests that new technology was coming faster and could help factories make more. (b) The army needed guns, cloth and iron, so factories grew and learned to produce in large amounts. Railroads bought iron and steel and carried goods to buyers far away. Carnegie used new methods to make steel cheaply in huge amounts. Also accept Edison or another accurate example.
 
-Needed for full credit: (a) two correct figures joined to new technology or invention. (b) a link to growth for war demand, for railroads and for one named person.
+Needed for full credit: (a) two correct figures used to show new technology or invention as a cause of growth. (b) a link to growth for war demand, for railroads and for one named person.
 
 Extra, never required: a limit of the table, such as that a patent does not prove an invention was used.
 
@@ -156,6 +159,8 @@ Extra, never required: the vote count, or the names of suffrage groups.
 
 On question 1, other ideas from the Declaration can add to an answer but cannot replace the three named ones. On question 2, the other use of power must be something besides removal. On question 6, accept any accurate group that could be kept from voting. Women in some states had voted for years before 1920.
 
+<div style="page-break-before:always"></div>
+
 ## Day 157
 
 **1, sharper claim.** (a) The strike won Lawrence mill workers higher pay and protection from punishment. (b) The strike helped win raises in 1912, but it did not build a lasting union or secure a living wage for good. (c) Record D led me to add the limit. Union membership fell from about 10,000 to about 400 in two years, and workers had to strike again over pay in 1919. Record C led me to write “helped win,” because some mills announced raises before the agreement.
@@ -166,13 +171,13 @@ Extra, never required: changes drawn from both C and D. A writer whose first cla
 
 **2, argument.** The strike helped win real gains in 1912, but they did not all last. Record B shows raises of 5 to 20 percent for workers paid by the hour and a promise not to punish strikers. Those terms came while thousands were out, which suggests that stopping work gave them power. For a worker like Camella Teoli in record A, whose smallest pay was $2.64, even a small raise mattered. Record D shows the limit. The union shrank from about 10,000 members to about 400, so workers lost the group that could defend the terms. They had to strike again in 1919.
 
-Needed for full credit: A clear position, accurate evidence from three records, and a reason that links each piece of evidence to the position.
+Needed for full credit: The new claim as a clear position, accurate evidence from three records, and a reason that links each piece of evidence to the position.
 
 Extra, never required: why the judgment matters, or knowledge from the course.
 
 **3, other side.** (a) The strongest case is that the strike itself won little. Record C says several mills announced raises of at least 5 percent before the agreement. (b) Those raises came after weeks of striking, so the strike may have caused them too. The agreement also added overtime pay and protection for strikers. (c) The records do not say how long the 1912 raises lasted. I should say that the union did not last, and not that the pay was lost.
 
-Needed for full credit: (a) an opposing case with evidence from a record. (b) a reply that meets that evidence. (c) a real weakness with the limit it puts on the claim.
+Needed for full credit: (a) an opposing case with evidence from a record. (b) a reply that meets that case with evidence or a reason. (c) a real weakness with the limit it puts on the claim.
 
 Extra, never required: more than one opposing case.
 
@@ -192,7 +197,7 @@ Needed for full credit: (a) the company notice, with a reason it is weak. (b) a 
 
 Extra, never required: a second biased sentence.
 
-**3, checks.** (a) It wants readers to believe that eight men deserve all the credit, and to support a statue and buy train seats. (b) The ten miles holds up, because the notes give ten miles and 56 feet. “No one ever stopped work” does not, because Chinese workers stopped work in June 1867. (c) I would trust it for the date and distance only. I would look up a historian’s book on the railroad workers and compare what it says about pay.
+**3, checks.** (a) It wants readers to believe that eight men deserve all the credit, and to support a statue and buy train seats. (b) The ten miles holds up, because the notes give ten miles and 56 feet. “No one ever stopped work” does not, because Chinese workers stopped work in June 1867. (c) I would not trust it on who built the railroad, only on the date and distance. I would look up a historian’s book on the railroad workers and compare what it says about pay.
 
 Needed for full credit: (a) one belief and one action. (b) two claims, each with a correct verdict and a fact from the notes. (c) a judgment that fits the verdicts, with a step that leaves the page.
 
@@ -216,9 +221,9 @@ Needed for full credit: The answer no, with the threat as the reason.
 
 Needed for full credit: A link between his sales and the forced labor.
 
-**D.** Rule 1 freed workers from forced work, and rule 2 made them members. They could still be refused a vote because of age, since only rule 3 changed that.
+**D.** Rule 1 freed workers from forced work, and rule 2 made them members. Until rule 3, they could still be refused a vote because of age.
 
-Needed for full credit: A separate change for rule 1 and for rule 2, with the vote left to rule 3.
+Needed for full credit: A separate change for rule 1 and for rule 2, and the vote that could still be refused until rule 3.
 
 **E.** Better kilns could make more pots. The railroad could carry them to more buyers.
 
@@ -228,9 +233,9 @@ Needed for full credit: A separate link to sales for the kilns and for the railr
 
 Needed for full credit: The gain and the barrier that remained.
 
-**Secure.** It counted three fifths of enslaved people toward a state’s population. That gave slaveholding states more seats, while enslaved people could not vote.
+**Secure.** It counted three fifths of enslaved people toward a state’s population. That gave slaveholding states more seats in the House, while enslaved people could not vote.
 
-Needed for full credit: The count of three fifths tied to more seats for slaveholding states.
+Needed for full credit: The count of three fifths tied to more House seats for slaveholding states.
 
 **Group 1, canal.** The crews won a shorter night shift, but only half of them kept their jobs to enjoy it.
 
@@ -262,7 +267,7 @@ Needed for full credit: The owner’s letter as the opposing case, with a streng
 
 **Marrow Bridge, 4.** The workers helped win a night school that was soon cut back. The cut from four nights to two in 1911 made me drop the word “lasting.”
 
-Needed for full credit: A narrower claim and the 1911 cut as the reason.
+Needed for full credit: A narrower claim that fits all four facts, and the 1911 cut as the reason.
 
 **Exit ticket.** (a) The renters helped win lights for Main Street but not for most of their own streets. (b) The council lit Main Street after two years of asking, so they did win something.
 
@@ -272,7 +277,7 @@ Needed for full credit: (a) a claim that leaves room for both facts. (b) a reply
 
 ## Day 160
 
-**1, bridge page, mark 1.** The bridge company pays. If readers like the bridge, towns may hire it again.
+**1, bridge page, mark 1.** The bridge company pays. If readers like the bridge, other towns may hire it.
 
 Needed for full credit: The company named as the payer, with something it could gain.
 
@@ -288,6 +293,10 @@ Needed for full credit: A word from the page and how it pushes.
 
 Needed for full credit: A missing view and what it could add.
 
+**Mark 3a.** It wants readers to believe that everyone loves the bridge. It wants them to ask their own town for one.
+
+Needed for full credit: One belief that the page pushes and the action it asks for.
+
 **Mark 3 or Secure.** No. The length could still be true. I could check it in the town’s public records.
 
 Needed for full credit: The answer no, one claim from the page, and a step outside the page that could check it.
@@ -296,9 +305,9 @@ Needed for full credit: The answer no, one claim from the page, and a step outsi
 
 Needed for full credit: An expert’s reason and the limit it put on one use of the source.
 
-**3, three sources.** For a question about who counts as “the people,” a student might choose the Seneca Falls Declaration, Douglass’s speech on Dred Scott and the 19th Amendment. Each row names what the source adds and one limit, such as whose voice it leaves out.
+**3, three sources.** For a question about who counts as “the people,” a student might choose the Seneca Falls Declaration, Douglass’s speech on Dred Scott and the 19th Amendment. Each row names what the source adds and one limit, such as whose voice it leaves out. The 19th Amendment gets the star. It complicates a simple story of progress, because many women still could not vote.
 
-Needed for full credit: Three later sources that bear on the question, each with something it adds and one limit.
+Needed for full credit: Three later sources that bear on the question, each with something it adds and one limit. At least one is starred and does complicate the expected answer.
 
 **4, trust.** Douglass’s speech. He had been enslaved, and he was answering the Court’s decision in the year it was made.
 
@@ -308,10 +317,10 @@ Needed for full credit: One source, with a reason about what its maker could kno
 
 Needed for full credit: An answer to the writer’s own question, one unit 1 source and two later ones, each used as evidence, and something still open.
 
-**6, the log.** My teacher sent the request in May. No reply has come, so the record shows only that it was sent. I would ask who now handles such requests, because the first office may not be the right one.
+**6, the log.** No reply has come yet. I would ask who now handles such requests, because the first office may not be the right one.
 
-Needed for full credit: What the record shows, a reply or its absence stated honestly, and a next step or a choice to wait with a reason.
+Needed for full credit: A next step or a choice to wait, with a reason that fits what the log shows.
 
 **Exit ticket.** Who counts as “the people”? (a) In 1776 the Declaration spoke of equality while slavery went on. In 1920 women won an amendment, yet many Black women were still kept from voting. (b) My sources help show how people used the Declaration’s words to demand more. They leave open what people who left no writing thought.
 
-Needed for full credit: (a) two events from different times tied to the question. (b) one thing answered and one thing open.
+Needed for full credit: The question written out. (a) one event from the Revolution and one from a later time, each used to show why the question still matters. (b) one thing answered and one thing open.
