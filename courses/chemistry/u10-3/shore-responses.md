@@ -13,7 +13,7 @@ Name ____________________   Date __________
 
 Use the northern shore page. You may draw, label or write short notes. Your five systems drawing is for (a) only. Put it away after (a).
 
-**(a)** Invented for practice. Finish the drawing. Draw one line around the system that you will explain. Show one thing that crosses your line. Then write what the land, the frozen ground and the water are like at the start.
+**(a)** Invented for practice. Finish the drawing. Draw one line around the system that you will explain, with at least the land and the sea inside it. Show one thing that crosses your line. Then write what the land, the frozen ground and the water are like at the start.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="540" height="200" viewBox="0 0 540 200" role="img" aria-label="Five boxes with no line around them: air, plants, frozen ground, ice on hills and shallow sea." font-family="sans-serif" font-size="15"><rect x="15" y="20" width="150" height="42" rx="4" fill="none" stroke="black" stroke-width="2"/><text x="90.0" y="46.0" text-anchor="middle" font-size="14">air</text><rect x="15" y="100" width="150" height="42" rx="4" fill="none" stroke="black" stroke-width="2"/><text x="90.0" y="126.0" text-anchor="middle" font-size="14">plants</text><rect x="15" y="142" width="150" height="42" rx="4" fill="none" stroke="black" stroke-width="2"/><text x="90.0" y="168.0" text-anchor="middle" font-size="14">frozen ground</text><rect x="200" y="100" width="110" height="42" rx="4" fill="none" stroke="black" stroke-width="2"/><text x="255.0" y="126.0" text-anchor="middle" font-size="14">ice on hills</text><rect x="345" y="142" width="150" height="42" rx="4" fill="none" stroke="black" stroke-width="2"/><text x="420.0" y="168.0" text-anchor="middle" font-size="14">shallow sea</text></svg>
 
@@ -31,7 +31,7 @@ Use the northern shore page. You may draw, label or write short notes. Your five
 
 {work}
 
-**(e)** Follow the melting ice on land. Explain how it can change the ocean water, and what might change next.
+**(e)** Follow the melting ice on land. Explain how it can change the sea water itself, and what that might do to the way the water moves.
 
 {work}
 
