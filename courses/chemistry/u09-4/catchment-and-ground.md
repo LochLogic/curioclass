@@ -1,0 +1,64 @@
+---
+piece: blank
+course: chemistry
+unit: 9.4
+version: draft
+credit: ours
+teacher_note: Day 129, sheet one. Print on both sides and issue face down. Item 1 is on the front and at the top of the back. Item 2 starts on the back and ends at the top of sheet two. Products 1a and 2a are scored from the folder.
+---
+
+# Sheet one
+
+Name ____________________   Date __________
+
+## The catchment
+
+Invented for practice. A mountain valley and its coast over thirty years.
+
+| In the valley and at the coast | In thirty years | Worldwide | In thirty years |
+|---|---|---|---|
+| surface temperature | 0.7 °C warmer | energy from the Sun | no trend up or down |
+| cold-season water | more rain, less snow | fuel burned by people | more |
+| glacier | smaller | carbon dioxide in air | more |
+| highest trees | higher up the mountain | sea at this coast | higher |
+
+Gas readings, measured: carbon dioxide let about 0.02 of the infrared through near 2350 inverse centimeters, and about 0.99 near 2000.
+
+[[s09-T1b]]
+
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="165" viewBox="0 0 600 165" role="img" aria-label="An unfinished energy drawing. Sunlight arrives at a mountain, land and ocean under a layer of air. Nothing else is drawn." font-family="sans-serif" font-size="15"><rect x="20" y="30" width="560" height="130" rx="8" fill="none" stroke="black" stroke-width="2" stroke-dasharray="7 5"/><path d="M30 120L120 120L190 62L260 120L330 120" stroke="black" stroke-width="2" fill="none"/><path d="M330 120q12 9 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0" stroke="black" stroke-width="2" fill="none"/><path d="M70 5L105 65" stroke="black" stroke-width="2" fill="none"/><path d="M104.3 56.0L105 65L97.5 60.0" stroke="black" stroke-width="2" fill="none"/><text x="100" y="20" text-anchor="start" font-size="13">sunlight</text><text x="300" y="20" text-anchor="middle" font-size="13">space</text><text x="300" y="50" text-anchor="middle" font-size="13">air</text><text x="450" y="149" text-anchor="middle" font-size="13">ocean</text></svg>
+
+[[s09-T1c]]
+
+{small}
+
+[[s09-T1d]]
+
+{work}
+
+<div style="break-before:page"></div>
+
+[[s09-T1e]]
+
+{tall}
+
+## The thaw site
+
+Invented for practice. Permafrost is ground that stays frozen for at least two years in a row. Carbon is in units for the same area.
+
+| Each year | Before | After warming |
+|---|---|---|
+| carbon given off | 120 | 180 |
+| carbon taken up by plants | 100 | 130 |
+
+Plots that were warmed thawed deeper. Microbes broke down more old plant material there, and plants grew more. Control plots changed little.
+
+Gas facts: microbes give off carbon dioxide. Carbon dioxide absorbs infrared.
+
+[[s09-T2b]]
+
+{small}
+
+[[s09-T2c]]
+
+{tall}
