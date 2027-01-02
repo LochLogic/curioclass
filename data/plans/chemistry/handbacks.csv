@@ -225,7 +225,7 @@ from_day,to_day,what,where,minutes,error,note
 98,99,scores for s07-T1a s07-T2a,Groups: return and sort,1,,Return the four earlier points privately. They do not change on day 99.
 98,99,signal drafts s07-T1b s07-T1c s07-T1d s07-T2b s07-T2c,Groups: repair,10,,A number beside an answer names a repair row. Give no points yet.
 98,99,signal drafts s07-T1b s07-T1c s07-T1d s07-T2b s07-T2c,On your own: revise,15,,Mend every number beside the first answer. Collect both sheets before the strips open. Score once after class.
-99,100,scores for s07-T1b s07-T1c s07-T1d s07-T2b s07-T2c,opening,0,,Return the scored folder privately before class.
+99,100,scores for s07-T1b s07-T1c s07-T1d s07-T2b s07-T2c,opening,0,,Return the scored folder privately before class. It stays shut. Students read it for two minutes in the day 101 review.
 99,100,s07-X99,opening,0,,Return in the scored folder privately before class. Unscored.
 99,100,s07-P99-1 s07-P99-2 s07-P99-3 s07-P99-4 s07-P99-5 s07-P99-6 s07-P99-7,opening,0,,"Return in the scored folder privately before class, with a next step for any link still missing. No points."
 99,100,s07-P99-8 s07-P99-9 s07-P99-10,opening,0,,Return in the scored folder privately before class. No points.
@@ -233,7 +233,7 @@ from_day,to_day,what,where,minutes,error,note
 101,102,c2-E101a c2-E101b c2-E101c c2-E101d c2-E101e c2-E101f,Warm-up,1,,Return the sheet with row numbers and both subtotals. Repair in Groups and mend in On your own: revise. The score does not change.
 102,103,c2-X102,Warm-up,2,,Return the slip with a cue. A miss in either part gets a second try. Students who missed either part join the support group on day 103.
 102,103,c2-E100a c2-E100b c2-E100c c2-E100d c2-E100e c2-E100f c2-E100g c2-E101a c2-E101b c2-E101c c2-E101d c2-E101e c2-E101f c2-P102-2 c2-P102-3 c2-P102-4 c2-P102-5 c2-P102-6 c2-P102-7 c2-P102-8,opening,0,,"Return both mended checks, the fresh case and any boundary task or new case privately before class. No new score."
-102,103,c2-X102 second try,On your own,5,,"Students who missed a part try it again with the cue in hand, before the atom is rebuilt. If more than a third missed a part, everyone tries it in the Warm-up."
+102,103,c2-X102 second try,On your own,5,,"Students who missed a part try it again with the cue in hand, before the atom is rebuilt. If more than a third missed a part, everyone tries it in the Warm-up. If both parts need everyone, part (b) is done here."
 103,104,s08-X103,Warm-up,5,G,"Advice only, no score. Compare equal masses with a measured effect."
 103,104,s08-X103 support,On your own,5,,Separate a claim from an observation.
 104,105,s08-X104,Warm-up,5,I,Uncover the rare path and test both predictions.
