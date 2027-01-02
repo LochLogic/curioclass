@@ -40,7 +40,6 @@ Go back to My first models. Change the magnet page in another color.
 
 - Draw one loop around both magnets and their field.
 - Draw the magnetic force on each magnet.
-- Show both gains in motion.
 - Draw one arrow that leaves the loop, and say what gained that energy.
 
 **My answer to the board:** Can a still arrangement store energy? What makes a magnet move across a gap?

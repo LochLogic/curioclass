@@ -29,7 +29,7 @@ Invented for practice. These are drawings of two records. No motor drives the ca
 
 ## My first models
 
-Keep this page. You will change it on days 51 and 56. Leave room, and use another color then.
+Keep this page. You will change it on days 51, 56 and 58. Leave room, and use another color then.
 
 **Cart.** Draw the cart, the track and Earth. Draw a loop around your system. Show where the motion energy could come from and where it could go.
 

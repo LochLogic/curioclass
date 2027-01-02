@@ -28,7 +28,6 @@ Mark what changes in the motion. Mark what changes between neighbors.
 
 Now go back to My first models. Change the cart page in another color.
 
-- Name what stores energy at the release.
 - Show where the energy went. Point to the record that shows it.
 - Say why the spread-out energy doesn’t lift the cart back up.
 

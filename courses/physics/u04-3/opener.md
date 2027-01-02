@@ -42,7 +42,7 @@ Days 57 to 62. Students carry one energy account to charged balls, sound and lig
 | J | X10 |
 | Day 60 ticket only, or nothing | X11 |
 
-Each ticket has two sides. The front mends the idea, and the back is a new case. Give one ticket, never the whole set. Students check each side against its own answer strip, in class, and nobody sees the strip for the backs before answering. The rest of the day is on plain paper. A student with nothing to repair takes X11. The last ticket is the same for everyone. Keep it covered until the last ten minutes.
+Each ticket has two sides. The front mends the idea, and the back is a new case. Give one ticket, never the whole set. Students check each side against its own answer strip, in class, with one strip for every three or four students, and nobody sees the strip for the backs before answering. The rest of the day is on plain paper. A student with nothing to repair takes X11. The last ticket is the same for everyone. Keep it covered until the last ten minutes.
 
 **Tickets.** Allow 38 seconds to sort each one (19 minutes). The day 62 ticket fills a page of its own.
 

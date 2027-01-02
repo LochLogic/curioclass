@@ -33,6 +33,10 @@ Hold two magnets with like ends facing. Each one sits in the other’s **magneti
 
 The store belongs to the pair. Neither magnet has its own share. The two magnetic forces are always the same size and point in opposite directions. If one magnet has less mass, it speeds up more.
 
+<div style="border-top:2px dashed black;margin-top:0.2in"></div>
+
+Fold this part back until day 57.
+
 ## Part 4. Two charged balls (day 57)
 
 Two balls with the same kind of charge also push each other away. If they are held close and then let go, both speed up outward. As the gap grows, the forces get weaker and the field energy goes down. Each ball’s gain in motion energy comes from that one shared store.

@@ -22,6 +22,6 @@ Stop here. Your teacher will tell you when to turn over.
 
 ## Back: a new case
 
-Invented for practice. Two foam balls have the same kind of charge. A student pushes them close together and holds them. Then they are let go, and they fly apart. Someone says, “The field made that energy out of nothing.” Say where the energy came from, and where it was just before the balls were let go.
+Invented for practice. A hammer is lifted and held still. Then it is let go, and it falls. Someone says, “The gravity field made that energy out of nothing.” Say where the energy came from, and where it was just before the hammer was let go.
 
 <div style="height:2.6in;border-bottom:1px dashed"></div>

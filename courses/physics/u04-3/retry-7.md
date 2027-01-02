@@ -12,7 +12,7 @@ Name ___________________
 
 ## Front: mend it
 
-A 50 g magnet and a 200 g magnet repel. Draw the force on each, with the same length of arrow. Which one speeds up more?
+A 50 g magnet and a 200 g magnet repel. Draw the force on each. Use the lengths of the arrows to show how strong the forces are. Which one speeds up more?
 
 <div style="height:4in;border:1px solid black"></div>
 
