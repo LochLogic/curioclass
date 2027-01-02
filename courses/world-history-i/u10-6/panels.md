@@ -42,4 +42,4 @@ Enumeration means listing. Construe means interpret. Disparage means belittle.
 
 Article I §2, original representation count. “excluding Indians not taxed, three fifths of all other Persons”
 
-“Indians not taxed” is 1787 wording, usually read as Native people living under their own nations’ governments. The fraction concerned enslaved people. House voters faced state qualifications for the larger state chamber.
+“Indians not taxed” is old legal wording, usually read as Native people living under their own nations’ governments. The fraction concerned enslaved people. House voters faced state qualifications for the larger state chamber.
