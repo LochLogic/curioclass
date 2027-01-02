@@ -58,6 +58,7 @@ drawn-signal-grid,Drawn signal grid,science,drawn-models,instrument,paper,,,,dra
 drawn-momentum-table,Drawn momentum table,science,drawn-models,instrument,paper,,,,drawn momentum table,
 drawn-field-diagram,Drawn field diagram,science,drawn-models,instrument,paper,field-model,,,drawn field diagram,
 supplied-energy-accounting-table,Supplied energy-accounting table,science,drawn-models,instrument,paper,,,,supplied energy-accounting table,
+printed-step-table,Printed step table,science,drawn-models,instrument,paper,,,,printed step table,
 drawn-wave-graph,Drawn wave graph,science,drawn-models,instrument,paper,wave-model,,,drawn wave graph,
 drawn-convection-model,Drawn convection model,science,drawn-models,instrument,paper,,,,drawn convection model,
 drawn-crater-count-grid,Drawn crater-count grid,science,drawn-models,instrument,paper,,,,drawn crater-count grid,
