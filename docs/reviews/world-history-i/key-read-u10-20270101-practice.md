@@ -7,7 +7,7 @@ Pass: the key is right and scores what is asked. Soft: the scoring is fair, but 
 ## How the read was kept blind
 
 - The reader had not seen this unit. Before the keys, the reader opened the key-read brief, the three question files and the sheets they name. Of the ten choice sheets, only `choice-6.md` was opened.
-- All answers were saved in `S:/CurioClass/_scratch/core-0101/key/practice-answers.csv` before any row of items.csv or wrongs.csv was read. No answer was changed afterward. Only the rows of these ids were printed.
+- All answers were saved in a scratch file before any row of items.csv or wrongs.csv was read. No answer was changed afterward. Only the rows of these ids were printed.
 - Each question file prints all its questions at once, so later questions were in view early. Answers were saved in groups, one sheet or day at a time, not one by one. Day 155 was saved in one group, with the reverses in view while the fronts were solved. So this read does not test whether a reverse works with its front closed.
 - One listing of the answer folder showed a file named `all.md`. It was not opened.
 - No key was seen early. One answer stood in front of the student: s10-P144-6, which s10-P144-3 already answers.
