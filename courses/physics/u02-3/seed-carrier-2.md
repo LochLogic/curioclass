@@ -24,7 +24,7 @@ Invented for practice.
 
 {tall}
 
-1d.ii Plan one more test that changes one feature of D. Say what you would keep the same and what you would check.
+1d.ii Plan one more test that changes one feature of D. Say what you would keep the same and which limits you would check.
 
 {tall}
 

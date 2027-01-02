@@ -31,10 +31,10 @@ two-stops sheet,19,19 21,folder,student,,no
 design brief sheet,20,20 21 22 25 28,folder,student,"Starts the design record. Background, not scored",no
 softer landings sheet,21,21 22 23 24 27 28,folder,student,The steps on side 1 are read on day 22,no
 test plan sheet,22,22 23 24,folder,student,"Background, not scored",no
-build and test sheet,23,23 24 25 26 27 28 29 30,folder,student,"Side 2, the day 24 trials, is scored on day 29. Comment written after day 25",yes 29
+build and test sheet,23,23 24 25 26 27 28 29 30 31,folder,student,"Side 2, the day 24 trials, is scored on day 29. Comment written after day 25",yes 29
 judge the front sheet,25,25 26 28 29,folder,student,"First draft of the argument. Background for day 29, not scored",no
-change and retest sheet,26,26 27 28 29 30,folder,student,"Side 1 day 26, side 2 day 27. Comment written after day 27. The day 28 versions are scored with it",yes 29
-defend sheet,28,28 29 30,folder,student,"Side 1 holds the redrawn part, the judgment and the ranges scored on day 29. The argument on side 2 is not scored",yes 29
+change and retest sheet,26,26 27 28 29 30 31,folder,student,"Side 1 day 26, side 2 day 27. Comment written after day 27. The day 28 versions are scored with it",yes 29
+defend sheet,28,28 29 30 31,folder,student,"Side 1 holds the redrawn part, the judgment and the ranges scored on day 29. The argument on side 2 is not scored",yes 29
 tight trace sheet,24,24 27 30,covered envelope,pair,"15 copies, used again. Keep covered until its round",no
 wide trace sheet,24,24 27 30,covered envelope,pair,"15 copies, used again. Keep covered until its round",no
 middle trace sheet,24,24 27 30,covered envelope,pair,"15 copies, used again. Keep covered until its round",no
@@ -51,4 +51,4 @@ section 2.1 teacher key,19,19 20 21 22,private file,teacher,teacher only. Never 
 section 2.2 teacher key,23,23 24 25 26 27,private file,teacher,teacher only. Never post or print for students,no
 section 2.3 teacher key,28,28 29 30,private file,teacher,teacher only. Never post or print for students,no
 softer landings record,19,19 20 21 22 23 24 25 26 27 28 29 30,private file,teacher,teacher only,no
-seed carrier sheet in words,29,29,private file,student,Only for a student who needs the problem read aloud. The table is written as sentences,no
+seed carrier sheet in words,29,29,private file,teacher,"One teacher copy, to read the problem aloud. The table is written as sentences",no

@@ -4,14 +4,12 @@ course: physics
 unit: 2.3
 version: draft
 credit: ours
-teacher_note: The same problem as the two seed carrier sheets, with the table as sentences. Use it on day 29 to read aloud. The student writes on the two sheets.
+teacher_note: One teacher copy. The same problem as the two seed carrier sheets, with the table as sentences, to read aloud on day 29.
 ---
 
 # A carrier for seed samples in words
 
-Name ____________________   Date __________
-
-Write your answers on the two sheets.
+One copy for the adult who reads aloud. Students write on the two sheets.
 
 Invented for practice. A carrier for seed samples.
 
@@ -21,13 +19,13 @@ The laboratory’s limits are a peak force of 25 N or less, stopping travel of 4
 
 Peak force is read to 1 N and travel to 0.1 cm. Each cushion had three trials.
 
-A is a rigid card block. It stops in 0.03 s, with peaks of 58, 60 and 62 N, greatest travel 1.0 cm, cost $2, and it stayed closed.
+A is a rigid card block. It stops in 0.03 s, with peaks of 58, 60 and 62 N. Its greatest travel is 1.0 cm. It costs $2, and it stayed closed.
 
-B is a thick soft foam pad. 0.12 s, peaks 17, 18 and 19 N, 4.5 cm, $5, closed.
+B is a thick soft foam pad. It stops in 0.12 s, with peaks of 17, 18 and 19 N. Its greatest travel is 4.5 cm. It costs $5, and it stayed closed.
 
-C is a folded card sleeve. 0.06 s, peaks 38, 40 and 42 N, 2.0 cm, $3, opened in one trial.
+C is a folded card sleeve. It stops in 0.06 s, with peaks of 38, 40 and 42 N. Its greatest travel is 2.0 cm. It costs $3, and it opened in one trial.
 
-D is a longer folded sleeve with a retaining tab. 0.10 s, peaks 23, 24 and 25 N, 3.5 cm, $4, closed.
+D is a longer folded sleeve with a retaining tab. It stops in 0.10 s, with peaks of 23, 24 and 25 N. Its greatest travel is 3.5 cm. It costs $4, and it stayed closed.
 
 D was made by changing C.
 
@@ -47,7 +45,7 @@ D was made by changing C.
 
 1d.i Compare all four cushions with every limit. B has the lowest peaks. Should the laboratory choose it? Explain. D has one peak at the limit. Say what the reading steps and the three trials leave unsure.
 
-1d.ii Plan one more test that changes one feature of D. Say what you would keep the same and what you would check.
+1d.ii Plan one more test that changes one feature of D. Say what you would keep the same and which limits you would check.
 
 1e.i Explain how D’s structure lowers the average force. Say how D’s average force differs from its peak readings.
 
