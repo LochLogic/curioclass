@@ -266,7 +266,11 @@ signal drafts,98,98 99,folder,student,"Student answers on both sheets. Row numbe
 signal repair cues,99,99,class file,student,"repair.md. One copy each, collected and kept. Students find the row named on their own paper.",no
 signal check cards,99,99,class file,group,Cut from key-signal.md and kept face down. One row check card for every three students. Boundary check cards go only to students on the boundary task.,no
 signal strips,99,99,folder,student,"parallel.md. Print one side only. One strip per learner, cut apart. The day 99 half slip is a separate paper.",no
-unit seven folder,88,88 89 90 91 92 93 94 95 96 97 98 99,folder,student,"Dated models, sheets and tickets. Close during checks.",no
+unit seven folder,88,88 89 90 91 92 93 94 95 96 97 98 99 100 101,folder,student,"Dated models, sheets and tickets. Close during checks.",no
 unit seven question board,88,88 89 90 91 92 93 94 95 96 97 98,class file,room,Cover for exits and the check.,no
 box that warms water family letter,88,88,folder,student,family.md. Both languages together.,no
 unit seven record,88,88 89 90 91 92 93 94 95 96 97 98 99,class file,room,record.md. Private. One twenty-four-point scale.,no
+course check 2 sheets,100,100 101 102,class file,student,"The day 100 and day 101 student pages. Each is scored after class on the day it is taken, and both return on day 102.",no
+check 2 repair cues,102,102,class file,student,"check-two-cues.md. Single-sided. One copy each, collected and kept.",no
+check 2 row answers,102,102,class file,class,"check-two-answers.md. Display only the rows that Groups used, after the attempt.",no
+check 2 exit slip,102,102 103,class file,student,Half slip with its blank back. Returned on day 103.,no

@@ -785,3 +785,30 @@ s07-P97-2,"Yes, because its water gained more.",,,C,Use only for the reasoning s
 s07-P97-5,"It could not, because all three passed.",,,D,Use only for the reasoning shown. Keep other gaps in words.
 s07-P97-6,"Shelf J, because it holds more books.",,,E,Use only for the reasoning shown. Keep other gaps in words.
 s07-P99-8,"It is close enough, so the model is right.",,,,Use only for the reasoning shown. Keep other gaps in words.
+c2-E100a,The end frame shows one D–Z molecule and two loose atoms.,,,,"A missing link, with no error group. Use the row number."
+c2-E100b,Breaking the bonds gives out energy.,,,N,Use only for the reasoning shown. Keep other gaps in words.
+c2-E100b,Joining the atoms takes in energy.,,,N,Use only for the reasoning shown. Keep other gaps in words.
+c2-E100c,The energy from the bath was used up.,,,R,Use only for the reasoning shown. Keep other gaps in words.
+c2-E100d,Two broken and two formed gives no change.,,,P,Use only for the reasoning shown. Keep other gaps in words.
+c2-E100e,The plan is fair because every run uses a brass weight.,,,,"A missing link, with no error group. Use the row number."
+c2-E100f,"The cup gains 480 J, because the 150 J is added.",,,Q,Use only for the reasoning shown. Keep other gaps in words.
+c2-E100f,"The cup changes by −2,160 J, because the weight’s minus sign was dropped.",,,,"A missing link, with no error group. Use the row number."
+c2-E100g,"Nothing can leave a closed cup, so the 150 J was used up.",,,R,Use only for the reasoning shown. Keep other gaps in words.
+c2-E101a,"R and S show what temperature does, because R is warmer.",,,,"A missing link, with no error group. Use the row number."
+c2-E101b,The stronger mixture has faster particles.,,,S,Use only for the reasoning shown. Keep other gaps in words.
+c2-E101b,Every collision in the warm mixture makes blue.,,,T,Use only for the reasoning shown. Keep other gaps in words.
+c2-E101c,"The energy given out is gone, so the tank stays as it was.",,,R,Use only for the reasoning shown. Keep other gaps in words.
+c2-E101d,"Choose C, because it makes the most GJ.",,,,"A missing link, with no error group. Use the row number."
+c2-E101e,The amounts stay the same because nothing is reacting any more.,,,U,Use only for the reasoning shown. Keep other gaps in words.
+c2-E101e,"There is less J after the change, because 8 mol became 6 mol.",,,,"A missing link, with no error group. Use the row number."
+c2-E101f,The catalyst gives more GJ because it is quicker.,,,V,Use only for the reasoning shown. Keep other gaps in words.
+c2-P102-1,"Yes. The temperature changed, so a reaction happened.",,,,"A missing link, with no error group. Use the row number."
+c2-P102-2,The row is copied out with no drawing and no answer.,,,,"A missing link, with no error group. Use the row number."
+c2-P102-3,Running it backward means that breaking bonds gives out energy.,,,N,Use only for the reasoning shown. Keep other gaps in words.
+c2-P102-4,All three runs change two things.,,,,"A missing link, with no error group. Use the row number."
+c2-P102-5,Breaking gives out the energy that warms the air.,,,N,Use only for the reasoning shown. Keep other gaps in words.
+c2-P102-6,"The box gains 370 J, because the 110 J is added.",,,Q,Use only for the reasoning shown. Keep other gaps in words.
+c2-P102-7,Twice the strength makes the particles faster.,,,S,Use only for the reasoning shown. Keep other gaps in words.
+c2-P102-8,"The reactions have stopped, because the amounts are steady.",,,U,Use only for the reasoning shown. Keep other gaps in words.
+c2-X102,Breaking the bonds gives out the energy that heats the beans.,,,N,Use only for the reasoning shown. Keep other gaps in words.
+c2-X102,Every collision in the warm heater makes product.,,,T,Use only for the reasoning shown. Keep other gaps in words.
