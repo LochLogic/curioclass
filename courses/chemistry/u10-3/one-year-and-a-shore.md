@@ -24,15 +24,15 @@ Invented for practice. All amounts are changes in one year, in billion metric to
 | air | | |
 | **total** | | |
 
-[[s10-T1b]]
+Invented for practice. Use the record. Find the change in the air. Then find the total change for all the stores together. Show your work.
 
 {work}
 
-[[s10-T1c]]
+Invented for practice. Write on the table which stores gave up carbon and which took it in. Say how much the soil gave up. Then compare what came from fuel with what the living things and the ocean took in.
 
 {work}
 
-[[s10-T1d]]
+Invented for practice. A student says, “All ten units from the fuel are still in the air.” Use the table to correct the student. Name a way that carbon gets out of the air.
 
 {work}
 

@@ -13,25 +13,25 @@ Name ____________________   Date __________
 
 Use the northern shore page and your own five systems drawing. You may draw, label or write short notes.
 
-**(a)** [[s10-T2a]]
+**(a)** Invented for practice. Finish the drawing. Draw one line around the system. Show one thing that crosses the line. Then write what the land, the frozen ground and the water are like at the start.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="540" height="200" viewBox="0 0 540 200" role="img" aria-label="Five boxes with no line around them: air, plants, frozen ground, ice on hills and shallow sea." font-family="sans-serif" font-size="15"><rect x="15" y="20" width="150" height="42" rx="4" fill="none" stroke="black" stroke-width="2"/><text x="90.0" y="46.0" text-anchor="middle" font-size="14">air</text><rect x="15" y="100" width="150" height="42" rx="4" fill="none" stroke="black" stroke-width="2"/><text x="90.0" y="126.0" text-anchor="middle" font-size="14">plants</text><rect x="15" y="142" width="150" height="42" rx="4" fill="none" stroke="black" stroke-width="2"/><text x="90.0" y="168.0" text-anchor="middle" font-size="14">frozen ground</text><rect x="200" y="100" width="110" height="42" rx="4" fill="none" stroke="black" stroke-width="2"/><text x="255.0" y="126.0" text-anchor="middle" font-size="14">ice on hills</text><rect x="345" y="142" width="150" height="42" rx="4" fill="none" stroke="black" stroke-width="2"/><text x="420.0" y="168.0" text-anchor="middle" font-size="14">shallow sea</text></svg>
 
 {small}
 
-**(b)** [[s10-T2b]]
+**(b)** Plants grow here every year. Explain how the carbon in the air can still go up.
 
 {work}
 
-**(c)** [[s10-T2c]]
+**(c)** The shrubs are growing faster. Does that make sure the land stores more carbon? Use the facts or the land chart.
 
 {work}
 
-**(d)** [[s10-T2d]]
+**(d)** Explain what happens to the carbon in the frozen ground as it gets warmer.
 
 {work}
 
-**(e)** [[s10-T2e]]
+**(e)** Follow the melting ice on land. Explain how it can change the ocean water, and what might change next.
 
 {work}
 
@@ -39,22 +39,22 @@ Use the northern shore page and your own five systems drawing. You may draw, lab
 
 <div style="break-before:page"></div>
 
-**(f)** [[s10-T2f]]
+**(f)** The sea table shows more acidity. Explain how extra carbon dioxide causes that. Use hydrogen ions and pH. Say whether the water has to turn into an acid for this to happen.
 
 {work}
 
-**(g)** [[s10-T2g]]
+**(g)** Explain how this could make it harder to build a shell. Then say what you would still need to know before you could say that there are fewer shellfish.
 
 {work}
 
-**(h)** [[s10-T2h]]
+**(h)** Use the warming table for the low path. Write the warming for the world and for northern Canada. Give the units, the years and the years they are compared with.
 
 {small}
 
-**(i)** [[s10-T2i]]
+**(i)** Compare northern Canada with the world on both paths. Use numbers. Say what this tells you about using one world number everywhere.
 
 {work}
 
-**(j)** [[s10-T2j]]
+**(j)** A reader says, “This table tells us exactly how warm it will be.” Give two different reasons why it does not. Use the table.
 
 {work}
