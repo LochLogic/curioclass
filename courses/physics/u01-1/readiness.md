@@ -12,7 +12,11 @@ check: readiness
 
 ## Student
 
-For the teacher. Collect the skater response first. Use one minute for directions and 2, 1, 2, 2 and 2 minutes for the questions. Say “Invented for practice.” Students work alone on paper. Collect without coaching. Use separate decisions to choose tomorrow’s panels.
+Work alone on paper. Show your thinking. This is not graded. It tells your teacher what to review with you tomorrow.
+
+## Teacher
+
+Collect the skater response first. Use one minute for directions and 2, 1, 2, 2 and 2 minutes for the questions. Say “Invented for practice.” Students work alone on paper. Collect without coaching. Use separate decisions to choose tomorrow’s panels.
 
 ## Items
 
