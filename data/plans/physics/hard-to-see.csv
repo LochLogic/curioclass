@@ -61,3 +61,6 @@ day,idea,kind,note
 60,A missing column,hidden,A transfer outside a chosen system may be visible only in another record.
 61,Intermediate storage,hidden,A temporary store may be empty at the final instant.
 62,A transfer versus an internal change,hidden,Moving the boundary changes the account without changing the event.
+63,Two pushes inside the loop and one from outside,hidden,The same two bags keep their total in one event and lose it in the next.
+64,Energy between particles and between charges,hidden,A warm solid and a charged pair both hold energy that no moving part shows.
+65,A mended idea has to work in a case the student has not seen,many tries,"Draw an everyday row, mend the check, then solve a fresh case alone."
