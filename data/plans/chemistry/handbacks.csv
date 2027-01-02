@@ -233,3 +233,30 @@ from_day,to_day,what,where,minutes,error,note
 101,102,c2-E101a c2-E101b c2-E101c c2-E101d c2-E101e c2-E101f,Warm-up,1,,Return the sheet with row numbers and its subtotal. Repair in Groups and mend in On your own: revise. The score does not change.
 102,103,c2-X102,Warm-up,2,,Return the slip with a cue. A miss gets a second try. Students who missed part (a) join the support group on day 103.
 102,103,c2-E100a c2-E100b c2-E100c c2-E100d c2-E100e c2-E100f c2-E100g c2-E101a c2-E101b c2-E101c c2-E101d c2-E101e c2-E101f,opening,0,,Return both mended checks and the fresh case privately before class. No new score.
+102,103,c2-X102 second try,On your own,5,,"Students who missed a part try it again with the cue in hand, before the atom is rebuilt. If more than a third missed a part, everyone tries it in the Warm-up."
+103,104,s08-X103,Warm-up,5,G,"Advice only, no score. Compare equal masses with a measured effect."
+103,104,s08-X103 support,On your own,5,,Separate a claim from an observation.
+104,105,s08-X104,Warm-up,5,I,Uncover the rare path and test both predictions.
+104,105,s08-X104 support,On your own,5,,Use the sharp turn to defend a small center.
+105,106,s08-X105,Warm-up,5,A,Draw a new bond beside a split center.
+105,106,s08-X105 support,On your own,5,B,Count fragments and free neutrons again.
+106,107,s08-X106,Warm-up,5,,"Return privately. Mark where one emitted particle starts, on the strip chosen for each student."
+106,107,s08-X106 strip,On your own,5,,"Count, conversion or energy strip from One fix at a time."
+107,108,s08-X107,Warm-up,5,F,Compare the fate of one marked die in two runs.
+107,108,s08-X107 support,On your own,5,,Trace two possible histories for one die.
+107,108,dice record,Teach,1,,Hand back with the class table. Graph the pooled counts from it.
+108,109,s08-X108,Warm-up,5,E,Halve the new remainder beside a fixed loss.
+108,109,s08-X108 support,On your own,5,E,Shade what is left before each step.
+109,110,s08-X109,Warm-up,5,G,Return with the proposal. Compare the fuel amounts for the same release.
+109,110,s08-X109 support,On your own,5,H,Write what the exposure evidence lacks.
+109,110,proposal advice,On your own,10,,"Mark the change the advice led to, on the revision."
+110,111,s08-X110,opening,0,,"Return privately before class, then close every folder before the check."
+110,112,s08-X110,Groups: return and sort,1,,Use what the slip still lacks to choose the route.
+111,112,nuclear drafts s08-T1a s08-T1b s08-T2a s08-T2b s08-T2c s08-T3a s08-T3b s08-T3c s08-T4a s08-T4b s08-T4c,Groups: return and sort,4,,Return both sheets with one cue number and a question beside each gap. Give no points yet.
+111,112,nuclear drafts s08-T1a s08-T1b s08-T2a s08-T2b s08-T2c s08-T3a s08-T3b s08-T3c s08-T4a s08-T4b s08-T4c,Groups: repair,5,,Work on the numbered contrast only.
+111,112,nuclear drafts s08-T1a s08-T1b s08-T2a s08-T2b s08-T2c s08-T3a s08-T3b s08-T3c s08-T4a s08-T4b s08-T4c,On your own: revision,20,,Mend each gap beside the first answer. Collect both sheets before any fresh case opens. Score once after class.
+112,113,scores for s08-T1a s08-T1b s08-T2a s08-T2b s08-T2c s08-T3a s08-T3b s08-T3c s08-T4a s08-T4b s08-T4c,opening,0,,Return the scored folder privately before class.
+112,113,s08-P112-1 s08-P112-2 s08-P112-3 s08-P112-4 s08-P112-5 s08-P112-6 s08-P112-7,opening,0,,"Return in the scored folder privately before class, with a next step for any gap. No points."
+112,114,s09-R1 s09-R2 s09-R3,Warm-up,5,,"Return the first three answers for the weather, circulation and climate repairs. Keep the last two covered."
+112,115,s09-R4 s09-R5,Warm-up,5,,Uncover the last two answers for the orbit and light repairs.
+112,113,s08-P112-1 s08-P112-2 s08-P112-3 s08-P112-4 s08-P112-5 s08-P112-6 s08-P112-7 s08-X112,opening,0,,"Return in the scored folder privately before class, with a next step for any gap. No points."
