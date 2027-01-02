@@ -16,7 +16,7 @@ Days 15 to 18. Students judge what repeated trials can show, explain a new push 
 
 **Day 17.** Cover the board, displays and folders. Calculators, notes, models and worked frames go away. Give out Warehouse parcel sled for 22 minutes and collect it. Then give out Maintenance sleds for 23 minutes. Each is one sheet, printed on both sides. Point out the answer spaces and the other side, and allow extra paper. On Maintenance sleds the sketch goes on the front and the writing on the back. Say “Invented for practice” with each. Read any question aloud in the same words, and explain nothing. Five minutes go to returning tickets and directions. A student who was away or interrupted gets the unused minutes under the same conditions before day 18. A student who is back only on day 18 takes them during that lesson, in another supervised room.
 
-**Scoring.** Parcel sled has 12 points and Maintenance sleds has 15. Keep the scores separate. One slip costs one point, so follow the student’s own number in later steps. Accept any correct form or wording.
+**Scoring.** Parcel sled has 12 points and Maintenance sleds has 15. Keep the scores separate. The same slip costs one point, however often it appears, so follow the student’s own numbers, units and signs in later steps. Accept any correct form or wording.
 
 **Day 18.** Return both papers privately. Each student works on one missed part with Trace a change, then puts it in the folder. Then give one half slip only. Never give out the whole set.
 
