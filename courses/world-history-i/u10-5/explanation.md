@@ -26,4 +26,4 @@ Explain political authority from the English conflicts to the American settlemen
 5. Name one strength and one weakness of your explanation for this purpose.
 6. Close with a supported answer. Where should a government’s power come from, and who did the answers of this age leave out?
 
-Write 250 to 350 words for practice.
+Practice, 250 to 350 words. Final, about 150 words.

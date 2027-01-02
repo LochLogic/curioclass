@@ -16,7 +16,7 @@ Legitimacy | Mandate, Louis, Russia, English limits, comparison including both f
 Thinkers | roots, ideals, challenges, correction, inclusion | _ _ _ _ _
 Constitution | sequence, inheritance, feature, interpretation, exclusion | _ _ _ _ _
 Argument | four sources, reasons, answered rival, precise significance, both sides weighed, revision | _ _ _ _ _ _
-Explanation | order, causal links, examples, details, evaluation, conclusion | _ _ _ _ _ _
+Explanation | dated order, causal links, examples, details, evaluation, conclusion | _ _ _ _ _ _
 Account | origin, two checks, decision and limit, references, sharing and reflection | _ _ _ _ _
 
 Priority and written move __________   Independent repair __________
