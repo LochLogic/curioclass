@@ -43,3 +43,23 @@ from_day,to_day,what,where,minutes,error,note
 17,20,s01-E2,Supervised study,2,,"The five writing points and one circled link, in the folders with both papers. Read in two minutes of supervised study, or at home."
 30,32,s03-R1 s03-R2 s03-R3 s03-R4,Groups,1,,"The other fifteen pages, at the start of the day. Groups use all four lists."
 30,31,repair sheet,Warm-up,0,,In the folder with the design record when students take it. Students read it at home or in supervised study.
+31,32,s03-X31,Groups: warm-up and charge,1,B,Return privately. The inward change is repaired in the last panel.
+32,33,s03-X32,Warm-up,5,B,"Return privately, then repair the leading missed point."
+33,34,s03-X33,Warm-up,5,A,"Return privately, then repair the leading missed point."
+34,35,s03-X34,Warm-up,5,D,"Return privately, then repair the leading missed point."
+35,36,s03-X35,Warm-up,5,A,"Return privately, then repair the leading missed point."
+36,37,s03-X36,Warm-up,5,F,"Return privately, then repair the leading missed point."
+37,38,s03-X37,Warm-up,5,L,"Return privately, then repair the leading missed point."
+38,39,s03-X38,Warm-up,5,J,"Return privately, then repair the leading missed point."
+39,40,s03-X39,Warm-up,5,K,"Return privately, then repair the leading missed point."
+40,41,s03-X40,Warm-up,5,M,"Return privately, then repair the leading missed point."
+41,42,s03-X41,Warm-up,5,N,"Return privately, then repair the leading missed point."
+42,43,s03-X42,Warm-up,5,O,"Return privately, then repair the leading missed point."
+43,44,s03-X43,Warm-up,5,B,"Return privately, then repair the leading missed point."
+40,41,"s03-X40, second need",On your own,5,N,The group that missed radius and period.
+43,44,scout record comment,Warm-up,1,,One written cue on the field strength and the reason. Students answer it when they revise.
+44,45,s03-X44,Set-up,1,,Return privately and put away before the sheets go out. Help waits for day 46.
+45,46,s03-E1,Groups: warm-up and feedback,1,,Private cue and assigned lines. Students read it here and use it in the repair.
+45,46,s03-E2,Groups: warm-up and feedback,1,,Private cue. Students read it here and use it in the repair.
+46,47,s03-X46a to s03-X46r,Warm-up,1,,"Return only the assigned slip, after the opening."
+46,47,s04-R1 s04-R2,Warm-up,1,,Return after the opening. Groups use the two lists on day 48.

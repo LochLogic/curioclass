@@ -164,3 +164,132 @@ s02-P28-5,The one with the lowest force.,,,E,Use only for the reasoning shown. K
 s02-P28-8,The new front is amazing and will always protect the block.,,,G,Use only for the reasoning shown. Keep other gaps in words.
 s02-P30-1,Pack it a bit lower.,,,D,Use only for the reasoning shown. Keep other gaps in words.
 s02-P30-6,It has no limits.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s03-X31,"No arrows, because there is no pull in space.",,,B,Use only for the reasoning shown. Keep other gaps in words.
+s03-X32,"Both paths are straight, because gravity ends in space.",,,B,Use only for the reasoning shown. Keep other gaps in words.
+s03-X32,"The moon with more mass pulls the relay harder than the relay pulls it, so only the relay feels a force.",,,P,Use only for the reasoning shown. Keep other gaps in words.
+s03-X33,"Plan B halves r, so the pull doubles to 0.100 N.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s03-X34,"After the switch the charges are opposite, so they push apart.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s03-X34,"After the switch the size of the force is −0.90 N, less than before.",,,D,Use only for the reasoning shown. Keep other gaps in words.
+s03-X35,"The distance tripled, so the charge’s field is 45 ÷ 3 = 15 N/C.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s03-X36,"In panel 4 a magnetic field is there, and a steady one would start the bead too.",,,F,Use only for the reasoning shown. Keep other gaps in words.
+s03-X36,The field makes the bead’s energy from nothing.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s03-X37,The Sun goes at the center mark.,,,I,Use only for the reasoning shown. Keep other gaps in words.
+s03-X37,The semimajor axis is the line from the Sun to the planet right now.,,,L,Use only for the reasoning shown. Keep other gaps in words.
+s03-X38,"The speed stays the same all the way around, because the times are equal.",,,J,Use only for the reasoning shown. Keep other gaps in words.
+s03-X39,"Copper’s period is 11.39 years, because 2.25³ = 11.39.",,,K,Use only for the reasoning shown. Keep other gaps in words.
+s03-X40,"Every planet can use k = 2, whatever its mass.",,,M,Use only for the reasoning shown. Keep other gaps in words.
+s03-X40,"Moon 2 takes 5 days, because both moons go around the same planet.",,,N,Use only for the reasoning shown. Keep other gaps in words.
+s03-X40,k is still 2 when the time is in days.,,,Q,Use only for the reasoning shown. Keep other gaps in words.
+s03-X41,"The period is still 16 hours, because it goes around the same planet.",,,N,Use only for the reasoning shown. Keep other gaps in words.
+s03-X41,"The card matches, so my forecast is exact, whatever the relay meets.",,,O,Use only for the reasoning shown. Keep other gaps in words.
+s03-X42,The old route is still exact after the pass and the hit.,,,O,Use only for the reasoning shown. Keep other gaps in words.
+s03-X43,"Equal areas is a law, so it is only a guess that nobody has tested.",,,H,Use only for the reasoning shown. Keep other gaps in words.
+s03-X43,"The path stays straight, because there is no gravity out at the ring.",,,B,Use only for the reasoning shown. Keep other gaps in words.
+s03-X44,"A is exact, so the craft needs no more tracking.",,,O,Use only for the reasoning shown. Keep other gaps in words.
+s03-E1,"There is no gravity in space, so the force on the craft is 0 N.",,,B,Use only for the reasoning shown. Keep other gaps in words.
+s03-E1,A positive grain and a negative grain push each other apart.,,,C,Use only for the reasoning shown. Keep other gaps in words.
+s03-E1,"The size of the force is −6.00 N, because one charge is negative.",,,D,Use only for the reasoning shown. Keep other gaps in words.
+s03-E1,The electric force divided by gravity triples when the distance triples.,,,E,Use only for the reasoning shown. Keep other gaps in words.
+s03-E1,The steady field of the magnet makes an electric field that starts the resting charge.,,,F,Use only for the reasoning shown. Keep other gaps in words.
+s03-E1,The field makes the grain’s energy from nothing.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s03-E1,A law is only a guess that nobody has tested.,,,H,Use only for the reasoning shown. Keep other gaps in words.
+s03-E2,The Sun goes at the center of the ellipse.,,,I,Use only for the reasoning shown. Keep other gaps in words.
+s03-E2,"The planet moves at the same speed everywhere, so equal spaces work as a clock.",,,J,Use only for the reasoning shown. Keep other gaps in words.
+s03-E2,"Planet A’s period is 216 years, because 6³ = 216.",,,K,Use only for the reasoning shown. Keep other gaps in words.
+s03-E2,"Use 3 au, because that is the distance now.",,,L,Use only for the reasoning shown. Keep other gaps in words.
+s03-E2,"Planet B’s moon follows T² = a³ in years and au, with no other number.",,,M,Use only for the reasoning shown. Keep other gaps in words.
+s03-E2,"Craft 2 also takes 3 days, because the radius does not change the period.",,,N,Use only for the reasoning shown. Keep other gaps in words.
+s03-E2,The forecast stays exact after the moon and the dust.,,,O,Use only for the reasoning shown. Keep other gaps in words.
+s03-E2,The planet pulls harder on the craft than the craft pulls on the planet.,,,P,Use only for the reasoning shown. Keep other gaps in words.
+s03-E2,"T² = 1 × 250,000³, because the 1 works in any unit.",,,Q,Use only for the reasoning shown. Keep other gaps in words.
+s03-X46a,"The force is 4 times as large, because the distance is one fourth.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s03-X46b,"The path stays straight, because there is no gravity in space.",,,B,Use only for the reasoning shown. Keep other gaps in words.
+s03-X46c,"Like charges attract, so the arrows point together.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s03-X46d,"The size really is −4 N, because the force points left.",,,D,Use only for the reasoning shown. Keep other gaps in words.
+s03-X46e,The electric force divided by gravity gets bigger when the balls are closer.,,,E,Use only for the reasoning shown. Keep other gaps in words.
+s03-X46f,"The whole 7 s, because a steady magnetic field also makes an electric field.",,,F,Use only for the reasoning shown. Keep other gaps in words.
+s03-X46g,The field makes the energy from nothing.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s03-X46h,"It is a guess, because a law has not been tested.",,,H,Use only for the reasoning shown. Keep other gaps in words.
+s03-X46j,"The two distances are the same, because the times are the same.",,,J,Use only for the reasoning shown. Keep other gaps in words.
+s03-X46k,"The period is 196 hours, so half takes 98 hours.",,,K,Use only for the reasoning shown. Keep other gaps in words.
+s03-X46l,"a is 5 units, because that is the distance now.",,,L,Use only for the reasoning shown. Keep other gaps in words.
+s03-X46m,"Yes, the same k works for any planet.",,,M,Use only for the reasoning shown. Keep other gaps in words.
+s03-X46n,"The period does not change, because the planet is the same.",,,N,Use only for the reasoning shown. Keep other gaps in words.
+s03-X46o,"The old forecast is still exact, because the tug has gone.",,,O,Use only for the reasoning shown. Keep other gaps in words.
+s03-X46p,The planet pulls harder than the pebble does.,,,P,Use only for the reasoning shown. Keep other gaps in words.
+s03-X46q,"k is still 72, because the orbit did not change.",,,Q,Use only for the reasoning shown. Keep other gaps in words.
+s03-X46r,"Chart 2 was closer, so its next forecast will be exact.",,,O,Use only for the reasoning shown. Keep other gaps in words.
+s03-P31-3,"Skater B, because the heavier one pushes harder.",,,P,Use only for the reasoning shown. Keep other gaps in words.
+s03-P31-7,"[a mark straight up, because there is no gravity in space]",,,B,Use only for the reasoning shown. Keep other gaps in words.
+s03-P32-3,"[arrows pointing apart, because they are different]",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s03-P32-8,"The 4 kg sphere pulls harder, so its arrow is longer.",,,P,Use only for the reasoning shown. Keep other gaps in words.
+s03-P32-9,"No arrows, because there is no gravity up there.",,,B,Use only for the reasoning shown. Keep other gaps in words.
+s03-P33-2,"The 24 kg ball pulls harder, so the arrow on the small ball is longer.",,,P,Use only for the reasoning shown. Keep other gaps in words.
+s03-P33-3,3 times.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s03-P33-5,"r²: 4, 8, 10, 16, 20.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s03-P33-7,"3.7 kg, from 0.20 without the square.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s03-P34-1,"−300 N, so the force is less than zero.",,,D,Use only for the reasoning shown. Keep other gaps in words.
+s03-P34-2,12 N and 72 N.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s03-P34-4,"Nothing is wrong, because one charge is negative.",,,D,Use only for the reasoning shown. Keep other gaps in words.
+s03-P34-6,"[arrows pointing apart]. r²: 0.20, 0.40, 0.60.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s03-P34-7,Away from the negative charge. The force is halved.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s03-P34-8,"−5.0 × 10⁻⁶ C, because they push each other away.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s03-P34-10,A and C attract. The bigger charge has the longer arrow.,,,C,Use only for the reasoning shown. Keep other gaps in words.
+s03-P35-2,"[arrows apart, +2.4 N and −2.4 N]",,,D,Use only for the reasoning shown. Keep other gaps in words.
+s03-P35-5,"900,000 and 450,000 N/C.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s03-P36-2,80 ÷ 4 = 20 N/kg.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s03-P36-3,"1,500, because forces get weaker.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s03-P36-4,"The strong one, because it is stronger.",,,F,Use only for the reasoning shown. Keep other gaps in words.
+s03-P36-5,"The field is strong, and the energy comes from the magnetism.",,,G,Use only for the reasoning shown. Keep other gaps in words.
+s03-P36-6,"D: magnet, magnetic, because the picture shows a B.",,,F,Use only for the reasoning shown. Keep other gaps in words.
+s03-P36-7,"Both go up, because the field adds energy.",,,G,Use only for the reasoning shown. Keep other gaps in words.
+s03-P36-8,"[shaded from 6 s to 8 s], where the field is strongest.",,,F,Use only for the reasoning shown. Keep other gaps in words.
+s03-P36-9,"Yes, because 3 units is the most.",,,F,Use only for the reasoning shown. Keep other gaps in words.
+s03-P36-10,"Magnetic field, moving charge.",,,G,Use only for the reasoning shown. Keep other gaps in words.
+s03-P37-2,"Until 6 s, because the field is strongest then.",,,F,Use only for the reasoning shown. Keep other gaps in words.
+s03-P37-3,The magnetic field gave it energy.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s03-P37-5,"[Sun in the center, one line for both lengths]",,,I,Use only for the reasoning shown. Keep other gaps in words.
+s03-P37-10,[a drawn from the Sun to place 1],,,L,Use only for the reasoning shown. Keep other gaps in words.
+s03-P37-11,"Both change, because the planet moves.",,,L,Use only for the reasoning shown. Keep other gaps in words.
+s03-P37-12,Next to the planet.,,,L,Use only for the reasoning shown. Keep other gaps in words.
+s03-P38-1,"They are the same, because both take 4 s.",,,J,Use only for the reasoning shown. Keep other gaps in words.
+s03-P38-2,"[Sun in the center, three equal lines]",,,I,Use only for the reasoning shown. Keep other gaps in words.
+s03-P38-3,"Yes, because a month is always a month.",,,J,Use only for the reasoning shown. Keep other gaps in words.
+s03-P38-7,"Both are the same, because the time is the same.",,,J,Use only for the reasoning shown. Keep other gaps in words.
+s03-P38-9,[equal arrows all the way around],,,J,Use only for the reasoning shown. Keep other gaps in words.
+s03-P38-10,The near part is bigger.,,,J,Use only for the reasoning shown. Keep other gaps in words.
+s03-P39-1,"The curves are the same, because the time is the same.",,,J,Use only for the reasoning shown. Keep other gaps in words.
+s03-P39-5,"T² = 2³ = 8, so T = 2.83 days, as around the Sun.",,,M,Use only for the reasoning shown. Keep other gaps in words.
+s03-P39-6,"Yes, because T² = a³ works everywhere.",,,M,Use only for the reasoning shown. Keep other gaps in words.
+s03-P39-7,"All four are right, because the numbers match the rule.",,,K,Use only for the reasoning shown. Keep other gaps in words.
+s03-P39-8,"The closest one, because that is where the planet is.",,,L,Use only for the reasoning shown. Keep other gaps in words.
+s03-P40-1,"Cart A, because 1.5 is less than 80.",,,Q,Use only for the reasoning shown. Keep other gaps in words.
+s03-P40-3,10 au.,,,L,Use only for the reasoning shown. Keep other gaps in words.
+s03-P40-5,"T² = 1.5³, so T = 1.84, as around the Sun.",,,M,Use only for the reasoning shown. Keep other gaps in words.
+s03-P40-6,"k stays the same, because the orbit is the same.",,,Q,Use only for the reasoning shown. Keep other gaps in words.
+s03-P40-10,4 days.,,,K,Use only for the reasoning shown. Keep other gaps in words.
+s03-P40-11,27 units.,,,K,Use only for the reasoning shown. Keep other gaps in words.
+s03-P40-12,T² = a³ predicts every orbit exactly.,,,M,Use only for the reasoning shown. Keep other gaps in words.
+s03-P41-1,"9 both times, because it is the same orbit.",,,Q,Use only for the reasoning shown. Keep other gaps in words.
+s03-P41-2,"Yes, the rule works for every orbit.",,,M,Use only for the reasoning shown. Keep other gaps in words.
+s03-P42-2,"Still 10 hours, because the planet is the same.",,,N,Use only for the reasoning shown. Keep other gaps in words.
+s03-P42-4,"Mark 5, as the forecast said.",,,O,Use only for the reasoning shown. Keep other gaps in words.
+s03-P42-6,"Run A leaves at hour 2, and it is at mark 2 twice.",,,O,Use only for the reasoning shown. Keep other gaps in words.
+s03-P42-7,"Yes, because both are at mark 8.",,,O,Use only for the reasoning shown. Keep other gaps in words.
+s03-P42-8,[everything after hour 3 shaded],,,O,Use only for the reasoning shown. Keep other gaps in words.
+s03-P42-10,Just move the marker faster around the same circle.,,,N,Use only for the reasoning shown. Keep other gaps in words.
+s03-P43-1,"Both are causes, because both are about the cart.",,,H,Use only for the reasoning shown. Keep other gaps in words.
+s03-P43-2,"Nothing, because gas is light.",,,O,Use only for the reasoning shown. Keep other gaps in words.
+s03-P43-3,"E, E, E, because laws explain everything.",,,H,Use only for the reasoning shown. Keep other gaps in words.
+s03-P43-8,"Scientists used Kepler’s laws, and the laws pulled it there.",,,H,Use only for the reasoning shown. Keep other gaps in words.
+s03-P44-2,[the pull arrow along the path],,,B,Use only for the reasoning shown. Keep other gaps in words.
+s03-P44-3,The moon goes around because that is its law.,,,H,Use only for the reasoning shown. Keep other gaps in words.
+s03-P33-4,It becomes one third.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s03-P35-4,"6 and 3 N/kg, because the distance doubles each time.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s03-P35-11,"More than 500, because the electric force is stronger.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s03-P40-2,Nothing is wrong. 2.56³ = 16.8.,,,K,Use only for the reasoning shown. Keep other gaps in words.
+s03-P42-11,"Nothing. With no engine and no hit, the forecast stays exact.",,,O,Use only for the reasoning shown. Keep other gaps in words.
+s03-P43-4,"Neither, because every law is a guess.",,,H,Use only for the reasoning shown. Keep other gaps in words.
+s03-E1,"The distance is three times as large, so the force is 1,200 ÷ 3 = 400 N.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s03-X46i,"The star goes at C, halfway between U and V.",,,I,Use only for the reasoning shown. Keep other gaps in words.
+s03-P39-3,"Nothing. 10 × 10 × 10 is 1,000.",,,K,Use only for the reasoning shown. Keep other gaps in words.
