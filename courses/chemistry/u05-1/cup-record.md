@@ -14,8 +14,8 @@ Invented for practice. One complete run. Whole-degree readings in °C.
 | Time (min) | Solution | Pouch surface | Control water |
 |---|---|---|---|
 | 0 | 22 | 22 | 22 |
-| 2 | 17 | 23 | 22 |
-| 4 | 16 | 26 | 22 |
-| 6 | 17 | 29 | 22 |
-| 8 | 18 | 31 | 22 |
-| 10 | 18 | 32 | 22 |
+| 2 | 20 | 23 | 22 |
+| 4 | 19 | 26 | 22 |
+| 6 | 19 | 29 | 22 |
+| 8 | 20 | 31 | 22 |
+| 10 | 20 | 32 | 22 |

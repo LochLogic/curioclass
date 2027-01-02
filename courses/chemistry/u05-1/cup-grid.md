@@ -25,7 +25,7 @@ Read the solution and the pouch surface every two minutes. Never cover the cup. 
 
 Largest change from the start. Solution ______ °C   Pouch ______ °C
 
-**At your desk.** Draw the cup. Label the reacting particles, the water around them, the gas and the room. Add motion arrows for one reading.
+**At your desk.** Draw the cup. Label the reacting particles, the water around them, the gas and the room. Add motion arrows for the start and for the largest change.
 
 {tall}
 

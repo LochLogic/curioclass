@@ -10,7 +10,7 @@ credit: ours
 
 Carry the board question forward. Ask “When warm and cool water meet, where does the energy go?” Let students choose, test and improve their own plan.
 
-**Equipment for each of six groups.** Three insulated plastic cups that hold at least 500 mL, loose lids, two measures marked every 5 mL, two mercury-free probes that read whole degrees, and towels. Each group gets at most 200 mL of warm and 200 mL of cool tap water a day. No portion is over 100 mL.
+**Equipment for each of six groups.** Three insulated plastic cups that hold at least 500 mL, loose lids, two measures marked every 5 mL, two mercury-free probes that read whole degrees, and towels. Day 66 adds one narrow insulated cup about 4 cm across. Each group gets at most 200 mL of warm and 200 mL of cool tap water a day. No portion is over 100 mL.
 
 **Checks.** The teacher measures every warm supply at or below 40 °C. Use tap water only, with no kettle or hot plate. Check sensitivities, cup stability, probe agreement and eyewash. Everyone wears splash goggles, a nonlatex apron and nitrile gloves from set-up through cleanup. No tasting. Wipe spills at once. Lids rest loosely and never seal. If a check fails, use Water records and say “invented for practice.” Never raise a temperature to get a stronger signal.
 
@@ -18,12 +18,14 @@ Carry the board question forward. Ask “When warm and cool water meet, where do
 
 **Day 63.** Solve ΔE = CΔT for ΔT with 8 J/°C and 32 J. Heat capacity is energy per degree for the whole sample. Specific heat is the value for each gram. Every teaching example uses equal portions. Do not show an unequal plan.
 
+**Days 64 and 65.** Pour the warm water slowly down the wall onto the cool water. Read before stirring, then stir once, gently, after each reading. The gap between the starts is the first gap. Equal probes at minute 1 are a real result.
+
 **Day 64.** File the run as practice. **Day 65.** Run two fresh trials under one improved plan. Do not show a log with a missing start. Do not say aloud why one series falls after its midpoint.
 
-**Day 66.** Only the teacher warms the smooth spoon, in checked tap water at or below 40 °C. Students use the handle. Name the metal and the source of its heat capacity. Do not treat steel as pure iron. If the spoon is not identified, compare in words and use Spoon record for numbers.
+**Day 66.** Only the teacher warms the smooth spoon, in checked tap water at or below 40 °C. Students use the handle. Use 30 mL of the coolest tap water in a narrow insulated cup, standing in the large one. Expect a rise of 1 to 2 °C. The handle is not at the spoon reading. Name the metal and the source of its heat capacity. Do not treat steel as pure iron. If the spoon is not identified, compare in words and use Spoon record for numbers.
 
 **Day 67.** Use the class water table. A rounded match does not prove zero loss. Energy still exists when it has spread, though a smaller gap can warm less.
 
-**Exits.** Cover the board and logs first. Calculators stay out. Day 67 needs its Exit back behind the slip. Collect logs apart from tickets.
+**Exits.** Cover the board and logs first. Calculators stay on the desk. Day 67 needs its Exit back behind the slip. Collect logs apart from tickets.
 
 **Cleanup.** Keep five minutes on days 64, 65 and 66. Pour away plain water, dry cups and floors, clean goggles and wash hands.

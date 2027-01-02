@@ -648,7 +648,6 @@ s05-P57-4,The other 30 units are gone for good.,,,G,Use only for the reasoning s
 s05-P58-3,"Both have the same temperature, so both have the same total.",,,D,Use only for the reasoning shown. Keep other gaps in words.
 s05-P58-4,"The jar is closed, so no energy can cross it.",,,E,Use only for the reasoning shown. Keep other gaps in words.
 s05-P58-4,The energy was destroyed as the bead cooled.,,,G,Use only for the reasoning shown. Keep other gaps in words.
-s05-P59-5,"The bonds broke, and that made the pouch warm.",,,A,Use only for the reasoning shown. Keep other gaps in words.
 s05-P59-5,Breaking the bonds sent out the energy.,,,A,Use only for the reasoning shown. Keep other gaps in words.
 s05-P60-2,Breaking a pair releases energy.,,,A,Use only for the reasoning shown. Keep other gaps in words.
 s05-P60-2,Forming a pair takes energy in.,,,B,Use only for the reasoning shown. Keep other gaps in words.
@@ -678,3 +677,4 @@ s05-P72-4,21 J was destroyed.,,,G,Use only for the reasoning shown. Keep other g
 s05-P72-7,The heat was destroyed in the cold pack.,,,G,Use only for the reasoning shown. Keep other gaps in words.
 s05-P74-5,Both pairs have a star after the split,,,,Use only for the reasoning shown. Keep other gaps in words.
 s05-P68-3,900 ÷ 3 = 300 J,,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-P59-5,"The bonds broke, and that made the liquid change temperature.",,,A,Use only for the reasoning shown. Keep other gaps in words.

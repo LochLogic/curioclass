@@ -9,7 +9,7 @@ teacher_note: Run A backs up day 64. Runs B and C back up day 65. They never rep
 
 # Water records
 
-Invented for practice. Whole-degree readings.
+Invented for practice. Whole-degree readings. In each run, the warm water was poured slowly onto the cool water. Each pair was read before one gentle stir.
 
 **Run A.** 100 mL at 39 °C mixed with 100 mL at 15 °C.
 

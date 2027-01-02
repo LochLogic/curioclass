@@ -16,10 +16,10 @@ Teacher copy. Never post or print for students.
 
 **Portions and bead.** Average motion is equal. The triple portion has three times the particles and three times the motion total. The bead’s energy is in the sand, the jar or the room.
 
-**Open cup record.** Largest change, solution −6 °C and pouch +10 °C. The cup reaction took energy in overall and the pouch reaction gave energy out.
+**Open cup record.** Largest change, solution −3 °C and pouch +10 °C. The cup reaction took energy in overall and the pouch reaction gave energy out.
 
 **Strips.** Warmer pouch, short up and long down, exothermic. Open cup, long up and short down, endothermic.
 
-**Levels.** 1 A, 2 B, 3 C, 4 D. Energy goes in for 1 and 3 and comes out for 2 and 4. Y–Z sits below the separated atoms.
+**Levels.** 1 B, 2 D, 3 A, 4 C. Energy comes out for 1 and 2 and goes in for 3 and 4. Y–Z sits below the separated atoms.
 
-**Pack contents.** Neither pack makes a new substance. Pulling urea apart costs more than the new attractions give back. Forming sodium acetate crystals gives back more.
+**Pack contents.** Neither pack makes a new substance. Pulling urea molecules away from each other costs more than the new attractions to water give back. Forming sodium acetate crystals gives back more.

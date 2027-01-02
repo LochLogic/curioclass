@@ -21,7 +21,3 @@ This is a summary of what chemists find. Our class did not run these tests. A th
 Mark the new substances. Show where the gas can go from an open cup.
 
 {sketch}
-
-Which record shows a chemical reaction? Give the evidence, not the temperature.
-
-{small}
