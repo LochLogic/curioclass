@@ -27,4 +27,4 @@ Ask “Does the change come back around?” Days 122 to 124 test whether losing 
 
 **Exits.** Cover the board and sheets first. Day 122 is a half slip with a table behind it. Days 123 and 124 are full pages.
 
-**If a student is away.** Give the sheet and the same working time before any answers are shown.
+**If a student is away.** Give the sheet and the same working time before any answers are shown. If there is no time before the next lesson, the student joins it, skips the returned ticket, and makes up the day in the next supervised study.

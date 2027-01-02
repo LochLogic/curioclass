@@ -26,4 +26,4 @@ Ask “Which causes fit the clock?” Days 117 to 121 compare causes that work o
 
 **Exits.** Cover the board and sheets first. Day 117 is a half slip with the record behind it. Days 118 to 121 are full pages.
 
-**If a student is away.** Give the sheet and the same working time before any answers are shown.
+**If a student is away.** Give the sheet and the same working time before any answers are shown. If there is no time before the next lesson, the student joins it, skips the returned ticket, and makes up the day in the next supervised study.

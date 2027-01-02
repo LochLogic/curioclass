@@ -17,11 +17,13 @@ Teacher copy. Never post or print for students. Full samples and look-fors are i
 
 **Change only the gas.** 0, +6, +3. In row 3 the surface is warmer, so more gets out than in row 2.
 
-**Summer sunlight and ice.** More tilt, stronger summer light in the north, more melt, more rain in place of snow, smaller glaciers, higher sea, plants that like warmth move north. The water from the ice went to the sea. One summer shows nothing about tilt.
+**Summer sunlight and ice.** The sunny field loses more snow. More tilt, stronger summer light in the north, more melt, more rain in place of snow, smaller glaciers, higher sea, plants that like warmth move north. The water from the ice went to the sea. One summer shows nothing about tilt. The gas layer made no energy: 9 + 11 = 20.
 
 **Slow carbon.** The store falls by 6 in each interval. More infrared gets out at first and it cools. Ask for a record of volcanic gas. The mountain belt’s clock fits 10 million years.
 
 **Change one thing.** Down, up, up, down.
+
+**Years that each record covers.** Two short changes: 3, or 4 with the year before. Measured records of warming: 45, or 20 for ocean heat. Ice edge strip: 6,000. Slow carbon, under Clocks: 50 million. Accept any number that matches the sheet named.
 
 **A model for four lengths of time, advice only.** Write one question for each draft.
 
@@ -31,7 +33,7 @@ Teacher copy. Never post or print for students. Full samples and look-fors are i
 | a cause with no energy path | Does this change energy in, energy out or where it goes? |
 | no evidence | Which sheet in your folder shows this? |
 | an effect is missing | What would this do to ice, rain, sea or plants? |
-| no limit | What can this record not tell you? |
+| no limit, or no reason | What can this record not tell you, and why? |
 
 **Sorting the tickets.** Day 117: a cause chosen only because it came first is error A. Day 118: gas as a source is B, currents as a source is C. Day 119: a slow change used for thirty years is D. Day 120: a slow rock change used for a quick one is J. Day 121: check the four directions first, then the answer to the reader.
 

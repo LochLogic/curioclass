@@ -1396,49 +1396,49 @@ chemistry,u09-3,124,model,"coupled air, ice, water and land model",Day 124. Dist
 chemistry,u09-3,122,routine,mark evidence and gaps for each proposed return,"Days 122 to 124. Read aligned years.; A class table, used again on day 123.",written,
 chemistry,u09-3,122,investigation,surface changes that amplify or oppose an initial change,Days 122 to 124. Compare available records.; Runs to day 124.,written,
 chemistry,u09-3,123,text,sediment and groundwater mechanism notes,Day 123. Use original panels with invented site data.; Two paths traced aloud.,written,
-chemistry,u09-4,,model,data-graph,review of chemistry u05-2. planned only. Reconstruct a time axis and temperature change. review of chemistry u08-2. planned only. Supply a noisy count comparison.,planned,
+chemistry,u09-4,126,model,data-graph,review of chemistry u05-2. planned only. Reconstruct a time axis and temperature change. review of chemistry u08-2. planned only. Supply a noisy count comparison.; Rate read from two lines on one graph.,written,
 chemistry,u09-4,,term,efficiency,review of chemistry u07-1. planned only. Give output over different elapsed intervals.,planned,no
-chemistry,u09-4,,model,computational-model,review of chemistry u05-3. planned only. Supply the stored amount and two changes.,planned,
-chemistry,u09-4,,routine,personal evidence selection and revision,review of chemistry u08-3. planned only. Use the new selection and scoring schedule.,planned,
-chemistry,u09-4,,term,cellular respiration and photosynthesis as carbon transfers,review of biology u04-2. planned only. Supply paths between life and air.,planned,no
-chemistry,u09-4,,term,uncertainty: what the evidence cannot settle yet,review of science-grade-6 u02-1 day 18. Distinguish observation and response limits.,planned,no
-chemistry,u09-4,,term,rate of change,Day 125. Estimate change per elapsed interval.,planned,yes
-chemistry,u09-4,,term,temperature anomaly,Day 125. Departure from a reference mean.,planned,yes
-chemistry,u09-4,,term,baseline,Day 125. Reference period for comparing temperature or height changes.,planned,yes
-chemistry,u09-4,,term,fitted trend,Day 125. Summary across the observations in one window.,planned,yes
-chemistry,u09-4,,term,climate model,Day 125. A representation used to explore climate under given conditions.,planned,yes
-chemistry,u09-4,,term,scenario,Day 125. A set of assumptions about future conditions.,planned,yes
-chemistry,u09-4,,term,projection,Day 125. A modeled outcome under stated assumptions.,planned,yes
-chemistry,u09-4,,term,forecast,Day 125. An evidence-based account of likely change.,planned,yes
-chemistry,u09-4,,term,thermal expansion,Day 125. Increase in water volume as the ocean warms.,planned,yes
-chemistry,u09-4,,term,tide gauge,Day 125. Instrument tracking sea height relative to land.,planned,yes
-chemistry,u09-4,,term,satellite altimetry,Day 125. Measurement of height from orbit.,planned,yes
-chemistry,u09-4,,case,three tenths of a degree across fifteen years,Day 125. Invented retrieval.,planned,
-chemistry,u09-4,,case,1980 and 2000 starts with a common 2025 end,Days 125 to 127. Use measured annual values.,planned,
-chemistry,u09-4,,case,thermometers through year 20 and conditional output through year 60,E125 only. Invented.,planned,
-chemistry,u09-4,,case,forty-year and twenty-year fits with an extra 0.3 to 0.6 degrees,E126 only. Invented.,planned,
-chemistry,u09-4,,case,two observed windows and very low and very high 2100 sea levels,Day 127. Earlier product with published ranges.,planned,
-chemistry,u09-4,,case,37-year rate of 0.021 and independent coverage,E127 only. Invented trend and short local gauge with published 2100 scenario ranges.,planned,
-chemistry,u09-4,,case,regional extent mistaken for a global temperature,Day 128. Critique.,planned,
-chemistry,u09-4,,case,coastal memo and two ranges over 45 years,E128 only. Invented.,planned,
-chemistry,u09-4,,case,"mountain catchment, tree boundary, fuel inventory and coast",Item 1 only. Invented site.,planned,
-chemistry,u09-4,,case,thaw plots with competing carbon flows and roadside insulation,Item 2 only. Invented site.,planned,
-chemistry,u09-4,,case,three centered means and overlapping 2050 projections,Item 3 only. Invented temperatures plus published ranges.,planned,
-chemistry,u09-4,,case,130 incoming and eleven internally transferred,Day 130. Unscored fresh panels.,planned,
-chemistry,u09-4,,case,snow loss and two signed returns,Day 130. Unscored fresh panels.,planned,
-chemistry,u09-4,,case,0.63 degrees over thirty years with new long-horizon ranges,Day 130. Unscored fresh panels.,planned,
-chemistry,u09-4,,case,powers negative three and negative five,Day 130. Unit 10 readiness only.,planned,
-chemistry,u09-4,,case,concentration from negative seven to negative six,Day 130. Unit 10 readiness only.,planned,
-chemistry,u09-4,,model,measured series with two fitted windows,Day 125. Compare estimates to the original values.,planned,
-chemistry,u09-4,,model,conditional warming and sea-level forecast,Day 127. Link observations to an impact.,planned,
-chemistry,u09-4,,model,"consensus ice budget with radiation, storage, feedback and delay",Day 128. Return to the opening question.,planned,
-chemistry,u09-4,,routine,"check quantity, interval, units, baseline and scenario",Days 125 and 126. Keep references separate.,planned,
-chemistry,u09-4,,routine,test convergence across independent observing methods,Days 127 and 128. Compare instrument reach.,planned,
-chemistry,u09-4,,routine,select revised products before transfer and revise transfer before scoring,Days 129 and 130. Preserve original evidence.,planned,
-chemistry,u09-4,,investigation,observed rates and delayed impacts under different emissions,Days 125 to 128. Use supplied results.,planned,
-chemistry,u09-4,,text,global annual temperature record,Days 125 to 128. Keep reference labels and credits.,planned,
-chemistry,u09-4,,text,2100 sea-level scenarios and persistence evidence,Days 125 to 128. Keep reference labels and credits.,planned,
-chemistry,u09-4,,text,2050 global sea-level table extract,Day 129. Reserve numerical rows.,planned,
+chemistry,u09-4,128,model,computational-model,review of chemistry u05-3. planned only. Supply the stored amount and two changes.; A brick holds what is left over.,written,
+chemistry,u09-4,129,routine,personal evidence selection and revision,"review of chemistry u08-3. planned only. Use the new selection and scoring schedule.; Numbers on three saved papers, and no new answers.",written,
+chemistry,u09-4,130,term,cellular respiration and photosynthesis as carbon transfers,review of biology u04-2. planned only. Supply paths between life and air.; Everyone draws both transfers.,written,no
+chemistry,u09-4,125,term,uncertainty: what the evidence cannot settle yet,"review of science-grade-6 u02-1 day 18. Distinguish observation and response limits.; Limits of measurement and assumption, then response on day 126.",written,no
+chemistry,u09-4,125,term,rate of change,"Day 125. Estimate change per elapsed interval.; Warm-up, a slope triangle with units.",written,yes
+chemistry,u09-4,125,term,temperature anomaly,Day 125. Departure from a reference mean.; Called a difference from a baseline.,written,yes
+chemistry,u09-4,125,term,baseline,Day 125. Reference period for comparing temperature or height changes.; The average for 1951 to 1980.,written,yes
+chemistry,u09-4,125,term,fitted trend,Day 125. Summary across the observations in one window.; Called a fitted line on the page.,written,yes
+chemistry,u09-4,125,term,climate model,Day 125. A representation used to explore climate under given conditions.; Named with the published table.,written,yes
+chemistry,u09-4,125,term,scenario,Day 125. A set of assumptions about future conditions.; Called an emissions path on the page.,written,yes
+chemistry,u09-4,125,term,projection,Day 125. A modeled outcome under stated assumptions.; Nobody has measured it yet.,written,yes
+chemistry,u09-4,125,term,forecast,Day 125. An evidence-based account of likely change.; An If sentence from the table.,written,yes
+chemistry,u09-4,125,term,thermal expansion,Day 125. Increase in water volume as the ocean warms.; Warm water takes up more room.,written,yes
+chemistry,u09-4,125,term,tide gauge,Day 125. Instrument tracking sea height relative to land.; Sea height against the land at one place.,written,yes
+chemistry,u09-4,125,term,satellite altimetry,Day 125. Measurement of height from orbit.; Height of the sea over most of the ocean.,written,yes
+chemistry,u09-4,125,case,three tenths of a degree across fifteen years,Day 125. Invented retrieval.; Warm-up.,written,
+chemistry,u09-4,125,case,1980 and 2000 starts with a common 2025 end,"Days 125 to 127. Use measured annual values.; Graph on day 125, two fits on day 126, used on day 127.",written,
+chemistry,u09-4,125,case,thermometers through year 20 and conditional output through year 60,E125 only. Invented.; Exit only.,written,
+chemistry,u09-4,126,case,forty-year and twenty-year fits with an extra 0.3 to 0.6 degrees,E126 only. Invented.; Exit only.,written,
+chemistry,u09-4,127,case,two observed windows and very low and very high 2100 sea levels,"Day 127. Earlier product with published ranges.; The forecast, drafted alone.",written,
+chemistry,u09-4,127,case,37-year rate of 0.021 and independent coverage,E127 only. Invented trend and short local gauge with published 2100 scenario ranges.; Exit only.,written,
+chemistry,u09-4,128,case,regional extent mistaken for a global temperature,Day 128. Critique.; Launch.,written,
+chemistry,u09-4,128,case,coastal memo and two ranges over 45 years,E128 only. Invented.; Exit only.,written,
+chemistry,u09-4,129,case,"mountain catchment, tree boundary, fuel inventory and coast",Item 1 only. Invented site.; Item 1 only.,written,
+chemistry,u09-4,129,case,thaw plots with competing carbon flows and roadside insulation,Item 2 only. Invented site.; Item 2 only.,written,
+chemistry,u09-4,129,case,three centered means and overlapping 2050 projections,Item 3 only. Invented temperatures plus published ranges.; Item 3 only.,written,
+chemistry,u09-4,130,case,130 incoming and eleven internally transferred,"Day 130. Unscored fresh panels.; Fresh cases, no points.",written,
+chemistry,u09-4,130,case,snow loss and two signed returns,"Day 130. Unscored fresh panels.; Fresh case, no points.",written,
+chemistry,u09-4,130,case,0.63 degrees over thirty years with new long-horizon ranges,"Day 130. Unscored fresh panels.; Fresh cases, no points.",written,
+chemistry,u09-4,130,case,powers negative three and negative five,Day 130. Unit 10 readiness only.; Looking ahead sheet.,written,
+chemistry,u09-4,130,case,concentration from negative seven to negative six,Day 130. Unit 10 readiness only.; Looking ahead sheet.,written,
+chemistry,u09-4,125,model,measured series with two fitted windows,"Day 125. Compare estimates to the original values.; One fit on day 125, two on day 126.",written,
+chemistry,u09-4,127,model,conditional warming and sea-level forecast,Day 127. Link observations to an impact.; The forecast sheet.,written,
+chemistry,u09-4,128,model,"consensus ice budget with radiation, storage, feedback and delay","Day 128. Return to the opening question.; The last drawing, five minutes alone.",written,
+chemistry,u09-4,125,routine,"check quantity, interval, units, baseline and scenario","Days 125 and 126. Keep references separate.; Together, and again on day 126.",written,
+chemistry,u09-4,127,routine,test convergence across independent observing methods,Days 127 and 128. Compare instrument reach.; Tide gauges beside satellites.,written,
+chemistry,u09-4,129,routine,select revised products before transfer and revise transfer before scoring,"Days 129 and 130. Preserve original evidence.; Selection on day 129, revision before scoring on day 130.",written,
+chemistry,u09-4,125,investigation,observed rates and delayed impacts under different emissions,Days 125 to 128. Use supplied results.; Runs to day 128.,written,
+chemistry,u09-4,125,text,global annual temperature record,Days 125 to 128. Keep reference labels and credits.; Credited on the sheet.,written,
+chemistry,u09-4,125,text,2100 sea-level scenarios and persistence evidence,Days 125 to 128. Keep reference labels and credits.; Credited on the sheet.,written,
+chemistry,u09-4,129,text,2050 global sea-level table extract,Day 129. Reserve numerical rows.; Credited on sheet two.,written,
 chemistry,u10-1,,routine,question board,review of science-grade-7 u01-2 day 10. Post one question per person and revisit after each evidence set.,planned,
 chemistry,u10-1,,term,carbon stock and carbon flow: stored amount against yearly rate,review of science-grade-7 u06-4 day 146. Use carbon units on boxes and carbon units per year on arrows.,planned,no
 chemistry,u10-1,,term,cellular respiration and photosynthesis as carbon transfers,review of science-grade-7 u06-4 day 146. Trace opposing arrows.,planned,no

@@ -20,7 +20,7 @@ Invented for practice. A cleared road lets people travel in winter. Snow piles u
 | deep snow | loses little heat | thaws deeper and sinks |
 | snow cleared away | loses much heat | stays frozen |
 
-[[s09-T2d]]
+Invented for practice. (a) Use the road record. Say how the road helps people. (b) Explain what the deep snow beside it does to the ground. (c) Say what you would measure at the thaw site to test whether the change really comes back. Name what you would compare it with.
 
 {work}
 
@@ -32,7 +32,7 @@ Invented for practice. Each value is a ten-year average, compared with one fixed
 |---|---|---|---|
 | Temperature above the fixed level, °C | 0.31 | 0.64 | 1.03 |
 
-[[s09-T3b]]
+Invented for practice. Use the three temperature averages. Find how much the temperature rose from the first average to the last, and over how many years. Then find the rate, with its units.
 
 {small}
 
@@ -42,7 +42,7 @@ Invented for practice. Each value is a ten-year average, compared with one fixed
 |---|---|---|---|
 | What the record shows | 0.5 °C warmer | 9 cm higher | 8 cm higher |
 
-[[s09-T3e]]
+Invented for practice. Use the three records. (a) Say what each number tells you. (b) Say what the satellites add to the one tide gauge. (c) The three records point the same way. Why does that make us surer?
 
 {work}
 
@@ -57,7 +57,7 @@ Published. Likely rise of the world’s sea, compared with the average for 1995 
 | low emissions | 0.16 to 0.25 meters |
 | intermediate emissions | 0.17 to 0.26 meters |
 
-[[s09-T3c]]
+Use the two published ranges for 2050. (a) Someone measures the sea level rise in 2050. Could that one number always tell which emissions path happened? Use the ranges. (b) Name one thing that raises the sea on both paths. (c) Give one reason why each path has a range and not one exact number.
 
 {tall}
 
@@ -69,7 +69,7 @@ Invented for practice. One run of a model. Warming stops in year 0.
 |---|---|---|---|
 | Sea level above the start, centimeters | 40 | 62 | 95 |
 
-[[s09-T3d]]
+(a) A town wants to know its own water level in 2050. Say why the published table is not enough. (b) Use the model run of what happens after warming stops. If warming stopped, would the sea go back down soon? Say how you know.
 
 {work}
 

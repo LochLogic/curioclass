@@ -24,21 +24,21 @@ Invented for practice. A mountain valley and its coast over thirty years.
 
 Gas readings, measured: carbon dioxide let about 0.02 of the infrared through near 2350 inverse centimeters, and about 0.99 near 2000.
 
-[[s09-T1b]]
+Invented for practice. Finish the energy drawing. Use labeled arrows to show what happens to the sunlight that arrives, and how energy leaves as infrared. Label one place that stores energy. Show one way that energy moves from one region to another.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="165" viewBox="0 0 600 165" role="img" aria-label="An unfinished energy drawing. Sunlight arrives at a mountain, land and ocean under a layer of air. Nothing else is drawn." font-family="sans-serif" font-size="15"><rect x="20" y="30" width="560" height="130" rx="8" fill="none" stroke="black" stroke-width="2" stroke-dasharray="7 5"/><path d="M30 120L120 120L190 62L260 120L330 120" stroke="black" stroke-width="2" fill="none"/><path d="M330 120q12 9 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0" stroke="black" stroke-width="2" fill="none"/><path d="M70 5L105 65" stroke="black" stroke-width="2" fill="none"/><path d="M104.3 56.0L105 65L97.5 60.0" stroke="black" stroke-width="2" fill="none"/><text x="100" y="20" text-anchor="start" font-size="13">sunlight</text><text x="300" y="20" text-anchor="middle" font-size="13">space</text><text x="300" y="50" text-anchor="middle" font-size="13">air</text><text x="450" y="149" text-anchor="middle" font-size="13">ocean</text></svg>
 
-[[s09-T1c]]
+Invented for practice. Start just after the carbon dioxide rose, before any warming. Use the gas readings. (a) Say what the added gas does to infrared. (b) Say what happens to the energy stored in Earth. Give the reason.
 
 {small}
 
-[[s09-T1d]]
+Invented for practice. Which explains the warming better, human gas or the Sun? Support your choice with the Sun record and at least two other records on this sheet.
 
 {work}
 
 <div style="break-before:page"></div>
 
-[[s09-T1e]]
+Invented for practice. Use the catchment record. Explain each change. (a) There is more rain and less snow. (b) The glacier got smaller and trees now grow higher up. (c) The sea at the coast rose. Name two things that can raise it.
 
 {tall}
 
@@ -55,10 +55,10 @@ Plots that were warmed thawed deeper. Microbes broke down more old plant materia
 
 Gas facts: microbes give off carbon dioxide. Carbon dioxide absorbs infrared.
 
-[[s09-T2b]]
+Invented for practice. Use the thaw site record. Find how much the carbon released each year changed. Find how much the carbon taken up changed. Then find release minus uptake for both years.
 
 {small}
 
-[[s09-T2c]]
+Invented for practice. Draw how warming changes the thaw site, and how this could come back to change the warming. Use the plots and the gas facts. Then draw what the plants do. Say whether they strengthen or weaken the warming. Last, name one link that the plots did not test.
 
 {tall}

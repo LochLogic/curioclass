@@ -4,7 +4,7 @@ course: chemistry
 unit: 9.4
 version: draft
 credit: ours
-teacher_note: Print one for each student. Collect every copy before the fresh cases.
+teacher_note: Print one for every three students. Students write on blank paper. Collect every copy before the fresh cases.
 ---
 
 # Repair routes
@@ -42,7 +42,3 @@ Invented for practice. Find the first number your teacher wrote, and start there
 Rate = rise ÷ years. It tells about those years only.
 
 **10. What does the tool measure?** Match each tool with one quantity and one place or area.
-
-[[s09-P130-9]]
-
-{work}

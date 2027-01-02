@@ -304,11 +304,11 @@ looking ahead sheet,112,112 114 115,class file,student,readiness.md. Kept apart 
 unit eight question board,103,103 104 110 111,class file,room,Cover for exits and the check.,no
 unit 8 exit tickets,110,110 111 112,folder,student,"The day 110 full-page ticket. It goes back folded on day 111 with its cue numbers, before the folders close, and it is read on day 112.",no
 unit nine question board,113,113 114 116 121 128,class file,room,Cover for exits and the check.,no
-ice record sheet,113,113 116 128,folder,student,ice-record.md. Print on both sides. Side two stays down until every prediction is drawn.,no
-ice budget sheet,113,113 116 122 128,folder,student,ice-budget.md. Print on both sides. The first drawing stays unchanged. Day 116 uses side two.,no
-moving air sheet,114,114,folder,student,moving-air.md. Print on both sides.,no
+ice record sheet,113,113 116 121 128,folder,student,ice-record.md. Print on both sides. Side two stays down until every prediction is drawn.,no
+ice budget sheet,113,113 115 116 121 122 128,folder,student,ice-budget.md. Print on both sides. The first drawing stays unchanged. Day 116 uses side two.,no
+moving air sheet,114,114 121,folder,student,moving-air.md. Print on both sides.,no
 air repair strips,115,115,class file,student,air-repair.md. Mark one part from the day 114 ticket.,no
-sun and light sheet,115,115,folder,student,sun-and-light.md. Print on both sides.,no
+sun and light sheet,115,115 121,folder,student,sun-and-light.md. Print on both sides.,no
 reflection table,116,116,class file,room,reflection-table.md. Paper path for the energy display. Cover the last columns and rows 2 and 3.,no
 short causes sheet,117,117 121,folder,student,short-causes.md. Print on both sides.,no
 warming records sheet,118,118 121 124,folder,student,warming-records.md. Measured data only. Print on both sides.,no
@@ -342,6 +342,7 @@ exit back 128,128,128,class file,student,"exit-128.md. One to a page, behind the
 sheet one,129,129 130,folder,student,"catchment-and-ground.md. Both sides. Issue face down. Item 1, then the first half of item 2.",no
 sheet two,129,129 130,folder,student,"outlook.md. Both sides. Issue face down. The road question of item 2, then item 3.",no
 climate drafts,129,129 130,folder,student,"Student answers on sheet one and sheet two. Cues after day 129, scored after the day 130 revision.",yes 130
-repair routes,130,130,class file,student,repair-routes.md. Collect before the fresh cases.,no
+repair routes,130,130,class file,group,"repair-routes.md. One for every three students, who write on blank paper. Collect before the fresh cases.",no
 fresh cases,130,130,folder,student,"fresh-cases.md. Print one side only and cut apart. One strip for each student, chosen by the first cue number.",no
 looking ahead sheet,130,130 136,class file,student,readiness.md. Kept apart from climate work. Returned at the day 136 repair.,no
+class table of causes,117,117 118 119 120,class file,room,"Cause, what changed and how long. One row a day. Cover for exits. Put away before the day 121 model.",no

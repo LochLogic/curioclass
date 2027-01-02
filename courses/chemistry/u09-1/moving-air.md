@@ -4,7 +4,7 @@ course: chemistry
 unit: 9.1
 version: draft
 credit: ours
-teacher_note: Print on both sides. Students who need a readiness repair do rounds 1 to 3 with you. The others start with Water and air.
+teacher_note: Print on both sides. Everyone works all three rounds. Students who need a readiness repair do them with you.
 ---
 
 # Moving air and water

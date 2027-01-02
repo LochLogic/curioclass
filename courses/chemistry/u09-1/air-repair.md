@@ -17,12 +17,12 @@ Invented for practice. Find the part your teacher marked. Do only that part.
 
 {small}
 
-**2. Moisture.** Moist air goes up. Cross out the wrong words: it spreads out / squeezes in, and it cools / warms.
+**2. Moisture.** Moist air goes up. Cross out the wrong words: it spreads out / squeezes in, it cools / warms, and droplets can form low down / high up.
 
 **3. Return.** Air rises over a warm field and moves to a cool lake. Draw how it gets back.
 
 {small}
 
-**4. Time.** One windy day, or thirty years of wind averages. Which one tells you about climate?
+**4. Time.** One day of heavy snow, or thirty yearly snowfall totals. Which one tells you about climate?
 
 {small}

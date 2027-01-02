@@ -947,8 +947,6 @@ s09-X121,B warms because the gas makes heat.,,,B,Use only for the reasoning show
 s09-X121,C is a change that happens in a few years.,,,D,Use only for the reasoning shown. Keep other gaps in words.
 s09-X122,"This feedback is positive, so it helps the ice.",,,E,Use only for the reasoning shown. Keep other gaps in words.
 s09-X122,"The ice melted, so the loop is finished.",,,I,Use only for the reasoning shown. Keep other gaps in words.
-s09-X123,The dam is a loop because it changes the coast.,,,I,Use only for the reasoning shown. Keep other gaps in words.
-s09-X123,"More erosion is a benefit, because the feedback is positive.",,,E,Use only for the reasoning shown. Keep other gaps in words.
 s09-X124,"The ice melted, so that closes the loop.",,,I,Use only for the reasoning shown. Keep other gaps in words.
 s09-X124,"Ice and temperature changed together, so every arrow is proved.",,,A,Use only for the reasoning shown. Keep other gaps in words.
 s09-X125,The same slope goes on exactly forever.,,,G,Use only for the reasoning shown. Keep other gaps in words.
@@ -1014,13 +1012,11 @@ s09-P118-7,It goes up in trial 1 because the gas makes energy.,,,B,Use only for 
 s09-P118-8,That carbon dioxide absorbs infrared.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s09-P118-9,Nothing is missing.,,,A,Use only for the reasoning shown. Keep other gaps in words.
 s09-P119-1,At the top of the water.,,,,Use only for the reasoning shown. Keep other gaps in words.
-s09-P119-2,Less melts.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s09-P119-3,It makes one summer hotter next year.,,,D,Use only for the reasoning shown. Keep other gaps in words.
 s09-P119-4,It went back up to the Sun.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s09-P119-5,All the plants stay where they were.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s09-P119-6,"Strong Sun, hot, done.",,,,Use only for the reasoning shown. Keep other gaps in words.
 s09-P119-7,"Yes, because the tilt makes summer.",,,D,Use only for the reasoning shown. Keep other gaps in words.
-s09-P119-8,It started in the gas.,,,B,Use only for the reasoning shown. Keep other gaps in words.
 s09-P119-9,The current made it by moving.,,,C,Use only for the reasoning shown. Keep other gaps in words.
 s09-P120-1,They used up all the oxygen.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s09-P120-2,"The rock changed chemically, because it broke.",,,,Use only for the reasoning shown. Keep other gaps in words.
@@ -1034,7 +1030,6 @@ s09-P121-1,"A stopwatch, because it is exact.",,,J,Use only for the reasoning sh
 s09-P121-2,It goes up.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s09-P121-3,"Card 2: the gas brings its own energy, so it goes up.",,,B,Use only for the reasoning shown. Keep other gaps in words.
 s09-P121-4,The Sun and Earth have arrows. All climate changes happen at the same speed.,,,D,Use only for the reasoning shown. Keep other gaps in words.
-s09-P121-5,All of them take about a year.,,,J,Use only for the reasoning shown. Keep other gaps in words.
 s09-P121-6,One strip with both the same length.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s09-P122-1,"Yes, because nothing changes.",,,,Use only for the reasoning shown. Keep other gaps in words.
 s09-P122-2,The arrow from coral to calm water.,,,I,Use only for the reasoning shown. Keep other gaps in words.
@@ -1125,3 +1120,8 @@ s10-R2,"It got smaller, because 6 is less than 7.",,,,Use only for the reasoning
 s09-P114-11,The ice grew because of the cold air. Both are facts.,,,A,Use only for the reasoning shown. Keep other gaps in words.
 s09-P116-10,It began in the gas.,,,B,Use only for the reasoning shown. Keep other gaps in words.
 s09-X130,"I circled the first line, because it came first.",,,,Use only for the reasoning shown. Keep other gaps in words.
+s09-P119-2,The shaded field.,,,,Use only for the reasoning shown. Keep other gaps in words.
+s09-P119-8,"It made 11 units, the ones that go down.",,,B,Use only for the reasoning shown. Keep other gaps in words.
+s09-P121-5,Every record covers about one year.,,,J,Use only for the reasoning shown. Keep other gaps in words.
+s09-X123,The sea wall is a loop because it changes the beach.,,,I,Use only for the reasoning shown. Keep other gaps in words.
+s09-X123,"Losing more sand is a benefit, because the feedback is positive.",,,E,Use only for the reasoning shown. Keep other gaps in words.
