@@ -8,7 +8,7 @@ credit: ours
 ---
 # Year-end check, private key and record
 
-Keep notes, displays, models and feedback away during the three sittings. Give only the printed questions, their records, paper and pencils. Return the day 156 and day 157 work on day 159 and the day 158 work on day 160. Nothing a student wrote stays at school after day 160. Keep this key private.
+Keep notes, displays, models and feedback away during the three sittings. Give only the printed questions, their records, paper and pencils. Return the day 156 and day 157 work on day 159 and the day 158 work on day 160. Nothing a student wrote or recorded stays at school after day 160. On the shorter course route all three sets go back on day 159. Keep this key private.
 
 ## Record on a class list
 
@@ -22,9 +22,9 @@ Mark has it when everything the question needs is there. Mark nearly when one ne
 |---|---|---|---|---|---|---|---|
 | | | | | | | | |
 
-| Writer | Group 159 | Repair | Exit 159 | Group 160 | Repair | Exit 160 |
-|---|---|---|---|---|---|---|
-| | | | | | | |
+| Writer | Letter 156 and second try | Group 159 | Repair | Exit 159 | Group 160 | Repair | Exit 160 |
+|---|---|---|---|---|---|---|---|
+| | | | | | | | |
 
 ## When each paper is marked
 
@@ -32,12 +32,21 @@ Mark has it when everything the question needs is there. Mark nearly when one ne
 |---|---|---|
 | Day 156 | 20 day 156 sets, three minutes each | 60 |
 | Day 157 | 10 day 156 sets and 15 arguments, three minutes each | 75 |
-| Day 158 | 15 arguments at three minutes and 10 day 158 sets at two | 65 |
-| Day 159 | 30 exit slips at 20 seconds and 20 day 158 sets at two minutes | 50 |
+| Day 158 | 15 arguments at three minutes, 10 day 158 sets at two and five to file | 70 |
+| Day 159 | 30 exit slips at 20 seconds, 20 day 158 sets at two minutes and five to file | 55 |
 
-That makes 250 minutes over four evenings. Every argument gets one full scoring before day 159.
+That makes 260 minutes over four evenings. Every argument gets one full scoring before day 159.
 
-Write one cue a sitting. For day 156, name the first question that fell short and the part it lacks. For day 157, underline the first claim, reason or reply that needs work. For day 158, name the first check or step that is missing. Ask a secure writer to narrow the boldest sentence.
+Write one cue a sitting. For day 156, name the first question that fell short, the part it lacks and its letter below. For day 157, underline the first claim, reason or reply that needs work. For day 158, name the first check or step that is missing. Ask a secure writer to narrow the boldest sentence.
+
+## Choosing a letter for the second try
+
+Write the letter of the first question that fell short. Write “secure” if none did. That writer may answer any letter.
+
+- **A** is for question 1. Write, “Ask what moved and who ended up in control.”
+- **I** is for questions 2 and 3. Write, “Look for more than one cause, one about power and one about belief.”
+- **M** is for questions 4 to 6. Write, “Sort the changes into work, rule, population and belief. Give each one its own cause.”
+- **N** is for questions 7 to 9. Write, “Match each idea or thinker to one separate argument.”
 
 ## Choosing a group for day 159
 
@@ -65,11 +74,11 @@ If more than a third of the class share one miss, read that cue to everyone befo
 
 Needed for has it: seven kinds of interaction, each explained by a clue from its note.
 
-**2, roots.** Political: some princes resented money and decisions flowing to Rome, so a break could strengthen their own rule. Religious: many believers were angry that Church officials sold indulgences, which seemed to trade forgiveness for money. Accept other accurate roots, such as rival claims to appoint clergy or earlier calls for reform.
+**2, roots.** Political: some rulers wanted more power over the Church in their own lands. Henry VIII wanted an annulment and an heir, so Parliament made the crown head of the Church in England. Religious: Luther argued that faith saves people and challenged preachers who promised salvation through indulgence letters. Also accept that a prince such as Frederick protected Luther from punishment, which let his ideas spread. Accept other accurate roots, such as princes resenting money sent to Rome.
 
 Needed for has it: one political root and one religious root, each explained.
 
-**3, label.** A. Luther taught that people are saved through faith in God’s grace, not by payment. B. Calvin stressed that God had already chosen who would be saved, and his ideas reached France, Scotland and the Netherlands. C. Printers made many cheap copies, so arguments spread faster. D. Henry VIII wanted his marriage ended and made himself head of the Church in England, so power mattered too. E. Western Christians stayed divided, and rulers and subjects fought religious wars. Accept other accurate corrections, such as Catholic reform or new schools for the last claim.
+**3, label.** A. Luther taught that people are saved through faith in God’s grace, not by payment. B. Calvin taught that God had already chosen who would be saved. C. Printers made many cheap copies, so arguments spread faster. D. Henry VIII wanted his marriage ended and made himself head of the Church in England, so power mattered too. E. Western Christians stayed divided, and rulers and subjects fought religious wars. Accept other accurate corrections, such as Catholic reform or new schools for the last claim.
 
 Needed for has it: five accurate corrections on Luther, Calvin, printing, the Anglican Church and a wider effect.
 
@@ -93,9 +102,9 @@ Needed for has it: two Enlightenment ideals, each tied to words in the passage.
 
 Needed for has it: one earlier change linked to the rise of the Enlightenment.
 
-**9, three thinkers.** Locke argued that government protects natural rights and that people may replace a ruler who violates them. Montesquieu argued that power should be divided so that no one person holds all of it. Rousseau argued that lawful authority comes from the people’s shared will, not from a monarch’s birth. Accept other accurate challenges.
+**9, three thinkers.** Locke would object to jailing critics, because government should protect natural rights such as liberty and people may replace a ruler who violates them. Montesquieu would object to one person making laws and judging cases, because power should be divided. Rousseau would object to birth as the reason to rule, because lawful authority comes from the people’s shared will. Accept other accurate objections tied to the case.
 
-Needed for has it: one accurate challenge to power from each of the three thinkers.
+Needed for has it: one accurate objection from each of the three thinkers, tied to the ruler in the question.
 
 ## Day 157
 
@@ -137,9 +146,21 @@ A pair with A can score only if the writer shows how the sea fight bears on limi
 
 ## Day 159
 
-**Recall.** They shared the risk of loss.
+**Second try A.** Colonization fits best, because the islanders settle on the coast and govern the people there. Migration alone would not put them in control.
 
-Needed for has it: risk or possible loss.
+Needed for has it: colonization, with rule over the people there as the clue.
+
+**Second try I.** Rulers also wanted power over the Church, as Henry VIII did in England. Accept a cause about belief, such as Luther’s challenge to promises about indulgences.
+
+Needed for has it: one accurate cause besides printing.
+
+**Second try M.** Many more Africans were enslaved and forced across the Atlantic, because enslavers wanted workers for sugar plantations. Accept another change in work, rule or belief with its own cause, such as missionaries working to end older customs.
+
+Needed for has it: one change that disease did not cause, with an accurate cause.
+
+**Second try N.** It fits Rousseau best, because he argued that lawful authority comes from the people’s shared will. Montesquieu’s argument was about dividing power.
+
+Needed for has it: Rousseau chosen, with the people’s shared will as the reason.
 
 **Ferry.** The veto gives residents power, because the ruler cannot charge a new fare if they refuse it. It covers fares only. The ferry is a benefit, and the ruler could still change its route or close it.
 
@@ -181,7 +202,7 @@ Needed for has it: an opposing case from the facts, with a strength and a limit.
 
 Needed for has it: the missing villagers’ view or the steward’s interest, and a narrower claim.
 
-**Exit.** The guild ran its own membership, but it shared control of the trade with the prince. The prince set the prices, so the guild could not decide what cloth sold for. Accept another claim that fits both facts with a reason.
+**Exit.** The guild chose its own leaders, but it shared control of the trade with the prince. The prince set the prices, so the guild could not decide what cloth sold for. Accept another claim that fits both facts with a reason.
 
 Needed for has it: a claim that leaves room for both facts, and a reason that links one fact to the new claim.
 
@@ -195,7 +216,7 @@ Needed for has it: a claim that fits both facts, with a reason.
 
 Needed for has it: what moves around what in each view.
 
-**Gate.** The guard made the log while standing at the gate, so the guard could count carts. The poet wrote from another city and heard about them later. The log is the better record.
+**Gate.** The guard made the log while standing at the gate, so the guard could count carts. The poet wrote from another city and did not stand at the gate. The log is the better record.
 
 Needed for has it: both makers compared on how they could know, and the log chosen.
 
@@ -219,6 +240,6 @@ Needed for has it: the daily count chosen and two checks applied to it.
 
 Needed for has it: a question raised by two of the records and a believable further source.
 
-**Exit.** B fits best. Its structure is a list of payments, so it can show what passengers paid. Also accept authority, because the captain took the fares. The poster only promises a price.
+**Exit.** B fits best. Its structure is a list of payments, so it can show what people paid. Also accept authority, because the clerk took the payments. The poster only promises a price.
 
 Needed for has it: the receipt book chosen, and one of the five checks applied to what it records.

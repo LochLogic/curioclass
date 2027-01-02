@@ -15,9 +15,9 @@ In 2022 more than 1.3 million people in Brazil identified as quilombola, members
 
 Johann Blaer led soldiers sent by the Dutch against Palmares. His diary describes one town of 220 houses behind a fence of pointed stakes. It had four blacksmith shops, a church and a large house for council meetings. He wrote that its king ruled strictly. He also wrote that people who ran away were hunted down and killed.
 
-## B. A priest’s chronicle, 1678
+## B. A chronicle, 1678
 
-Antônio da Silva was a priest in Pernambuco. He wrote a long account that praised its governor. The account names the towns of Palmares and describes how town leaders and war leaders worked together. It celebrates an attack in 1677 that destroyed the main towns.
+This long account praised the governor of Pernambuco. Historians think a priest, Antônio da Silva, wrote it. It names the towns of Palmares and describes how town leaders and war leaders worked together. It celebrates an attack in 1677 that destroyed the main towns.
 
 ## C. A peace agreement, 1678
 

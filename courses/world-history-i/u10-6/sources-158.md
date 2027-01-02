@@ -17,11 +17,11 @@ Emperor Jahangir wrote about the events of his reign. In one list of good news h
 
 Curio Class paraphrase of *The Tuzuk-i-Jahangiri*, translated by Alexander Rogers, 1909.
 
-## B. A letter between rulers, dated 1617 in this edition
+## B. A letter between rulers, February 1618
 
 Jahangir wrote to James I, king of England, after receiving his ambassador and gifts. He said he had ordered all his ports to receive English merchants “as the subjects of my friend.” They could live where they chose and have “free liberty without any restraint.” He asked James to send ships with rare goods “fit for my palace.”
 
-Translated letter in James Harvey Robinson, *Readings in European History*, 1906.
+Translated letter in James Harvey Robinson, *Readings in European History*, 1906. Older books date it 1617, because England’s new year then began in March.
 
 ## C. An ambassador’s notes, 1618
 
