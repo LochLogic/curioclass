@@ -13,6 +13,8 @@ Teacher copy. Never post or print for students. Full samples and look-fors are i
 
 **Where does the carbon go?** 725 − 290 = 435 went somewhere else. After the ocean’s 185, about 250 is left. Most of it went into land. The estimates do not add up exactly.
 
+**Day 131 ticket.** If the arrow from the soil is left in, write a small point on the ticket. It is not a gap.
+
 **Stores and moves.**
 
 | Process | Loses | Gains | Speed |
@@ -26,11 +28,11 @@ Teacher copy. Never post or print for students. Full samples and look-fors are i
 | weathering of carbonate rock | rock | ocean | S |
 | burial of sea life | ocean or living things | rock | S |
 
-**Updating a store.** 46. Then per year, 5 and −2. Years cancel, 21 units. 6 and 24. Expression 2 gives 134. 11 units enter each year.
+**Updating a store.** 46. Then per year, 5 and −2. Years cancel, 21 units. 7 and 28. Expression 2 gives 134. 11 units enter each year.
 
 **A practice account.** With 9 into the ocean: fuel 484, air 207, ocean 309, total 1,000.
 
-**My carbon account.** After one year: air 314, ocean 928, soil 243, rock and fuel 745, living things 110. Both totals are 2,340. In: 34, 9, 8, 1, 23. Out: 30, 1, 5, 16, 23, in the order of the sheet.
+**My carbon account.** After one year: air 314, ocean 928, soil 243, rock and fuel 745, living things 110. Burial goes from ocean to rock on this sheet. Both totals are 2,340. In: 34, 9, 8, 1, 23. Out: 30, 1, 5, 16, 23, in the order of the sheet.
 
 **Advice only, day 134.** Write one question for each account.
 

@@ -22,7 +22,7 @@ Invented for practice. Amounts are in billion metric tons of carbon. Nothing cro
 | people burn fuel, to air | 14 | decay in soil, to air | 5 |
 | photosynthesis, from air | 23 | air to ocean, net | 7 |
 | respiration, to air | 15 | weathering, rock to ocean | 2 |
-| dead leaves, to soil | 8 | sea life buried, to rock | 1 |
+| dead leaves, to soil | 8 | burial in sea mud, ocean to rock | 1 |
 
 [[s10-P134-6]]
 

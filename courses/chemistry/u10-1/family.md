@@ -14,7 +14,7 @@ When we burn fuel, where does the carbon go, and what does it change on the way?
 
 All the work is on paper. Students learn to tell a measurement from a projection. Some people feel worried about this topic. Any student may write instead of talk, and nobody has to share opinions or family stories.
 
-Your child can show you a drawing. Ask, “Where does this arrow go next?”
+Your child can make a drawing for you. Ask, “Where does this arrow go next?”
 
 ## Español
 
@@ -22,4 +22,4 @@ Cuando quemamos combustible, ¿adónde va el carbono y qué cambia en el camino?
 
 Todo el trabajo es en papel. Aprenden a distinguir una medición de una proyección. A algunas personas les preocupa este tema. Cualquier estudiante puede escribir en lugar de hablar, y nadie tiene que compartir opiniones ni historias familiares.
 
-Su estudiante puede enseñarle un dibujo. Pregúntele: “¿Adónde va esta flecha después?”
+Su estudiante puede hacerle un dibujo. Pregúntele: “¿Adónde va esta flecha después?”

@@ -309,7 +309,7 @@ from_day,to_day,what,where,minutes,error,note
 130,136,s10-R1 s10-R2,Launch,20,,Ten minutes for each missed part. Comparison and direction are kept apart.
 131,132,s10-X131,Warm-up,2,K,Return privately. Match both ends of one arrow.
 132,133,s10-X132,Warm-up,3,A,Return privately. Sort a stock label and a rate label.
-133,134,s10-X133,Warm-up,2,A,Return privately. Put the years back beside a rate.
+133,134,s10-X133,Warm-up,1,A,Return privately. Put the years back beside a rate.
 134,135,s10-X134,Warm-up,2,K,Return privately. Write the gain that is missing.
 135,136,s10-X135,Warm-up,2,B,Return privately. Draw the ocean path again.
 136,137,s10-X136,Warm-up,2,D,Return privately. Match the scale to the ions.
@@ -328,17 +328,17 @@ from_day,to_day,what,where,minutes,error,note
 140,141,s10-X140 support,On your own,5,K,Trace the carbon to the store that gains it.
 138,139,s10-X138 second support,On your own,5,F,"Projection group, for the next five minutes."
 135,137,s10-X135 support,Share,5,J,Everyone draws the buried part beside the fast return.
-134,135,carbon account sheet,Warm-up,1,,Return privately with one written question.
 134,135,carbon account sheet revision,On your own,15,,Students answer the question and mend the account in a second color. Keep the first version.
-140,141,two claims sheet,Warm-up,1,,Return privately with one written question for each claim.
+140,141,two claims sheet,Warm-up,1,,Return privately with one written question for each claim. Reading takes thirty seconds.
 140,141,two claims sheet revision,On your own,10,,Students mend the weakest link in each claim. No points.
 141,142,s10-X141,opening,0,,"Return face down and privately before class. Close it before selection, with no talk."
 141,143,s10-X141,Groups: return and repair,1,,Check the day 143 repair against the cue on this ticket.
 142,143,scores for s10-T1a,Groups: return and sort,1,,Return the scored carbon account privately.
-142,143,carbon papers s10-T1b s10-T1c s10-T1d s10-T2a s10-T2b s10-T2c s10-T2d s10-T2e s10-T2f s10-T2g s10-T2h s10-T2i s10-T2j,Groups: return and sort,2,,Return both sheets with a cue number and its question beside every gap. The first number sets the route. Give no points yet.
+142,143,carbon papers s10-T1b s10-T1c s10-T1d s10-T2a s10-T2b s10-T2c s10-T2d s10-T2e s10-T2f s10-T2g s10-T2h s10-T2i s10-T2j,Groups: return and sort,2,,Return both sheets with a cue number and its question beside the first gap in each question. The first number sets the route. Give no points yet.
 142,143,carbon papers s10-T1b s10-T1c s10-T1d s10-T2a s10-T2b s10-T2c s10-T2d s10-T2e s10-T2f s10-T2g s10-T2h s10-T2i s10-T2j,Groups: return and repair,5,,Start with the contrast for the first number.
 142,143,carbon papers s10-T1b s10-T1c s10-T1d s10-T2a s10-T2b s10-T2c s10-T2d s10-T2e s10-T2f s10-T2g s10-T2h s10-T2i s10-T2j,On your own: revision,10,,Mend each gap beside the first answer. Collect both sheets before any fresh case opens. Score once after class.
 143,144,scores for s10-T1b s10-T1c s10-T1d s10-T2a s10-T2b s10-T2c s10-T2d s10-T2e s10-T2f s10-T2g s10-T2h s10-T2i s10-T2j,opening,0,,Return the scored folder privately before class.
 143,144,s10-P143-1 s10-P143-2 s10-P143-3 s10-P143-4 s10-P143-5 s10-P143-6 s10-P143-7 s10-P143-8 s10-X143,opening,0,,"Return in the scored folder privately before class, with a next step for any gap. No points."
 143,144,s11-R1,On your own,5,,Map help for students who missed the river forecast.
 143,145,s11-R1 s11-R2,On your own,20,,Ten minutes for each missed part. Forecast and deposits are kept apart.
+134,135,carbon account sheet,On your own,0,,"Return privately with one written question, folded closed. Students read it in the first five minutes of On your own."

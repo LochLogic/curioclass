@@ -13,7 +13,7 @@ Name ____________________   Date __________
 
 Use the northern shore page and your own five systems drawing. You may draw, label or write short notes.
 
-**(a)** Invented for practice. Finish the drawing. Draw one line around the system. Show one thing that crosses the line. Then write what the land, the frozen ground and the water are like at the start.
+**(a)** Invented for practice. Finish the drawing. Draw one line around the system that you will explain. Show one thing that crosses your line. Then write what the land, the frozen ground and the water are like at the start.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="540" height="200" viewBox="0 0 540 200" role="img" aria-label="Five boxes with no line around them: air, plants, frozen ground, ice on hills and shallow sea." font-family="sans-serif" font-size="15"><rect x="15" y="20" width="150" height="42" rx="4" fill="none" stroke="black" stroke-width="2"/><text x="90.0" y="46.0" text-anchor="middle" font-size="14">air</text><rect x="15" y="100" width="150" height="42" rx="4" fill="none" stroke="black" stroke-width="2"/><text x="90.0" y="126.0" text-anchor="middle" font-size="14">plants</text><rect x="15" y="142" width="150" height="42" rx="4" fill="none" stroke="black" stroke-width="2"/><text x="90.0" y="168.0" text-anchor="middle" font-size="14">frozen ground</text><rect x="200" y="100" width="110" height="42" rx="4" fill="none" stroke="black" stroke-width="2"/><text x="255.0" y="126.0" text-anchor="middle" font-size="14">ice on hills</text><rect x="345" y="142" width="150" height="42" rx="4" fill="none" stroke="black" stroke-width="2"/><text x="420.0" y="168.0" text-anchor="middle" font-size="14">shallow sea</text></svg>
 
@@ -23,7 +23,7 @@ Use the northern shore page and your own five systems drawing. You may draw, lab
 
 {work}
 
-**(c)** The shrubs are growing faster. Does that make sure the land stores more carbon? Use the facts or the land chart.
+**(c)** The shrubs are growing faster. Explain why this does not settle whether the tundra stores carbon. Use all three estimates in the tundra row of the land chart, and one fact about growth or soil.
 
 {work}
 

@@ -1141,15 +1141,12 @@ s10-P132-3,"80 is the stock, because it is in the ocean.",,,A,Use only for the r
 s10-P132-4,The sea gains 68 units.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s10-P132-5,Burning: fuel to nothing. Decay: nothing to soil.,,,C,Use only for the reasoning shown. Keep other gaps in words.
 s10-P132-6,"S for burning, because fuel is old.",,,,Use only for the reasoning shown. Keep other gaps in words.
-s10-P132-7,"Entry 1, because leaves do not lose carbon.",,,K,Use only for the reasoning shown. Keep other gaps in words.
 s10-P132-8,Look at the plant.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s10-P132-9,"Store 2, because more moves.",,,,Use only for the reasoning shown. Keep other gaps in words.
 s10-X132,"Living things hold 10 units, because 10 go in each year.",,,A,Use only for the reasoning shown. Keep other gaps in words.
 s10-P133-1,40 + 8 − 5 = 43 units.,,,A,Use only for the reasoning shown. Keep other gaps in words.
 s10-P133-2,The labels are fine.,,,A,Use only for the reasoning shown. Keep other gaps in words.
-s10-P133-3,"43 is right, because 40 + 3 = 43.",,,A,Use only for the reasoning shown. Keep other gaps in words.
 s10-P133-4,(a) years. (b) 20. (c) 14.,,,,Use only for the reasoning shown. Keep other gaps in words.
-s10-P133-5,"6 units after 1 year, and 6 units after 4 years.",,,A,Use only for the reasoning shown. Keep other gaps in words.
 s10-P133-6,"After 5 years, 300 + 14 − 9 = 305 units.",,,A,Use only for the reasoning shown. Keep other gaps in words.
 s10-P133-7,"Number 1, because you multiply first.",,,A,Use only for the reasoning shown. Keep other gaps in words.
 s10-P133-8,24 units enter each year.,,,A,Use only for the reasoning shown. Keep other gaps in words.
@@ -1183,7 +1180,6 @@ s10-P136-3,"Larger, because 9 is more than 8.",,,,Use only for the reasoning sho
 s10-P136-4,"0.2, 0.3 and 1.",,,,Use only for the reasoning shown. Keep other gaps in words.
 s10-P136-5,"Box 1, because 3 is lower than 9.",,,D,Use only for the reasoning shown. Keep other gaps in words.
 s10-P136-6,The hydrogen ion and the carbonate both disappear.,,,,Use only for the reasoning shown. Keep other gaps in words.
-s10-P136-7,"The North Pacific station, because its record is longer. Both arrows go down.",,,D,Use only for the reasoning shown. Keep other gaps in words.
 s10-P136-8,The water will be acid in 2100.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s10-P136-9,It has 10 times as many.,,,D,Use only for the reasoning shown. Keep other gaps in words.
 s10-X136,"B has fewer hydrogen ions, because its pH is lower.",,,D,Use only for the reasoning shown. Keep other gaps in words.
@@ -1205,7 +1201,6 @@ s10-P138-1,"The rain soaks in, and the soil stays.",,,,Use only for the reasonin
 s10-P138-2,"Measured, because it is a map with numbers.",,,F,Use only for the reasoning shown. Keep other gaps in words.
 s10-P138-3,"Yes, 2 fish are gone from each tank.",,,I,Use only for the reasoning shown. Keep other gaps in words.
 s10-P138-4,Carbon comes in from the soil.,,,,Use only for the reasoning shown. Keep other gaps in words.
-s10-P138-5,Yes. More growth always means more storage.,,,G,Use only for the reasoning shown. Keep other gaps in words.
 s10-P138-6,"The hot year, because 44 is more than 40.",,,G,Use only for the reasoning shown. Keep other gaps in words.
 s10-P138-7,"Ice melts, and the sea gains carbon.",,,,Use only for the reasoning shown. Keep other gaps in words.
 s10-P138-8,Salt. Warm. The tides.,,,,Use only for the reasoning shown. Keep other gaps in words.
@@ -1224,7 +1219,6 @@ s10-P139-7,British Columbia: 4.8 degrees more.,,,,Use only for the reasoning sho
 s10-P139-8,"1.4 and 4.4, and they are the same width.",,,,Use only for the reasoning shown. Keep other gaps in words.
 s10-P139-9,Nothing. All places warm the same.,,,H,Use only for the reasoning shown. Keep other gaps in words.
 s10-P139-10,They are the same thing.,,,,Use only for the reasoning shown. Keep other gaps in words.
-s10-P139-11,"It shows the carbon dioxide in the air, going up.",,,A,Use only for the reasoning shown. Keep other gaps in words.
 s10-X139,Every region warms by 2.7.,,,H,Use only for the reasoning shown. Keep other gaps in words.
 s10-X139,These temperatures were measured.,,,F,Use only for the reasoning shown. Keep other gaps in words.
 s10-P140-1,Both were measured.,,,F,Use only for the reasoning shown. Keep other gaps in words.
@@ -1274,3 +1268,9 @@ s11-R2,"Coal is the same everywhere, so dig deeper.",,,,Use only for the reasoni
 s10-P136-10,0.2 and 2. 0.3 and 3. 1 and 1.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s10-P143-9,"I circled both arrows, because both of them move carbon.",,,,Use only for the reasoning shown. Keep other gaps in words.
 s10-P143-10,I copied the line from the sheet.,,,,Use only for the reasoning shown. Keep other gaps in words.
+s10-P132-7,"Entry 1, because plants do not take carbon from the air.",,,K,Use only for the reasoning shown. Keep other gaps in words.
+s10-P133-3,"65 is right, because 55 + 10 = 65.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s10-P133-5,"7 units after 1 year, and 7 units after 4 years.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s10-P136-7,"The North Pacific station, because its record is longer.",,,,Use only for the reasoning shown. Keep other gaps in words.
+s10-P138-5,Nothing else. More leaves always means more stored carbon.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s10-P139-11,"Nothing is wrong, because the line shows the carbon dioxide in the air.",,,A,Use only for the reasoning shown. Keep other gaps in words.

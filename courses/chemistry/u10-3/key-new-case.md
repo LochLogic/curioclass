@@ -38,9 +38,11 @@ The numbers after each gap are the record’s look-for numbers.
 
 - Number 1 is five points, one for each numbered part of the account.
 - The total: a number 0, or a reason that nothing crosses the edge.
-- The plants: a student may use the facts or the chart. Either one earns the second point.
+- The drawing: any line that holds at least the land and the sea water counts, with a true crossing for that line. “pH 8.0” counts as basic water.
+- The air: the first point names what adds carbon and what takes it out. The second compares them. One short sentence can hold both ideas.
+- The tundra: estimates that do not agree, or ranges that cross zero, earn the first point. What limits growth, or what sends carbon back, earns the second. If only the chart is misread, write cue 12 and “On which side of zero is each estimate?”
 - The thaw: carbon dioxide, methane or “carbon” into the air all count.
-- The reader: any two different true reasons count.
+- The reader: any two different true reasons count. The range and the models that differ are one reason.
 - A shell point needs carbonate. “The water is acid” does not earn it.
 
 **Fresh cases.** 1: air +4, total 0. 2: ten times as many, more acidic, still basic. 3: −2. 4: 120, 122, 124 and 120, 119, 118. 5: 105. 6: twice as much. 7: no. 8: 4 less.

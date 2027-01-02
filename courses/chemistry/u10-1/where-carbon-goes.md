@@ -16,7 +16,7 @@ The world, 1850 to 2024. All amounts are in billion metric tons of carbon.
 |---|---|
 | People released, from fuel and from clearing land | about 725 |
 | The air gained | about 290 |
-| The ocean gained | your teacher says this later |
+| A third record: ____________________ | your teacher gives this later |
 
 [[s10-P131-3]]
 
