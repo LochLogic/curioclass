@@ -640,7 +640,27 @@ s05-T2b,The 24 °C reading gives the total energy.,,,F,Use only for this reasoni
 s05-T2b,90 J disappeared.,,,G,Use only for this reasoning. Count a carried error once.
 s05-T2b,"−900 + 720 = −180 J, so 180 J leaves",,,H,Use only for this reasoning. Count a carried error once.
 s05-T3a,A partner’s formula with no expression of the student’s own.,,,,Use only for this reasoning. Count a carried error once.
-s05-T3b,Ledger A is 0 − 90 − 720 = −810 J and ledger B is 0 − 720 = −720 J,,,H,Use only for this reasoning. Count a carried error once.
-s05-T3b,Ledger A is 0 + 90 − 720 − 90 = −720 J,,,I,Use only for this reasoning. Count a carried error once.
+s05-T3b,Ledger A is 0 − 60 − 480 = −540 J and ledger B is 0 − 480 = −480 J,,,H,Use only for this reasoning. Count a carried error once.
+s05-T3b,Ledger A is 0 + 60 − 480 − 70 = −490 J,,,I,Use only for this reasoning. Count a carried error once.
 s05-T3c,"The carrier is sealed, so nothing limits the gain.",,,E,Use only for this reasoning. Count a carried error once.
 s05-T3c,Any energy the account misses was destroyed.,,,G,Use only for this reasoning. Count a carried error once.
+s05-P57-4,The other 30 units are gone for good.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-P58-3,"Both have the same temperature, so both have the same total.",,,D,Use only for the reasoning shown. Keep other gaps in words.
+s05-P58-4,"The jar is closed, so no energy can cross it.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s05-P58-4,The energy was destroyed as the bead cooled.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-P59-5,"The bonds broke, and that made the pouch warm.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P59-5,Breaking the bonds sent out the energy.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P60-2,Breaking a pair releases energy.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P60-2,Forming a pair takes energy in.,,,B,Use only for the reasoning shown. Keep other gaps in words.
+s05-P60-4,"The warmer’s long strip is for breaking, which gives off the warmth.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P60-6,"One bond breaks and one forms, so the changes cancel.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s05-P61-2,"One bond breaks and one forms, so the arrows are the same length.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s05-P61-5,Pulling the pair apart lets energy out.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P61-6,Y–Z sits above the separated atoms because forming it takes energy.,,,B,Use only for the reasoning shown. Keep other gaps in words.
+s05-P62-4,Breaking the bonds inside the particles let out the warmth.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P63-6,The Z–Z bonds broke and gave out energy.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P64-4,"The lid is closed, so no energy can cross it.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s05-P65-4,The energy disappeared as the water cooled.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-P66-4,"Both end at the same temperature, so both have the same energy.",,,D,Use only for the reasoning shown. Keep other gaps in words.
+s05-P67-3,"Both warm by 2 °C, so both gain the same energy.",,,D,Use only for the reasoning shown. Keep other gaps in words.
+s05-P67-4,The missing energy was destroyed.,,,G,Use only for the reasoning shown. Keep other gaps in words.

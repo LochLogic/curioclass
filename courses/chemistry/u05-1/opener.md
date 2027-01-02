@@ -24,6 +24,6 @@ Send the family note. Ask “Where does the energy come from, and where does it 
 
 **Day 62.** Read Pack contents aloud. In the urea pack, separating neighbors costs more energy than the new attractions give back. In the snap pack, particles settle into crystals and energy is released overall. No new substance forms in either pack. Do not use ice, a frozen pouch or a melting graph in examples.
 
-**Exits.** Cover the board, notes and sheets first. Calculators stay out. Days 60 and 61 need their Exit back behind the slip. Sort thirty in ten minutes. If more than ten miss, use the ten-minute action with everyone.
+**Exits.** Cover the board, notes and sheets first. Calculators stay out. Days 60 and 61 need their Exit back behind the slip. Sort thirty in ten minutes. If more than a third of the class is nearly or not yet, use the ten-minute action with everyone.
 
 **Cleanup.** Keep five minutes on days 57 and 59. The teacher directs waste. Wipe trays, clean goggles, take gear off safely and wash hands with soap.
