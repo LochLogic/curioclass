@@ -28,7 +28,7 @@ Plot (0 s, 3 m/s) and (5 s, 8 m/s). Mark the rise and the run and find the slope
 
 ## Controlled comparisons
 
-Use your pull records. Pick two rows with one thing kept the same and mark that column. Which line is steeper? Draw both horizontal forces on one cart. Then suppose the scale reads 0.01 N too high every time. What happens to the spread?
+Use your pull records. Pick two rows with one thing kept the same and mark that column. If effect of mass was your missed part, keep the net force the same. Which line is steeper? Draw both horizontal forces on one cart. Then suppose the scale reads 0.01 N too high every time. What happens to the spread?
 
 {small}
 
