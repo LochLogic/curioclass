@@ -8,7 +8,7 @@ audience: teacher
 ---
 # Private retry checks
 
-A. Only captains documented.
+A. Unknown. Only captains documented.
 
 B. Only harbor transferred.
 
@@ -22,7 +22,7 @@ F. Not shown. Look for events between.
 
 G. Service with exclusion.
 
-H. Fever after truce.
+H. No. Fever came after truce.
 
 I. No. It kept one country out.
 
@@ -38,24 +38,24 @@ N. Civilian workforce.
 
 O. The council ended it to protect fishing.
 
-P. Earlier use documented.
+P. No. Earlier use documented.
 
-Q. Fee omitted.
+Q. No. Fee omitted.
 
-R. Winter.
+R. No. It was neutral until winter.
 
-S. Ten needed.
+S. No. Ten needed.
 
 T. Crew did the digging.
 
-U. Security order only.
+U. No. Security order only.
 
 V. No. Bases constrained.
 
-W. Local action added.
+W. The ruler now claims a right to step in.
 
 X. Permission and labor, for example.
 
-Y. Anger inferred.
+Y. The anger. Only the raised hand was seen.
 
-First trials. Only delegate votes count. Renewal pressures budget decisions. Seek an independent original. No, the diary shows only that the convoy came before the troops. Give feedback after the attempt. Compare the new reasoning with the original without erasing it.
+First trials. The tally shows only what delegates wanted. Renewal pressures budget decisions. Seek an independent original. No, the diary shows only that the convoy came before the troops. Give feedback after the attempt. Compare the new reasoning with the original without erasing it.

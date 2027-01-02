@@ -26,7 +26,7 @@ Record content, warranted evidence and reasoning separately. Use one for present
 
 **s09-E7** Platt intervention and naval base provisions limited Cuban sovereignty. The renewed US occupation of 1906 to 1909 shows that intervention power in use.
 
-**s09-E8** A shorter Atlantic-Pacific route mattered for shipping. US backing for Panama’s separation from Colombia and control over the zone enabled construction that relied on Black West Indian workers, who got lower pay and worse housing. Residents were forced from their towns. Credit either point as the unequal condition.
+**s09-E8** A shorter Atlantic-Pacific route mattered for shipping. US backing for Panama’s separation from Colombia led to US control over the zone. Construction there relied on Black West Indian workers, who got lower pay and worse housing. Extra, never required: Residents were forced from their towns.
 
 **s09-E9** Loans or investments extended commercial and political leverage, sometimes backed by armed force.
 
@@ -34,13 +34,13 @@ Record content, warranted evidence and reasoning separately. Use one for present
 
 **s09-E11** The Lusitania sinking heightened tensions in 1915. Renewed unrestricted submarine warfare threatened shipping and the Zimmermann offer to Mexico raised fears of attack. Wilson appealed to democracy and Congress declared war in 1917. Connect the forecast to submarine pressure. Recall at least three factors independently.
 
-**s09-E12** Wartime travel helped spread influenza worldwide. Estimates of at least 50 million deaths globally and about 675,000 in the US include civilians. Chicago shows illness persisted beyond the armistice into 1920. Incomplete counts and no evidence of a single national origin limit conclusions.
+**s09-E12** Wartime travel helped spread influenza worldwide. Estimates are at least 50 million deaths globally and about 675,000 in the US. Chicago shows illness persisted beyond the armistice into 1920. Incomplete counts and no evidence of a single national origin limit conclusions. Extra, never required: The estimates include civilians.
 
-**s09-E13** The article reports the fire and unknown cause. The editorial presses the editors’ demand for payment. The cartoon argues visually for punishment. The op-ed gives a guest’s call for investigation. Each needs checking.
+**s09-E13** The article reports the fire and unknown cause. The editorial presses the editors’ demand for payment. The cartoon uses exaggeration to give an opinion about the fine. The op-ed gives a guest’s call for investigation. Each needs checking. Credit a reading for the fine or against its size.
 
 **s09-E14** The editorial only asserts that the company is to blame. Check it against an independent inspection or the dock’s records. The worst burning beside the boiler was seen. Coal dust and the engine spark were inferred as causes. The newspaper repeats the inspector, so it adds no second source. Nothing here shows who was at fault. Accept another claim from B with a fitting check.
 
-**s09-E15** The returning segregated 369th fought with French forces in 1918. The caption alone identifies return. Penalties for encouraging military refusal could restrict dissent. Supplies, shipping or credit also sustained allies.
+**s09-E15** The segregated 369th fought in the war in France, for example with French forces in 1918. Penalties for encouraging military refusal could restrict dissent. Supplies, shipping or credit also sustained allies. Extra, never required: The caption alone identifies return.
 
 **s09-E16** Wilson proposed peace aims including freer seas. Negotiations produced compromises including a League to resist aggression. Some senators sought conditions to preserve national decisions. Others rejected any pact. Wilson resisted compromise and votes fell short. The League operated without US membership.
 

@@ -17,7 +17,7 @@ J Explain a detail. A station list leaves out the outer towns. Does it support â
 
 K Size can argue. A giant purse tilts a ballot box. What is the artist arguing?
 
-Y A gesture is visible. A witness reports an angry man with a raised hand. Which part was seen?
+Y Seeing is not guessing. A witness reports an angry man with a raised hand. Which part was guessed?
 
 My corrected link _____________________________________
 

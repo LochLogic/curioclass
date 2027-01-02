@@ -15,7 +15,7 @@ B Leaving differs from transferring. An army leaves a fort. A deed gives a harbo
 
 O Restore local aims. A headline says a foreign envoy ended a pier plan. Minutes show the town council voted no to protect its fishing. Correct the headline.
 
-P Look before building. An earlier plan marks a school beside a proposed canal cut. Was the land empty?
+P Look before building. An earlier map marks a school beside a proposed canal cut. Was the land empty?
 
 T Credits hide work. A plaque names a governor. Crew logs record digging. Who built the canal?
 

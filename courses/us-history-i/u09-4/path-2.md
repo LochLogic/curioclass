@@ -11,7 +11,7 @@ Invented retries. Read only your letter. Explain the contrast, solve the new cas
 
 C Credit can carry conditions. A bank wants receipts before every payment. How does it gain control?
 
-W Identify the actor. An old order warns visitors away. A new one sends local forces on patrol. What changed?
+W Identify the actor. An old order warns outside ships away from nearby ports. A new one lets the same ruler send troops into those ports. What changed?
 
 My corrected link _____________________________________
 

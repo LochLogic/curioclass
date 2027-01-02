@@ -25,7 +25,7 @@ N Look beyond camps. A factory register lists workers absent with illness. Who w
 
 Q Check the signed text. A draft rule has a fee. The signed rule does not mention it. Must anyone pay?
 
-R Separate clocks. Fighting starts abroad in spring. A neutral country joins in winter. When did its own fighting begin?
+R Separate clocks. War starts in spring. A neutral country joins in winter. Was it fighting in spring? Say why.
 
 S Count consent. Eight of fifteen approve under a two-thirds rule. Does it pass?
 

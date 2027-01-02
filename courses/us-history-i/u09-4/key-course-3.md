@@ -135,9 +135,9 @@ Extra, never required: dates, or the name of a treaty.
 
 **3, cotton and cloth.** (a) Cotton growing spread from the older coastal states into the Deep South, such as Mississippi and Alabama. Traders and enslavers sold or marched people there by force, which broke up families. (b) Rhode Island mill owners made rough cloth and sold it to enslavers, who made the people they enslaved wear it. Insurance companies collected payments on policies that covered enslaved people. Also accept bankers, shippers, slave traders or British mill owners.
 
-Needed for full credit: (a) slavery spreading into new cotton lands, with forced sale, forced movement or harder forced labor. (b) how Northern mill owners made money from cotton or cloth, as the notes show, and one more group besides planters with the way it made money.
+Needed for full credit: (a) slavery spreading into new cotton lands, with forced sale, forced movement or harder forced labor. (b) how Northern mill owners made money from cotton or cloth, as the notes show, and one more group besides cotton planters with the way it made money. Sugar, rice or tobacco planters count.
 
-Extra, never required: figures from the notes, or other crops such as rice, sugar and tobacco.
+Extra, never required: figures from the notes.
 
 **4, Jourdon Anderson.** (a) Anderson now earns a wage, while for thirty-two years he was paid nothing. (b) The 13th ended slavery except as punishment for a crime. The 14th made most people born in the United States citizens, including Black Americans, and promised equal protection of the laws. The 15th said the vote could not be denied because of race. (c) Armies wrecked railroads, farms and cities in the South. Factories in the North grew with war orders. The federal government grew stronger, because it could now protect rights inside the states.
 
@@ -239,7 +239,7 @@ Needed for full credit: The count of three fifths tied to more House seats for s
 
 **Group 1, canal.** The crews won a shorter night shift, but only half of them kept their jobs to enjoy it.
 
-Needed for full credit: A claim that says how far and uses both the shorter shift and the lost jobs.
+Needed for full credit: A claim that says how far and uses both the shorter shift and the half hired back.
 
 **Group 2, ferry.** Leaving before dawn let farmers reach the market early, when they could sell more.
 
@@ -251,19 +251,19 @@ Needed for full credit: The next town used as the opposing case, and one limit o
 
 **Group 4, dam.** Most of those who voted wanted the dam. The 25 votes against it and the renters who could not vote made me change “the whole town.”
 
-Needed for full credit: A narrower claim and the fact behind the change.
+Needed for full credit: A narrower claim that fits the record, such as one about those who voted or one that says many but not all, and a fact behind the change. “Most of the town” goes too far, because renters could not vote.
 
 **Marrow Bridge, 1.** The workers won a school, but not a secure one. It opened a year after 1,200 of them signed a petition. Two years later the town cut the classes in half.
 
-Needed for full credit: A claim that says how far, with two facts that fit it.
+Needed for full credit: A claim that says how far, with two facts that fit it. No fact on the list may contradict the claim.
 
 **Marrow Bridge, 2.** The school opened a year after the petition, so the town could have been answering it. In the first year 300 students came, which shows that the demand in the petition was real.
 
-Needed for full credit: Two facts, each with a reason that links it to the claim.
+Needed for full credit: Two facts, each with a reason that links it to the claim. One reason may link both.
 
 **Marrow Bridge, 3.** The owner wrote that he gave the workers the school. He may have paid for it or backed it, so he could know. He also had a reason to take credit, and the petition came first.
 
-Needed for full credit: The owner’s letter as the opposing case, with a strength and a limit.
+Needed for full credit: A case against the claim from the facts, such as the owner’s words or the town’s part, with one strength and one limit of that case.
 
 **Marrow Bridge, 4.** The workers helped win a night school that was soon cut back. The cut from four nights to two in 1911 made me drop the word “lasting.”
 
@@ -305,19 +305,19 @@ Needed for full credit: The answer no, one claim from the page, and a step outsi
 
 Needed for full credit: An expert’s reason and the limit it put on one use of the source.
 
-**3, three sources.** For a question about who counts as “the people,” a student might choose the Seneca Falls Declaration, Douglass’s speech on Dred Scott and the 19th Amendment. Each row names what the source adds and one limit, such as whose voice it leaves out. The 19th Amendment gets the star. It complicates a simple story of progress, because many women still could not vote.
+**3, three sources.** For a question about who counts as “the people,” a student might choose the Seneca Falls Declaration, Douglass’s speech on Dred Scott and the 19th Amendment. Each row names what the source adds and one limit, such as whose voice it leaves out. For example, Douglass’s speech adds a formerly enslaved man’s answer to the Court, but it is one speaker’s view. The 19th Amendment gets the star. It complicates a simple story of progress, because many women still could not vote.
 
-Needed for full credit: Three later sources that bear on the question, each with something it adds and one limit. At least one is starred and does complicate the expected answer.
+Needed for full credit: Three later sources that bear on the question, each with something it adds and one limit. At least one is starred, with how it complicates the expected answer.
 
 **4, trust.** Douglass’s speech. He had been enslaved, and he was answering the Court’s decision in the year it was made.
 
 Needed for full credit: One source, with a reason about what its maker could know.
 
-**5, closing page.** Who counts as “the people” grew wider because shut-out people kept demanding it. The Declaration spoke of all men while it left out many. Douglass used its words against the Dred Scott decision. The 19th Amendment then removed sex as a reason to refuse the vote. My sources do not show how women who were still kept from voting saw 1920.
+**5, closing page.** Who counts as “the people” grew wider because shut-out people kept demanding it. The Declaration spoke of all men while it left out many. Douglass answered the Dred Scott decision by saying it might help bring slavery down. The 19th Amendment then removed sex as a reason to refuse the vote. My sources do not show how women who were still kept from voting saw 1920.
 
 Needed for full credit: An answer to the writer’s own question, one unit 1 source and two later ones, each used as evidence, and something still open.
 
-**6, the log.** No reply has come yet. I would ask who now handles such requests, because the first office may not be the right one.
+**6, the log.** No reply has come yet. I would ask my adult to find out who now handles such requests, because the first office may not be the right one.
 
 Needed for full credit: A next step or a choice to wait, with a reason that fits what the log shows.
 

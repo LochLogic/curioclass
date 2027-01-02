@@ -13,7 +13,7 @@ CDC chronology, 1918. Sketch, west at left. Dots mark reported illness, arrows t
              US → Atlantic → Europe
                       May deployments
 
-Cases also appeared in Europe. New York City required reporting in September. Crowding and movement helped spread illness. Reports missed cases. Civilians and soldiers died, tens of millions worldwide. A third wave came in early 1919.
+From March to September, the US and Europe had scattered cases. New York City required reporting in September. Reports missed cases. Civilians and soldiers died, tens of millions worldwide. A third wave came in early 1919.
 
 _________________________________________________
 
