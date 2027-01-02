@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+
+Read the reworded check questions 18 and 19 on day 154, their keys and the plan's A4 text. Both can be answered from S4 with what was taught, in the eight writing minutes, and neither accepts the two answers day 145 models. Their claims match S4 and the day 143 background on Locke. Fixed in this read: the keys now refuse a restated provision, so one sentence cannot earn questions 18, 19 and 20 together, and question 21 refuses a copied line with nobody named. The evidence page no longer prints a signing year beside question 17. Word counts are updated. The day 155 rows for inheritance and federal power still repair the right points. Left alone: the day 153 board line and the day 152 teacher note teach the general rule, and each exit ticket asks for it in a new case with a second part neither gives. The key changes alter what earns a point, so another reader must read those three keys.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:world-history-i:10.6": {"docs/courses/world-history-i/u10-6.md": "9567f48b5caed302", "courses/world-history-i/u10-6/account.md": "643cde2c43ee5fc5", "courses/world-history-i/u10-6/opener.md": "3ea6332071eac881", "courses/world-history-i/u10-6/panels.md": "b426cef9ef1aa257", "courses/world-history-i/u10-6/repair-1.md": "8de3e31c80278fa9", "courses/world-history-i/u10-6/repair-2.md": "d1518f92094e69ef", "courses/world-history-i/u10-6/repair-3.md": "2dcadfe27c8072f1", "courses/world-history-i/u10-6/repair-4.md": "0c8b83fa37532ae0"}} -->
