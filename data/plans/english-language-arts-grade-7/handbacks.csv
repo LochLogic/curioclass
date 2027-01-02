@@ -213,4 +213,4 @@ from_day,to_day,what,where,minutes,error,note
 109,111,sC-A109a sC-A109b sC-A109c sC-A109d sC-A109e,Groups,4,,"Return answers and question sheet with both articles, one cue and a group number for the day 111 tasks."
 110,112,sC-A110a sC-A110b sC-A110c sC-A110d sC-A110e sC-A110f sC-A110g sC-A110h sC-A110i,Groups,2,,"Return the sheet, answers and word file with one cue and a group number for the day 112 tasks."
 111,112,sC-X111,Groups,1,,Return in the same folder as the day 110 check. Read one cue and fix one line on the slip.
-112,113,sC-X112 sC-P112-5,warm-up,1,,"Each reader fixes one word clue or one description marked on the slip, inside the day 113 warm-up. The unscored poem notes wait in the same folder for the three-minute poem rereading in Teach and take no warm-up time."
+112,113,sC-X112 sC-P112-5,warm-up,1,,"Each reader fixes one word clue or one description marked on the slip, inside the day 113 warm-up. The unscored poem notes wait in the same folder for the three-minute poem rereading in Teach and take no warm-up time. If more than a third miss the meaning or the change, the repair is the first ten minutes of day 114."

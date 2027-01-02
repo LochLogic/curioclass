@@ -5,7 +5,7 @@ author: Curio Class
 year: 2027
 kind: informational
 form: history article
-word_count: 333
+word_count: 336
 use: Day 109, cold reading with The Letter of February 6. Reread on day 111
 days: 109, 111
 rights: Curio Class original
@@ -17,7 +17,7 @@ rights: Curio Class original
 
 Curio Class wrote this article from historical records.
 
-**B1** The village of Morristown, New Jersey, was a small place, with about 250 people and some 70 buildings. Hundreds more people, some of them enslaved, lived in the township around it. In 1776 the village had asked General Washington for troops to protect them. In January 1777 the troops came. Roughly two thousand of them needed places to sleep in and around the town. The army stayed for almost five months.
+**B1** The village of Morristown, New Jersey, was a small place, with about 250 people and some 70 buildings. Hundreds more people lived in the township around it. Some people in the township were enslaved. In 1776 the village had asked General Washington for troops to protect them. In January 1777 the troops came. Roughly two thousand of them needed places to sleep in and around the town. The army stayed for almost five months.
 
 **B2** Families took soldiers into their homes. More than forty men moved into the first floor of the Ford house. Its owner, Jacob Ford Jr., lay gravely ill upstairs. He died that same month.
 
