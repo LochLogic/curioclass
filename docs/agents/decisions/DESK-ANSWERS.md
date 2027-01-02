@@ -3216,3 +3216,14 @@ the minutes given. Any that don't fit get shortened or split. Ordinary pages kee
   6, 120 from grade 7. Kindergarten to grade 2 keep the word limit, because the teacher reads checks aloud.
 - **Not started:** the time checks of written days it opens. They are listed in docs/reviews/owed-notes-2026-12-31.md.
 - **Homes:** LESSON-DAY.md, "Tests and new passages are held by time"; each course's DEFAULTS.md; L302.
+
+## 2027-01-01: One Codex fix round in place of three (Lemay: "this seems pretty straight forward that its a better process")
+
+- **What the run showed.** Over about 60 core sections, the first check by three narrow readers found 11.2 serious faults a
+  section. The two middle checks by one general reader found 2.1 and 1.5, then the three narrow readers found 6.5 in the
+  same sections. The middle checks and their fixes took about 29 percent of the Codex pool.
+- **The change.** Three narrow readers, a fix, the three narrow readers again, the last fix, then Claude's full final read.
+  The two middle rounds are gone. This replaces "Three fix rounds stay" (2026-12-27).
+- **No half-and-half test,** on Lemay's word. The lead still counts serious faults a lesson at the final read, 1.44 in this run,
+  and says so if it rises.
+- **Where.** `CURIO_FIX_ROUNDS=1` in the lane launchers; docs/COURSE-RUN.md.

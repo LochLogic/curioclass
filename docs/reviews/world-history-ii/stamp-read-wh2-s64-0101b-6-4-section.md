@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+
+One line of the section opener changed since the last read: the reminder that pausing costs no marks now runs before days 86 to 92, so it covers the mid-year check. Nothing else in the section's files changed.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:world-history-ii:6.4": {"docs/courses/world-history-ii/u06-4.md": "be5dd27fc4b21f84", "courses/world-history-ii/u06-4/e83.md": "7b29cd0a4a976d38", "courses/world-history-ii/u06-4/e84.md": "56c6735f57f77268", "courses/world-history-ii/u06-4/e85.md": "818b994ff4a3f2b3", "courses/world-history-ii/u06-4/e86.md": "faaa49d7c40c5ae0", "courses/world-history-ii/u06-4/e88.md": "6384759942dac44f", "courses/world-history-ii/u06-4/key-87-1.md": "ea6eb998f3143f6e", "courses/world-history-ii/u06-4/key-87-2.md": "c1be3b6bfae19074", "courses/world-history-ii/u06-4/key-exits.md": "d84e2909f9d7293c", "courses/world-history-ii/u06-4/opener.md": "6957709eb263a872", "courses/world-history-ii/u06-4/packet-87.md": "49ce0aee29812eff", "courses/world-history-ii/u06-4/portfolio-86.md": "929cbdd8ac96ade4", "courses/world-history-ii/u06-4/sources-83.md": "a9630306586ce157", "courses/world-history-ii/u06-4/sources-84.md": "92b3747b61db329c", "courses/world-history-ii/u06-4/sources-85.md": "57f640abb3e7a333", "courses/world-history-ii/u06-4/sources-86.md": "5c414b576ecef487", "courses/world-history-ii/u06-4/sources-88.md": "03c6fcc703e309c0"}} -->

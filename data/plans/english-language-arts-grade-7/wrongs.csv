@@ -610,3 +610,188 @@ s03-P86-4,Just tell residents about training.,,,C,An assertion replaces located 
 s03-P86-5,Choose by speeches because the writer mentions them first.,,,C,An assertion replaces located evidence.
 s03-P86-6,I want a council.,,,O,Facts are listed without explanatory organization.
 s03-P86-7,I liked hearing it better.,,,C,An assertion replaces located evidence.
+s04-X87,Debate.,,,A,A topic is given as the author's purpose.
+s04-X87,They disagreed.,,,B,The author's position is named without its contrast to another position.
+s04-X88,Choose by lot.,,,B,The author's position is named without its contrast to another position.
+s04-X88,The root gives the entire definition.,,,P,A root clue is treated as a complete definition.
+s04-X89,Training.,,,A,A topic is given as the author's purpose.
+s04-X89,Athens is great.,,,B,The author's position is named without its contrast to another position.
+s04-X90,"By lot, by lot, by lot.",,,Y,A single fragment is treated as several pieces of evidence.
+s04-X90,That is false.,,,C,An assertion replaces located evidence.
+s04-X91,History says ten.,,,D,Fiction is treated as historical evidence.
+s04-X91,It helps.,,,C,An assertion replaces located evidence.
+s04-X92,Athens is still great. Nothing else matters.,,,V,New information is ignored when a view is reconsidered.
+s04-X92,Some were excluded somehow.,,,C,An assertion replaces located evidence.
+s04-X93,Slow and quiet.,,,E,A technique is named without explaining its effect.
+s04-X93,I like the voice.,,,F,Preference replaces comparison of versions.
+s04-X94,Best shot.,,,F,Preference replaces comparison of versions.
+s04-X94,Cool close-up.,,,E,A technique is named without explaining its effect.
+s04-X95,Explain duties.,,,B,The author's position is named without its contrast to another position.
+s04-X95,The speaker cut the reason.,,,Q,Delivery changes are misreported as changes to words.
+s04-X96,The sources prove it somewhere.,,,C,An assertion replaces located evidence.
+s04-X96,The first sentence is the only claim.,,,G,An argument omits the opposing claim.
+s04-X97,"Drawing alone, no other proposal.",,,G,An argument omits the opposing claim.
+s04-X97,Mud proves training works.,,,H,Evidence does not support the stated reason.
+s04-X98,Although means the election causes wider access.,,,J,A connective misstates the logical relationship.
+s04-X98,The close needs a new construction plan.,,,L,A conclusion introduces an unsupported proposal.
+s04-X99,They used lots so we must.,,,I,Ancient precedent is treated as proof that a modern policy must work.
+s04-X99,My source says otherwise somewhere.,,,C,An assertion replaces located evidence.
+s04-X100,The door color proves everyone is ready.,,,H,Evidence does not support the stated reason.
+s04-X100,Pike agrees somewhere.,,,C,An assertion replaces located evidence.
+s04-X101,Rebuild every road.,,,L,A conclusion introduces an unsupported proposal.
+s04-X101,"Both benefits fail, so adopt it for those benefits.",,,J,A connective misstates the logical relationship.
+s04-X102,Change the typeface only.,,,M,Cosmetic change is treated as revision of meaning.
+s04-X102,Every resident could vote.,,,R,Residence is equated with assembly voting rights.
+s04-X103,"Reading the editorial, the proposal seemed fair.",,,N,An opening modifier lacks its intended actor as the sentence subject.
+s04-X103,The council will only train volunteers.,,,Z,The unchanged position leaves the requested restriction on recipients unclear.
+s04-X103,Mono- alone defines monarchy.,,,P,A root clue is treated as a complete definition.
+s04-X104,Slow and loud.,,,E,A technique is named without explaining its effect.
+s04-X104,The speaker added a rule.,,,Q,Delivery changes are misreported as changes to words.
+s04-X108,The wind supports the drawing.,,,H,Evidence does not support the stated reason.
+s04-X108,Therefore plant trees.,,,L,A conclusion introduces an unsupported proposal.
+s04-X108,A whisper and louder speech.,,,E,A technique is named without explaining its effect.
+s04-A1,Both are about citizenship.,,,A,A topic is given as the author's purpose.
+s04-A1,B likes diagrams.,,,B,The author's position is named without its contrast to another position.
+s04-A1,Everyone agreed.,,,C,An assertion replaces located evidence.
+s04-A1,One fragment repeated three times.,,,Y,A single fragment is treated as several pieces of evidence.
+s04-A1,Any resident could enroll.,,,R,Residence is equated with assembly voting rights.
+s04-A2,The close-up is best.,,,F,Preference replaces comparison of versions.
+s04-A2,A pause and a wide shot.,,,E,A technique is named without explaining its effect.
+s04-A3,The speaker cut the draft label.,,,Q,Delivery changes are misreported as changes to words.
+s04-A3,I like the voice.,,,F,Preference replaces comparison of versions.
+s04-A4,No other method deserves mention.,,,G,An argument omits the opposing claim.
+s04-A5,Athens did it so we must.,,,I,Ancient precedent is treated as proof that a modern policy must work.
+s04-A5,Mud proves readiness.,,,H,Evidence does not support the stated reason.
+s04-A6,Because elections reveal promises they reveal nothing.,,,J,A connective misstates the logical relationship.
+s04-A7,Opponents are clueless.,,,K,Derision replaces formal style.
+s04-A8,Adopt a new tax never discussed.,,,L,A conclusion introduces an unsupported proposal.
+s04-A9,I repeated one line three times.,,,Y,A single fragment is treated as several pieces of evidence.
+s04-A10,Residence always sufficed.,,,R,Residence is equated with assembly voting rights.
+s04-A11,I finished it.,,,C,An assertion replaces located evidence.
+s04-A12,The speech proves the historical wording.,,,D,Fiction is treated as historical evidence.
+s04-A13,The root alone tells everything.,,,P,A root clue is treated as a complete definition.
+s04-A14,I changed typeface only.,,,M,Cosmetic change is treated as revision of meaning.
+s04-A15,I need no passage.,,,S,Discussion claims are made without preparation.
+s04-A16,We just talked.,,,T,Group discussion is treated as having no shared plan.
+s04-A17,What is for lunch?,,,U,A discussion question does not invite relevant elaboration.
+s04-A18,I ignore your evidence.,,,V,New information is ignored when a view is reconsidered.
+s04-A19,It is a clause.,,,W,A grammatical label replaces an explanation of function.
+s04-A20,I joined everything at random.,,,X,Sentence type is chosen without regard to the relationship among ideas.
+s04-A21,"Checking the schedule, a conflict appeared.",,,N,An opening modifier lacks its intended actor as the sentence subject.
+s04-A22,They combined both lists together.,,,O,Redundancy is treated as added precision.
+s04-P87-1,Everyone living nearby voted.,,,R,Compare the response with the cited passage or practice move.
+s04-P87-2,The neighbor who knew all the details.,,,x,Compare the response with the cited passage or practice move.
+s04-P87-3,The aim is a council.,,,A,Compare the response with the cited passage or practice move.
+s04-P87-4,"A long stay earned a vote, so Ames just celebrates popular power.",,,R,Compare the response with the cited passage or practice move.
+s04-P87-5,Every listener in Athens.,,,R,Compare the response with the cited passage or practice move.
+s04-P87-6,I found a line somewhere.,,,C,Compare the response with the cited passage or practice move.
+s04-P87-7,Her status meant she voted.,,,R,Compare the response with the cited passage or practice move.
+s04-P88-1,Each part defines its whole word.,,,P,Compare the response with the cited passage or practice move.
+s04-P88-2,Only one group could afford the shed for a week.,,,B,This gives Moss’s possible reply instead of the challenge.
+s04-P88-3,The topic is invitations.,,,A,Compare the response with the cited passage or practice move.
+s04-P88-4,Pike wants lots and Moss wants votes. Neither considers another view.,,,B,Compare the response with the cited passage or practice move.
+s04-P88-5,They write for different people somewhere.,,,C,Compare the response with the cited passage or practice move.
+s04-P89-1,Institutions enter.,,,x,Compare the response with the cited passage or practice move.
+s04-P89-2,It turns somewhere near the start.,,,C,Compare the response with the cited passage or practice move.
+s04-P89-3,Poverty keeps him from helping.,,,x,Compare the response with the cited passage or practice move.
+s04-P89-4,The feature is shorter.,,,C,Compare the response with the cited passage or practice move.
+s04-P90-1,An old book.,,,C,Compare the response with the cited passage or practice move.
+s04-P90-2,The candidates vote on their own ages.,,,x,Compare the response with the cited passage or practice move.
+s04-P90-3,The many must include every resident.,,,R,Compare the response with the cited passage or practice move.
+s04-P90-4,She talks about business.,,,C,Compare the response with the cited passage or practice move.
+s04-P91-1,The order is a public record.,,,D,Compare the response with the cited passage or practice move.
+s04-P91-2,It proves every candidate had sore shoulders.,,,D,Compare the response with the cited passage or practice move.
+s04-P91-3,Ames says every young man wanted to give orders.,,,D,Compare the response with the cited passage or practice move.
+s04-P91-4,He changes his mind somewhere.,,,C,Compare the response with the cited passage or practice move.
+s04-P91-5,He just seems nervous.,,,C,Compare the response with the cited passage or practice move.
+s04-P92-1,The part tells me the full meaning.,,,P,Compare the response with the cited passage or practice move.
+s04-P92-2,What was for lunch?,,,U,Compare the response with the cited passage or practice move.
+s04-P92-3,The feature records this vote on grain.,,,D,Compare the response with the cited passage or practice move.
+s04-P92-4,It helps.,,,C,Compare the response with the cited passage or practice move.
+s04-P92-5,I think so.,,,S,Compare the response with the cited passage or practice move.
+s04-P92-6,We talked without a plan.,,,T,Compare the response with the cited passage or practice move.
+s04-P92-7,I still think so.,,,V,Compare the response with the cited passage or practice move.
+s04-P93-1,Ames recorded the family conversation.,,,D,Compare the response with the cited passage or practice move.
+s04-P93-2,The speech is a surviving record.,,,D,Compare the response with the cited passage or practice move.
+s04-P93-3,He adds a sentence about the crowd.,,,Q,Compare the response with the cited passage or practice move.
+s04-P93-4,He slows down.,,,E,Compare the response with the cited passage or practice move.
+s04-P94-1,The printed line says the camera moves overhead.,,,x,Check what the words specify separately from what the image shows.
+s04-P94-2,The stranger moves to keep Meles shaded.,,,x,Compare the response with the cited passage or practice move.
+s04-P94-3,A sharp object means the camera is high.,,,x,Distinguish angle from sharpness.
+s04-P94-4,The film is my favorite.,,,F,Compare the response with the cited passage or practice move.
+s04-P95-1,The joke is somewhere in the text.,,,C,Compare the response with the cited passage or practice move.
+s04-P95-2,She only wants a drawing.,,,B,Compare the response with the cited passage or practice move.
+s04-P95-3,The speaker adds new questions.,,,Q,Compare the response with the cited passage or practice move.
+s04-P95-4,I like the speaker better.,,,F,Compare the response with the cited passage or practice move.
+s04-P91-6,The storm is in the historical record.,,,D,Compare the response with the cited passage or practice move.
+s04-P90-5,An unmarked finished handle.,,,x,Check the chosen moment against the pressure or the three dents in paragraph 26.
+s04-P93-5,I still say everywhere.,,,V,Repeats the claim without weighing the new phrase.
+s04-P93-5,The speech has limits somewhere.,,,C,Names no limiting words or location.
+s04-P93-5,I will look for a line after I speak.,,,S,No supporting citation is ready.
+s04-P93-5,Let us take turns on justice.,,,T,Missing roles and a deadline for testing the claim.
+s04-P93-5,Do you like speeches?,,,U,Does not ask for evidence about the justice claim.
+s04-P93-6,"Every official was chosen by lot, just as I said.",,,V,Ignores the counterexample.
+s04-P93-6,There was an exception somewhere.,,,C,Gives no located evidence for the exception.
+s04-P93-6,I can talk about lots without marking a passage.,,,S,No supporting citation is ready.
+s04-P93-6,I will read and you will check.,,,T,"Roles alone omit a rule, a goal and a deadline."
+s04-P93-6,What did the hill look like?,,,U,Does not ask for evidence about choosing officials.
+s04-P96-1,Both parts give whole definitions.,,,P,Check the response against the named evidence or the stated relationship.
+s04-P96-2,I still think the same because I said it.,,,V,Check the response against the named evidence or the stated relationship.
+s04-P96-3,Everyone knows what he meant.,,,C,Check the response against the named evidence or the stated relationship.
+s04-P97-1,The suggestion proves it works.,,,I,Check the response against the named evidence or the stated relationship.
+s04-P97-2,The paper size proves everyone gets in.,,,H,Check the response against the named evidence or the stated relationship.
+s04-P97-3,It might fail somewhere.,,,C,Check the response against the named evidence or the stated relationship.
+s04-P98-1,The second idea proves the advantage disappears.,,,J,Check the response against the named evidence or the stated relationship.
+s04-P98-2,Choose roof repairs because a theater needs a roof.,,,L,Check the response against the named evidence or the stated relationship.
+s04-P98-3,The comparison guarantees the result.,,,J,Check the response against the named evidence or the stated relationship.
+s04-P99-1,The speech says so somewhere.,,,C,Check the response against the named evidence or the stated relationship.
+s04-P99-2,Voters already used the record.,,,I,Check the response against the named evidence or the stated relationship.
+s04-P99-3,No competing method needs a hearing.,,,G,Check the response against the named evidence or the stated relationship.
+s04-P100-1,The instrument a performer plays settles the invitation question.,,,H,Check the response against the named evidence or the stated relationship.
+s04-P100-2,"Yes, a weekly booking eliminates the need to move scenery every evening.",,,H,The claim ignores nightly clearing. The cast must still move scenery each evening.
+s04-P100-3,I need only my side.,,,G,Check the response against the named evidence or the stated relationship.
+s04-P101-1,One candidate’s answer caused the other.,,,J,Check the response against the named evidence or the stated relationship.
+s04-P101-2,Use a result word for every contrast.,,,J,Check the response against the named evidence or the stated relationship.
+s04-P101-3,I end by requesting new uniforms.,,,L,Check the response against the named evidence or the stated relationship.
+s04-P102-1,Put the whole note in bold.,,,M,Check the response against the named evidence or the stated relationship.
+s04-P102-2,I will enlarge the heading.,,,M,Check the response against the named evidence or the stated relationship.
+s04-P102-3,I changed the font.,,,M,Check the response against the named evidence or the stated relationship.
+s04-P103-1,The root tells us the exact comparison.,,,P,Check the response against the named evidence or the stated relationship.
+s04-P103-2,The singers’ need is the dependent reason.,,,X,Check the response against the named evidence or the stated relationship.
+s04-P103-3,Any position for only keeps the same limit.,,,Z,Check the response against the named evidence or the stated relationship.
+s04-P103-4,It is a clause.,,,W,Check the response against the named evidence or the stated relationship.
+s04-P103-5,I joined the sentences at random.,,,X,Check the response against the named evidence or the stated relationship.
+s04-P103-6,"Checking the schedule, a conflict appeared.",,,N,Check the response against the named evidence or the stated relationship.
+s04-P103-7,They combined both lists together.,,,O,Check the response against the named evidence or the stated relationship.
+s04-P104-1,There is a detail somewhere.,,,C,Check the response against the named evidence or the stated relationship.
+s04-P104-2,I can talk without finding the words.,,,S,Check the response against the named evidence or the stated relationship.
+s04-P104-3,The speaker inserts a new order for jars.,,,Q,Check the response against the named evidence or the stated relationship.
+s04-P104-4,The speaker uses her voice.,,,E,Check the response against the named evidence or the stated relationship.
+s04-P104-5,My view stands because it is mine.,,,V,Check the response against the named evidence or the stated relationship.
+s04-P108-1,The word must describe two equal adjectives.,,,P,Check the response against the named evidence or the stated relationship.
+s04-P108-2,The root gives the entire meaning.,,,P,Check the response against the named evidence or the stated relationship.
+s04-P108-3,I have a better idea somewhere.,,,C,Check the response against the named evidence or the stated relationship.
+s04-P108-4,My new answer has no location or connection.,,,C,Check the response against the named evidence or the stated relationship.
+s04-X98,Only fools would choose elections.,,,K,Derision replaces a precise account of the competing position.
+s04-P98-6,"Candidates need to check their answers, so print them immediately.",,,J,The result link calls for immediate printing when the check requires time before printing.
+s04-P100-4,The Council used lots somewhere in the book.,,,C,Missing location.
+s04-P100-4,That Council proves a drawing would prepare us.,,,I,The precedent cannot guarantee preparation.
+s04-P100-5,The book says they shared.,,,C,"Missing author, paragraph and specific detail."
+s04-P100-5,"It worked in Athens, so it will work here.",,,I,An Athenian practice cannot establish results or a rule for Bellwick.
+s04-P101-4,The door swings out.,,,H,This does not explain outreach.
+s04-P101-4,Someone compares ages.,,,C,Missing location.
+s04-P101-4,Athenian lots prove a perfect mix here.,,,I,No precedent guarantees a particular mix.
+s04-P101-5,Photographs show popularity.,,,H,Misses the written record.
+s04-P101-5,The editorial mentions the sheet somewhere.,,,C,Missing locations.
+s04-P102-4,End by demanding a bigger hall.,,,L,No earlier support.
+s04-P102-4,Contrast. Keep yet.,,,J,The second idea follows from the first.
+s04-P102-4,The sheet is stupid.,,,K,Give a specific objection.
+s04-P102-5,The box calls for new buildings.,,,L,No connection to the proposal.
+s04-P102-5,Declining causes the one-entry rule.,,,J,The order does not establish that cause.
+s04-P102-5,Only fools decline.,,,K,An insult obscures the choice.
+s04-P103-8,Bold the word entry.,,,M,Appearance leaves the entry terms unexplained.
+s04-P103-8,A settled foreigner could vote after several years.,,,R,Residence alone confers no assembly vote.
+s04-P103-9,Underline clerk.,,,M,The role is still unexplained.
+s04-P103-9,Every local eighteen-year-old voted.,,,R,Proximity and age do not meet the stated conditions.
+s04-P101-6,The second sentence gives a contrast.,,,J,Losing rehearsal time follows from moving the scenery.
+s04-P108-5,Position means where someone stands in line.,,,P,Check what the sentence and the reference add to the familiar meaning.
