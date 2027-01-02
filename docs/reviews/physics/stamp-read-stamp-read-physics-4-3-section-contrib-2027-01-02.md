@@ -1,0 +1,14 @@
+STATUS: PASS
+RIPPLE: none
+Line: section physics 4.3
+
+Days 47 to 62 of unit 4, their sheets, tickets, retries, test and keys were read in full by the lead after two rounds of narrow readers and fixes.
+
+- Every keyed number was worked again: the day 48 graph and table, the cart, spring and magnet records, the day 59 tables, the day 60 rows (24 = 15 + 9, 11 = 3 + 6 + 2), and both test cases (36 = 18 + 7 + 2 + 3 + 6, 19 = 7 + 5 + 5 + 2).
+- The blind answer-key read passed: 31 of 31 items agreed.
+- Timed parts add up to 50 minutes a day, and no student gets more than two new printed items a day.
+- Sensitivity: a separate reader found eight points and all were fixed. The magnet day now states a distance of 15 cm from any medical device to everyone, students can use the printed record without asking, and nobody is named on the board for a repair group.
+
+Two small wording points from the key read are logged as open. Not checked: nobody has tried the cart, spring or magnet set-ups on a real bench, and no class has used the lessons.
+
+<!-- read-hashes {"section:physics:4.3": {"docs/courses/physics/u04-3.md": "9891b20278667150", "courses/physics/u04-3/charged-pucks-2.md": "e326bec027b7eb8f", "courses/physics/u04-3/charged-pucks.md": "b3d96ffe21ebcd45", "courses/physics/u04-3/key-account.md": "c7972abaf09dd6fa", "courses/physics/u04-3/opener.md": "2f18de4787a120d9", "courses/physics/u04-3/retry-1.md": "57a794ed81dc6f3e", "courses/physics/u04-3/retry-10.md": "4e217fb973e5ecce", "courses/physics/u04-3/retry-11.md": "04158ebb65dab6e8", "courses/physics/u04-3/retry-2.md": "302f4a8c5bb6a4bf", "courses/physics/u04-3/retry-3.md": "37f6e0fed259814e", "courses/physics/u04-3/retry-4.md": "62b0aabd6f83d4c0", "courses/physics/u04-3/retry-5.md": "1740a73aac2d8e3f", "courses/physics/u04-3/retry-6.md": "d08c4af562b3974d", "courses/physics/u04-3/retry-7.md": "699593bc5257d002", "courses/physics/u04-3/retry-8.md": "bf28a2dffe1d48f5", "courses/physics/u04-3/retry-9.md": "51dce4a3ddc16829", "courses/physics/u04-3/signal-box-2.md": "48883b507d1751cf", "courses/physics/u04-3/signal-box.md": "48f42e6a0afe6f24", "courses/physics/u04-3/slip-57.md": "61f6aad27be7132a", "courses/physics/u04-3/slip-58.md": "65ee63775df932f7", "courses/physics/u04-3/slip-59.md": "e28a70580e164cd9", "courses/physics/u04-3/slip-60.md": "9ce29d570b0905b7", "courses/physics/u04-3/slip-62.md": "36087d06b1639ced", "courses/physics/u04-3/tables-and-drawings.md": "cfd011ac0a668017", "courses/physics/u04-3/two-charged-balls-next.md": "10631d20482d392a", "courses/physics/u04-3/two-charged-balls.md": "eb56d4659160ec21", "courses/physics/u04-3/two-records-one-story.md": "95d6e87e2ffab603", "courses/physics/u04-3/unit-check-words.md": "58f90d09510ef420", "courses/physics/u04-3/what-carries-the-energy.md": "b4f61ecd830a351b"}} -->
