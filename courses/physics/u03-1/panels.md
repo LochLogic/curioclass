@@ -32,7 +32,7 @@ Invented for practice. In each box, write your prediction before you see the ans
 
 {work}
 
-**4. Moon.** The black marks show the moon at equal times. The open marks show where it would be with no pull. Draw an arrow for the change at each mark.
+**4. Moon.** The black marks show the moon at equal times. The open marks show where it would be with no pull. Draw the pull on the moon at each black mark.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="150" viewBox="0 0 640 150" role="img" aria-label="A moon at equal time marks with a straight coasting line beside a curved track" font-family="sans-serif" font-size="13"><circle cx="300" cy="138" r="11" fill="#ddd" stroke="black" stroke-width="2"/><text x="320" y="142" text-anchor="start">Planet</text><circle cx="300" cy="28" r="5"/><circle cx="252.2" cy="39" r="5"/><circle cx="213.8" cy="69.6" r="5"/><circle cx="192.7" cy="113.9" r="5"/><circle cx="251" cy="28" r="4" fill="none" stroke="black" stroke-width="1.5"/><circle cx="202" cy="28" r="4" fill="none" stroke="black" stroke-width="1.5"/><circle cx="153" cy="28" r="4" fill="none" stroke="black" stroke-width="1.5"/><path d="M300 28L130 28" stroke="black" stroke-width="1" fill="none" stroke-dasharray="7 5"/><text x="120" y="20" text-anchor="end">no pull</text><text x="300" y="16" text-anchor="middle">start</text></svg>
 

@@ -16,9 +16,9 @@ Invented for practice. Work on a board first. Copy the finished rows here.
 
 | Center distance | Pull on the test body (N) | Field (N/kg) | Times the first field |
 |---|---|---|---|
-| 10,000 km | 200 | 40 | 1 |
-| 20,000 km | 50 | ______ | ______ |
-| 40,000 km | 12.5 | ______ | ______ |
+| 10,000 km | 60 | 12 | 1 |
+| 20,000 km | 15 | ______ | ______ |
+| 40,000 km | 3.75 | ______ | ______ |
 
 **A small positive charge.** The test charge is +2.0 × 10⁻⁶ C.
 
@@ -56,7 +56,7 @@ Invented for practice. A survey craft tests the space around another planet. At 
 
 {small}
 
-**5.** Circle the part that both rules share. What happens to the electric force divided by the gravitational force when r changes?
+**5.** Circle the part that both rules share. For one pair, the electric force divided by the gravitational force is 500 at 2 m. What is it at 6 m? Why?
 
 F = GMm/r²     F = k × (size of q₁) × (size of q₂)/r²
 

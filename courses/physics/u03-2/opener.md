@@ -20,10 +20,10 @@ Days 36 to 40. Students read field cases, measure orbits and use three patterns 
 
 **Day 38.** The astronomical unit is new today. Say that it is close to Earth’s average distance from the Sun. The two shaded parts have the same area by design. Counts give a range and can’t prove that they match exactly.
 
-**Day 39.** T² = a³ works only for bodies that orbit the Sun, in years and astronomical units. The planet numbers come from published tables and are rounded. Show square and cube roots on a calculator first. A printed table of cubes helps a student without a calculator.
+**Day 39.** T² = a³ works only for bodies that orbit the Sun, in years and astronomical units. The planet numbers come from published tables and are rounded. Show square and cube roots on a calculator first. A student without a cube root key tries cubes, one too small and one too big, and closes in.
 
 **Day 40.** Name the body in the center before choosing a rule. Give the last exact words of each record aloud, such as “same planet”.
 
-**Tickets.** Days 36, 37 and 38 have drawn masters, two to a page. Days 39 and 40 are words only, so cut them as half pages. Students may write on the back. Allow 38 seconds to sort each one (19 minutes). Return each at the next opening. Day 40 has two groups on day 41, one for roots and one for radius and period.
+**Tickets.** Days 36, 37 and 38 have drawn masters, two to a page. Days 39 and 40 are words only, so cut them as half pages. Students may write on the back. Allow 38 seconds to sort each one (19 minutes). Return each at the next opening. On day 41 everyone works on k, and one group works on radius and period.
 
 **When something is wrong.** If a printer changes the size of the page, use the grid. If a group finishes counting late on day 38, give it one part to count and borrow the other count.

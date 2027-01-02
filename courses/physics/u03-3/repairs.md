@@ -22,7 +22,11 @@ Invented for practice. Your teacher will tell you which box and which lines are 
 
 **4.** At 2 m the electric force is 8 N and the gravitational force is 2 N. Find both at 4 m. Divide electric by gravitational each time.
 
-{tall}
+**16.** A probe moves down the page past a planet. The open mark shows where it would be one step later with no pull. Draw the pull on the probe and its real path. What turns it?
+
+**17.** The graph gives a boat’s distance from its channel. North is positive and south is negative. Read it at hour 3. Which side is the boat on, and which way should it steer? A chart said −6 km for hour 3. How far off was the chart?
+
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="180" viewBox="0 0 600 180" role="img" aria-label="On the left a probe moves down the page past a planet on its right, with an open mark one step later. On the right a graph of a boat’s distance from its channel falls in a straight line" font-family="sans-serif" font-size="13"><circle cx="70" cy="20" r="5"/><text x="84" y="25" text-anchor="start">probe now</text><path d="M70 30L70 60" stroke="black" stroke-width="2" fill="none"/><path d="M73.9 51.9L70 60L66.1 51.9" stroke="black" stroke-width="2" fill="none"/><path d="M70 60L70 82" stroke="black" stroke-width="1" fill="none" stroke-dasharray="7 5"/><circle cx="70" cy="90" r="5" fill="none" stroke="black" stroke-width="2"/><text x="58" y="112" text-anchor="start">one step later,</text><text x="58" y="128" text-anchor="start">with no pull</text><circle cx="220" cy="56" r="22" fill="#ddd" stroke="black" stroke-width="2"/><text x="220" y="96" text-anchor="middle">planet</text><path d="M360 22L360 142" stroke="black" stroke-width="0.5" fill="none"/><path d="M387.5 22L387.5 142" stroke="black" stroke-width="0.5" fill="none"/><path d="M415 22L415 142" stroke="black" stroke-width="0.5" fill="none"/><path d="M442.5 22L442.5 142" stroke="black" stroke-width="0.5" fill="none"/><path d="M470 22L470 142" stroke="black" stroke-width="0.5" fill="none"/><path d="M497.5 22L497.5 142" stroke="black" stroke-width="0.5" fill="none"/><path d="M525 22L525 142" stroke="black" stroke-width="0.5" fill="none"/><path d="M552.5 22L552.5 142" stroke="black" stroke-width="0.5" fill="none"/><path d="M580 22L580 142" stroke="black" stroke-width="0.5" fill="none"/><path d="M360 142L580 142" stroke="black" stroke-width="0.5" fill="none"/><path d="M360 132L580 132" stroke="black" stroke-width="0.5" fill="none"/><path d="M360 122L580 122" stroke="black" stroke-width="0.5" fill="none"/><path d="M360 112L580 112" stroke="black" stroke-width="0.5" fill="none"/><path d="M360 102L580 102" stroke="black" stroke-width="0.5" fill="none"/><path d="M360 92L580 92" stroke="black" stroke-width="0.5" fill="none"/><path d="M360 82L580 82" stroke="black" stroke-width="0.5" fill="none"/><path d="M360 72L580 72" stroke="black" stroke-width="0.5" fill="none"/><path d="M360 62L580 62" stroke="black" stroke-width="0.5" fill="none"/><path d="M360 52L580 52" stroke="black" stroke-width="0.5" fill="none"/><path d="M360 42L580 42" stroke="black" stroke-width="0.5" fill="none"/><path d="M360 32L580 32" stroke="black" stroke-width="0.5" fill="none"/><path d="M360 22L580 22" stroke="black" stroke-width="0.5" fill="none"/><text x="360" y="159" text-anchor="middle">0</text><text x="415" y="159" text-anchor="middle">1</text><text x="470" y="159" text-anchor="middle">2</text><text x="525" y="159" text-anchor="middle">3</text><text x="580" y="159" text-anchor="middle">4</text><text x="353" y="147" text-anchor="end">−10</text><text x="353" y="127" text-anchor="end">−8</text><text x="353" y="107" text-anchor="end">−6</text><text x="353" y="87" text-anchor="end">−4</text><text x="353" y="67" text-anchor="end">−2</text><text x="353" y="47" text-anchor="end">0</text><text x="353" y="27" text-anchor="end">+2</text><path d="M360 22L360 142" stroke="black" stroke-width="2" fill="none"/><path d="M360 42L580 42" stroke="black" stroke-width="2" fill="none"/><text x="326" y="12" text-anchor="start">Distance from the channel (km)</text><path d="M360 32L415 62" stroke="black" stroke-width="2.5" fill="none"/><path d="M415 62L470 92" stroke="black" stroke-width="2.5" fill="none"/><path d="M470 92L525 122" stroke="black" stroke-width="2.5" fill="none"/><text x="470" y="175" text-anchor="middle">Time (hours)</text></svg>
 
 ## Fields and laws
 
@@ -32,15 +36,15 @@ Invented for practice. Your teacher will tell you which box and which lines are 
 
 **7.** Many teams find that a spring stretches twice as far with twice the pull. Is this a guess or a law? What supports it?
 
-{tall}
-
 ## Limits and pulls
 
 **8.** A coasting craft lets out a jet of gas for one minute. Mark what its old forecast left out. List what a new forecast needs.
 
 **9.** A 2 kg ball and a 40 kg ball pull on each other with 20 N. Find the acceleration of each.
 
-{work}
+**Work your lines here.** Use plain paper if you need more room.
+
+<div style="height:1.05in;border:1px dashed"></div>
 
 <div style="page-break-before:always"></div>
 

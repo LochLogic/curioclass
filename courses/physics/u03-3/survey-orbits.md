@@ -39,23 +39,21 @@ Invented for practice. A planetary survey. Planet B is a different planet from A
 
 <table style="border:0"><tr><td style="border:0;vertical-align:top"><b>2c</b> Two craft travel in circles around one body. It is not planet A or planet B. Both craft travel counterclockwise. The markers are right, top, left and bottom. Move one marker for each quarter of a period. Craft 1 has a radius of 200,000 km and a period of 3 days. Craft 2 has a radius of 800,000 km. T² grows with the cube of the radius.</td><td style="border:0"><svg xmlns="http://www.w3.org/2000/svg" width="290" height="184" viewBox="0 0 290 184" role="img" aria-label="A circle with markers at the right, top, left and bottom" font-family="sans-serif" font-size="14"><circle cx="140" cy="95" r="62" fill="none" stroke="black" stroke-width="2"/><circle cx="140" cy="95" r="8"/><circle cx="202" cy="95" r="5"/><text x="212" y="100" text-anchor="start">right</text><circle cx="140" cy="33" r="5"/><text x="140" y="24" text-anchor="middle">top</text><circle cx="78" cy="95" r="5"/><text x="68" y="100" text-anchor="end">left</text><circle cx="140" cy="157" r="5"/><text x="140" y="177" text-anchor="middle">bottom</text></svg></td></tr></table>
 
-**2c.i** Find craft 2’s period. Explain how the change in radius leads to it.
+**2c.i** Find craft 2’s period and how many times craft 1’s period it is. Write both on the strip. Explain here how the change in radius leads to it.
 
-<div style="height:0.68in"></div>
+<div style="height:0.5in"></div>
 
-**2c.ii** Craft 2 starts at the top at time 0. Complete its log of times and markers on the strip. Hand in the strip and keep your copy.
-
-<div style="height:0.0in"></div>
+**2c.ii** Craft 2 starts at the top at time 0. Complete its log on the strip. Hand in one half and keep the other.
 
 **2c.iii** Your teacher will hand you a card. Compare your log with it.
 
-<div style="height:0.4in"></div>
+<div style="height:0.35in"></div>
 
 **2c.iv** Someone spaces marks equally along an ellipse and uses them as a clock. Will it work? Explain.
 
-<div style="height:0.40in"></div>
+<div style="height:0.35in"></div>
 
-**2d** A craft is on a planned route. A moon passes close and bends it. Later, dust hits the craft and slows it.
+**2d** A craft is on a planned route. A moon passes close and bends it. Later, a hit of dust from behind speeds it up.
 
 **2d.i** Say what a new forecast must start from after each event.
 
@@ -68,7 +66,7 @@ Invented for practice. A planetary survey. Planet B is a different planet from A
 
 **2d.iii** Compare the planet’s pull on the craft with the craft’s pull on the planet. Explain why it is the craft’s path that bends.
 
-<div style="height:0.50in"></div>
+<div style="height:0.45in"></div>
 
 **2d.iv** Explain how trackers, scientists and engineers each help with the next forecast.
 

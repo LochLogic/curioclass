@@ -13,11 +13,11 @@ Name ____________________   Date __________
 
 Invented for practice. A planetary survey. Treat each pair on its own. Nothing else acts unless a question says so. All numbers are supplied for this survey. Use G = 6.67 × 10⁻¹¹ N·m²/kg². Use k = 9.00 × 10⁹ N·m²/C². For two masses, F = Gm₁m₂/r². For two charges, F = k × (size of q₁) × (size of q₂)/r². F is the size of the force in N. r is the center distance in m. A field’s strength is the force divided by the test mass in kg, or by the positive test charge in C. Give every direction in words.
 
-Planet A and a craft: planet A has a mass of 6.00 × 10²⁴ kg. The craft has a mass of 300 kg. Their centers are 2.00 × 10⁷ m apart.
+Planet A and a craft: planet A has a mass of 6.00 × 10²⁴ kg. The craft has a mass of 300 kg. Their centers are 1.00 × 10⁷ m apart.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="56" viewBox="0 0 600 56" role="img" aria-label="Planet A on the left and a craft on the right" font-family="sans-serif" font-size="14"><circle cx="60" cy="30" r="26" fill="#ddd" stroke="black" stroke-width="2"/><text x="60" y="35" text-anchor="middle">A</text><rect x="440" y="22" width="22" height="16" fill="none" stroke="black" stroke-width="2"/><text x="474" y="35" text-anchor="start">craft</text></svg>
 
-**1a.i** Name the pair and its center distance. Then find the force on the craft. Show your substitution and give a direction.
+**1a.i** Find the force on the craft. Show your substitution and give a direction.
 
 <div style="height:1.1in"></div>
 
@@ -33,7 +33,7 @@ Two dust grains in a vacuum: one grain is +3.00 × 10⁻⁶ C and the other is �
 
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="40" viewBox="0 0 600 40" role="img" aria-label="A positive grain on the left and a negative grain on the right" font-family="sans-serif" font-size="14"><circle cx="60" cy="22" r="15" fill="white" stroke="black" stroke-width="2"/><text x="60" y="28" text-anchor="middle">+</text><circle cx="440" cy="22" r="15" fill="white" stroke="black" stroke-width="2"/><text x="440" y="28" text-anchor="middle">−</text></svg>
 
-**1b.i** Name the pair. Then find the force on the positive grain. Show your substitution, give a direction, and say whether the grains attract or repel.
+**1b.i** Find the force on the positive grain. Show your substitution, give a direction, and say whether the grains attract or repel.
 
 <div style="height:1.15in"></div>
 

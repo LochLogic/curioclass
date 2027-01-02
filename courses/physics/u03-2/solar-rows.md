@@ -29,9 +29,9 @@ Each row uses T² = a³. Work backward to check it. Write right, or fix it.
 | Row | Claim | Your check |
 |---|---|---|
 | 1 | Mercury: a = 0.387 au, so T = 0.241 years. | |
-| 2 | Mars: a = 1.524 au, so T = 3.54 years. | |
+| 2 | An invented body: a = 1.80 au, so T = 5.83 years. | |
 | 3 | Jupiter: T = 11.86 years, so a = 5.20 au. | |
-| 4 | Saturn: T = 29.45 years, so a = 867 au. | |
+| 4 | An invented body: T = 40 years, so a = 1,600 au. | |
 
 {work}
 

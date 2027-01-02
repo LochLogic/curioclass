@@ -42,6 +42,6 @@ F = GMm/r²   G = 6.67 × 10⁻¹¹ N·m²/kg²
 
 {work}
 
-**3.** The large ball is replaced with one of 320 kg at the same center distance. What happens to the pull? Explain with the rule and not only with a number.
+**3.** The large ball is replaced with one of 80 kg at the same center distance. What happens to the pull? Explain with the rule and not only with a number.
 
 {work}

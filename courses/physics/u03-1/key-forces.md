@@ -24,8 +24,8 @@ Teacher copy. Never post or print for students. Answers and scoring for the tick
 | 8 | 4.17 × 10⁻⁹ |
 | 10 | 2.67 × 10⁻⁹ |
 
-The two masses are 50 kg and 80 kg. At 5 m the force is 1.07 × 10⁻⁸ N. Force times distance squared is always close to 267 × 10⁻⁹. The missing mass is 0.75 kg. A ball of 320 kg doubles the pull. Measure between centers.
+The two masses are 50 kg and 80 kg. At 5 m the force is 1.07 × 10⁻⁸ N. Force times distance squared is always close to 267 × 10⁻⁹. The missing mass is 0.75 kg. A ball of 80 kg halves the pull. Measure between centers.
 
 **Size first, then direction.** Board example: +1.0 and +7.0 µC at 0.30 m give 0.70 N, and they repel. Pairs A and C repel. Pairs B and D attract. On the rail, −6.0 and +2.0 µC attract with 10.8 N at 0.10 m, 2.70 N at 0.20 m and 1.20 N at 0.30 m. The missing charge is +5.0 × 10⁻⁶ C.
 
-**One pattern, two fields.** Board example: 54 N ÷ 9 kg = 6 N/kg. Planet: 40, 10 and 2.5 N/kg, which are 1, 1/4 and 1/16 of the first. Charge: 1,800,000, 450,000 and 112,500 N/C, the same parts. Rail field: 5.4 × 10⁶, 1.35 × 10⁶ and 6.0 × 10⁵ N/C, toward the negative charge. Revised case: 48 N ÷ 6 kg = 8 N/kg, so 10 kg feels 80 N.
+**One pattern, two fields.** Board example: 54 N ÷ 9 kg = 6 N/kg. Planet: 12, 3 and 0.75 N/kg, which are 1, 1/4 and 1/16 of the first. Charge: 1,800,000, 450,000 and 112,500 N/C, the same parts. Rail field: 5.4 × 10⁶, 1.35 × 10⁶ and 6.0 × 10⁵ N/C, toward the negative charge. Revised case: 48 N ÷ 6 kg = 8 N/kg, so 10 kg feels 80 N. Number 5: circle 1/r² in both rules. The ratio is 500 at 2 m and still 500 at 6 m, because both forces become one ninth.

@@ -46,6 +46,6 @@ Which start fits better? What does a better fit tell you? What doesn’t it prov
 
 {tall}
 
-**Who does what?** People track the craft, test the rule and plan the next correction. Say how each one could use a difference like yours.
+**Who does what?** Tracking puts a craft 40 km past its forecast. What does each person do next, the tracker, the scientist and the engineer?
 
 {tall}

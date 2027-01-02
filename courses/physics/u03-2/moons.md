@@ -49,6 +49,6 @@ Around one body, with its own number k: T² = ka³
 
 Check each one by working backward. Fix any that don’t match.
 
-**Your orbit model.** Add the body in the center and the units. Then answer the question on the board: which patterns let us predict an orbit?
+**Your orbit model.** Draw your day 38 orbit again. Add the body in the center and the units. Then answer the question on the board: which patterns let us predict an orbit?
 
 {tall}

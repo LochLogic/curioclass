@@ -15,6 +15,8 @@ Name ____________________
 
 Craft 2. Start at the top. Work out the time for one step first.
 
+Craft 2’s period: ________ days, which is ________ times craft 1’s period.
+
 | Step | 0 | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|---|
 | Time (days) | 0 | | | | |
@@ -27,6 +29,8 @@ Craft 2. Start at the top. Work out the time for one step first.
 Name ____________________
 
 Craft 2. Start at the top. Work out the time for one step first.
+
+Craft 2’s period: ________ days, which is ________ times craft 1’s period.
 
 | Step | 0 | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|---|

@@ -14,9 +14,9 @@ Teacher copy, to read aloud from. Read any question in the same words, and expla
 
 Invented for practice. A planetary survey. Treat each pair on its own. Nothing else acts unless a question says so. All numbers are supplied for this survey. Use G = 6.67 × 10⁻¹¹ N·m²/kg². Use k = 9.00 × 10⁹ N·m²/C². For two masses, F = Gm₁m₂/r². For two charges, F = k × (size of q₁) × (size of q₂)/r². F is the size of the force in N. r is the center distance in m. A field’s strength is the force divided by the test mass in kg, or by the positive test charge in C. Give every direction in words.
 
-Planet A and a craft: planet A has a mass of 6.00 × 10²⁴ kg. The craft has a mass of 300 kg. Their centers are 2.00 × 10⁷ m apart.
+Planet A and a craft: planet A has a mass of 6.00 × 10²⁴ kg. The craft has a mass of 300 kg. Their centers are 1.00 × 10⁷ m apart.
 
-1a.i Name the pair and its center distance. Then find the force on the craft. Show your substitution and give a direction.
+1a.i Find the force on the craft. Show your substitution and give a direction.
 
 1a.ii Find planet A’s field at the craft, with its direction.
 
@@ -24,7 +24,7 @@ Planet A and a craft: planet A has a mass of 6.00 × 10²⁴ kg. The craft has a
 
 Two dust grains in a vacuum: one grain is +3.00 × 10⁻⁶ C and the other is −5.00 × 10⁻⁶ C. They are 0.150 m apart.
 
-1b.i Name the pair. Then find the force on the positive grain. Show your substitution, give a direction, and say whether the grains attract or repel.
+1b.i Find the force on the positive grain. Show your substitution, give a direction, and say whether the grains attract or repel.
 
 1b.ii Find the negative grain’s field at the positive grain, with its direction.
 
@@ -62,15 +62,15 @@ Planet A goes around the Sun. Its major axis is 12 au. Its foci are 7.2 au apart
 
 2c Two craft travel in circles around one body. It is not planet A or planet B. Both craft travel counterclockwise. The markers are right, top, left and bottom. Move one marker for each quarter of a period. Craft 1 has a radius of 200,000 km and a period of 3 days. Craft 2 has a radius of 800,000 km. T² grows with the cube of the radius.
 
-2c.i Find craft 2’s period. Explain how the change in radius leads to it.
+2c.i Find craft 2’s period and how many times craft 1’s period it is. Write both on the strip. Explain here how the change in radius leads to it.
 
-2c.ii Craft 2 starts at the top at time 0. Complete its log of times and markers on the strip. Hand in the strip and keep your copy.
+2c.ii Craft 2 starts at the top at time 0. Complete its log on the strip. Hand in one half and keep the other.
 
 2c.iii Your teacher will hand you a card. Compare your log with it.
 
 2c.iv Someone spaces marks equally along an ellipse and uses them as a clock. Will it work? Explain.
 
-2d A craft is on a planned route. A moon passes close and bends it. Later, dust hits the craft and slows it.
+2d A craft is on a planned route. A moon passes close and bends it. Later, a hit of dust from behind speeds it up.
 
 2d.i Say what a new forecast must start from after each event.
 

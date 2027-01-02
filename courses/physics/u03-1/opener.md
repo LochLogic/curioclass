@@ -10,11 +10,13 @@ credit: ours
 
 Days 31 to 35. Send the family note home on day 31. Students predict first, then compare. The Galileo facts are real. Every other case is invented for practice, so say so each time.
 
-**Before day 31.** Write a list from the four questions that students answered on day 30. Hand back the day 30 tickets and the first fifteen question pages on day 31. Hand back the other fifteen at the start of day 32. Put the day 32 groups on a card.
+**Before day 31.** Check the first fifteen question pages from day 30. Hand those back on day 31 with the day 30 tickets.
+
+**Before day 32.** Check the other fifteen pages, and hand them back at the start of day 32. Put four lists on a card, one for each question, for the day 32 groups.
 
 **Day 31.** Give out Where will it be? with side 1 up. Students mark the route before you discuss it. The route drawing uses calculated positions. The inset shows a circle of 1 km and does not show where the craft passed. Students keep the first models in their folders for days 35 and 43.
 
-**Day 32.** Fix a prediction has four boxes, one for each question from day 30. Each student starts with the box for their own need. The ticket is words only, so cut it as a half page.
+**Day 32.** Fix a prediction has four boxes, one for each question from day 30. Everyone does the boxes in order. Sit close to the students who need each one. The ticket is words only, so cut it as a half page.
 
 **Day 33.** Read part 1 of Force and field guide. Measure from center to center. Students use a calculator for powers of ten. Show one entry on the board if calculators differ.
 

@@ -8,9 +8,9 @@ credit: ours
 
 # Teacher key for section 3.3
 
-Teacher copy. Never post or print for students. Answers and scoring for the tickets are in the unit’s answer key.
+Teacher copy. Never post or print for students. There is one exception. On day 46, cut the answers under Repair one part from one copy, one strip for each group. Answers and scoring for the tickets are in the unit’s answer key.
 
-**Where will Venus be?** Venus moves 44.9° in 28 days.
+**Where will Venus be?** Venus moves 44.9° in 28 days. Who does what: the tracker measures again, the scientist looks for what the rule left out, and the engineer plans a push back.
 
 | Days | Start 73° | Ephemeris | Difference | Start 74° | Difference |
 |---|---|---|---|---|---|
@@ -32,7 +32,7 @@ If the ephemeris rows are missing, say that you are using invented rows. Start a
 
 Run A leaves the old forecast at hour 3 and run B at hour 6. At hour 8 run A is at mark 8 by the other way around. One matching place does not mean one route.
 
-Mark the gap. 1. Hour 3 to hour 4, because an engine is pushing. 2. The place and the velocity at hour 4. 3. A new speed may need another path, period and step size. 4. The rule has no third body in it.
+Mark the gap. 1. Hour 3 to hour 4, because an engine is pushing. 2. It also needs the velocity, which is the speed and the direction. One place does not say where the craft goes next. 3. A new speed may need another path, period and step size. 4. The pull of a third body. The rule has only the planet and the craft in it.
 
 **My scout record.** 91 N ÷ 13 kg = 7 N/kg, toward the planet. The two pulls are equal and opposite. Each quarter step is 2.5 hours. The markers are north at 2.5, west at 5, south at 7.5 and east at 10. The comparison to give on day 44 is west at hour 5. A drawing shows the place and the direction. It shows no time unless the student labels it. A good choice names the comparison. One example is “I choose the step table, because it gave west at hour 5 like the comparison, and my drawing had no times.” A drawing with the right times also counts.
 
@@ -40,7 +40,7 @@ Mark the gap. 1. Hour 3 to hour 4, because an engine is pushing. 2. The place an
 
 **Repair one part.**
 
-- Lines 1 to 4, letters A, C, D, E. 1. 16 and 64, so the force is one fourth. 2. The arrows face each other. 3. Both are 6 N, one east and one west. 4. 2 N and 0.5 N. The ratio is 4 both times.
+- Lines 1 to 4, 16 and 17, letters A, C, D, E, B and the day 44 ticket. 1. 16 and 64, so the force is one fourth. 2. The arrows face each other. 3. Both are 6 N, one east and one west. 4. 2 N and 0.5 N. The ratio is 4 both times. 16. The pull points right, toward the planet. The path starts down the page and bends to the right, and misses the open mark. Gravity turns it, and gravity reaches through empty space. 17. 8 km south of the channel. Steer north. The chart was off by 2 km.
 - Lines 5 to 7, letters F, G, H. 5. Only during the 1 s of change. 6. Power supply, drive, changing magnetic field, electric field, motion. 7. A law, because many results support it.
 - Lines 8 and 9, letters O and P. 8. The old forecast left out the jet. The new one needs the time, place and velocity when the jet stops. 9. 10 m/s² and 0.5 m/s².
 - Lines 10 and 11, letters I, L, J. 10. The Sun is one space from one end. The semimajor axis is five spaces long. 11. The slice near the Sun has the longer curve, so the planet is faster there.

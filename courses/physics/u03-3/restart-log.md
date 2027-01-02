@@ -38,7 +38,7 @@ Invented for practice. A craft coasts around the same planet. It fires an engine
 
 {work}
 
-**2.** What must the team know at hour 4 to start a new forecast?
+**2.** At hour 4 one team knows only that the craft is at mark 5. Why can’t it write hour 5?
 
 {work}
 
@@ -46,6 +46,6 @@ Invented for practice. A craft coasts around the same planet. It fires an engine
 
 {tall}
 
-**4.** Gravity from a third body can also change a route without touching the craft. Add that limit too.
+**4.** The craft coasts with no engine and no hit, and still drifts off the forecast. What could the rule have left out? Add that limit too.
 
 {work}

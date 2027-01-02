@@ -26,7 +26,7 @@ Steady or changing? 1. From 3 s to 6 s, because only then is the magnetic field 
 
 Accept counts within 4 of these, and lengths within half a step. The area lies between the two counts, so both parts could be the same size. The counts alone do not prove that they are equal. The line is short near the Sun, so the planet must cover a longer curve to sweep the same area in the same time.
 
-**Which length sets the year?** Row 1 right. Row 2 wrong, because 3.54 is T². T = 1.88 years. Row 3 right. Row 4 wrong, because 867 is a³. a = 9.54 au. Mars with its closest distance gives 1.62 years, so it fails. The semimajor axis gives 1.88. If you use Uranus on the board, T = 84.02 years gives a = 19.18 au.
+**Which length sets the year?** Row 1 right. Row 2 wrong, because 5.83 is T². T = 2.41 years. Row 3 right. Row 4 wrong, because 1,600 is a³. a = 11.7 au. Mars with its closest distance gives 1.62 years, so it fails. The semimajor axis gives 1.88. If you use Uranus on the board, T = 84.02 years gives a = 19.18 au.
 
 Moon Q by either way: T² = 32, so T = 5.66 days. Moon P’s record gives k = 4, so the two ways must agree.
 
