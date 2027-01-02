@@ -28,7 +28,7 @@ Invented for practice. Use the record. Find the change in the air. Then find the
 
 {work}
 
-Invented for practice. Write on the table which stores gave up carbon and which took it in. Say how much the soil gave up. Then compare what came from fuel with the total that the living things and the ocean took in.
+Invented for practice. Write on the table which stores gave up carbon and which took it in. Say how much the soil gave up. Then compare what came from fuel with the total that the living things and the ocean took in. Use numbers.
 
 {work}
 
