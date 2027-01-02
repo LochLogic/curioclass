@@ -9,7 +9,7 @@ slope frames,4,4,folder,student,,no
 cart kit,5,5 6 11,low station,group,"two carts, guarded board and stop, tape, meter stick, stopwatch, camera with checked frame times, and secured loads that bring a cart to 0.75 kg or 1.50 kg in all",no
 eye protection,5,5 6 11,clean bin,room,31 impact-rated pairs with side shields and suitable cleaning wipes,no
 force scale,5,5 6,lab station,group,"reads to about 2.5 N in steps of 0.05 N, checked against a known weight, for live work only",no
-pull records,5,5 6 8 14 15 18,folder,student,,no
+pull records,5,5 6 7 8 14 15 18,folder,student,,no
 path records,7,7,folder,student,,no
 force review,8,8 9,folder,student,,no
 class table,5,5 6 7 8 11 12 13 14 15 16 18,board,room,,no
@@ -21,8 +21,9 @@ mount traces,16,16 18,folder,student,,no
 sheets A and B,17,17 18,private file,student,"Warehouse parcel sled, then Maintenance sleds. Issue separately on day 17",no
 repair panels,18,18,folder,student,,no
 assigned slip,18,18 19,private file,student,one variant per student,no
-lane steps,5,5 6,folder,student,Run the carts. Printed on the back of pull records,no
+lane steps,5,5 6 7 14,folder,student,Run the carts. Printed on the back of pull records,no
 section 1.1 teacher key,1,1 2 3 4,private file,teacher,teacher only. Never post or print for students,no
 section 1.2 teacher key,5,5 6 7 8 9,private file,teacher,teacher only. Never post or print for students,no
 section 1.3 teacher key,10,10 11 12 13 14,private file,teacher,teacher only. Never post or print for students,no
 section 1.4 teacher key,15,15 16 18,private file,teacher,teacher only. Never post or print for students,no
+class cart table,3,3 4,board,room,Steady and changing intervals. Covered at the start of day 4,no

@@ -30,7 +30,7 @@ Correction ___________________________________________
 
 Two more falls end at +0.97 and +0.99 m/s. Write the smallest and largest slope of the three falls. ______ to ______
 
-A fourth fall ends at +0.70 m/s. Someone says it agrees with the same net force as well as the others do. Keep the reading, and test the claim with mass × slope.
+A fourth fall ends at +0.70 m/s. Someone says it agrees with the same net force as well as the others do. Test that claim with mass × slope. Then say what should happen to the reading.
 
 Evidence ___________________________________________
 

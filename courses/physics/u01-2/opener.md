@@ -16,13 +16,15 @@ Days 5 to 9. Change the pull at one mass, then the mass at one net force. Save e
 
 **Set the pull.** Resistance comes first, at a slow steady speed. It may be 0.15 to 0.60 N at 1.50 kg, and about half that at 0.75 kg. Pull = resistance + the net force you want. For 0.29 N of resistance and a net force of 0.30 N, pull at 0.60 N.
 
-**Share the reading.** The timekeeper films the lane from the side. At the start of On your own, each of the five works out one run from the frames and one person takes two. Everyone copies all six into the table.
+**Share the reading.** The timekeeper films the lane from the side. At the start of On your own, each of the five works out one run from the frames, with a calculator. For the sixth run, one student takes the early window, another takes the late one, and the recorder divides. Everyone copies all six into the table.
 
 **Day 5, what to expect.** At 1.50 kg, net forces of 0.30 and 0.75 N give about 0.20 and 0.50 m/s². The run takes about 2.8 s and then 1.8 s.
 
 **Day 6, what to expect.** At a net force of 0.45 N, 0.75 kg gives about 0.60 m/s² and 1.50 kg about 0.30 m/s². The run takes about 1.6 s and then 2.3 s. These numbers are calculated, not tried on a bench. Real wheels will differ.
 
-**If there is no clear difference,** check the scale zero and measure the resistance again. Then hold the pull steadier, and raise the larger net force to 0.90 N on day 5. If the next pair also fails, use the records for the whole comparison. Never mix a class time with a supplied force.
+**If there is no clear difference.** After one run of each setting, compare the two times from the start to 0.80 m on the film. If they look alike on day 5, check the scale zero, measure the resistance again, hold the pull steadier and raise the larger net force to 0.90 N. Run a new pair and then one more of each. If the new pair also looks alike, use the records for the whole comparison. On day 6 there is no time for a second pair, so go straight to the records. Never mix a class time with a supplied force.
+
+**Records rooms.** Teams choose a pair, find the accelerations, ask for a fourth reading and then test a second pair. They need two minutes of Clean-up, and the other three go to On your own. A team with one kit keeps its own readings and the supplied ones in separate tables.
 
 **When something is wrong.** Stop all lanes for a loose load, a shaking board or an escaped cart. Nobody reaches into a lane until every cart is still. Fix it only if you can do so in a minute, or move the class to the records. If eye protection is short, the whole class uses the records. If a cart hits someone, stop, check the student and follow the school’s first aid steps.
 

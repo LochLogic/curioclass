@@ -12,11 +12,11 @@ Days 10 to 14. Return to Two trails on the rink. Ask “What could we add up tha
 
 **Day 10.** Students measure the gaps and try three sums: speeds, velocities and mass times velocity with signs. Let them find which one works. Name it momentum only after that.
 
-**Before day 11.** Use the same six guarded lanes, loads and eye protection as day 5. Only the teacher cuts and fits the soft bumpers. Cart A is 1.50 kg and cart B is 0.75 kg in all. Try one slow run in every lane. Everyone wears impact protection with side shields from set-up until the carts are put away.
+**Before day 11.** Use the same six guarded lanes, loads and eye protection as day 5. Only the teacher cuts and fits the soft bumpers. Do that and load the carts the day before. Cart A is 1.50 kg and cart B is 0.75 kg in all. Try one slow run in every lane. Everyone wears impact protection with side shields from set-up until the carts are put away.
 
 **Day 11, what to expect.** Push A at about 0.6 m/s. Cart A loses a third or more of its momentum and B gains nearly the same amount. The pair’s total falls by about 5 to 20 percent, because friction acts on both carts between the windows. So “each cart changes a lot and the total changes a little” is the honest result. It is calculated, not tried on a bench.
 
-**If the result is not clear,** look at the windows first. Each should be at least 0.20 s and start just clear of contact. Next check that the track is level and the wheels turn freely. Then run again a little faster, never above a walking pace. If the pair still loses more than a quarter, use the records for every trial.
+**If the result is not clear.** After trial 1, hear cart A’s velocity before and after. If they look alike, look at the windows first. Each should be at least 0.20 s and start just clear of contact. Next check that the track is level and the wheels turn freely. Then run trials 2 and 3 a little faster, never above a walking pace. Teams find the pair’s loss in On your own. If it is more than a quarter, they keep their table, say so, and work from the records.
 
 **Share the reading.** Three trials need nine velocities, because cart B starts at rest. Each person works out one or two from the frames, and the team checks the signs together.
 
@@ -25,6 +25,8 @@ Days 10 to 14. Return to Two trails on the rink. Ask “What could we add up tha
 **When something is wrong.** Stop all lanes for a loose load, a shaking board, a loose bumper or an escaped cart. Nobody reaches in until every cart is still. Use the records if it cannot be fixed in a minute, or if eye protection is short. If a cart hits someone, stop, check the student and follow the school’s first aid steps.
 
 **Days 12 and 13.** Two views of contact has one side for each day. Day 13 prints one invented trial, so every student can change the observer even after a measured day 11.
+
+**Records rooms, day 11.** Students work out trial 1 alone, compare, and then ask for the fourth trial. They need two minutes of Clean-up, and the other three go to On your own.
 
 **Day 14.** Tell students the invented push lasted 0.75 s from rest, with negligible outside horizontal force. They put the first drawing beside a cart comparison and a collision total. Keep first drawings unchanged.
 

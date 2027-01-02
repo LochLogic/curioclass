@@ -18,7 +18,7 @@ Invented for practice. Each box is one frame, 0.05 s after the last. The carts t
 
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="56" viewBox="0 0 560 56" role="img" aria-label="Eleven numbered frames from 0 to 10. Frames 4, 5 and 6 are gray." font-family="sans-serif" font-size="14"><rect x="12" y="10" width="48" height="36" fill="none" stroke="black" stroke-width="2"/><text x="36" y="33" text-anchor="middle">0</text><rect x="60" y="10" width="48" height="36" fill="none" stroke="black" stroke-width="2"/><text x="84" y="33" text-anchor="middle">1</text><rect x="108" y="10" width="48" height="36" fill="none" stroke="black" stroke-width="2"/><text x="132" y="33" text-anchor="middle">2</text><rect x="156" y="10" width="48" height="36" fill="none" stroke="black" stroke-width="2"/><text x="180" y="33" text-anchor="middle">3</text><rect x="204" y="10" width="48" height="36" fill="#ccc" stroke="black" stroke-width="2"/><text x="228" y="33" text-anchor="middle">4</text><rect x="252" y="10" width="48" height="36" fill="#ccc" stroke="black" stroke-width="2"/><text x="276" y="33" text-anchor="middle">5</text><rect x="300" y="10" width="48" height="36" fill="#ccc" stroke="black" stroke-width="2"/><text x="324" y="33" text-anchor="middle">6</text><rect x="348" y="10" width="48" height="36" fill="none" stroke="black" stroke-width="2"/><text x="372" y="33" text-anchor="middle">7</text><rect x="396" y="10" width="48" height="36" fill="none" stroke="black" stroke-width="2"/><text x="420" y="33" text-anchor="middle">8</text><rect x="444" y="10" width="48" height="36" fill="none" stroke="black" stroke-width="2"/><text x="468" y="33" text-anchor="middle">9</text><rect x="492" y="10" width="48" height="36" fill="none" stroke="black" stroke-width="2"/><text x="516" y="33" text-anchor="middle">10</text></svg>
 
-Four windows are offered: 1 to 3, 3 to 5, 5 to 7 and 7 to 9.
+Four windows are offered: 1 to 3, 3 to 5, 5 to 7 and 7 to 9. This example is short. With the carts, each window is at least 0.20 s.
 
 Before ______ After ______ Why the other two fail ________________________
 
@@ -26,7 +26,7 @@ Before ______ After ______ Why the other two fail ________________________
 
 ## Records
 
-Invented for practice. These are velocities against the track, with right positive. Cart A is 0.30 kg and cart B is 0.50 kg. In every trial A goes from +0.40 to -0.05 m/s. B starts at rest. It leaves at +0.26, then +0.27, then +0.28 m/s. You may ask for a fourth trial.
+Invented for practice. These are velocities against the track, with right positive. Cart A is 0.30 kg and cart B is 0.50 kg. In every trial A goes from +0.40 to -0.05 m/s. B starts at rest. It leaves at +0.26, then +0.27, then +0.28 m/s. Work out trial 1 alone, and compare with your team. Then ask for a fourth trial, and say whether rounding explains its change.
 
 <div style="page-break-before:always"></div>
 
