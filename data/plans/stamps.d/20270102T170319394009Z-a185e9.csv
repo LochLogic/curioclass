@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+frame:chemistry,docs/courses/chemistry/frame.md,997f30fadd53cebc,2027-01-02,docs/reviews/chemistry/stamp-read-chem-frame-check3.md,Claude contributor read,pass,delta,,prog:science:10=data/progressions/science.csv#10@a2ec83d3fd9e66e6,,
