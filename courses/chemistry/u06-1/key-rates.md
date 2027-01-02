@@ -16,7 +16,7 @@ Teacher copy. Never post or print for students. Sample answers for the tickets a
 
 **Temperature plan notes.** Keep 52 s. Flag 38 to 44 s. Repeat the late stop, and repeat the trial with no starting temperature.
 
-**Equal finish.** At 10 mL, read about 6 s warm and 14 s cool. Accept close readings at any height. The point at 20 s and 13 mL fits the cool curve.
+**Equal finish.** At 10 mL, read about 6 s warm and 14 s cool. Accept close readings at any height. The point at 20 s and 12.5 mL fits the cool curve.
 
 **Collision frames.** Start, 8 collisions and 2 past the line. Warmer, 11 and 5, so more collisions and a larger share. Half again as many partners, 12 and 3, so more collisions and the same share.
 

@@ -25,7 +25,7 @@ Invented for practice.
 | 2. Take ammonia out | just after | ______ | ______ | ______ | ______ |
 | 2. Take ammonia out | from then to later | ______ | ______ | ______ | ______ |
 
-In run 1, why do more forward reactions happen at first? ________________________________
+In run 1, which reaction is faster at first? Why? ________________________________
 
 **3. Two traces from run 2.** Label both axes of each graph. Write which place each trace describes.
 

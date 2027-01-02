@@ -16,7 +16,7 @@ Teacher copy. Never post or print for students. Full samples and look-fors are i
 
 **Both board questions.** In warm water particles move faster, collide more often and more often have enough energy. In the vessel, forward and reverse reactions reach equal rates, so the amounts stay steady. The factory must also supply hydrogen.
 
-**Design record.** Just after the change, 13 X₂, 4 Y₂ and 4 XY. At the new equilibrium, 12, 3 and 6. Both have 30 X and 12 Y atoms. For the 30 X₂ option, 34, 4, 4 and then 32, 2, 8, with 72 X and 12 Y atoms.
+**Design record.** Just after the change, 13 X₂, 4 Y₂ and 4 XY. At the new equilibrium, 12, 3 and 6. Both have 30 X and 12 Y atoms. For the 30 X₂ option, 34, 4, 4 and then 32, 2, 8, with 72 X and 12 Y atoms. For the catalyst, 4, 4 and 4 both times, with 12 X and 12 Y atoms, and both rates rise equally.
 
 **Cards for day 87.** Copy these two cards, cut them out and keep them face down. They are the only part of this page that students see.
 

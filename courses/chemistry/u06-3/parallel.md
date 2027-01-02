@@ -7,7 +7,7 @@ credit: ours
 teacher_note: Cut apart so each learner gets one strip, folded. Route 1 takes strip 1, route 2 strip 2, route 3 strip 3 and route 4 strip 4. Students with no row numbers take strip 4.
 ---
 
-# Parallel strips
+# Rate and balance strips
 
 **Strip 1.**   Name ____________________
 

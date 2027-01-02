@@ -32,7 +32,7 @@ My choice, and why the limit comes first ________________________________
 
 **3. Two-way reaction.** N₂ + 3H₂ ⇌ 2NH₃. Predict each strip before it opens.
 
-| Interval | My prediction. Which amounts will rise, fall or stay? | Forward ticks | Reverse ticks |
+| Interval | My prediction. As this strip opens, has each amount risen, fallen or stayed since the strip before? | Forward ticks | Reverse ticks |
 |---|---|---|---|
 | 2 | ____________ | ______ | ______ |
 | 3 | ____________ | ______ | ______ |

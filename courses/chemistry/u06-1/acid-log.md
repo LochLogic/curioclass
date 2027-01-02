@@ -32,7 +32,7 @@ What do the trusted pairs show? If the gap is too small to trust, say so.
 
 {small}
 
-**Same speed.** Draw the weaker and stronger liquids at one temperature. Use arrows for motion.
+**Two strengths, one temperature.** Draw the weaker and stronger liquids at one temperature. Use arrows for motion.
 
 {tall}
 

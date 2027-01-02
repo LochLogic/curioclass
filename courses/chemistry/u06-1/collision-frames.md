@@ -4,7 +4,7 @@ course: chemistry
 unit: 6.1
 version: draft
 credit: ours
-teacher_note: Show frame 1, then cover the rest until every student has predicted. These are drawings, not measurements.
+teacher_note: Show frame 1, then cover the rest until every student has predicted. Cover the closing sentences until the boards for the crossed collision are down. These are drawings, not measurements.
 ---
 
 # Collision frames

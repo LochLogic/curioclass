@@ -18,7 +18,7 @@ Invented for practice. Two matched mixtures make the same total amount of gas.
 
 2. Finish this claim. “To reach ______ mL, the warm mixture took ______ s and the cool mixture took ______ s, so ____________.”
 
-3. A helper wrote “cool, 13 mL at 20 s.” Find that point on the graph. Does it fit the cool curve? ________________________________
+3. A helper wrote “cool, 12.5 mL at 20 s.” Find that point on the graph. Does it fit the cool curve? ________________________________
 
 **Energy path.** Draw the levels for separating old pairs and then forming new pairs. Show a release overall. Add what happens to particle motion.
 
