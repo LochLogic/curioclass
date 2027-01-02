@@ -54,9 +54,9 @@ Write the letter of the first question that fell short. Write “secure” if no
 Circle the first number that fits.
 
 1. Claim and evidence is for a claim that does not say how far, or has fewer than three records behind it. Read, “Say how far, then point to two facts.”
-2. Reasons is for records named without a link to the claim. Read, “Finish the sentence. This matters to my claim because...”
+2. Reasons is for records named without a link to the claim, or for no word on why the judgment matters. Read, “Finish the sentence. This matters to my claim because...”
 3. The other side is for a missing, weak or unanswered opposing case. Read, “Give the other side its best fact. Then say what that fact cannot show.”
-4. Limits is for a missing weakness in question 3. Secure writers join this group too. Read, “Ask whose voice is missing, then shrink the claim to fit.”
+4. Limits is for a missing weakness in question 3. Secure writers join this group too. Read, “Ask how far your records reach, then shrink the claim to fit.”
 
 ## Choosing a group for day 160
 
@@ -89,7 +89,7 @@ Needed for has it: an economic, a political, a population and a social effect fr
 
 If a student writes that the Guaraní were wiped out, point to the first line of the notes. Many Guaraní live in several countries today.
 
-**5, Columbian Exchange.** Cattle came from Europe. They gave the mission towns meat, and the towns sold the hides. Also accept a disease such as smallpox, which killed many people who had no earlier exposure.
+**5, Columbian Exchange.** Cattle came from Europe. They gave the mission towns meat, and the towns sold the hides. Also accept the epidemic disease in the notes, named or not, which killed many people who had no earlier exposure.
 
 Needed for has it: one plant, animal or disease carried across the Atlantic, with a change it brought.
 
@@ -161,6 +161,8 @@ Needed for has it: one accurate cause about power and one about belief.
 
 Needed for has it: wheat, and one change that disease did not cause, with an accurate cause.
 
+The spoken request for a change the day 156 paper did not explain is for practice. Do not score it.
+
 **Second try N.** It fits Rousseau best, because he argued that lawful authority comes from the people’s shared will. Montesquieu’s argument was about dividing power.
 
 Needed for has it: Rousseau chosen, with the people’s shared will as the reason.
@@ -173,7 +175,7 @@ Needed for has it: one fitting ideal, and a link from the wars to the writers’
 
 Needed for has it: the veto named as power, with its limit to fares.
 
-**Well.** The ruler controls the hours, because residents only give advice and the ruler makes the decision.
+**Well.** The ruler controls the hours. The ruler must ask, but residents only give advice and cannot refuse a change.
 
 Needed for has it: the ruler named, with advice told apart from a decision.
 
