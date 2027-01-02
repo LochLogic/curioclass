@@ -22,7 +22,7 @@ Four windows are offered: 1 to 3, 3 to 5, 5 to 7 and 7 to 9. This example is sho
 
 Before ______ After ______ Why the other two fail ________________________
 
-**With the carts.** Load cart A to 1.50 kg and cart B to 0.75 kg. B starts at rest with a soft bumper facing A. Give A a slow push and let go well before contact. Use frames 0.05 s apart or less. Choose one window of at least 0.20 s on each side of contact. For each cart, divide the signed change in position by the time. Make three trials. If a reading fails, replace the whole trial.
+**With the carts.** Load cart A to 1.50 kg and cart B to 0.75 kg. B starts at rest with a soft bumper facing A. Give A a slow push and let go well before contact. Use frames 0.05 s apart or less. Choose one window of at least 0.20 s on each side of contact. For each cart, divide the signed change in position by the time. Make three trials. If a trial fails, stop the carts, write why, and use the records for the whole comparison.
 
 ## Records
 

@@ -15,7 +15,7 @@ Name ____________________   Date __________
 1. Check that the force scale reads zero. Mark a run of 0.80 m.
 2. Find the resistance for each load. Pull the cart at a slow, steady speed and read the scale.
 3. Set each pull. Add the resistance to the net force you want. Day 5: 1.50 kg, net forces 0.30 N and 0.75 N. Day 6: net force 0.45 N, 0.75 kg and 1.50 kg.
-4. Start from rest. Keep the scale steady for the whole run. Do one run of each setting, and compare the two times from the start to 0.80 m. Tell your teacher if they look alike. Then make three runs per setting in all. Film only the lane, never a face.
+4. Start from rest. Keep the scale steady for the whole run. Do one run of each setting, and compare the two times from the start to 0.80 m. If they look alike, stop the carts and use the records on the other side. If not, make three runs per setting in all. Film only the lane, never a face.
 5. Choose two windows of about 0.40 s, one early and one late. In each, divide the change in position by the time. Then divide the change in velocity by the time between the middles of the windows.
 6. Write a reason beside any run you drop. If a check or reading fails, use the records on the other side for the whole comparison.
 

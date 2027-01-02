@@ -38,7 +38,7 @@ Put each answer back in to check. **Reminder.** To undo an added term, subtract 
 
 ## Day 13
 
-Use this trial. Cart A is 0.30 kg and goes from +0.40 to -0.05 m/s. Cart B is 0.50 kg and goes from 0 to +0.27 m/s. Now an observer moves right at a steady 0.15 m/s. Subtract 0.15 m/s from every velocity.
+Use this trial. Outside horizontal force is negligible. Cart A is 0.30 kg and goes from +0.40 to -0.05 m/s. Cart B is 0.50 kg and goes from 0 to +0.27 m/s. Now an observer moves right at a steady 0.15 m/s. Subtract 0.15 m/s from every velocity.
 
 | Frame | A before, after (m/s) | B before, after (m/s) | Pair before, after (kg·m/s) | Change in pair |
 |---|---|---|---|---|

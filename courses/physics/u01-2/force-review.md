@@ -37,13 +37,13 @@ Right is positive for every force and velocity. Each cable carrier feels a stead
 | Run | Mass (kg) | Pull (N) | Drag (N) | Velocity at 0 s (m/s) | Velocity at 2 s (m/s) |
 |---|---|---|---|---|---|
 | J | 4 | ____ | -1 | +1 | +5 |
-| K | ____ | +5 | +1 | -5 | -1 |
+| K | ____ | +5 | 1, sign __ | -5 | -1 |
 | L | 3 | +5 | -2 | +2 | ____ |
 
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="280" viewBox="0 0 380 280" role="img" aria-label="Empty grid. Time from 0 to 2 seconds and velocity from negative 6 to positive 6 meters per second." font-family="sans-serif" font-size="14"><path d="M60 28L60 238" stroke="black" stroke-width="0.5" fill="none"/><path d="M125 28L125 238" stroke="black" stroke-width="0.5" fill="none"/><path d="M190 28L190 238" stroke="black" stroke-width="0.5" fill="none"/><path d="M255 28L255 238" stroke="black" stroke-width="0.5" fill="none"/><path d="M320 28L320 238" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 238L320 238" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 220.5L320 220.5" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 203L320 203" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 185.5L320 185.5" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 168L320 168" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 150.5L320 150.5" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 133L320 133" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 115.5L320 115.5" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 98L320 98" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 80.5L320 80.5" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 63L320 63" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 45.5L320 45.5" stroke="black" stroke-width="0.5" fill="none"/><path d="M60 28L320 28" stroke="black" stroke-width="0.5" fill="none"/><text x="60" y="255" text-anchor="middle">0</text><text x="190" y="255" text-anchor="middle">1</text><text x="320" y="255" text-anchor="middle">2</text><text x="53" y="243" text-anchor="end">-6</text><text x="53" y="208" text-anchor="end">-4</text><text x="53" y="173" text-anchor="end">-2</text><text x="53" y="138" text-anchor="end">0</text><text x="53" y="103" text-anchor="end">+2</text><text x="53" y="68" text-anchor="end">+4</text><text x="53" y="33" text-anchor="end">+6</text><path d="M60 28L60 238" stroke="black" stroke-width="2" fill="none"/><path d="M60 133L320 133" stroke="black" stroke-width="2" fill="none"/><text x="190" y="274" text-anchor="middle">Time (s)</text><text x="26" y="18" text-anchor="start">Velocity (m/s)</text></svg>
 
 {tall}
 
-Put each answer back into the equation to check it. Two lines have the same slope. Which ones, and what is different about those two motions? ____________________
+Put each answer back into the equation to check it. Which line is least steep? What does that say about its net force and mass, next to run J? ____________________
 
 **Reminder.** Do the same thing to both sides.

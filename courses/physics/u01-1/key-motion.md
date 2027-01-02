@@ -16,6 +16,6 @@ Teacher copy. Never post or print for students. Sample answers for the tickets a
 
 **One clock, two records.** Moving object: the cart. Axes: time (s) across, velocity (m/s) up. Steady intervals: first cart 0 to 1 s and 2 to 3 s, second cart 0 to 1 s and 2 to 3 s. The second caption is false. From 1 to 2 s the second cart slows from 4 to 2 m/s, and it keeps moving right from 4 to 7 m. A true caption names 1 to 2 s. The third cart on the board has velocities 2, 2 and 5 m/s at 0, 1 and 2 s, and an average of 3 m/s² from 1 to 2 s.
 
-**Day 4 opening.** The second cart goes from +4 to +2 m/s, so the change is −2 m/s, an arrow down. From 2 to 3 s the change is 0.
+**Day 4 opening.** The heights are +6 and +1 m/s, so the change is −5 m/s, an arrow down. On the sheet, the second cart’s change from 2 to 3 s is 0.
 
 **Height and change.** Other slopes: 0 and -4 m/s². a is acceleration in m/s², Δv is change in velocity in m/s, Δt is elapsed time in s. V and W both have slopes +2, 0 and -3 m/s². A true caption: from 0 to 1 s both gain 2 m/s, so their accelerations are equal although W is moving faster. A line with slope −1 m/s² that never touches zero: from 5 to 2 m/s over 3 s, or any line that starts below zero and falls 1 m/s in each second.

@@ -38,4 +38,6 @@ Students who missed only a writing or procedure point repair that, then take the
 
 **When something is wrong.** If a slip or sheet is seen early, give that student a different slip, or the make-up time with the matching questions later. If a student names a case from a check in class discussion, move on and do not work it.
 
+**In a shorter year.** Days 14 and 15 share one 50-minute meeting. Give 7 minutes to returning the day 13 ticket and repairing it. Give 8 to the skater prediction and the graph check, and 10 to comparing the skater forces and both repeated plots with the note. Students then work alone for 15, eight on the new skater sketch with both records and seven on how far the graphs can be trusted. The day 14 ticket takes 6 minutes and the day 15 ticket takes 4. Collect the analysis. Allow 19 more minutes of marking for the day 14 ticket. Return both tickets with the graph feedback on day 16.
+
 **How the days run.** As in section 1.1.
