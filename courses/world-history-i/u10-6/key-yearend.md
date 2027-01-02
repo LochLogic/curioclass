@@ -45,8 +45,9 @@ Write the letter of the first question that fell short. Write “secure” if no
 
 - **A** is for question 1. Write, “Ask what moved and who ended up in control.”
 - **I** is for questions 2 and 3. Write, “Look for more than one cause, one about power and one about belief.”
-- **M** is for questions 4 to 6. Write, “Sort the changes into work, rule, population and belief. Give each one its own cause.”
-- **N** is for questions 7 to 9. Write, “Match each idea or thinker to one separate argument.”
+- **M** is for questions 4 to 6. Write, “Ask what crossed the Atlantic. Then give each change in work, rule, population or belief its own cause.”
+- **N** is for question 9. Write, “Match each thinker to one separate argument.”
+- **O** is for questions 7 and 8. Write, “Name the ideal. Then ask what happened earlier that led people to it.”
 
 ## Choosing a group for day 159
 
@@ -86,6 +87,8 @@ Needed for has it: five accurate corrections on Luther, Calvin, printing, the An
 
 Needed for has it: an economic, a political, a population and a social effect from the notes, with one change the missionaries brought.
 
+If a student writes that the Guaraní were wiped out, point to the first line of the notes. Many Guaraní live in several countries today.
+
 **5, Columbian Exchange.** Cattle came from Europe. They gave the mission towns meat, and the towns sold the hides. Also accept a disease such as smallpox, which killed many people who had no earlier exposure.
 
 Needed for has it: one plant, animal or disease carried across the Atlantic, with a change it brought.
@@ -122,7 +125,7 @@ Needed for has it: one real weakness in the evidence used and how it narrows the
 
 Score each question only on what it asks. A weakness named in question 1 can earn credit in question 3, but one sentence never counts twice.
 
-In Palmares, one town’s buildings do not describe every town. The captain’s words about killings are an enemy’s report. A strong answer may use them with care or explain why it sets them aside. Write “people who escaped slavery” in your cues, and use the names Gana Zumba and Zumbi.
+In Palmares, one town’s buildings do not describe every town. The captain’s words about killings are an enemy’s report. Record B praises the governor whose forces attacked Palmares, so read it the same way. A strong answer may use either record with care or explain why it sets one aside. Write “people who escaped slavery” in your cues, and use the names Gana Zumba and Zumbi.
 
 ## Day 158
 
@@ -142,7 +145,7 @@ Needed for has it: a difference between two named records and a new question tha
 
 Needed for has it: a believable kind of further source and a detail to look for that bears on the new question.
 
-A pair with A can score only if the writer shows how the sea fight bears on limits. The checks can be used on both records or on the one they fit best.
+A pair with A can score only if the writer shows how the sea fight bears on limits. The checks can be used on both records or on the one they fit best. Roe’s words “pride and falsehood” are his complaint, not a fact about Mughal officials.
 
 ## Day 159
 
@@ -150,17 +153,21 @@ A pair with A can score only if the writer shows how the sea fight bears on limi
 
 Needed for has it: colonization, with rule over the people there as the clue.
 
-**Second try I.** Rulers also wanted power over the Church, as Henry VIII did in England. Accept a cause about belief, such as Luther’s challenge to promises about indulgences.
+**Second try I.** Rulers wanted power over the Church, as Henry VIII did in England. Luther challenged promises about indulgences and taught that faith saves people. Accept other accurate causes of each kind.
 
-Needed for has it: one accurate cause besides printing.
+Needed for has it: one accurate cause about power and one about belief.
 
-**Second try M.** Many more Africans were enslaved and forced across the Atlantic, because enslavers wanted workers for sugar plantations. Accept another change in work, rule or belief with its own cause, such as missionaries working to end older customs.
+**Second try M.** Wheat came from Europe, and cassava is American. Many more Africans were enslaved and forced across the Atlantic, because enslavers wanted workers for sugar plantations. Accept another change in work, rule or belief with its own cause, such as missionaries working to end older customs.
 
-Needed for has it: one change that disease did not cause, with an accurate cause.
+Needed for has it: wheat, and one change that disease did not cause, with an accurate cause.
 
 **Second try N.** It fits Rousseau best, because he argued that lawful authority comes from the people’s shared will. Montesquieu’s argument was about dividing power.
 
 Needed for has it: Rousseau chosen, with the people’s shared will as the reason.
+
+**Second try O.** Liberty, because people would be free to choose their faith. The wars showed the cost of fighting over belief, so writers argued for tolerance. Accept tolerance or natural rights as the ideal.
+
+Needed for has it: one fitting ideal, and a link from the wars to the writers’ argument.
 
 **Ferry.** The veto gives residents power, because the ruler cannot charge a new fare if they refuse it. It covers fares only. The ferry is a benefit, and the ruler could still change its route or close it.
 
@@ -202,7 +209,7 @@ Needed for has it: an opposing case from the facts, with a strength and a limit.
 
 Needed for has it: the missing villagers’ view or the steward’s interest, and a narrower claim.
 
-**Exit.** The guild chose its own leaders, but it shared control of the trade with the prince. The prince set the prices, so the guild could not decide what cloth sold for. Accept another claim that fits both facts with a reason.
+**Exit.** The guild chose its own leaders, but the prince controlled the price of cloth. So the guild did not run the trade alone. Accept another claim that fits both facts with a reason.
 
 Needed for has it: a claim that leaves room for both facts, and a reason that links one fact to the new claim.
 
