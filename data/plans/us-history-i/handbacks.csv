@@ -253,7 +253,7 @@ from_day,to_day,what,where,minutes,error,note
 137,138,Organization investigation revision,Check,0,,"Before the full sitting and release of assessment feedback, supervise five separate minutes per missing study with original comments and sources. Collect each and leave pending until complete. After class score only the changed source and claim."
 138,139,s08-E1 s08-E2 s08-E3 s08-E4 s08-E5 s08-E6 s08-E7 s08-E8,Groups,5,,"After independent paragraph, return checks and both revised studies privately."
 139,140,s08-E9 s08-X139,Warm-up,1,,"Private folder pickup only. Route closing claim A and exit I, L, M or G to On your own."
-137,160,Decision and response log,Warm-up,1,,Retrieve dated evidence or note no response.
+137,160,Decision and response log,Sharing,5,,"Found in the warm-up. The teacher lists the folder numbers that had a reply. Students log it, or write no answer yet, and a next step."
 123,124,s08-X123,On your own,5,,"Private cue at opening. Use solo if readiness fills opening, otherwise use warm-up."
 124,125,s08-X124,On your own,5,N,"First five if few or if the mill comparison fills Warm-up, even for widespread misses. Otherwise use Warm-up."
 125,126,s08-X125,Warm-up,5,,"Lead the larger group. If few, move single misses to the first five solo minutes. Double misses take the weaker letter now and the remaining one in that solo slot."
@@ -295,7 +295,7 @@ from_day,to_day,what,where,minutes,error,note
 131,132,s08-P132-3,On your own,2,G,Continuing G only. After a warm-up repair use Teach 1 to 2. After a solo repair use solo 6 to 7 instead. One case per writer in each slot. Try P132-8.
 131,132,s08-P131-2,Teach,2,E,Minutes 3 and 4. Test donor letters with P132-6 after a continuing representation miss.
 139,140,s08-E9 s08-X139,On your own,10,,"Apart from retrieval use Section 8.4 answers with both papers and A second judgment. Narrow on expansion records 2 minutes, first cases 3, check 1, fresh rechecks 3, verify 1. Prioritize paragraph A and exit I/L/M/G, then other letters using unused Retry then Revise. Each round give 90 seconds per need for up to two or 60 each for three."
-155,156,s09-E17 s09-X155,Check,0,,In the private folder before class. Folders stay closed until that day’s check papers are in. No repair time taken.
+155,156,s09-E17 s09-X155,Clean-up,1,,In the private folder before class. Folders stay closed until that day’s check papers are in. Students read the marks on the claim and the cue on the ticket. No repair time taken.
 140,141,s09-X140,Warm-up,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
 141,142,s09-X141,Warm-up,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
 142,143,s09-X142,Warm-up,5,,Return in opening. One priority contrast and fresh retry. Keep individual cue private.
@@ -323,9 +323,9 @@ from_day,to_day,what,where,minutes,error,note
 147,150,s09-P147-2 s09-P147-3,Warm-up,1,,"Draft one clipped to the report sheet (comparison on its back) and day 143 question slip, with the grid marked and one next move. Read ten drafts a night on 147 to 149."
 150,153,s09-P150-2 s09-P150-3,Warm-up,1,,"Draft two with draft one, report sheet, question slip and grid. Read changes and replies only, over three evenings or weekend days."
 153,155,s09-X153,Groups,1,,After the closing claim only. Ticket carries a cue on any miss. Error J sends the writer to row J of News revision.
-153,159,s09-P153-2 s09-P153-3 s09-E1,Groups,1,,"Scored final report, drafts, report sheet, log and grid. Scored once from the evening of day 155 on, five minutes each, so the report returns with the argument work on 159."
-156,159,C3-E1 C3-E2 C3-E3 C3-E4 C3-E5 C3-E6,Warm-up,5,,Return the marked set privately with one cue and its letter. Two minutes to read and three for a second try on a new case for that letter. A two-minute scan of everyone follows.
+153,159,s09-P153-2 s09-P153-3 s09-E1,Groups,1,,"Scored final report, drafts, report sheet, question slip, log and grid. Scored once from the evening of day 155 on, five minutes each, with one priority on the last line of the grid, so the report returns with the argument work on 159."
+156,159,C3-E1 C3-E2 C3-E3 C3-E4 C3-E5 C3-E6,Warm-up,5,,Return the marked set privately with one letter or one circled part. The six cues are on the board. Two minutes to read and three for a second try. A two-minute scan of everyone follows. Anyone who misses day 159 does the letter case in Partners on day 160 or at home.
 157,159,C3-E7 C3-E8 C3-E9,Groups,4,,Return the fully scored argument privately with its group number. Two minutes to read and two to pair up. The group repair and the solo case follow.
-158,160,C3-E10 C3-E11 C3-E12,Warm-up,3,,Return the marked set privately. One minute to read the cue and two for a new page to check.
+158,160,C3-E10 C3-E11 C3-E12,Warm-up,3,,"Return the marked set privately. One minute to read the mark and cue and two for a second try on a new page. The mark picks the question (C3-P160-1, 7, 8, 9 or 10)."
 159,160,C3-X159,Warm-up,1,,Read the cue privately and keep the ticket.
 160,160,C3-X160,Exit ticket,4,,Hand each ticket back in class during a three-minute walk. Everyone checks it for a later event in the next minute. Nothing stays at school.

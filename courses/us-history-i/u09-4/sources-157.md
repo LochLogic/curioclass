@@ -30,9 +30,9 @@ The strike committee reached these terms with a large mill company. Most striker
 
 ## C. A critic of the strike, 1912
 
-John Bruce McPherson published an account that defended the mill owners. He agreed that many people in Lawrence had “sympathized with their desire for higher wages.” He wrote that the strikers had “largely forfeited” that sympathy through violence. Forfeited means lost by one’s own actions.
+John Bruce McPherson published an account that defended the mill owners. He agreed that many people in Lawrence had “sympathized with their desire for higher wages.” He wrote that the strikers had “largely forfeited” that sympathy through violence. Forfeited means lost by one’s own actions. McPherson also described raises of at least 5 percent that several mills announced at the start of March, before the agreement.
 
-McPherson also described raises of at least 5 percent that several mills announced at the start of March. That was before the strike committee’s agreement.
+Other accounts show that force was used against strikers too. One woman was shot dead, and a soldier’s bayonet killed a youth. In February police clubbed mothers at the train station.
 
 ## D. Later years
 
@@ -40,4 +40,4 @@ The union that led the strike, the Industrial Workers of the World, had fewer th
 
 In 1919 thousands of Lawrence mill workers went on strike again. Their pay was below what a family needed to live. That strike ended with a 48-hour week and a 15 percent raise.
 
-*A is quoted from public domain testimony printed by Mass Moments. B follows the Samuel Gompers Papers. Accounts differ on the exact raises. C quotes a public domain account. D follows Paul Le Blanc in the* St. James Encyclopedia of Labor History Worldwide *and the Global Nonviolent Action Database. Curio Class wrote the summaries.*
+*A is quoted from public domain testimony printed by Mass Moments. B follows the Samuel Gompers Papers. Accounts differ on the raises and the overtime pay. C quotes a public domain account, and its last paragraph follows Christopher Klein for HISTORY. D follows Paul Le Blanc in the* St. James Encyclopedia of Labor History Worldwide *and the Global Nonviolent Action Database. Curio Class wrote the summaries.*

@@ -15,7 +15,7 @@ Banneker was a free Black mathematician and astronomer in Maryland. He quoted th
 
 ## 2. George W. Harkins writes to the American people, 1831
 
-Harkins was a young Choctaw chief. He wrote during the forced journey west from Mississippi, where the state had extended its laws over Choctaw people. The Choctaw Nation of Oklahoma has its own government today.
+Harkins was a young Choctaw chief. He wrote during the forced journey west from Mississippi, where the state had extended its laws over Choctaw people. The Choctaw Nation of Oklahoma and the Mississippi Band of Choctaw Indians have their own governments today.
 
 “We were hedged in by two evils, and we chose that which we thought the least.” He said of the new laws that “our voice could not be heard in their formation.” He denied that “our present movements are our own voluntary acts.”
 

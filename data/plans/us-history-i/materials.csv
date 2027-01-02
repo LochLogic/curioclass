@@ -68,14 +68,14 @@ Day 15 sources,15,15 16 17 19,folder,student,courses/us-history-i/u01-4/sources-
 Day 16 sources,16,16,folder,student,courses/us-history-i/u01-4/sources-16.md. Keep raw sources separate from annotations.,no
 Day 17 sources,17,17,folder,student,courses/us-history-i/u01-4/sources-17.md. Keep raw sources separate from annotations.,no
 notebook,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,folder,student,,no
-portfolio folder,2,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 19,folder,student,,no
+portfolio folder,2,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 19 160,folder,student,,no
 eight-source register,4,4 13 17,folder,student,Students keep the raw extracts and private source list covered. Collect the detachable eight-entry practice record and separate draft on day 4 and return both with comments on day 13.,no
 ruler or paper edge,14,14 15 16,folder,student,,no
 readiness sheet,1,1 2 3 6,folder,student,On day 3 open question 3 only. On day 6 open question 1 only.,no
 response sheet,19,19,folder,student,,no
 policy grid,18,18 19,folder,student,,no
 assessment booklet,18,18 19,folder,student,,no
-revised inquiry portfolio,17,17 18 19,folder,student,Score only the six final day 17 revisions on day 18. Written draft feedback returned on days 13 and 14. Return scored work on day 19.,yes 18
+revised inquiry portfolio,17,17 18 19 160,folder,student,Score only the six final day 17 revisions on day 18. Written draft feedback returned on days 13 and 14. Return scored work on day 19.,yes 18
 class record,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19,teacher,room,Private. Record components separately.,no
 half slips,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,teacher,student,Issue fresh tickets through day 17. Day 1 readiness on reverse.,no
 Unit 1 family note,1,1,folder,student,Send at opening.,no
@@ -372,9 +372,9 @@ Second file,155,155,private folder,student,courses/us-history-i/u09-4/case-155.m
 Treaty and war records,154,154 155,private folder,student,courses/us-history-i/u09-4/records.md. Separate until named task. Returns in the folder on 155 for the rewrite.,no
 After collection,154,154 155,private folder,student,courses/us-history-i/u09-4/strip.md. Separate until named task. Returns with the answers on 155.,no
 Teacher assessment guide,154,154 155,teacher file,room,courses/us-history-i/u09-4/key.md. Teacher only.,no
-Expansion report,153,153 154,private folder,student,Final submitted 153 and held. Read and scored once from the evening of day 155 on. Counted once as s09-E1. Return with the grid on 159.,yes 154
-Report draft one,147,147 150 153,private folder,student,Written on 147 with written feedback before revision.,no
-Report draft two,150,150 153,private folder,student,Written feedback before final revision.,no
+Expansion report,153,153 154 159,private folder,student,Final submitted 153 and held. Read and scored once from the evening of day 155 on. Counted once as s09-E1. Return with the grid on 159.,yes 154
+Report draft one,147,147 150 153 159,private folder,student,Written on 147 with written feedback before revision.,no
+Report draft two,150,150 153 159,private folder,student,Written feedback before final revision.,no
 Unit 9 supplies,140,140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155,private folder,student,"Folder, blank writing paper, pencils, colored pencils, ruler. Half slips except check. Keep notes closed for assessment.",no
 Inquiry board,140,140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155,wall,room,Reuse section 8.1 board. Cover before tickets and checks.,no
 Assessment answers,154,154 155,private folder,student,Use separate blank paper. Return only after closing claim.,no
@@ -403,8 +403,8 @@ Headlines and appeals,144,144,private folder,student,courses/us-history-i/u09-2/
 Across the pages,145,145 146,private folder,student,courses/us-history-i/u09-2/site.md. Separate until named task.,no
 What did the inquiry establish?,146,146,private folder,student,courses/us-history-i/u09-2/inquiry.md. Print both invented histories and s09-P146-1 above the inquiry on each front for individual circling. Back with the chosen credited folio.,no
 Teacher guide to the news file,144,144 145 146 147,teacher file,room,courses/us-history-i/u09-2/key.md. Teacher only.,no
-One decision in world affairs,147,147 150 153,private folder,student,courses/us-history-i/u09-3/report.md. Short comparisons on the back. Travels with each draft.,no
-Empire draft feedback,147,147 150 153,private folder,student,"courses/us-history-i/u09-3/grid.md. Teacher copy clipped to each draft. Returns to the student on 150, 153 and, with the scored report, 159.",no
+One decision in world affairs,147,147 150 153 159,private folder,student,courses/us-history-i/u09-3/report.md. Short comparisons on the back. Travels with each draft.,no
+Empire draft feedback,147,147 150 153 159,private folder,student,"courses/us-history-i/u09-3/grid.md. Teacher copy clipped to each draft. Returns to the student on 150, 153 and, with the scored report, 159.",no
 From pressure to decision,148,148,private folder,student,courses/us-history-i/u09-3/entry.md. Separate until named task.,no
 Supply and service,149,149,private folder,student,courses/us-history-i/u09-3/service.md. Separate until named task.,no
 Overlapping dates,151,151,private folder,student,courses/us-history-i/u09-3/waves.md. Separate until named task.,no
@@ -415,13 +415,13 @@ Mechanisms revision,155,155,private folder,student,courses/us-history-i/u09-4/pa
 News revision,155,155,private folder,student,courses/us-history-i/u09-4/path-3.md. Separate until named task.,no
 War revision,155,155,private folder,student,courses/us-history-i/u09-4/path-4.md. Separate until named task.,no
 Private retry checks,155,155,teacher file,room,courses/us-history-i/u09-4/moves.md. Teacher only.,no
-Short comparisons,147,147 150 153,private folder,student,courses/us-history-i/u09-3/writing.md. Printed on the back of One decision in world affairs.,no
+Short comparisons,147,147 150 153 159,private folder,student,courses/us-history-i/u09-3/writing.md. Printed on the back of One decision in world affairs.,no
 Teacher reading notes,147,147 148 149 150 151 152 153,teacher file,room,courses/us-history-i/u09-3/guide.md. Teacher only.,no
 Section 9.2 teacher equipment,144,144 145 146,teacher file,room,"Board and display covers, marker, stack cutter and one shared copy of each day’s student page. Keep the cutter with the adult. On 145 the adult uses a connected computer and printer to check and print the six references.",no
 Website reference file,145,145,teacher file,room,"Full dated teacher references for U9-hi, U9-hi-sheet, U9-pal, U9-about, U9-bud and U9-qual. Keep separate from the student panels.",no
-Research packet continuation,146,146 147 150 153,private folder,student,Retrieve Nine decisions and Who could speak for whom? with the Source log from 143 on day 146. Number log and extra paper. Clip continuation to log and credited set through return and revision. Supply one paper clip.,no
+Research packet continuation,146,146 147 150 153 159,private folder,student,Retrieve Nine decisions and Who could speak for whom? with the Source log from 143 on day 146. Number log and extra paper. Clip continuation to log and credited set through return and revision. Supply one paper clip.,no
 Saved pair (Nine decisions and Who could speak for whom?),146,146,private folder,student,"Retrieve the saved day 143 duplex sheet with the menu and blank log on one side and the leads on the other. Check the choice, both leads and backup before opening the set. No new copies.",no
-Day 143 question slip,143,147 150 153,private folder,student,"Report question from the day 143 exit ticket, returned on 144. Its question heads draft one. Collected with the drafts.",no
+Day 143 question slip,143,147 150 153 159,private folder,student,"Report question from the day 143 exit ticket, returned on 144. Its question heads draft one. Collected with the drafts.",no
 Section 9.3 and 9.4 teacher equipment,147,147 148 149 150 151 152 153 154 155,teacher file,room,"Board covers, marker, stack cutter, paper clips and one shared copy of each day’s student page for projection or reading aloud.",no
 Unit 9 evidence record,154,154 155,teacher file,room,courses/us-history-i/u09-1/record.md. One class copy holds each priority answer from 154 and its revised marks from 155. Keep individual results private.,no
 Two records,151,151,private folder,student,courses/us-history-i/u09-3/case-151.md. Separate until named task.,no
@@ -430,3 +430,4 @@ Four records about Lawrence,157,157 159,locked drawer,student,courses/us-history
 A page about the Pacific railroad,158,158 160,locked drawer,student,courses/us-history-i/u09-4/sources-158.md. Invented page with real outside notes. Collected with the task sheet and answers. Returned on day 160.,no
 Year-end key,156,156 157 158 159 160,teacher file,room,"courses/us-history-i/u09-4/key-course-3.md. Teacher only. Record, marking plan, cues and answers.",no
 Portfolio sheet,160,160,numbered folder,student,The day 160 student page. Joins the unit 1 portfolio and goes home.,no
+Day 159 practice sheet,159,159 160,numbered folder,student,"The day 159 student page. A copy is saved for anyone who misses the lesson, labeled with the letter and group number, and used or taken home on day 160.",no

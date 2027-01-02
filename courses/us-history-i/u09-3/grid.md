@@ -25,3 +25,5 @@ Teacher fills this in. On drafts 1 and 2 a check means it is working and a circl
 Next move for draft 2 ____________________________
 
 Next move for the final ___________________________
+
+Priority, final report _____________________________
