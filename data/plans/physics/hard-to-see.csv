@@ -45,3 +45,19 @@ day,idea,kind,note
 44,Representation limits,picture is enough,A path drawing can leave the crossing time uncertain.
 45,Linked assumptions,hidden,A coefficient carries both a central body and a choice of units.
 46,System energy,hidden,The arrangement of two objects can matter even when neither moves.
+47,Motion across a gap,hidden,A change of position can have a cause outside the moving object.
+48,A change of boundary,picture is enough,A transfer can become an internal change.
+49,Return height,many tries,A small difference may be lost in trial spread.
+50,Squared speed,picture is enough,Equal steps in speed give unequal energy steps.
+51,Vibrating particles,hidden,Both motion and interaction energy change as neighbors oscillate.
+52,A resting spring,hidden,The change lies in relative positions within the material.
+53,Release,moves,The spring can pass its relaxed length while the load is moving.
+54,Separated charge,hidden,A field can persist when bulk flow stops.
+55,A separation effect,many tries,A changed starting gap matters only in matched runs.
+56,A shared store,hidden,Two motion gains can draw on one decrease.
+57,Motion and force,moves,A push can oppose current motion.
+58,Radiation,hidden,Energy can travel across a gap that contains no particles.
+59,Table limits,picture is enough,A correct total can leave the mechanism unexplained.
+60,A missing column,hidden,A transfer outside a chosen system may be visible only in another record.
+61,Intermediate storage,hidden,A temporary store may be empty at the final instant.
+62,A transfer versus an internal change,hidden,Moving the boundary changes the account without changing the event.
