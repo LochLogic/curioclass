@@ -19,7 +19,7 @@ When the pool is back, [pipeline/shared/lead-tools/RUN-CARD.md](pipeline/shared/
 (Lemay, 2026-12-31), until Lemay opens something else.
 
 <!-- progress:begin (scripts/progress.py writes this) -->
-**Lessons written: 6,705 of 16,747 (40.0 percent).** Core courses: 5,273 of 7,544 (69.8 percent). Counted 2027-01-02; the live count is on curioclass.org/ops.
+**Lessons written: 6,718 of 16,747 (40.1 percent).** Core courses: 5,286 of 7,544 (70.0 percent). Counted 2027-01-02; the live count is on curioclass.org/ops.
 <!-- progress:end -->
 
 46 courses are fully written and read by lesson. Grade 6 math and Biology joined them in the push, World History I and US History I on the evening after it. Live counts are on curioclass.org/ops, not here.
@@ -32,7 +32,7 @@ When the pool is back, [pipeline/shared/lead-tools/RUN-CARD.md](pipeline/shared/
 | World Geography II | 101 of 160 | unit 9; its data is in, day 101 is the first to write |
 | ELA 7 | 112 of 160 | unit 5, from day 113; section 5.1 has no read on record |
 | World History II | 92 of 160 | unit 7, from day 93 |
-| Chemistry | 99 of 160 | the check days 100 to 102, then unit 8 (data job first) |
+| Chemistry | 112 of 160 | unit 9, from day 113 (its data job is running) |
 | Math 7 | 46 of 160 | sections 4.2 and 4.3, then the rest of unit 4 |
 | PE 3 to 5, library 5 | 22 of 240, 27 of 30 | 2.1 second look; days 28 to 30 |
 | ELD 3 to 5 | 21 days | section 1.1 is written; day 22 opens unit 2 and hands back X21 |
