@@ -7,7 +7,7 @@ four panels,2,2,folder,student,,no
 cart windows,3,3 4,folder,student,,no
 slope frames,4,4,folder,student,,no
 cart kit,5,5 6 11,low station,group,"two carts, guarded board and stop, tape, meter stick, stopwatch, camera with checked frame times, and secured loads that bring a cart to 0.75 kg or 1.50 kg in all. With one kit for the class, also a clear safety shield",no
-eye protection,5,5 6 11,clean bin,room,31 impact-rated pairs with side shields and suitable cleaning wipes,no
+eye protection,5,5 6 11 49 53 55,clean bin,room,31 impact-rated pairs with side shields and suitable cleaning wipes,no
 force scale,5,5 6,lab station,group,"reads to about 2.5 N in steps of 0.05 N, checked against a known weight, for live work only",no
 pull records,5,5 6 7 8 14 15 18,folder,student,,no
 path records,7,7,folder,student,,no
@@ -116,6 +116,6 @@ unit 4 repair sheet,62,62,folder,student,,no
 energy question board,47,47 51 56 58 59,wall,room,,no
 section 4.1 teacher key,47,47 48 49 50 51,private file,teacher,teacher only. Never post or print for students,no
 section 4.2 teacher key,52,52 53 54 55 56,private file,teacher,teacher only. Never post or print for students,no
-section 4.3 teacher key,57,57 58 59 60 62,private file,teacher,teacher only. Never post or print for students,no
+section 4.3 teacher key,57,57 58 59 60 61 62,private file,teacher,teacher only. Never post or print for students,no
 first hill record,47,47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62,private file,teacher,teacher only,no
 paired loops sheet,60,60 61 62,private file,student,Side 2 is the first draft of the day 60 explanation,no

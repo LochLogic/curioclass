@@ -64,7 +64,6 @@ from_day,to_day,what,where,minutes,error,note
 46,47,s03-X46a to s03-X46r,Warm-up,1,,"Return only the assigned slip, after the opening."
 46,47,s04-R1 s04-R2,Warm-up,1,,Return after the opening. Groups use the two lists on day 48.
 47,48,s04-X47,Groups: warm-up and return,1,A,Return privately. The E47 group is met in On your own.
-48,48,s04-P48-1 s04-P48-2,On your own,1,,Checked at desks and given back at once.
 48,49,s04-X48,Warm-up,5,A,"Return privately, then repair the leading missed point."
 49,50,s04-X49,Warm-up,5,A,"Return privately, then repair the leading missed point."
 50,51,s04-X50,Warm-up,5,H,"Return privately, then repair the leading missed point."
