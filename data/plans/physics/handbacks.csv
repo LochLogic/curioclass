@@ -24,3 +24,19 @@ from_day,to_day,what,where,minutes,error,note
 17,18,s01-E1,Warm-up,2,,Private feedback on A.
 17,18,s01-E2,Warm-up,3,,Private feedback on B and priority group.
 18,19,s01-X18a s01-X18b s01-X18c s01-X18d s01-X18e s01-X18f s01-X18g s01-X18h s01-X18i s01-X18j s01-X18k,Warm-up,2,,Return only the assigned slip with one private next step before momentum retrieval.
+19,20,s02-X19,Warm-up,5,B,"Return privately, then repair the leading missed point."
+20,21,s02-X20,Warm-up,5,E,"Return privately, then repair the leading missed point."
+21,22,s02-X21,Warm-up,5,H,"Return privately, then repair the leading missed point."
+22,23,s02-X22,Warm-up,5,F,"Return privately, then repair the leading missed point."
+23,24,s02-X23,Warm-up,5,E,"Return privately, then repair the leading missed point."
+24,25,s02-X24,Warm-up,5,I,"Return privately, then repair the leading missed point."
+25,26,s02-X25,Warm-up,5,G,"Return privately, then repair the leading missed point."
+26,27,s02-X26,Warm-up,5,C,"Return privately, then repair the leading missed point."
+27,28,s02-X27,Warm-up,5,H,"Return privately, then repair the leading missed point."
+25,26,design record comment,On your own,5,,One written comment on controls and judgment. Students answer it in writing.
+27,28,design record comment,On your own,5,,Comments on the changed part and the retest. Students revise before the argument.
+28,29,s02-X28,Set-up,1,,Return privately and put away before the sheets go out. Help waits for day 30.
+29,30,s02-E1,Groups: return and repair,3,,Private cue and assigned box.
+29,30,s02-E2,Groups: return and repair,2,,Private cue on the record.
+30,31,s02-X30a s02-X30b s02-X30c,Warm-up,1,,"Return only the assigned slip, after the hook."
+30,31,s03-R1 s03-R2 s03-R3 s03-R4,Warm-up,1,,Return after the hook. Groups use it on day 32.
