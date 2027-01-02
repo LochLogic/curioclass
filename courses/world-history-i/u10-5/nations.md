@@ -7,7 +7,7 @@ credit: Curio Class. Original writing and summaries. See unit 10 source register
 ---
 # Two political histories
 
-Use both notes on days 149 and 150, outside the explanation selections. Recall on 145 and after the assessment if needed.
+On days 149 and 150 read aloud only the two paragraphs that begin with a nation’s name. Keep them outside the explanation selections. The last paragraph is for the teacher alone. Recall on 145 and after the assessment if needed.
 
 Mohegan Tribe. Samson Occom, a Mohegan minister and writer, opposed ministers who enslaved people. In 1768 he reported being paid far less than other missionaries. He believed the reason was that he was Indian. He also argued that Native people needed Native teachers.
 

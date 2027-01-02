@@ -1,0 +1,11 @@
+STATUS: PASS
+RIPPLE: none
+Line: section world-history-i 10.5
+
+FAIL as first found, PASS after fixes. Contributor read by Claude of the section plan and every piece beside days 146 to 150. The two FIRM faults are in the days report. The plan line for day 147 was changed with its page.
+
+Facts checked at the source for this read: Afonso's 1526 letters (the sheet and the teacher's line), the 1685 edict articles 26 and 44 in French, the Catechism on indulgences, Catherine's Instruction 34 and 35, and the 1767 Decree on Serfs. The decree demands absolute obedience to landlords and punishes petitions against them, so "landlords' power over serfs" on choice sheet 10 stands. Its source row now names this use. The commission's failure to produce a code was checked in the web edition of Russia, A Country Study. The scanned copy in the source row was too large for the fetch tool.
+
+Two political histories now says which two paragraphs are read aloud and that the last is for the teacher alone.
+
+<!-- read-hashes {"section:world-history-i:10.5": {"docs/courses/world-history-i/u10-5.md": "1ce9427b83d9c7cb", "courses/world-history-i/u10-5/choice-1.md": "4bcc577c7a7fd38e", "courses/world-history-i/u10-5/choice-10.md": "92d97092ed324d7d", "courses/world-history-i/u10-5/choice-2.md": "80049aed0b2be4ce", "courses/world-history-i/u10-5/choice-3.md": "b509c5f0541d885f", "courses/world-history-i/u10-5/choice-4.md": "30d9e620ce765585", "courses/world-history-i/u10-5/choice-5.md": "a22a95d8cbe449aa", "courses/world-history-i/u10-5/choice-6.md": "c74271865d5d570d", "courses/world-history-i/u10-5/choice-7.md": "1cfef8e7a54cd84f", "courses/world-history-i/u10-5/choice-8.md": "70377d9dbda07818", "courses/world-history-i/u10-5/choice-9.md": "bc442d99e5ce8cca", "courses/world-history-i/u10-5/explanation.md": "08ef1fbb3abb4d7b", "courses/world-history-i/u10-5/feedback.md": "e09a3a2f55d05a70", "courses/world-history-i/u10-5/nations.md": "25607428f1609c88", "courses/world-history-i/u10-5/opener.md": "97fd1ad8f4dc4163", "courses/world-history-i/u10-5/organizer.md": "d615ac2768c3bf23", "courses/world-history-i/u10-5/questions.md": "8f98e397ef7a7b71", "courses/world-history-i/u10-5/retrieval.md": "68a03fadee5c2c87"}} -->
