@@ -23,7 +23,7 @@ Pell is an asteroid, a rocky body that goes around the Sun. F and G are the two 
 | 1 | Pell’s whole major axis is 32 au. For orbits around the Sun, T² = a³, in years and au. | T² = 32³ = 32,768, so T = 181 years. |
 | 2 | Moon Dab goes around Orr with a = 5 units. For Orr, k = 20 hours² per unit³. | T² = 5³ = 125, so T = 11.2 hours. |
 | 3 | The probe circles Orr once in 40 hours. Then it moves to a circle with one fourth of the radius. | One fourth of the radius takes one fourth of the time. The new period is 10 hours. |
-| 4 | On its new circle, the probe passes close to another moon. Its engine stays off. | No engine fires, so the forecast still works. |
+| 4 | On its new circle, the probe drifts through thin gas on every trip. Its engine stays off. | No engine fires, so the forecast still works. |
 
 
 
@@ -50,6 +50,6 @@ A toy bus rolls across a level floor and hits a soft pad. It rolls back more slo
 
 **Note 3.** “The sound and the light both get to the door by shaking the air.”
 
-**Two blocks.** Two light blocks on a level track are both negative. A hand pushes them close together and holds them still. Then it lets go, and they slide apart. The energy in their electric field goes from 20 mJ to 8 mJ. Block L gains 7 mJ of motion energy and block R gains 5 mJ. Ignore any other changes.
+**Two blocks.** Two light blocks on a level track are both negative. A hand pushes them close together and holds them still. Then it lets go, and they slide apart. The stored energy goes from 22 mJ to 8 mJ. Block L gains 8 mJ of motion energy and block R gains 6 mJ. Ignore any other changes.
 
-**Note 4.** “Nothing moves at first, so there is no energy. Letting go makes 12 mJ.”
+**Note 4.** “Nothing moves at first, so there is no energy. Letting go makes 14 mJ.”

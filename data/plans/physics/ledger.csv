@@ -576,7 +576,7 @@ physics,u05-1,,case,selectable wire positions and gentle and brisk induction ser
 physics,u05-1,,routine,"date separate detector decisions, justify precision and repeats, flag unusable readings and retain revisions","day 68, before independent physical evidence",planned,
 physics,u05-2,,term,repeatability across matched trials,"review of physics u01-4, planned only",planned,no
 physics,u05-2,,routine,use the spread of repeated measurements before drawing conclusions,"review of physics u04-1, planned only",planned,
-physics,u05-2,,case,a fresh isolated charged pair with a remaining field,"review of physics u04-2, planned only, day 70 invented retrieval",planned,
+physics,u05-2,,case,a fresh isolated charged pair with a remaining field,"review of physics u04-2 day 54; invented retrieval case for day 70",planned,
 physics,u05-2,,model,field sources and the direction of a compass turn,"review of physics u03-2, planned only",planned,
 physics,u05-2,,routine,separate a force reading from motion evidence,"review of physics u04-2, planned only",planned,
 physics,u05-2,,term,correlation and mechanism,review of science-grade-7 u06-3 day 141,planned,no
@@ -1392,3 +1392,4 @@ physics,u04-3,65,none,"response day, nothing new",day 65,written,
 physics,u04-3,63,case,mail canisters in a level tube and two supply bags in a cabin,day 63. Course check 1 only.,written,
 physics,u04-3,64,case,"asteroid Pell, planet Orr, a toy bus and two light charged blocks",day 64. Course check 1 only.,written,
 physics,u04-3,65,case,two putty lumps that stick on a glass table,day 65. Exit only.,written,
+physics,u04-3,65,case,"stopping baskets, a towed kayak, air table discs, asteroid Rill and a satellite, charged rings, and the repair rows: a bale in mud, loaves, rolling chairs, coins in a home, a lamp in a stretched circle, rice shops, beans on a tray, a marching band and cushions","day 65. Warm-up, fresh cases and repair cues of course check 1.",written,
