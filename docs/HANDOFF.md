@@ -19,7 +19,7 @@ When the pool is back, [pipeline/shared/lead-tools/RUN-CARD.md](pipeline/shared/
 (Lemay, 2026-12-31), until Lemay opens something else.
 
 <!-- progress:begin (scripts/progress.py writes this) -->
-**Lessons written: 6,663 of 16,747 (39.7 percent).** Core courses: 5,231 of 7,544 (69.3 percent). Counted 2027-01-02; the live count is on curioclass.org/ops.
+**Lessons written: 6,677 of 16,747 (39.8 percent).** Core courses: 5,245 of 7,544 (69.5 percent). Counted 2027-01-02; the live count is on curioclass.org/ops.
 <!-- progress:end -->
 
 46 courses are fully written and read by lesson. Grade 6 math and Biology joined them in the push, World History I and US History I on the evening after it. Live counts are on curioclass.org/ops, not here.
@@ -37,6 +37,7 @@ When the pool is back, [pipeline/shared/lead-tools/RUN-CARD.md](pipeline/shared/
 | PE 3 to 5, library 5 | 22 of 240, 27 of 30 | 2.1 second look; days 28 to 30 |
 | ELD 3 to 5 | 21 days | section 1.1 is written; day 22 opens unit 2 and hands back X21 |
 | Computer science 4, health 3 to 5 | 18 of 32, 4 of 90 | sections 4.1 (day 23 is not written) and 5.1; section 2.1 |
+| Physics | 14 of 160 | days 15 to 18, once Chemistry day 89 is written (it teaches sub-problem); then unit 2, data job first |
 | Algebra II, ELA 11 | 5 each | probe sections only; they wait for earlier courses |
 
 **Read and still unpublished:** lessons whose unit is not whole yet stay on their lane and read branches. Main never takes a lane page
@@ -55,7 +56,7 @@ sensitivity read and Claude's final read. The blind key reads then found bad sco
 (later.csv L336).
 
 **Lanes waiting for another course** (their ledger gate stays shut until the words and skills they need are taught):
-math 8, algebra I, geometry, algebra II, physics, earth and space science, ELA 8, 9 and 10. Never loosen a gate to open
+math 8, algebra I, geometry, algebra II, physics (from day 15), earth and space science, ELA 8, 9 and 10. Never loosen a gate to open
 one. ELA 8 also waits for ELA 7 unit 1's ledger rows to be confirmed lesson by lesson.
 
 **Still closed until Lemay's word:** tool building (needs an approved design), public course release, anything sent or
