@@ -14,10 +14,10 @@ Name ____________________   Date __________
 
 |  | Urea pack | Snap pack |
 |---|---|---|
-| What I observed | ____________ | ____________ |
-| What is inside after | ____________ | ____________ |
-| Which attractions changed | ____________ | ____________ |
-| Where energy went | ____________ | ____________ |
+| What I observed | <br><br> | <br><br> |
+| What is inside after | <br><br> | <br><br> |
+| Which attractions changed | <br><br><br> | <br><br><br> |
+| Where energy went | <br><br><br> | <br><br><br> |
 
 **My final explanation of both packs.** Use identity, transfer and conservation evidence.
 

@@ -26,7 +26,9 @@ My typed formula, cell by cell ________________________________
 | 2 | 19 | 13 | −96 | +73 | ______ | ______ |
 | Mine | ______ | ______ | ______ | ______ | ______ | ______ |
 
-Why did the cup’s change move in test 2? ________________________________
+Why did the cup’s change move in test 2?
+
+{small}
 
 How much can the water and cup gain together in test 2? Show the account.
 

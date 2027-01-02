@@ -29,8 +29,12 @@ What each cell stands for
 
 {small}
 
-How the second row changed, and why ________________________________
+How the second row changed, and why
 
-Measured water change ____________   What could explain any difference ________________________________
+{small}
+
+Measured water change ____________   What could explain any difference?
+
+{small}
 
 File name ____________   Screen turn done ______   Author’s initials ______

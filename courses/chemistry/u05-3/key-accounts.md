@@ -12,7 +12,7 @@ Teacher copy. Never post or print for students.
 
 **Count example.** 40 + 12 − 7 = 45. The change is +5.
 
-**Budget sheet.** Input = −26 + 38 + 6 = 18 J. The parts hold 12 J more. ΔA and ΔB can be negative. Input and output cannot.
+**Budget sheet.** Input = −26 + 38 + 6 = 18 J. The parts hold 12 J more. ΔA and ΔB can be negative. Input and output cannot. The other three terms give the input nobody recorded.
 
 **Two-part sheet.** With no flow, the water gains 224 J. One more degree of cooling adds 16 J, so 240 J. The record gives +200 J for the water.
 

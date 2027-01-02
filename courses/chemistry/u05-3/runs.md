@@ -21,7 +21,9 @@ My formula in words ________________________________
 
 My typed formula, cell by cell ________________________________
 
-What each cell stands for ________________________________
+What each cell stands for
+
+{small}
 
 Screen seen by ______
 

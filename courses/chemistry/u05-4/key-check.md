@@ -18,20 +18,20 @@ Teacher copy. Never post or print for students. Full samples and look-fors are i
 
 **New case, day 74.** Any three parts that end at one temperature, with changes that add up to between −10 J and −50 J. For example, parts of 20, 100 and 16 J/°C start at 60, 25 and 25 °C and end at 30 °C. They change by −600, +500 and +80 J, so 20 J leaves.
 
-**Parallel strips.** 1, motion energy falls. 2, equal average motion and more stored in the larger amount. 3, any path with a fair test. 4, 17 J leaves.
+**Parallel strips.** 1, motion energy falls. 2, equal average motion and more stored in the larger amount. 3, any path with a fair test. The jacket cannot gain more than the drum and its contents lose. 4, 17 J leaves.
 
-**Cards for day 74.** Copy these two cards, cut them out and fold them. They are the only part of this page that students see.
+**Cards for day 74.** Copy these two cards, cut them out and keep them face down. They are the only part of this page that students see.
 
 **Row check card**
 
 | Row | Answer |
 |---|---|
-| 1 | Moving up, to separate the pair, takes energy in. Moving down gives it out. |
+| 1 | Pulling the magnets apart needs your effort. When they snap back, they click and warm a little. Now ask the same question of each arrow on your own paper. |
 | 2 | No. Equal counts can have unequal gaps. |
 | 3 | The temperature matches. The stored energy may not. |
 | 4 | The temperature stays the same. The total energy is half as much. |
 | 5 | Energy can cross the glass. The soup cannot. |
-| 6 | 9 J went somewhere else, such as the air or the container. |
+| 6 | 9 J went somewhere else, such as the air or the container. The sand could not gain 60 J, because the stone gave up only 50 J. |
 | 7 | The pan, the soup and the lid. Together they gain 36 J. |
 | 8 | Negative. Energy left and none came in. |
 

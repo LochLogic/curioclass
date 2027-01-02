@@ -35,4 +35,6 @@ Draw a wider boundary that takes in the room. Mark one arrow that is now inside.
 
 {tall}
 
-Which of the four terms did nobody measure? ________________________________
+How could you find the term nobody recorded?
+
+{small}

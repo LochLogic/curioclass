@@ -9,22 +9,26 @@ teacher_note: Cut apart so each learner gets one strip. The day 74 group table s
 
 # Parallel strips
 
-Name ____________________   Date __________
+**Strip 1.**   Name ____________________
 
-Use only the strip in your folder.
-
-**1.** [[s05-P74-1]]
+[[s05-P74-1]]
 
 {tall}
 
-**2.** [[s05-P74-2]]
+**Strip 2.**   Name ____________________
+
+[[s05-P74-2]]
 
 {tall}
 
-**3.** [[s05-P74-3]]
+**Strip 3.**   Name ____________________
+
+[[s05-P74-3]]
 
 {tall}
 
-**4.** [[s05-P74-4]]
+**Strip 4.**   Name ____________________
 
-{tall}
+[[s05-P74-4]]
+
+{work}
