@@ -20,6 +20,6 @@ Alternative evidence if a view is too narrow, in menu order. Pair the selected s
 6. Both governments agreed in 1934 to cancel the earlier treaty while preserving lease arrangements. National Archives records continued US operation at Guantánamo Bay.
 7. Compare Amador’s position with the canal labor study on housing. A government complaint cannot establish workers’ experiences.
 8. The bankers’ November 2 letter calls the funds urgently needed. Compare the later complaints against their claim.
-9. Library of Congress historians describe residents refusing to aid the later pursuit. Do not project their decisions onto the earlier invasion.
+9. Carranza’s 1914 protest, translated and sent by Special Agent Carothers, answers the Veracruz invasion. Keep it separate from his 1916 objection to the pursuit and from the port history. Library of Congress historians describe residents refusing to aid the later pursuit. Do not project their decisions onto the earlier invasion.
 
 Use the dated accounts when sites change. Keep the eight-source portfolio separate. Offer another complete set if necessary. No research depends on a visitor or additional archive selection.

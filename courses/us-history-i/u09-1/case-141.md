@@ -9,4 +9,4 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 
 A. President McKinley’s order, summary. Washington, December 1898. Philippine taxes now go to US authorities.
 
-B. Invented. A power with a special zone in China demands exclusive access for its merchants.
+B. Invented. A power with a special zone in China demands exclusive access for its merchants. The United States objects.

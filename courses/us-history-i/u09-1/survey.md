@@ -19,7 +19,9 @@ A Kodiak Alutiiq community history describes Alutiiq ancestors settling the isla
 
 ________________________________________________
 
-Pacific plotting grid. North up. Columns span about 10 degrees of longitude. Measure eastward spacing in degrees only. Use the bar to compare two gaps.
+________________________________________________
+
+Pacific plotting grid. North up. Columns span about 10 degrees of longitude. Measure eastward spacing in degrees only. Use the bar to compare Alaska to Hawaiʻi with Alaska to California.
 
          180    170W   160W   150W   140W   130W   120W
     60N  ·      ·      ·      A      ·      ·      ·
@@ -33,5 +35,7 @@ A Alaska, H Hawaiʻi, C California. Approximate Census population centers for lo
     |---------|---------|---------|---------|------|
 
 Original strip from National Archives dates. Which voices would a boundary leave out?
+
+________________________________________________
 
 ________________________________________________

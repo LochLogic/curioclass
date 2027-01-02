@@ -319,4 +319,7 @@ from_day,to_day,what,where,minutes,error,note
 144,145,s09-X144,On your own,3,,"Only those who still missed the repair, minutes 1 to 3, with s09-P145-7 by letter."
 145,146,s09-X145,On your own,3,,"Only those who still missed the repair, minutes 1 to 3, with the well case in s09-P146-7."
 146,147,s09-P146-5,On your own,5,,Writing minutes 6 to 10 only. Finish flagged judgments while other writers develop claims. Keep ten minutes for visuals and twenty for both sections.
-141,142,s09-P141-3 s09-P141-4 s09-P141-5,Warm-up,1,,Return the numbered organizer with its attached paragraph and the ticket in folders.
+141,142,s09-P141-3 s09-P141-4 s09-P141-5,Warm-up,2,,Return the numbered organizer with its attached paragraph and the ticket in folders. In minute two read the short account aloud for writers to mend the paragraph.
+140,141,s09-X140,On your own,5,,"Second group from the ticket piles, minutes 1 to 5, with the other case in s09-P141-2."
+141,142,s09-X141,On your own,5,,"Second group from the ticket piles, minutes 1 to 5, with the unused contrast in s09-P142-2."
+142,143,s09-X142,On your own,5,,"A different group from the ticket piles, minutes 1 to 5, with the appointment case in s09-P143-2."

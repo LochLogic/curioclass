@@ -9,7 +9,7 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 
 Decision __________________________
 
-Use a line for each source. Continue on the back. Give the maker and occasion, purpose, a precise detail, a limit and your decision about use.
+Use a line for each source. Continue on numbered paper. Give the maker and occasion, purpose, a precise detail, a limit and your decision about use.
 
 | Source | Origin | Purpose | Evidence | Limit | Use |
 |---|---|---|---|---|---|

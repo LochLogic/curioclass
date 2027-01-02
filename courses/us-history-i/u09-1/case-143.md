@@ -9,4 +9,4 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 
 Invented defense. New markets will bring revenue.
 
-Objection. Even a profitable agreement may leave the people who live there unable to change its terms.
+Objection. Only the two governments that signed the agreement may change it. The people who live there did not sign.
