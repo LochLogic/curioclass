@@ -370,9 +370,9 @@ from_day,to_day,what,where,minutes,error,note
 155,156,scores for s11-T1a s11-T1b s11-T1c s11-T1d s11-T1e s11-T1f,opening,0,,Return the scored responses privately before class.
 155,156,s11-X155,opening,0,,Return privately before class with a next step for any gap. No points.
 153,155,s11-X153 support,Groups: return and repair,1,G,"Strip G, in the same minute, for a price-only answer."
-156,159,c3-E156a c3-E156b c3-E156c c3-E156d c3-E156e c3-E156f c3-E156g c3-E156h c3-E156i,Warm-up,1,,"Return the sheet with circled numbers, a star and two subtotals. Repair in Groups and mend in On your own: revise. The score does not change."
-157,160,c3-E157a c3-E157b c3-E157c c3-E157d c3-E157e c3-E157f c3-E157g c3-E157h c3-E157i,Groups,5,,"Return the sheet with circled numbers, a star and two subtotals. Mend the starred step in Groups and the rest in On your own. The score does not change."
-158,160,c3-E158a c3-E158b c3-E158c c3-E158d c3-E158e c3-E158f c3-E158g,Groups,5,,"Return the sheet with circled numbers, a star and two subtotals. Mend the starred step in Groups and the rest in On your own. The score does not change."
+156,159,c3-E156a c3-E156b c3-E156c c3-E156d c3-E156e c3-E156f c3-E156g c3-E156h c3-E156i,Warm-up,1,,"Return the sheet with circled numbers, a star and two subtotals. Repair in Groups and mend up to three more in On your own: revise. The score does not change."
+157,160,c3-E157a c3-E157b c3-E157c c3-E157d c3-E157e c3-E157f c3-E157g c3-E157h c3-E157i,Groups,5,,"Return the sheet with circled numbers, a star and two subtotals. Mend the starred step in Groups, and one more from each check, as time allows, in On your own. The score does not change."
+158,160,c3-E158a c3-E158b c3-E158c c3-E158d c3-E158e c3-E158f c3-E158g,Groups,5,,"Return the sheet with circled numbers, a star and two subtotals. Mend the starred step in Groups, and one more from each check, as time allows, in On your own. The score does not change."
 159,160,c3-X159,Warm-up,2,,"Return the slip with one cue, and students mend that part. If more than a third missed a part, open with that part."
 159,160,c3-P159-1 c3-P159-2 c3-P159-3 c3-P159-4 c3-P159-5,opening,0,,"Return the written tasks, which are the mended check and the fresh case, inside the set at the door. No new score."
 155,160,s11-P155-2,Exit ticket,0,,The note stays in the folder. Students may use its open question in the Physics note. No score.

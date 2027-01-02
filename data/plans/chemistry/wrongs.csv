@@ -1361,7 +1361,7 @@ c3-E157c,"Before: 38 protons and 52 neutrons, 90 in all. After: 38 protons and 5
 c3-E157g,"The sea water changes by +620 J, because both changes are the same.",,,,"A missing link, with no error group. Use the row number."
 c3-E157g,The sea water changes by −620 J. The sign means that the water is below zero degrees.,,,,"A missing link, with no error group. Use the row number."
 c3-E158e,"You could measure the noise. The neighbor is not right, because the test might be wrong.",,,,"A missing link, with no error group. Use the row number."
-c3-E158c,"(a) 4,400. (b) Nothing changes, because we have already ranked the plans. (c) R, then P. (d) P is better. (e) There is no risk.",,,,"A missing link, with no error group. Use the row number."
-c3-E158c,"(a) 4,400. (b) Card 1 puts R out, because it failed the test. Card 2 makes Q allowed, because 4,400 is under 4,500. (c) P, then Q, because P costs less. (d) It has 1 day without power and not 3. (e) The noise bothers the readers.",,,X,Use only for the reasoning shown. Keep other gaps in words.
 c3-E158d,(a) Using less energy makes the turbine spin faster. (b) Old batteries are good. Old batteries get too hot. (c) It makes plan Q cheaper.,,,,"A missing link, with no error group. Use the row number."
 c3-E158d,"(a) A smaller turbine is enough. (b) It saves new metal. There is no problem, because they are free. (c) Less waste goes into the ground.",,,,"A missing link, with no error group. Use the row number."
+c3-E158c,"(a) 4,400. (b) Both plans meet every limit, because we have already ranked them. (c) R, then P. (d) P is better. (e) There is no risk.",,,,"A missing link, with no error group. Use the row number."
+c3-E158c,"(a) 4,400. (b) R does not, because it failed the test. Q does, because 4,400 is under 4,500. (c) P, then Q, because P costs less. (d) It has 1 day without power and not 3. (e) The noise bothers the readers.",,,X,Use only for the reasoning shown. Keep other gaps in words.

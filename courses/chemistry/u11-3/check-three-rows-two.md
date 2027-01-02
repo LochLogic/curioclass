@@ -30,7 +30,7 @@ Turn this over only after you have tried your row.
 |---|---|
 | 1 | $60 ÷ 4 = $15 and $75 ÷ 5 = $15 per year. |
 | 2 | S is out, because 6 kg is over the limit. U comes first at $70, and T is second at $90. |
-| 3 | U is out, because it leaks. S is allowed now, at 4 kg. S comes first at $50, and T is second at $90. The friend may like how T looks. T costs $40 more, so that friend could run short of money. |
+| 3 | U does not, because it leaks. The new S does, at 4 kg. S comes first at $50, and T is second at $90. The friend may like how T looks. T costs $40 more, so that friend could run short of money. |
 | 4 | The room loses less energy, so it needs less heat. A used heater saves new material. It may wear out sooner, and nobody knows how it was used. The metal can be used again, so less is dug up. |
 | 5 | You could measure the height. No ruler can tell which tree matters more. The friends decide. |
 | 6 | The lemonade is the same. The gate brings people past stand 1, so more of them buy. It sells 40 cups, and stand 2 sells 6. |

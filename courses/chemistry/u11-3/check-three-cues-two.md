@@ -32,7 +32,7 @@ Invented for practice. Each row has the same number as a question on your check.
 |---|---|---|---|
 | 1 | For each year | Shoes cost $60 and last 4 years. Boots cost $75 and last 5 years. | What does one year cost for each? |
 | 2 | Limits first | A tent may weigh at most 5 kg. Of the tents left, the cheapest wins. Tent S is 6 kg and $50. Tent T is 4 kg and $90. Tent U is 5 kg and $70. | Which tent is out, and why? What is the order of the others? |
-| 3 | New facts, new order | Now tent U leaks in a rain test, and every tent must pass. A new tent S weighs 4 kg and still costs $50. One friend still wants T. | What happened to U and S? What is the order now? What reason could the friend have, other than price? What could go wrong, and for whom? |
+| 3 | New facts, new order | Now tent U leaks in a rain test, and every tent must pass. A new tent S weighs 4 kg and still costs $50. One friend wants T. | Does tent U meet every limit now? Does the new tent S? Why? What is the order now? What reason could the friend have, other than price? What could go wrong, and for whom? |
 | 4 | Use less first | A family closes the gaps around a drafty window. Then they buy a small used heater. A shop takes the metal out of the old one. | Why is a small heater enough now? What is good about a used one? What could go wrong? What is good about taking out the metal? |
 | 5 | What a ruler can do | One friend wants to keep the tall tree. Another wants to keep the tree with the swing. | What could you measure? What can no ruler tell you? Who decides? |
 | 6 | Follow the steps | Two stands sell the same lemonade. Stand 1 is beside the gate and sells 40 cups. Stand 2 is behind a wall and sells 6. | What is the same? What does the gate do? Use both numbers. |

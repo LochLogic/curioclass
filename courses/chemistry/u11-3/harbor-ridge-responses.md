@@ -13,7 +13,7 @@ Name ____________________   Date __________
 
 Use the Harbor Ridge records and our class model. Short notes and drawings are fine.
 
-**(a)** Invented for practice. Explain how fresh water, soil, iron and gas each supported farming or other work in Harbor Ridge. Say how people, goods or water were moved. Then use one change in the count of people as evidence.
+**(a)** Invented for practice. Explain how fresh water, soil, iron and gas each supported farming or other work in Harbor Ridge. Say how people or goods were moved. Then use one change in the count of people as evidence.
 
 {tall}
 
