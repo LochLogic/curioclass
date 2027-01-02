@@ -47,11 +47,11 @@ About one six-gram fuel pellet releases about as much energy as one ton of coal.
 
 {work}
 
-**5.** What time and energy records would you ask for before you agree about power?
+**5.** Which two records would you ask for before you agree about power?
 
 {work}
 
-**6.** A neighbor wants to know about dose. Write one question for Card A and one for Card B.
+**6.** A neighbor wants to know about dose. For each card, write a question that asks for the record it leaves out.
 
 {work}
 

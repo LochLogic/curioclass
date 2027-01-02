@@ -4,12 +4,12 @@ course: chemistry
 unit: 8.3
 version: draft
 credit: ours
-teacher_note: Class display, or print one for each route group. Cover the board before the fresh cases.
+teacher_note: Print one for every three students. Collect every copy before the fresh cases.
 ---
 
 # Repair routes
 
-Invented for practice. Find the number your teacher wrote. Work with that contrast only.
+Invented for practice. Find the first number your teacher wrote, and start there. Use the other numbers when you revise.
 
 ## Structure
 
@@ -49,8 +49,10 @@ Taking half of what is left:
 
 **6. Who goes next?** In one run, a marked parent changes in the first step. In another run, the same kind of parent is still there after five steps. Nobody could tell which would happen. The pattern belongs to the whole population.
 
+**9. Did anything get in?** An old bone has little carbon-14 left, compared with its ordinary carbon. Carbon from new soil gets into it. New carbon has more carbon-14, so the ratio goes up. The bone now looks younger than it is. Clean the sample, or choose one with nothing added.
+
 ## Evidence
 
-**7. Does equal mass mean equal energy?** To release one certain amount of energy, you need about a ton of coal or about six grams of fuel in a pellet. The kind of change decides how much energy each gram can release.
+**7. Does equal mass mean equal energy?** To release one certain amount of energy, you need about a ton of coal or about six grams of fuel in a pellet. The kind of change decides how much energy each gram can release. In any test, ask what was the same and what was measured.
 
-**8. Did anyone measure the receiver?** “This machine puts out a lot, so the dose was high.” The sentence has a source and no receiver. A dose claim needs the absorbed dose, the route and the duration, measured where the person or detector was.
+**8. Did anyone measure the receiver?** “This machine puts out a lot, so the dose was high.” The sentence has a source and no receiver. A dose claim needs at least the absorbed dose, the route and the duration, measured where the person or detector was.

@@ -13,7 +13,7 @@ Teacher copy. Never post or print for students. Full samples and look-fors are i
 
 **Emission frames.** A: 6 nucleons before and after. B: 241 before, 237 + 4 = 241 after. C: 137 before and after.
 
-**What leaves, what stays.** 1. 241 and 241. The daughter and the cluster both carry nucleons. 2. 137 and 137. Only the energy changed. 3. 120 daughters, because 160 − 40 = 120. 4. One neutron becomes a proton. Nitrogen-14 has 7 and 7, and 14 nucleons stay. An electron and an antineutrino leave with energy. 5. It falls, because carbon-14 decays and ordinary carbon stays. 6. Younger, because newer carbon raises the ratio.
+**What leaves, what stays.** 1. 251 and 251. The daughter and the cluster both carry nucleons. 2. 99 and 99. Only the energy changed. 3. 120 daughters, because 160 − 40 = 120. 4. One neutron becomes a proton. Nitrogen-14 has 7 and 7, and 14 nucleons stay. An electron and an antineutrino leave with energy. 5. It falls, because carbon-14 decays and ordinary carbon stays. 6. Younger, because newer carbon raises the ratio.
 
 **One fix at a time.** Count: 244, 240, 244. Conversion: the X goes inside the nucleus. The neutron became a proton. Energy: 26 protons both times. Only the energy is lower.
 

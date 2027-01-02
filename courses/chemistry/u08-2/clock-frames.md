@@ -4,12 +4,12 @@ course: chemistry
 unit: 8.2
 version: draft
 credit: ours
-teacher_note: Class display. Cover every box after the first. Uncover one only when every student has written a prediction.
+teacher_note: Class display. Cover every box after the first, and the sentence under each row. Uncover a box only when every student has written a prediction.
 ---
 
 # Clock frames
 
-Invented for practice. Uncover one box at a time. Write your prediction first.
+Invented for practice. Uncover one box at a time, and the sentence under the row last. Write your prediction first.
 
 ## Ideal halving
 
@@ -33,7 +33,7 @@ A new run gives a new path. The third interval took only two.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="92" viewBox="0 0 640 92" role="img" aria-label="Both runs added: 64, 33, 16, 8." font-family="sans-serif" font-size="15"><rect x="45" y="16" width="90" height="44" rx="4" fill="none" stroke="black" stroke-width="2"/><text x="90" y="44" text-anchor="middle" font-size="18">64</text><text x="90" y="80" text-anchor="middle" font-size="13">start</text><path d="M140 38L188 38" stroke="black" stroke-width="2" fill="none"/><path d="M179.9 34.1L188 38L179.9 41.9" stroke="black" stroke-width="2" fill="none"/><rect x="195" y="16" width="90" height="44" rx="4" fill="none" stroke="black" stroke-width="2"/><text x="240" y="44" text-anchor="middle" font-size="18">33</text><text x="240" y="80" text-anchor="middle" font-size="13">after 1</text><path d="M290 38L338 38" stroke="black" stroke-width="2" fill="none"/><path d="M329.9 34.1L338 38L329.9 41.9" stroke="black" stroke-width="2" fill="none"/><rect x="345" y="16" width="90" height="44" rx="4" fill="none" stroke="black" stroke-width="2"/><text x="390" y="44" text-anchor="middle" font-size="18">16</text><text x="390" y="80" text-anchor="middle" font-size="13">after 2</text><path d="M440 38L488 38" stroke="black" stroke-width="2" fill="none"/><path d="M479.9 34.1L488 38L479.9 41.9" stroke="black" stroke-width="2" fill="none"/><rect x="495" y="16" width="90" height="44" rx="4" fill="none" stroke="black" stroke-width="2"/><text x="540" y="44" text-anchor="middle" font-size="18">8</text><text x="540" y="80" text-anchor="middle" font-size="13">after 3</text></svg>
 
-Ideal halving of 64 gives 64, 32, 16, 8. A bigger population stays closer to the pattern.
+Ideal halving of 64 gives 64, 32, 16, 8. A bigger population usually stays closer to the pattern, as a fraction.
 
 ## Take away ten, or take half?
 

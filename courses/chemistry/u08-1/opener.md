@@ -25,7 +25,7 @@ Ask “What happens inside a nucleus that releases so much energy and keeps time
 - A **photon** is a packet of radiation energy.
 - **Power** is energy transferred per unit of time.
 
-In burning, atoms change partners and every nucleus stays whole. In fission and fusion the nuclei change. Count nucleons everywhere, loose ones included. The number of free neutrons differs from one splitting to the next, so count them each time. A nucleon count is not an exact mass. If a student asks, say that the products have slightly less mass than the nuclei that went in, and that the energy is linked to this difference. We do not calculate it.
+In burning, atoms change partners and every nucleus stays whole. In fission and fusion the nuclei change. Count nucleons everywhere, loose ones included. The number of free neutrons differs from one splitting to the next, so count them each time. A nucleon count is not an exact mass. If a student asks, say that in fusion the products have slightly less mass than the nuclei that went in, and that the energy released is linked to this difference. We do not calculate it.
 
 **The moving display is not built.** Use Reaction frames under paper covers. Uncover the “after” side only when every student has written a prediction.
 

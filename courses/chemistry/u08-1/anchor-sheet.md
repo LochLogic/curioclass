@@ -28,9 +28,9 @@ Name ____________________   Date __________
 
 {tall}
 
-**4.** Label this timeline with your class. It stays empty of numbers today.
+**4.** On the empty timeline, write “parents” and “daughters” where they belong. Write no numbers.
 
-<svg xmlns="http://www.w3.org/2000/svg" width="620" height="110" viewBox="0 0 620 110" role="img" aria-label="An empty timeline with a place for a start and a later time." font-family="sans-serif" font-size="15"><path d="M60 55L590 55" stroke="black" stroke-width="2" fill="none"/><path d="M581.9 51.1L590 55L581.9 58.9" stroke="black" stroke-width="2" fill="none"/><path d="M120 45L120 65" stroke="black" stroke-width="2" fill="none"/><path d="M430 45L430 65" stroke="black" stroke-width="2" fill="none"/><text x="120" y="85" text-anchor="middle">start</text><text x="430" y="85" text-anchor="middle">later</text><text x="8" y="30" text-anchor="start">parents:</text><text x="330" y="30" text-anchor="start">parents:</text><text x="120" y="30" text-anchor="start">daughters:</text><text x="450" y="30" text-anchor="start">daughters:</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="110" viewBox="0 0 620 110" role="img" aria-label="An empty timeline with a place for a start and a later time." font-family="sans-serif" font-size="15"><path d="M60 55L590 55" stroke="black" stroke-width="2" fill="none"/><path d="M581.9 51.1L590 55L581.9 58.9" stroke="black" stroke-width="2" fill="none"/><path d="M120 45L120 65" stroke="black" stroke-width="2" fill="none"/><path d="M430 45L430 65" stroke="black" stroke-width="2" fill="none"/><text x="120" y="85" text-anchor="middle">start</text><text x="430" y="85" text-anchor="middle">later</text></svg>
 
 **5.** What does each finding measure or estimate?
 

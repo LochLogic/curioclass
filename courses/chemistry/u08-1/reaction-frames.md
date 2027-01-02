@@ -4,7 +4,7 @@ course: chemistry
 unit: 8.1
 version: draft
 credit: ours
-teacher_note: Class display. Print large or redraw on the board. Cover each after side until every student has written a prediction.
+teacher_note: Class display. Print large or redraw on the board. Cover each after side until every student has written a prediction. Cover the sentence under Frame C until students have pointed.
 ---
 
 # Reaction frames

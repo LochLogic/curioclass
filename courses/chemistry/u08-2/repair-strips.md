@@ -4,14 +4,12 @@ course: chemistry
 unit: 8.2
 version: draft
 credit: ours
-teacher_note: Hand out with the ticket returned on day 107. Mark one strip for each student.
+teacher_note: Class display on day 107. Students copy the strip named on their ticket.
 ---
 
 # One fix at a time
 
-Name ____________________   Date __________
-
-Invented for practice. Work only on the strip your teacher marked.
+Invented for practice. Work only on the strip named on your ticket.
 
 **Count strip.** Draw one boundary around everything after the change. Write the total inside it.
 

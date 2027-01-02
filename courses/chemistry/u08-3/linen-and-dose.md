@@ -56,6 +56,6 @@ Draw the path of energy from each fuel to the outside circuit. Then say which fu
 
 {work}
 
-Someone predicts, “One source gives both detectors the same dose, because its output is the same.” Use the detector records to judge this prediction.
+Someone predicts, “One source gives both detectors the same dose, because its output is the same.” Use the detector records to judge this prediction. Say what made the difference.
 
 {small}
