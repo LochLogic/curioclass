@@ -4,4 +4,5 @@ Pool of 2026-12-26,2026-12-26,2026-12-27,449,,,58,one full weekly pool,,"247 cor
 Pool of 2026-12-27,2026-12-27,2026-12-28,475,,,47,one full weekly pool,,"295 core, 180 other",Codex session records
 Pool of 2026-12-28,2026-12-28,2026-12-29,266,,,53,one full weekly pool,,"142 core, 124 other",Codex session records
 Pool of 2026-12-29,2026-12-29,2026-12-30,278,,,58,one full weekly pool,,"177 core, 101 other",Codex session records
-Core push,2026-12-31,2027-01-01,233,138,1.44,59,one full weekly pool,not counted apart,"Core only. Goal for faults is 1.0 or fewer. 62 more lessons are read and wait for their units",docs/reviews/push-result-2027-01-01.md
+Core push,2026-12-31,2027-01-01,233,138,1.44,59,one full weekly pool,not counted apart,Core only. Goal for faults is 1.0 or fewer. 62 more lessons are read and wait for their units,docs/reviews/push-result-2027-01-01.md
+Evening after the push,2027-01-01,2027-01-01,,110,0.68,not counted,none,not counted apart,Claude alone. Published counts 62 lessons that Codex had drafted. Faults are from 38 final reads: 0.46 on 24 ordinary days and 1.07 on 14 check days,docs/reviews/owed-notes-2026-12-31.md

@@ -1,6 +1,6 @@
 # Handoff: the current state
 
-Where the work stands and what to do next, as of 2027-01-01 (morning, the core push closed). A
+Where the work stands and what to do next, as of 2027-01-01 (late evening, after the core push). A
 new session starts at "How to start" below. The reasons behind decisions are in the decision log,
 [agents/decisions/DESK-ANSWERS.md](agents/decisions/DESK-ANSWERS.md). If another page disagrees with this one, find
 which is stale, fix it and say so. The page this one replaced is
@@ -22,17 +22,15 @@ When the pool is back, [pipeline/shared/lead-tools/RUN-CARD.md](pipeline/shared/
 **Lessons written: 6,632 of 16,747 (39.6 percent).** Core courses: 5,200 of 7,544 (68.9 percent). Counted 2027-01-01; the live count is on curioclass.org/ops.
 <!-- progress:end -->
 
-44 courses are fully written and read by lesson; Grade 6 math and Biology joined them in this push. Live counts are on curioclass.org/ops, not here.
+46 courses are fully written and read by lesson. Grade 6 math and Biology joined them in the push, World History I and US History I on the evening after it. Live counts are on curioclass.org/ops, not here.
 
 | Part written | Published | Next |
 |---|---|---|
 | ELD K to 2 | 400 of 480 | days 401 to 403, then units 18 to 20 |
 | SEL K to 2 | 147 of 192 | days 148 and 149, then sections 15.1 to 15.3, written on lane/sel and in repair |
-| US History I | 139 of 160 | days 140 to 146 are finished on lane/us-history-i; days 147 to 155, then the unit 9 key read |
-| World History I | 155 of 160 | the course check, days 156 to 160 |
 | Civics | 119 of 160 | unit 8, from day 120 |
 | World Geography II | 101 of 160 | unit 9; its data is in, day 101 is the first to write |
-| ELA 7 | 108 of 160 | the course check, days 109 to 112, then unit 5 |
+| ELA 7 | 112 of 160 | unit 5, from day 113; section 5.1 has no read on record |
 | World History II | 92 of 160 | unit 7, from day 93 |
 | Chemistry | 56 of 160 | unit 5; days 57 and 58 hand back c1-X56 and the readiness answers |
 | Math 7 | 46 of 160 | sections 4.2 and 4.3, then the rest of unit 4 |
@@ -50,6 +48,11 @@ check questions included. `keyread.py status` does not list a course's check que
 **Whole-plan reads (one cold read of a finished course's plans):** PE K to 2, library 4, career 9 to 12 and computer
 science 2 and 3 passed on 2026-12-29. The other finished courses have
 none yet.
+
+**Since the push (2027-01-01, Claude alone):** World History I unit 10 and its year-end check, US History I unit 9 and its
+year-end check, and ELA 7 course check 2. Each section had three narrow readers, a fix, three new readers, a last fix, a
+sensitivity read and Claude's final read. The blind key reads then found bad scoring notes that every other read had missed
+(later.csv L336).
 
 **Lanes waiting for another course** (their ledger gate stays shut until the words and skills they need are taught):
 math 8, algebra I, geometry, algebra II, physics, earth and space science, ELA 8, 9 and 10. Never loosen a gate to open
