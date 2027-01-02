@@ -13,7 +13,7 @@ In 1897 Native Hawaiians organized a petition asking officials to reject annexat
 
 Sugar producers gained political influence through trade with the US. In 1893 the Committee of Safety overthrew the monarchy with support from the American minister. Compare ʻIolani Palace, History.
 
-In 1867 Russia and the United States agreed to transfer Alaska. Article III treated residents differently under the new rule. Underline the governments that made the agreement.
+In 1867 the United States agreed to buy Alaska from Russia. Article III treated residents differently under the new rule. Underline the governments that made the agreement.
 
 A Kodiak Alutiiq community history describes Alutiiq ancestors settling the island and Alutiiq life continuing today. How far does the agreement describe their choices?
 
