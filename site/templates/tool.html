@@ -1,8 +1,10 @@
 {% extends "base.html" %}
 {% from "macros.html" import shelf, crumbs %}
 {% set m = t.module %}
-{% block title %}{{ t.title }}: free interactive {{ t.format_info.label | lower }}, {{ t.meta.grades_label | lower }} · Curio Class{% endblock %}
-{% block description %}{{ t.meta.hook }} Free, no sign-up, works offline.{% endblock %}
+{% block title %}{{ t.share_title }}{% endblock %}
+{% block description %}{{ t.share_words }}{% endblock %}
+{% block share_image %}{{ t.share_image }}{% endblock %}
+{% block share_alt %}{{ t.share_alt }}{% endblock %}
 {% block main %}
 <div class="wrap">
   {{ crumbs([(grade_label(m.grade), grade_href(m.grade)), (t.subject_info.short, '/subjects/' ~ m.subject ~ '/'), (m.title, m.url)]) }}
@@ -27,6 +29,7 @@
         <a class="btn" href="{{ t.url }}{{ t.tool_id }}" download="{{ t.file }}">Download</a>
         {% if t.plan %}<a class="btn" href="{{ t.url }}plan/">Lesson plan</a>{% endif %}
         {% if t.exit and closet_live %}<a class="btn" href="{{ t.url }}sub/">Sub Day</a>{% endif %}
+        <a class="btn" href="https://classroom.google.com/share?url={{ ('https://curioclass.org' ~ t.url ~ t.tool_id) | urlencode | replace('/', '%2F') }}" target="_blank" rel="noopener">Share to Google Classroom</a>
         <a class="btn" href="#p-embed" onclick="document.getElementById('t-embed').click()">Embed</a>
       </div>
       <dl class="facts">
@@ -58,7 +61,7 @@
     <p style="color:var(--muted);font-size:14px">National frameworks. Your state's standards are usually built on these.</p>
   </div>
   <div class="panel" role="tabpanel" id="p-embed" aria-labelledby="t-embed" hidden>
-    <p>Paste this into Canvas, Schoology or a class website. In Google Classroom, share the page's link instead:</p>
+    <p>Paste this into Canvas, Schoology or a class website. For Google Classroom, use the <b>Share to Google Classroom</b> button above:</p>
     <div class="embed-box">&lt;iframe src="https://curioclass.org{{ t.url }}{{ t.tool_id }}" width="100%" height="640" title="{{ t.title }}" loading="lazy"&gt;&lt;/iframe&gt;</div>
     <p>Or <a href="{{ t.url }}{{ t.tool_id }}" download="{{ t.file }}">download the single HTML file</a>. It runs offline in any browser, from a USB stick or a shared drive.</p>
   </div>

@@ -7,6 +7,10 @@ say "Cory" up to 2026-11-30 and "Lemay" from 2026-12-01, and both mean the same 
 Working from a GitHub issue labeled `outside-ok`? Follow CONTRIBUTING.md, "Taking an issue", and the rules below
 that bind every job; the rest of this page is for the lead and the course lanes.
 
+**Gemini:** your work is Arts and Music, and only issues labeled `gemini: next`. When asked to "catch up to main and list
+open issues", fetch main and list just those (docs/pipeline/briefs/gemini-arts.md, "How the work runs"). If none is
+open, say so and stop, unless the owner names another job.
+
 ## The gate
 
 One command checks a course: `python -X utf8 scripts/gate.py --course <course>`. It runs the plan, lesson, unit
@@ -61,8 +65,8 @@ courses/<course>/uNN-*/, its plans docs/courses/<course>/sNN.md and uNN-*.md, an
   the older `scripts/section_run.py` (retired) to `lane/sections-<subject>`, each after merging origin/main in; how the lanes trail each other is COURSE-RUN.md, "The
   waterfall"; `codex_lane.py lead-commit` pushes to
   `lead/lane-commits`. Nothing pushes to main. A lane is one agent working its units in order: before each job it
-  waits while the job's unit is claimed by a `unit/` branch. The lead opens and merges the lane's pull request once
-  its gate check is green.
+  waits while the job's unit is claimed by a `unit/` branch. Lanes open no pull requests:
+  the lead merges finished sections into one combined pull request about every three hours (Lemay, 2026-12-26).
 
 Agents may work side by side when each works in a different course. Two workers never write the same course, or
 the same file, at once. Ledgers are per course and written through locked writes (scripts/rows.py), so separate
@@ -135,6 +139,8 @@ The open work is data/plans/later.csv and docs/HANDOFF.md "Next steps". The pipe
   units to a key pass before it starts another. A unit is started once it has a day page, or a writer on one.
   `scripts/keyread.py count` lists the written units by key status. A grade may land with keys still open, but nobody
   calls a unit, grade or course done or finished until its keys pass; the pull request names the ones that do not.
+  Exception, in the Codex pushes of 2026-12-25 and 2026-12-31: lanes write ahead and the keys follow, but no unit is
+  published before its key read passes.
 - **Before a train opens** (the lead, 2026-12-22): a key fix is finished only when each page it edited has its small-change
   read filed, and every written day in the train has its own read on file (a section's read does not count for its days).
   Rewording a question also makes its day's read mark out of date: check that the picture notes still match the question, have
@@ -166,17 +172,16 @@ The open work is data/plans/later.csv and docs/HANDOFF.md "Next steps". The pipe
   days.csv), unit plans, sections (plan and pieces), days. `scripts/chain.py status <course>` shows it. `chain.ON`
   names the subjects that run as chains: Arts and Music since 2026-12-02 (the test), and since 2026-12-08 every
   subject outside math, science, ELA and social studies (Lemay: the open issue workflow covers all work outside the
-  core four; world languages stay shelved). An arts course hangs from its band and strand of
-  data/progressions/arts.csv; any other course hangs from its grade's progression node (prog:<subject>:<grade>), or a
+  core four; world languages stay shelved). An arts course hangs from the rows placed in
+  it (data/progressions/arts-courses.csv, from arts.csv; the arts were rebuilt 2026-12-29, docs/courses/arts/PROGRAM.md); any other course hangs from its grade's progression node (prog:<subject>:<grade>), or a
   band node over several grades, green only while every grade in it is. Switching a subject on is the owner's call;
   Claude's final reads on file are then carried as final (`chain.py carry`). A frame or scope
   read before the switch is carried only when git shows the read saw its parent's text as it stands; the rest wait
   for a read (2026-12-08: the frames and scopes of health K to 2, PE K to 2 and SEL 3 to 5).
-  In the side subjects (computer science, health and PE, library, SEL, ELD, CTE; not arts) a Codex pass counts as
-  final for landing, and only a key pass makes the unit done (Lemay, 2026-12-22): `chain.py carry --codex --course <course>` writes a final row of kind `codex` whose reader line says
+  Since the push of 2026-12-25 every section in every subject gets Claude's final read before it is signed. Before it,
+  in the side subjects (not arts), a Codex pass was accepted for landing (Lemay, 2026-12-22): `chain.py carry --codex --course <course>` writes a final row of kind `codex` whose reader line says
   "Codex pass counted as final, not a Claude read", so it is never shown as Claude's; a Claude read on file that was
-  never marked final is carried the same way as kind `carried`. Claude sample-reads each side subject later
-  (later.csv L220).
+  never marked final is carried the same way as kind `carried`. 
 - **The lock.** A layer may change only while every layer above it is green in the chain: stamped (above) and read
   against the parent's text as it stands. The gate's "Course chain lock" step fails a pull request (or a push to main)
   that reaches below a layer that is not green. The label `chain-override` turns that into a report: the owner's
@@ -200,7 +205,7 @@ The open work is data/plans/later.csv and docs/HANDOFF.md "Next steps". The pipe
   sessions), or a commit signed with a key in data/trust/allowed_signers as that file stands on the base (Claude on
   the owner's PC). Cloud or PC makes no difference (Cory, 2026-12-16): on the PC, Claude files final reads from the
   `S:\CurioClass\_work\claude` worktree, whose per-worktree git config signs every commit with
-  `C:\Users\Cory\.ssh\curio_claude_sign`. Only that worktree signs; the lanes and the main checkout never do.
+  the signing key kept on the owner's PC. Only that worktree signs; the lanes and the main checkout never do.
   A mechanical `regreen` of a final read keeps it final, and stamp rows on file are never edited or removed.
   `chain.py queue --final` lists the final reads that are ready. A final read that fails is filed with `--final` too:
   the node shows red, its layer issue reopens with the report linked, and the next final read waits until the
@@ -218,8 +223,8 @@ The open work is data/plans/later.csv and docs/HANDOFF.md "Next steps". The pipe
   whose grade below in its family has not finished it is `chain: queued`. Every layer issue lists its "Files in
   scope". A layer issue carries `outside-ok`, so outside workers may take it (CONTRIBUTING.md), only while it is open,
   the kit is ready for its layer (`scripts/kit.py ready <subject> <layer>`) and the subject's pilot course has
-  finished that layer; otherwise the lead does it. Pilots: Music K to 2 for Arts and Music units (#658; its
-  sections and days pilot on visual arts K to 2, open to outside work, `kit.OUTSIDE_PILOTS`), library and
+  finished that layer; otherwise the lead does it. Pilots: Visual Art grade 1 for Arts and Music (since
+  2026-12-29; no arts layer is open to outside work yet), library and
   research skills K for every generic subject (computer science, health, PE, library, SEL, ELD, CTE).
 - **Kits come from profiles (Lemay, 2026-12-08).** Each subject has one row in data/kits/subjects.csv: its files,
   read slots, skeleton lines, named unitplan.py checks and pilot. `scripts/unit_skeleton.py` and `unitplan.py` read

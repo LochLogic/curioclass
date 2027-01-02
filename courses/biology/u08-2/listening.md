@@ -9,64 +9,68 @@ credit: ours
 
 # Private listening grid
 
-Use one block per group. Write the student's words during the turn. Give a written cue privately before amendment. Keep missing speech open for a private minute followed by feedback and 13 minutes to amend.
+<style>h2:nth-of-type(4) { break-before: page; }</style>
+
+Use one block per table. Rows 1 to 5 match the cases on One objection. Record actual words, write the private cue on the back of the student’s numbered ending, log that number under Written cue and attach the numbered amendment to that row.
+
+Follow “Supervised sittings” in the section opener for dictation (30 minutes), missed day 120 work (46 including amendment) or day 121 after speech (20). Count the amendment once. Never repeat speech.
 
 ## Group 1
 
-| Name | Claim and record | Reply and limit | Written cue | Amendment attached |
+| Case and name | Claim and record | Reply and limit | Written cue | Amendment attached |
 |---|---|---|---|---|
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
+| 1 ___ | ___ | ___ | ___ | ___ |
+| 2 ___ | ___ | ___ | ___ | ___ |
+| 3 ___ | ___ | ___ | ___ | ___ |
+| 4 ___ | ___ | ___ | ___ | ___ |
+| 5 ___ | ___ | ___ | ___ | ___ |
 
 ## Group 2
 
-| Name | Claim and record | Reply and limit | Written cue | Amendment attached |
+| Case and name | Claim and record | Reply and limit | Written cue | Amendment attached |
 |---|---|---|---|---|
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
+| 1 ___ | ___ | ___ | ___ | ___ |
+| 2 ___ | ___ | ___ | ___ | ___ |
+| 3 ___ | ___ | ___ | ___ | ___ |
+| 4 ___ | ___ | ___ | ___ | ___ |
+| 5 ___ | ___ | ___ | ___ | ___ |
 
 ## Group 3
 
-| Name | Claim and record | Reply and limit | Written cue | Amendment attached |
+| Case and name | Claim and record | Reply and limit | Written cue | Amendment attached |
 |---|---|---|---|---|
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
+| 1 ___ | ___ | ___ | ___ | ___ |
+| 2 ___ | ___ | ___ | ___ | ___ |
+| 3 ___ | ___ | ___ | ___ | ___ |
+| 4 ___ | ___ | ___ | ___ | ___ |
+| 5 ___ | ___ | ___ | ___ | ___ |
 
 ## Group 4
 
-| Name | Claim and record | Reply and limit | Written cue | Amendment attached |
+| Case and name | Claim and record | Reply and limit | Written cue | Amendment attached |
 |---|---|---|---|---|
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
+| 1 ___ | ___ | ___ | ___ | ___ |
+| 2 ___ | ___ | ___ | ___ | ___ |
+| 3 ___ | ___ | ___ | ___ | ___ |
+| 4 ___ | ___ | ___ | ___ | ___ |
+| 5 ___ | ___ | ___ | ___ | ___ |
 
 ## Group 5
 
-| Name | Claim and record | Reply and limit | Written cue | Amendment attached |
+| Case and name | Claim and record | Reply and limit | Written cue | Amendment attached |
 |---|---|---|---|---|
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
+| 1 ___ | ___ | ___ | ___ | ___ |
+| 2 ___ | ___ | ___ | ___ | ___ |
+| 3 ___ | ___ | ___ | ___ | ___ |
+| 4 ___ | ___ | ___ | ___ | ___ |
+| 5 ___ | ___ | ___ | ___ | ___ |
 
 ## Group 6
 
-| Name | Claim and record | Reply and limit | Written cue | Amendment attached |
+| Case and name | Claim and record | Reply and limit | Written cue | Amendment attached |
 |---|---|---|---|---|
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
-| ___ | ___ | ___ | ___ | ___ |
+| 1 ___ | ___ | ___ | ___ | ___ |
+| 2 ___ | ___ | ___ | ___ | ___ |
+| 3 ___ | ___ | ___ | ___ | ___ |
+| 4 ___ | ___ | ___ | ___ | ___ |
+| 5 ___ | ___ | ___ | ___ | ___ |

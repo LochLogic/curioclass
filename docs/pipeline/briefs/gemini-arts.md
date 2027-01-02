@@ -5,19 +5,24 @@ written and passed. This covers what comes after them. `scripts/kit.py brief` pr
 
 ## How the work runs
 
-1. **"Catch up to main and list open issues":** `git fetch origin main`, then list the open `outside-ok` issues with one
-   plain line each on what is ready to do: write, or read. Wait for the owner to pick one.
+1. **"Catch up to main and list open issues":** `git fetch origin main`, then run
+   `gh issue list --repo LochLogic/curioclass --label "gemini: next" --state open`. **Those are the only issues you may
+   take.** Say each one's "Next job for Gemini" line in plain words and wait for the owner's yes. If the list is empty,
+   say "Nothing is ready for me; Claude has a final read to do" and stop. Never pick another issue instead.
 2. Branch from `origin/main` as CONTRIBUTING.md says, then print the brief the issue names, for one unit:
    - to write: `python -X utf8 scripts/kit.py brief section write <course> <unit>` (or `day`)
-   - to read: the same with `read` for `write`, when the issue lists that unit under "Next reads"
+   - to read: the same with `read` for `write`
+   - to fix what a failed read found: the same with `fix` for `write`
 3. Read `docs/pipeline/kit/lessons.txt`, then the whole brief. Before you change anything, run
    `python -X utf8 scripts/gate.py --course <course>` once, so later runs can tell new failures from old ones.
 4. Do that job, run its checks, open one pull request for the unit and turn on auto-merge.
-5. Tell the owner what you did and stop. **A read is always done in a new chat.** Never read what this chat wrote.
+5. Tell the owner what you did and stop. **A read is always done in a new chat.** Never read what this chat wrote or fixed.
+   The chat that filed a failed read may fix it.
 
-**Unit 1 goes first, alone.** Write and read unit 1 of visual arts, grades K to 2. Don't start unit 2 until Claude's
-final read has turned `section:visual-arts-grades-k-to-2:1.1` green in the issue's table. After that, units go in order,
-one pull request each. A pull request for lessons (`day`) holds the whole unit: its data and every day.
+**Nothing is open now (2026-12-29).** The arts were rebuilt as 51 new courses (docs/courses/arts/PROGRAM.md), and the old
+20 are retired. Never continue, copy or fix an old arts plan. New issues get the label when the new unit plans are signed.
+Then the first unit of a course goes first, alone: don't start its second unit until Claude's final read has turned the
+first green in the issue's table. After that, units go in order, one pull request each. A pull request for lessons (`day`) holds the whole unit: its data and every day.
 
 ## Where these rules win over the job below
 

@@ -13,7 +13,7 @@ Keep this key private. Give the check without notes, models, definitions or card
 
 Use the eleven columns in question order. The planning test is “The plan names what I still do not know, and each step fills one of those.”
 
-**1 • 1a.** A narrower aspect of chick care that the story pages address. Example: Where the parents call their chicks.
+**1 • 1a.** A narrower aspect of chick care that the story pages address, in the child’s own words. Needed words such as chick can repeat. A list heading copied alone is nearly. Example: Where the parents call their chicks.
 
 **2 • 1b.** Two distinct questions on the chosen focus that both routes can address. Example: Where did the parents call at dawn? Where did they call at dusk?
 
@@ -42,7 +42,7 @@ For calls, accept the catalog to Kit’s *Echo at the Arch*, page 8, and the res
 Use the first missed line. Write the group number, letter and one action privately. For a gap in the original class totals, check the individual day 12 record. If the day 13 retry left a gap, give that writer the matching unit 2 task instead. Do the same for another unresolved step. Keep the day 14 revision for everyone.
 
 - Group 1 gets *Paper chains*. Give a for repeating the topic (error A) or straying from it (error B). Give b for echoing a question instead of guessing (error C). Give c for a missing known detail, confusing known with missing (error D), a source mismatch (error E) or missing order or job.
-- Group 2 gets *Banner hunt*, d. Use it for repeating a kind (error F), an untraceable result (error G), vague praise (error H), changing the search (error I) or no miss.
+- Group 2 gets *Banner hunt*, d. Use it for repeating a kind (error F), an untraceable result (error G), vague praise (error H), changing the search (error I) or no miss. A writer with no miss makes a search set during practice, then tries d.
 - Group 3 gets *Paper mosaic*. Give e for unrelated notes (error A) or copying (error B). Give f for meaningless labels (error C) or missing reasoning.
 - Group 4 gets *Parade desk*. Give g for naming kinds alone (error D), h for naming a topic (error E), i for mistaking a request for a sale (error I), j for overclaiming (error F), k for unmarked words (error G) or l for taking credit for an idea (error H).
 
@@ -94,24 +94,38 @@ Use the original records and saved packets. Keep each result separate. Keep the 
 
 For a combined session, mark a short excerpt beside each correction as you score the original work. Choose just the words needed to repair that step, such as a title beside a gap or a phrase beside its maker. Limit each return to one marked line and cue of at most 20 words together, including the reflection. Have writers read only those lines. If they need a longer passage, read it to them during the guided example.
 
-**If day 13 was lost**, bring the day 12 packet, *Try one change*, the flagged day 11 reflection and one unopened theater task. Use the first missed day 12 line in order from a through h. Use b for none. If day 6 was lost, bring the marked day 5 packet and one unopened wheel task with *Follow one path* on its back. Use focus for questions, order for a plan and routes for searches or no miss.
+**Keep the assigned letter.** Everyone gets five minutes on the day 14 correction, two in the opening and three after it. Assign a letter as above. When day 13 was lost, the first missed day 12 line comes first. A saved task replaces the *Reader retry* only when it checks the same step.
 
-Use the saved sets instead of the new practice and retry sheets. Do not repeat a completed task. Allow four minutes to sort numbered sets, three to mark one example per group and three to place the sets. Use the wheel guidance below and *Independent work* for the theater tasks. With one adult and one child, follow the same schedule together and leave each fresh try to the child.
+**Match the saved tasks.** Theater tasks a through h check the same steps as letters e through l, in order. Of the wheel tasks, focus matches a and b, order matches c and routes matches d.
+
+- **Day 13 lost.** Bring the marked day 12 packet, *Try one change*, the inquiry sheet and one unopened theater task. Letters e through l take the matching theater task. Letters a through d take theater b and keep their *Reader retry*.
+- **Day 6 lost.** Bring the marked day 5 packet and one unopened wheel task with *Follow one path* on its back. Letters a through d take the matching wheel task. Letters e through l keep their *Reader retry*. They also owe the wheel task for the first missed day 5 line, or routes for no miss.
+- **Both lost.** Letters a through d take the matching wheel task and theater b. Letters e through l take the matching theater task and the wheel task for the first missed day 5 line, or routes for no miss.
+
+Allow four minutes to sort numbered sets, three to mark one example per group and three to place the sets. Do not repeat a completed task. Use the wheel guidance below and *Independent work* for the theater tasks. With one adult and one child, follow the same schedule together and leave each fresh try to the child.
 
 **Wheel tasks.** For focus, accept a narrower test feature, two questions about it and a prediction for one. For example, “Stands. Which was taller? What did each hold? I think the red one was taller.” Follow the writer’s choice even after a first miss.
 
 For order, accept a stated detail such as the two blade shapes. Both starting order and turning time are missing. Look for a timed sequence that links each result to the table or film. Either source can serve both steps. For example, “First the table for which started first, then the film for which turned longer.”
 
-For routes, keep the inner panel folded until the writer records the search words. Accept one relevant phrase throughout, such as “wheel blades.” The catalog locates *Blade Trials*, page 7, for a table comparison. The results page leads to *Wheel Film*, scene B, to check the filmed test. Both show straight blades turning longer. Check the two findings and useful jobs even after an earlier mistake.
+For routes, fold back the lists and results at the dashed line until the writer records the search words. Accept one relevant phrase throughout, such as “wheel blades.” The catalog locates *Blade Trials*, page 7, for a table comparison. The results page leads to *Wheel Film*, scene B, to check the filmed test. Both show straight blades turning longer. Check the two findings and useful jobs even after an earlier mistake.
 
-**Use this schedule for either loss or both.** Group writers by their original missed steps. Keep four groups by combining plan with search when necessary and working on the assigned row. If both sessions were lost, use the larger of the four current groups for each round and regroup by the number on the next paper without moving desks.
+**Use this schedule for either loss or both.** Group writers by the step behind the assigned letter. Keep four groups by combining plan with search when necessary. Model for the largest group.
 
-- **5 minutes.** Use the regular opening. In the first two minutes have everyone correct the marked day 14 line or add a new path.
-- **6 minutes.** Give three minutes to each saved example. For the wheel task predict and reveal the next mark on the matching row. For the theater task use just the matched example below. Model for the largest group while others trace, cover and repeat their own example. When only one session was lost, spend the other three minutes demonstrating a day 14 repair and having writers check their change.
-- **5 minutes.** Return any vague day 11 reflection with the inquiry. Have those writers specify and apply the change. Others revise the first flagged line on each returned packet, or trace a second route or grouping. Check for an actual change. Close all examples.
-- **16 minutes.** Allow ten minutes alone for the wheel task and six for the theater task. With just one loss, use the other task’s minutes before the retry to finish revising the returned packet, explain the change and test another grouping or route. When both are needed, have writers slip the wheel work face down into the folder before opening the theater task. Keep all other work closed.
-- **3 minutes.** Mark the change, stack by task and collect. Leave corrections with the writer. Sort one attempt in twenty seconds. With both losses allow twenty minutes for sixty attempts to preserve both records. Return both with separate cues for one minute each during day 16’s two minutes.
+- **5 minutes.** Use the regular opening. In the first two minutes have everyone start the marked day 14 correction or add a new path.
+- **3 minutes.** Finish that correction beside the original. Writers with no miss trace a second path.
+- **5 minutes.** Rehearse the assigned step. Trace one example for two minutes, then cover it and make the move again for three. Use *Follow one path* before a wheel task, the example below before a theater task and the practice page before a *Reader retry*. Check each new mark.
+- **4 minutes.** Revise the starred line on the packet from the lost session beside the original. With both losses give each packet two minutes. Writers with no miss sort the otter notes a new way or trace a second route.
+- **16 minutes.** Close all earlier work and examples. Each writer works alone on one of these.
+  - With both losses, give ten minutes for the wheel task and six for the theater task. Slip the first into the folder face down before opening the second.
+  - With a *Reader retry*, give it nine minutes and one to file it. After a lost day 13, the last six are for theater b. After a lost day 6, reopen the day 5 packet for six minutes, finish the starred line and trace another route.
+  - With one saved task that replaced the *Reader retry*, start it first. Allow six minutes for theater or ten for the wheels. File it. Then reopen the packet from the lost session, finish the starred line and explain the change to a reader in writing.
+- **2 minutes.** Underline the change, stack by task and collect. Leave corrections with the writer.
 
-For thirty minutes use four to open. Keep two for the correction and two for the drum question and scan. Give three minutes to the two demonstrations, ninety seconds each for tracing and checking one mark. With one loss give all three to that example. Keep five for the reflection and sixteen for the revision and retry block. Use two for marking and stacking. For absences keep each unopened retry for a supervised sitting of its full length before showing answers.
+For thirty minutes use four to open, two for the correction and two for the drum question and scan. Keep three to finish the correction. Rehearse for three, one to trace and two to try. Give two to the starred line on one packet, the otter packet if both were lost. Keep sixteen for independent work and two to collect. The day 5 line then waits for the library time below.
+
+**Before day 16.** Use the first open library time, supervised. Give ten minutes for a wheel task still owed and two for a day 5 line still waiting. Give five to a writer with a vague day 11 reflection. That writer makes the change specific and applies it on the inquiry sheet. For absences keep each unopened retry for a supervised sitting of its full length before showing answers.
+
+**Mark and return.** Mark the task that checked the assigned step first, twenty seconds each with a cue. Then sort the saved sets at a glance, ten seconds a slip. Keep each result on its own record. Put all of them in the folder for day 16. Its two return minutes go to the assigned step.
 
 **Choosing one theater example.** On *Try one change* mark the slow water line for notes, observation and explanation for boxes, Rae and Mina for makers, the matching docks for claims or Rae’s words for credit. For purpose or ads, use one previously marked pair on *Who could know?* instead. A reader’s request urges action. The offer to sell asks for payment. Keep all other rows covered. Point to the marked words on the old paper, without rereading the whole packet.

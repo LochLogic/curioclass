@@ -21,7 +21,7 @@ A work schedule gives 28 minutes per room and 210 working minutes per housekeepe
 
 First field / reading-59. How many housekeepers are needed for the requested rooms if each finishes whole rooms?  __________________________
 
-Banquet records (2025 / 2026): reservations 92 / 115, reservations filled 84 / 108. Target year 2026.
+Banquet records (2025 / 2026): reservations 92 / 115, reservations filled 84 / 108. Target year 2026. Write the year with your answer.
 
 First field / reading-60. How many reserved meals went unserved in the target year if each reservation covered one meal?  __________________________
 

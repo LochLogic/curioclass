@@ -10,13 +10,27 @@ credit: ours
 
 ## What the section does
 
-Separate evidence of a barrier from evidence of reproductive isolation. Teach from evidence. Leave beliefs private.
+Separate evidence of a barrier from evidence of reproductive isolation. Teach from evidence. Leave beliefs private. Extinction, flood and drought can feel bleak or be close to home. Ask for no personal stories. Let anyone step out without a reason. Make room for worry, then talk about what people can do to slow a loss.
 
 ## How the days run
 
-Return pond work and revisit maps on day 117. Count generations on day 118. Test the reach of arguments on day 119. On day 120 hear six groups of five for five minutes each. Allow 50 seconds per speaker and 50 seconds per group to check notes and move. Others write independently. Give private written cues for day 121. Keep each amendment with the speech. File the new ending separately.
+On day 116 allow four minutes if needed to enlarge or raise the passage views for tomorrow. Keep later panels separate. Return pond work and revisit maps on day 117. Count generations on day 118 and test the reach of arguments on day 119.
 
-Print and say “invented for practice” with each synthetic record. Offer a public pass and private turns. Give missed checks privately for the full interval before releasing examples.
+Keep days 120 and 121 separate, even on a short calendar, so written feedback can reach students. Day 120 gives five minutes for retrieval, two for the frame, five for survey coverage, 26 for writing and speech, five to revise evidence links and seven for the ending and collection. Drop only Share for 45 minutes.
+
+Use Saved observations on One objection for speech and writing. Each table gets 260 seconds. Send its five cases in order at 50-second intervals. Only the speaker pauses writing for one minute including 45 seconds of private speech. Keep each contribution with its amendment and the ending separate.
+
+Print and say “invented for practice” with each synthetic record. Offer a public pass.
+
+## Supervised sittings
+
+Book separate teacher-supervised classroom time before feedback. Use the original materials, numbered paper and covered exits. Allow five minutes for each missed exit alone. If no time is free, leave the missing evidence open.
+
+**Dictation.** Keep the regular spoken turn. Before day 121 feedback the teacher records the learner’s words verbatim without hints. Book 30 minutes per writer with Saved observations on One objection and the original diagrams. Allow 22 minutes to construct, three to revise links and five for the fresh ending.
+
+**Missed day 120.** Use the assigned case on One objection and the Private listening grid. Allow one minute for private speech, the same 30 minutes for writing and two to review and give written cues. The 13-minute amendment brings this to 46 minutes. Count it once, on day 121 if present.
+
+**Missed day 121 after speech.** Reserve 20 minutes before assessment. Return the argument, ending and speech cue for two minutes correcting the flagged written link. Give 13 minutes with Saved observations and Time strips and amendment to amend, test, make the clean diagram and file by case. Give five minutes alone for the separate woodland exit before its feedback. Keep the amendment with existing speech. Release only the clean diagram for item 2. If both days were missed, use 33 then 20 minutes. Use only missed intervals and never repeat speech.
 
 ## The errors, in plain words
 

@@ -80,9 +80,9 @@ Use just the matching example with the largest group. The other pairs follow the
 ### Second round
 
 - **Questions, jobs 1 and 2.** Turn a statement into a question. Test a label by hiding one source. A sign gives one room number. A different sign gives the other. One room number needs one sign. Comparing the rooms’ numbers needs both.
-- **Search and safety, jobs 3 to 6.** For lost meaning or a repeated search, keep the object and change one word. Show “big rug” missing in a catalog and “large rug” finding a page in a guide. Trace both places and results. For unsafe choices, close a pretend upsetting page and tell an adult for help. Decline a request for a password so only its owner controls the account.
+- **Search and safety, jobs 3 to 6.** For lost meaning or a repeated search, keep the object and change one word. Show “big rug” missing in a catalog and “large rug” missing in a guide. Trace both places and write no match beside each. For unsafe choices, close a pretend upsetting page and tell an adult for help. Decline a request for a password so only its owner controls the account.
 - **Sources, jobs 7 to 10.** Trace who saw what, who wrote and why. A clerk writes to a coach about a goal she saw. The clerk is the firsthand writer sharing news. For a comparison, set a second witness’s “no goal” beside the clerk’s report. Rereading the letter cannot check it.
-- **Notes, jobs 11 and 12.** For a copied sentence, wrong box or weak reason, trim “The club met on Friday in the gym” to “Friday” and “gym.” Put Friday under time because it names the day. Put gym under place because it names the room.
+- **Notes, jobs 11 and 12.** For a copied sentence, wrong box or weak reason, trim “Kim swept the floor with a wide broom” to “Kim” and “wide broom.” Put Kim under who because it names the person. Put wide broom under tool because it names what Kim used.
 
 ### Exit box
 
@@ -92,8 +92,8 @@ Use just the matching example with the largest group. The other pairs follow the
 | 2 | Thick. The length on each tag is needed. |
 | 3 | Small shell, little shell or another accurate swap. |
 | 4 | Catalog, no match. Atlas, page 9. Check both links. |
-| 5 | Stop viewing and get an adult, with a reason such as preventing further distress. |
-| 6 | Decline with a reason such as keeping others from signing in as the owner. |
+| 5 | Stop viewing and get an adult, with a reason such as keeping everyone from more upset. |
+| 6 | Decline, even for help, with a reason such as keeping others from signing in as the owner. |
 | 7 | The runner’s booklet. She describes her own race. |
 | 8 | Luz. |
 | 9 | Share parade news with Ash, such as the giant shoe. |

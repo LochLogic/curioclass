@@ -62,8 +62,8 @@ repair sheet,30,30,private folder,student,One copy of the repair master per writ
 assessment charts,27,29,teacher file,room,Without copies prepare once by day 27 in six ten-minute unit preparation blocks. Use large paper and dark marker. Store privately under blank covers. Reveal each prompt in turn with all row labels and the complete panels P at question 2 and F and R at question 5. Cover at collection.,no
 repair chart,27,30,teacher file,room,Without copies prepare once by day 27 in three ten-minute unit preparation blocks. Include all cases and the seat table. Store privately under cover. Show from round one through revision and again for assigned follow-up.,no
 transfer chart,27,30,teacher file,room,Without copies prepare all four records once by day 27 in two ten-minute unit preparation blocks. Store privately. Keep covered separately until repairs and revision are put away. Cover after use.,no
-pencil,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51,private folder,student,One per student. Put notes away for checks.,no
-notebook,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 50 51,private folder,student,One per student. Put notes away for checks.,no
+pencil,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119,private folder,student,One per student. Put notes away for checks.,no
+notebook,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 50 51 77 78 79 80 81 82 83 84 98 99 100 101 102 103 104 105 106 107 108 109 110 111 115 116 117 119,private folder,student,One per student. Put notes away for checks.,no
 folder,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 50 51,private folder,student,One per student. Put notes away for checks.,no
 unit 3 record,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47,teacher file,room,Class list and private cues.,no
 unit 3 family note,31,31,private folder,student,Send both languages together.,no
@@ -101,7 +101,7 @@ source sheet 43,43,43,private folder,student,Uncut panels. Keep numbered. Use a 
 half slip 43,43,43 44,private folder,student,Print the matching evidence on the reverse. Keep the slip face down until the exit ticket.,no
 source sheet 44,44,44 45,private folder,student,Uncut panels. Keep numbered. Use a clean copy for new work.,no
 half slip 44,44,44 45,private folder,student,Print the matching evidence on the reverse. Keep the slip face down until the exit ticket.,no
-source sheet 45,45,45 47,private folder,student,Keep numbered and sealed with the writing through assessment. Reopen privately for evidence repair.,no
+source sheet 45,45,45 46 47,private folder,student,Keep numbered and sealed with the writing through assessment. Reopen privately for evidence repair.,no
 half slip 45,45,45 46 47,private folder,student,Print the matching evidence on the reverse. Keep the slip face down until the exit ticket.,no
 evidence 31,31,31,private folder,student,Print on the back of the half slip. Turn over only at the exit.,no
 evidence 32,32,32,private folder,student,Print on the back of the half slip. Turn over only at the exit.,no
@@ -122,7 +122,7 @@ unit 3 closing argument,45,45 46 47,private folder,student,Return face down on d
 Questions 46,46,46,teacher file,student,Prompts only. Display one paragraph at each timed start. Provide a masked close copy per student as needed. Keep the key private.,no
 teacher key for course-level check 1,48,48 49 50 51,teacher file,room,Keep private for cues and scoring.,no
 convention sheet,48,48 50,private folder,student,Collect with numbered leaves. Return privately on day 50.,no
-ink sheet,49,49 50 51,private folder,student,One two-sided sheet. Return with work on day 50 and reopen on day 51.,no
+ink sheet,49,49 51,private folder,student,One two-sided sheet. Return with the marked work on day 51.,no
 proposal page,50,50,private folder,student,Give the fresh source after both sittings.,no
 rescue page,51,51,private folder,student,Each student completes the common purchase and an assigned route.,no
 half slip 50,50,50 51,private folder,student,Return the appeal with a cue.,no
@@ -138,15 +138,15 @@ half slip 59,59,59 60,private folder,student,Private return. Keep day 61 sealed 
 half slip 60,60,60 61,private folder,student,Private return. Keep day 61 sealed until day 63.,no
 half slip 61,61,61 62 63,private folder,student,Private return. Keep day 61 sealed until day 63.,no
 pencil and notebook,52,52 53 54 55 56 57 58 59 60 61 62 63,private folder,student,Use blank paper only during the assessment. Store notes away.,no
-numbered folder,52,52 53 54 55 56 57 58 59 60 61 62 63,private folder,student,Private returns. Close before checks.,no
+numbered folder,52,52 53 54 55 56 57 58 59 60 61 62 63 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119,private folder,student,Private returns. Close before checks.,no
 blank branch diagram,52,52 53 54 55 56,private folder,student,"Write three notebook headings on day 52, Congress, President and courts, or reopen section 3.2.",no
 blank claim organizer,61,61,private folder,student,Section 3.4 or the fresh writing sheet.,no
 calculator,59,59 60 62 63,private folder,student,Allow long division.,no
 selection grid,62,62 63,private folder,student,Packet sheet one. Return on day 63.,no
 election cards,62,62 63,private folder,student,Packet sheet two with response matrix.,no
 election continuation paper,62,62 63,private folder,student,Number each page.,no
-repair key,63,63,private folder,student,Release after makeups only.,no
-transfer sheet,63,63,private folder,student,Release after revision.,no
+repair key,63,63,private folder,student,"Release after makeups only. Lettered contrasts and aligned scales on front, independent cases on back.",no
+transfer sheet,63,63,private folder,student,Release after revision. Assign one numbered record by distinction. Use the back for the reply and reflection.,no
 sealed envelope,61,61 62 63,private folder,student,Keep feedback private.,no
 election family note,52,52,take-home folder,student,Its own page. Send home at the end of day 52.,no
 component record,62,62 63,teacher file,room,One class sheet.,no
@@ -170,3 +170,207 @@ exit card 58,58,58,private folder,student,Separate panel on reverse of half slip
 exit card 59,59,59,private folder,student,Separate panel on reverse of half slip. Read only at exit.,no
 exit card 60,60,60,private folder,student,Separate panel on reverse of half slip. Read only at exit.,no
 exit card 61,61,61,private folder,student,Separate panel on reverse of half slip. Read only at exit.,no
+exit card 64,64,64 65 66,private folder,student,"Print two complete half slips per sheet, top and bottom, with private folder number. Cut once. Return privately day 65. For late originals only, return inside the private folder with an individual note on day 66.",no
+exit card 65,65,65 66,private folder,student,"Print two complete half slips per sheet, top and bottom, with private folder number. Cut once. Return privately day 66. For late originals only, return inside the private folder with an individual note on day 67.",no
+exit card 66,66,66 67,private folder,student,"Print two complete half slips per sheet, top and bottom, with private folder number. Cut once. Return privately day 67. For late originals only, return inside the private folder with an individual note on day 68.",no
+exit card 67,67,67 68 69,private folder,student,Copy half slips with private folder number line. Enter before collection. Return privately day 68. Keep spares for supervised makeup. Return marked late originals with a cue day 69.,no
+exit card 68,68,68 69 70,private folder,student,Copy half slips with private folder number line. Enter before collection. Return privately day 69. Keep spares for supervised makeup. Return marked late originals with a cue day 70.,no
+exit card 69,69,69 70,private folder,student,"Copy half slips with private folder number line. Enter before collection. Return privately day 70. Keep spares for supervised makeup. Mark late originals during annotation, silent responses and chart work. Return face down while students continue writing.",no
+exit card 70,70,70 71,private folder,student,Copy half slips with private folder number line. Enter before collection. Return privately day 71. Keep spares for supervised makeup and return late originals marked during individual record comparison that day.,no
+exit card 71,71,71 72 73,private folder,student,"Two half slips per sheet with private folder number line. Enter before collection. Keep supervised makeup spares. Return privately day 72, late originals day 73.",no
+exit card 72,72,72 73 74,private folder,student,"Two half slips per sheet with private folder number line. Enter before collection. Keep supervised makeup spares. Return day 73. After marking, place each late original and cue in the section 5.3 private folder packet made on day 73 for correction on day 74.",no
+exit card 73,73,73 74,private folder,student,"Two half slips per sheet with private folder number line. Enter before collection. Keep supervised makeup spares. Return privately day 74, late originals day 74.",no
+exit card 74,74,74 75 76,private folder,student,Half slip with private folder number. Retain spares. Return folded day 75. Complete missing originals before day 76 feedback. Open during evidence review.,no
+sources 64,64,64 65,private folder,student,One folded duplex sheet. Keep the complete source half in the classroom folder through day 65.,no
+sources 65,65,65,private folder,student,One copy per student.,no
+sources 66,66,66 67,private folder,student,One copy per student.,no
+sources 67,67,67 68,private folder,student,One per student. Seal interrupted calendars in numbered folders for the 15-minute supervised completion before feedback.,no
+sources 68,68,68,private folder,student,One per student. Keep the reading request and federal summons unseen until after the grant and form model.,no
+sources 69,69,69,private folder,student,"One per student. Include the two shelter lines and appeal, both source records and the evidence frame.",no
+sources 70,70,70 71,private folder,student,One per student. Release the independent fictional log and library club minutes separately after guided work. Save the numbered chart for day 71.,no
+sources 71,71,71,private folder,student,"One two-sided copy per student. Give initial records, badges and the pin prompt face up after recall. Turn together after pins for follow-ups and numbered chart. Release separate accessible backs and home copies at that point. Use the blank log for memo and observer, with assigned instruction, prediction and bidder parts. Number feedback by level.",no
+sources 72,72,72 73,private folder,student,One per student. Use the lists and numbered science map. Seal interrupted notebook bulletins for supervised completion before day 73 feedback.,no
+sources 73,73,73 74,private folder,student,One two-sided copy per student with the comparison on front and market and service questions on back. Enter private folder number. Collect and mark both rows. Put the comparison and numbered continuations in the section 5.3 private folder packet made on day 73 for revision on day 74.,no
+sources 74,74,74,private folder,student,"One two-sided copy per student, readings on front and planning chart on back.",no
+pencil and numbered continuation paper,64,64 65 66 67 68 69 70 71 72 73 74 75 76,private folder,student,One copy per student.,no
+private folder,64,64 65 66 67 68 69 70 71 72 73 74 75 76,private folder,student,"One per student. Include marked late originals and individual notes on day 66 for exit 64, day 67 for exit 65 and day 68 for exit 66. Keep closed until correction.",no
+blank source log and claim sheet,64,64 65 66 67 68 69 70 71 72 73 74 76,private folder,student,"Use blank copies from unit 4 or label notebook columns maker, date, audience, purpose, claim, details and limit.",no
+unit 5 family note,64,64,take-home folder,student,Detach the bilingual right panel of the folded source sheet at the start of Teach and send it home.,no
+practice key and check key,64,64 65 66 67 68 69 70 71 72 73 74 75 76,private folder,room,Before class keep courses/civics-government-and-civic-life/u05-1/practice-key.md and courses/civics-government-and-civic-life/u05-4/key.md private.,no
+packet and order,75,75 76,private folder,student,"Number both duplex sheets and continuations in advance. Preplace closed packets with only the guide opening on the continuation cover. On either school calendar reserve 50 supervised minutes for the five-minute packet tour and 45 minutes of independent work. For each day 76 correction in either room return the relevant clean original question, full case, shared directions and required source passages with no answers. Read P, Q and the complete N including opening, glosses and context live as timed in Returns and separate checks. At home read P or Q as assigned. File before transfer.",no
+day 75 reading guide,75,75,private folder,room,Private reading script.,no
+component record,75,75 76,private folder,student,Enter folder number on name line. Mark all 76 spaces. Allow eight minutes per writer in two 120-minute blocks of fifteen packets. Leave the back blank. Circle each row’s first gap and number the first move.,no
+day 76 repair and transfer sheet,76,76 77 78,private folder,student,"Use one duplex copy, first faces for citizenship or roles, second for values or leadership. Use the pocket number on both faces. Match the underlined second component to the left slip if no leaflet. During evidence review assign any unused rows in order from 15, 5, 22 and 1 on the first face or 3, 16, 20 and 24 on the second. Count chair rows 4 and 23 as one application. Release only matching checks after each attempt. Use the day 76 follow-up guide for clinic and spending criteria. File numbered answers and sheet in the closed transfer pocket for day 77. Circle unresolved letter and case there, separate from readiness. For days 77 and 78 use the Find your next move supplement from courses/civics-government-and-civic-life/u05-4/follow-up.md. Supply only the unused row from 40 through 57 matching the circled pair in either room.",no
+readiness sheet,76,76 77 79 82,private folder,student,Print one half sheet per student from courses/civics-government-and-civic-life/u05-4/readiness.md. The identical copy at courses/civics-government-and-civic-life/u06-1/readiness-76.md is a spare. Keep it face down until the last ten minutes of day 76. Return it privately on day 77 with later responses covered.,no
+paper window,65,65,teacher file,room,Slide two blank covers on one enlarged teacher guide. Reveal each matching excerpt and gloss only after the response.,no
+transfer sheet,64,64,private folder,student,Day 64 return only. Reopen the retained day 63 sheet with the marked flyer reflection on the back and its private reminder in minute one. No new copy.,no
+participation corrections,64,64,private folder,student,Day 64 opening only. Reopen the corrected day 63 participation work to compare asking with deciding. No new copy.,no
+section guide,67,67 68 69 70,private folder,room,"Teacher only. Use courses/civics-government-and-civic-life/u05-2/opener.md with the practice key. File with the day 70 chart for day 71 screened makeup, late marking, persistent K and the separate R badge question. Day 71 use is listed under the section 5.3 practice key insert and day 76 use under leaflet guide.",no
+private folder,73,73 74,private folder,student,"Section 5.3 return packet. After day 73 match each folder number to the marked sources 73 comparison, continuations, any late exit card 72 with its cue and exit card 73. On day 74 after retrieval deliver closed folders in 30 seconds. Give 30 seconds for the older cue and 60 for the current cue. Scan qualifications during corrections and strengthening. Give one minute to revise and file the comparison before writing.",no
+practice key and check key,71,71 72 73 74 76,private folder,room,"Section 5.3 teacher insert. Keep courses/civics-government-and-civic-life/u05-3/opener.md with keys in both rooms for day 71 pin and log checks (written on the board and covered) and day 74 returns and repairs. Keep the section 5.2 guide on days 71 and 76 for K, R and leaflets. For day 76 preplace a folded s05-P73-8 prompt by folder number and a separate covered self-check for each flagged writer.",no
+Rights over time section 1,77,77 78 79 80,teacher folder,room,Use courses/civics-government-and-civic-life/u06-1/opener.md. Keep originals and spare copies.,no
+Rights over time section 2,81,81 82 83 84,teacher folder,room,Use courses/civics-government-and-civic-life/u06-2/opener.md. Keep originals and spare copies.,no
+Rights over time section 3,85,85 86 87 88 89,teacher folder,room,Use courses/civics-government-and-civic-life/u06-3/opener.md. Keep originals and spare copies.,no
+Rights over time section 4,90,90 91 92 93 94 95,teacher folder,room,Use courses/civics-government-and-civic-life/u06-4/opener.md. Keep originals and spare copies.,no
+Rights slip 77,77,77 78,private folder,student,Give one half slip. Use exit-77.md.,no
+Rights reading 77,77,77 78 79 80 81 82 83 84 93,source folder,student,sources-77.md. Keep timeline bands and chart.,no
+Rights slip 78,78,78 79,private folder,student,Give one half slip. Use exit-78.md.,no
+Rights reading 78,78,78 79 80 81 82 83 84 93,source folder,student,sources-78.md. Keep timeline bands and chart.,no
+Rights slip 79,79,79 80,private folder,student,Give one half slip. Use exit-79.md.,no
+Rights reading 79,79,79 80 81 82 83 84 93,source folder,student,sources-79.md. Keep timeline bands and chart.,no
+Rights slip 80,80,80 81,private folder,student,Give one half slip. Use exit-80.md.,no
+Rights reading 80,80,80 81 82 83 84 93,source folder,student,sources-80.md. Keep timeline bands and chart.,no
+Rights slip 81,81,81 82,private folder,student,Give one half slip. Use exit-81.md.,no
+Rights reading 81,81,81 82 83 84 93,source folder,student,sources-81.md. Keep timeline bands and chart.,no
+Rights slip 82,82,82 83,private folder,student,Give one half slip. Use exit-82.md.,no
+Rights reading 82,82,82 83 84 93,source folder,student,sources-82.md. Keep timeline bands and chart.,no
+Rights slip 83,83,83 84,private folder,student,Give one half slip. Use exit-83.md.,no
+Rights reading 83,83,83 84 93,source folder,student,sources-83.md. Keep timeline bands and chart.,no
+Rights slip 84,84,84 85,private folder,student,Give one half slip. Use exit-84.md.,no
+Rights reading 84,84,84 93,source folder,student,sources-84.md. Keep timeline bands and chart.,no
+Rights slip 85,85,85 86,private folder,student,"Give one half slip. Use only the matching exit-85a, b or c.",no
+Rights slip 86,86,86 87,private folder,student,Use the complete Exit card 86 cutting master (exit-86.md). Print two copies per sheet.,no
+Rights slip 87,87,87 88,private folder,student,Use the complete Exit card 87 cutting master (exit-87.md). Print two copies per sheet.,no
+Rights slip 88,88,88 89,private folder,student,Use the complete Exit card 88 cutting master (exit-88.md). Print two copies per sheet.,no
+Rights slip 89,89,89 90,private folder,student,Use the complete Exit card 89 cutting master (exit-89.md). Print two copies per sheet.,no
+Rights slip 90,90,90 91,private folder,student,Give one half slip. Use exit-90.md.,no
+Rights slip 91,91,91 92,private folder,student,Give one half slip. Use exit-91.md.,no
+Rights slip 92,92,92 93,private folder,student,Give one half slip. Use exit-92.md.,no
+Rights slip 93,93,93 94 95,private folder,student,Give one half slip. Use exit-93.md.,no
+Rights slip 95,95,95 96,private folder,student,Give one half slip. Use reflection with marked transfer.,no
+Rights supplies,77,77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95,private folder,student,"Numbered folders, pencils, lined paper and spare copies. Clear all aids on day 94.",no
+Rights family note,77,77,private folder,student,Send family.md home electronically or on the back of each reading in the numbered folder. Return the reading tomorrow.,no
+Rights readiness follow-up,77,77 78 79 80 81 82,private folder,room,Use readiness.md with covered responses from section 5.4.,no
+Rights timeline and arrows,77,77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93,private folder,student,Restore earlier timeline. Give timeline.md and organizers.md as clean replacements. Remove completed models on day 90.,no
+Research choice,85,85 86 87 88 89 90 91 92 93,private folder,student,guide.md with area accounts for home and one matching brief. Read requirements aloud on day 85. Use the report question in opener.md only after independent writing. Optional extension.md.,no
+Research index and notes,86,86 87 88 89 90 91 92 93,private folder,student,Day 86 index.md backed by the chosen Court readings. Add notes.md on day 87. Keep citations on lined paper. Adult insert from retries.md for day 90 (bookmobile) and day 91 (seed library). Keep checks private until after writing.,no
+Judicial readings,86,86 87 88 89 90 91 92 93,private folder,student,Copy the selected opinions sheet on the back of the day 86 index. Locate passages then. Read difficult sections aloud on day 87.,no
+Individual report,90,90 91 92 93 95,private folder,student,Practice draft plus feedback.md and speaking.md if needed. Written comments returned on day 91. Revise on day 92. Score only the revised report or oral record.,yes 93
+Listening and closure,93,93,private folder,student,"listen.md, summaries.md for uncovered areas and saved chart. Pace cue for simultaneous circles.",no
+Report record,93,93 94 95,private folder,student,"report-record.md, one private copy per writer.",no
+Rights check packet,94,94 95,private folder,student,"pq.md and one matching r-a.md, r-b.md or r-c.md. Use numbered student response cues with notebook paper. Seal before return.",no
+Rights script and packet record,94,94 95,private folder,room,script.md and section 6.1 record.md. Keep both private.,no
+Rights repair and transfer,95,95,private folder,student,repair.md with one assigned transfer sheet on the reverse. Mark a reason before reflection.,no
+section 5.3 returns,74,74,private folder,student,"Use existing closed folder with late exit card 72, exit card 73, numbered sources 73 comparison and continuations. Keep through revision.",no
+notebook and showing paper,74,74 75 76,private folder,student,Keep numbered work with folder. Prop qualifications and show large labels.,no
+room board,74,74 75 76,room,room,Clear all examples for independent work.,no
+numbered assessment cues,75,75 76,private folder,student,"Directions for the reader, one accessible set per writer needing it. Show each line as it is read aloud or signed live. For independent text keep sealed pending a separate supervised schedule within 400 words per day. On day 76 reuse clean numbered sets, copying any shortfall. Locate the circled and underlined components with their original cases, shared directions and excerpts. Mask unassigned lines. File before transfer.",no
+leaflet retry set,76,76,private folder,student,"One covered copy of s05-P70-15 and separately folded check for each flagged writer. Batch-fold the prompts and checks separately. The numbered folder’s existing L, Q and R flags mark the assigned parts.",no
+representation retry set,76,76,private folder,student,"Batch-fold s05-P73-8 prompts separately from checks. Put one of each with the existing G, P and N flags that mark the assigned parts in each numbered folder. Keep checks covered.",no
+canopy and comparison guide,74,74 76,private folder,room,"Teacher copy from courses/civics-government-and-civic-life/u05-3/opener.md for canopy, late originals, comparison, canal and swimmer checks and representation parts.",no
+leaflet guide,76,76,private folder,room,Teacher copy from courses/civics-government-and-civic-life/u05-2/opener.md with the leaflet check.,no
+numbered folder,76,76 77,private folder,student,Day 76 return packet. Use the folder throughout marking. During routing put the first letter and case number on the transfer pocket and the cue inside. List folder and case numbers in group order. Place the checked repair and transfer sheet and its numbered answers in the separate pocket. On day 77 return with readiness and leave the transfer in its pocket.,no
+Guided checks,75,75 76 77 78,teacher file,student,"Stack-cut the day 75 tables by row. Substitute check 17 from Returns and separate checks. Sort first and later checks in seating order during evidence review. Use opaque folded slips numbered outside, revision left and transfer right. Earlier retries replace the corresponding slips. After both attempts pass only Market and the assigned row in 15 seconds for 30 seconds of comparison. Keep other answers private. Open each separate later check only after its attempt, in the last revision minute or at 9:00 of transfer. Use distinct unused rows, treating 4 and 23 as one application. Reserve new checks 40 through 57 for matching retries. Keep those separate checks from courses/civics-government-and-civic-life/u05-4/follow-up.md with this set for use on days 77 and 78 after the new attempt.",no
+Rights private retries,82,82 83 84 85 86,teacher folder,room,Use retries.md privately. Give only the assigned prompt and then its check.,no
+Court research retries,86,86 87 88 89,teacher folder,room,Use retries.md to flag gaps and give one fresh prompt. File the final two entries with the adult copy of Research index and notes on day 89.,no
+course check guide,96,96 97 98 99,teacher file,room,One private key for both sittings and both response days.,no
+election sheet,96,96 98,numbered folder,student,Return with marked leaves on day 98.,no
+powers sheet,97,97 99,numbered folder,student,Return with marked leaves on day 99.,no
+kite page,98,98,numbered folder,student,Use on day 98 only.,no
+piano slip,98,98 99,numbered folder,student,Hand back privately with a written cue.,no
+rotation page,99,99,numbered folder,student,Keep with the revised work.,no
+tie slip,99,99,numbered folder,student,Mark and return before filing.,no
+lined leaves,96,96,numbered folder,student,Two leaves per student. Return with the marked assessment.,no
+lined leaves,97,97,numbered folder,student,Two leaves per student. Return with the marked assessment.,no
+section supplies 7.1,100,100 101 102,private folder,student,"Pencils, paper, folders, spare copies, colored pencils, rulers, counters, graph paper and optional calculators.",no
+section supplies 7.2,103,103 104,private folder,student,"Pencils, paper, folders, spare copies, colored pencils, rulers, counters, graph paper and optional calculators.",no
+section supplies 7.3,105,105 106 107,private folder,student,"Pencils, paper, folders, spare copies, colored pencils, rulers, counters, graph paper and optional calculators.",no
+section supplies 7.4,108,108 109 110 111,private folder,student,"Pencils, paper, folders, spare copies, colored pencils, rulers, counters, graph paper and optional calculators.",no
+section supplies 7.5,112,112 113 114,private folder,student,"Pencils, paper, folders, spare copies, colored pencils, rulers, counters, graph paper and optional calculators.",no
+section supplies 7.6,115,115 116 117 118 119,private folder,student,"Pencils, paper, folders, spare copies, colored pencils, rulers, counters, graph paper and optional calculators.",no
+federalism family note,100,100,private folder,student,Send once.,no
+component record,118,118 119,private folder,class,"One private class copy. Use the administration guide’s four 60-minute marking blocks, adjusted after a timed sample.",no
+E100 sheet and half slip,100,100 101,private folder,student,Print 15 two-up sheets with matching cases on the reverse. Split for 30 slips. Hold until exit. Students add folder numbers. Return folded with a private cue in the next Warm-up.,no
+E101 sheet and half slip,101,101 102,private folder,student,Print 15 two-up sheets with matching cases on the reverse. Split for 30 slips. Hold until exit. Students add folder numbers. Return folded with a private cue in the next Warm-up.,no
+E102 sheet and half slip,102,102,private folder,student,"Print 15 two-up sheets with cases on the reverse. Split for 30 slips. Hold until exit. Students add folder numbers. After marking, file as the folded return for day 103.",no
+E103 sheet and half slip,103,103 104,private folder,student,Print 15 two-up sheets with matching cases on the reverse. Split for 30 slips. Hold until exit. Students add folder numbers. Return folded with a private cue in the next Warm-up.,no
+E104 sheet and half slip,104,104 119,private folder,student,"Print 15 two-up sheets with matching cases on the reverse. Split for 30 slips. Hold until exit. Students add folder numbers. After marking, file with a private cue as the folded return for day 105.",no
+E105 sheet and half slip,105,105,private folder,student,Print 15 two-up response sheets with matching case backs. Split for 30. Use the reserved local expression extract. Hold until exit. Students add folder numbers. Return folded with a private cue next Warm-up.,no
+E106 sheet and half slip,106,106,private folder,student,"Print 15 two-up response sheets with matching case backs. Split for 30. Use the unused official local leaf with neighbors, dates and federal counterpart. Hold until exit. Students add folder numbers. Return folded with a private cue next Warm-up.",no
+E107 sheet and half slip,107,107 119,private folder,student,Print 15 two-up response sheets with matching case backs. Split for 30. Use the fictional state provision. Hold until exit. Students add folder numbers. Return folded with a private cue next Warm-up.,no
+E108 sheet and half slip,108,108 109,private folder,student,Print 15 two-up response sheets with matching class-state E108 case backs for school and home. Keep the corresponding key private. Split for 30. Hold until exit. Students add folder numbers. Return folded with a private cue next Warm-up.,no
+E109 sheet and half slip,109,109 110,private folder,student,Print 15 two-up response sheets with matching class-state E109 case backs for school and home. Keep the corresponding key private. Split for 30. Hold until exit. Students add folder numbers. Return folded with a private cue next Warm-up.,no
+E110 sheet and half slip,110,110 111,private folder,student,Print 15 two-up response sheets with matching E110 case backs. Split for 30. Hold until exit. Students add folder numbers. Return folded with a private cue next Warm-up.,no
+E111 sheet and half slip,111,111 112,private folder,student,Print 15 two-up response sheets with matching E111 case backs. Split for 30. Hold until exit. Students add folder numbers. Return folded with a private cue next Warm-up.,no
+E112 sheet and half slip,112,112 113 119,private folder,student,Print 15 two-up slips with matching case backs. Split in a stack. Hold until the exit. Return folded next opening.,no
+E113 sheet and half slip,113,113 114,private folder,student,Print 15 two-up slips with matching case backs. Split in a stack. Hold until the exit. Return folded next opening.,no
+E114 sheet and half slip,114,114 115 119,private folder,student,Print 15 two-up slips with matching case backs. Split in a stack. Hold until the exit. Return folded next opening.,no
+E115 sheet and half slip,115,115 116,private folder,student,Print 15 two-up slips with matching case backs. Split in a stack. Hold until the exit. Return folded next opening.,no
+E116 sheet and half slip,116,116 117,private folder,student,Print 15 two-up slips with matching case backs. Split in a stack. Hold until the exit. Return folded next opening.,no
+E117 sheet and half slip,117,117 119,private folder,student,"Print 15 two-up slips. Each matching case back carries a blank three-row grid for pair, total, beneficiaries and forgone benefit. Hold until exit. Return only the corrected slip during feedback.",no
+E119 sheet and half slip,119,119 120,private folder,student,Hold until exit. Return only the folded slip with the chart.,no
+work-100.md,100,100 101 108,private folder,student,Copy for each reader. Keep separate from slips.,no
+work-101.md,101,101 102 111,private folder,student,Copy for each reader. Keep separate from slips.,no
+work-102.md,102,102 103 111,private folder,student,Copy for each reader. Keep separate from slips.,no
+work-103.md,103,103 104,private folder,student,Copy for each reader. Keep separate from slips.,no
+Washington locator,103,103,private folder,student,US Census Bureau map detail U7-45 printed on Three governments today. One per student in the 30 copies. Read the ordered description for access.,no
+work-104.md,104,104 105 111 117,private folder,student,Copy for each reader. Keep separate from slips.,no
+work-105.md,105,105 106,private folder,student,"Read the routes. Print 30 matched copies backed with student pages. Keep the timeline, Washington summary and grid. Outside Washington add a separate local summary and qualification. Match the fair and E105 to the class state. Save for speech review after the day 106 retry.",no
+work-106.md,106,106 107,private folder,student,"Locate a protection. Print 30 matched copies backed with student pages. Official contents selections, publisher, issue date, current clauses and amendment history. Retain property for the day 107 model.",no
+work-107.md,107,107,private folder,student,Words and interpretation. Print 30 matched copies backed with student pages. Search pair and new class comparison on one face. Washington I.14 and US VIII in Washington. Hold until property is away.,no
+work-108.md,108,108 109,private folder,student,Print 30 copies with any local panel added. Back with student pages.,no
+work-109.md,109,109 110,private folder,student,Print 30 copies with any local route added. Back with student pages.,no
+work-110.md,110,110 112,private folder,student,Print 30 copies with any local roster added. Back with Boston • Two records.,no
+work-111.md,111,111 112 117 119,private folder,student,Print 30 matched copies with the evidence panel and procedure grid. Back with student pages.,no
+work-112.md,112,112,private folder,student,"Copy with prepared class receipts, matching fund schedule and day 110 map clue. Hold back the Roman account.",no
+work-113.md,113,113,private folder,student,Fold model panels at the dots for private views then aligned social reveals. Keep Record 11 separately folded inside.,no
+record-11.md,113,113 114,private folder,student,Keep folded inside until independent work. Record both original policy arrows and one matching code (compost first) beside the folder number. Preserve originals in the folder through day 114’s repair.,no
+work-114.md,114,114,private folder,student,"Copy the dated Boston tables, amended Washington calculation and prepared local panel with matching funding note. Check the changes aloud after calculation.",no
+work-115.md,115,115,private folder,student,Use the model first. Keep the two independent investment notices separate.,no
+record-12.md,115,115,private folder,student,Copy for each reader. Keep separate from slips.,no
+record-13.md,116,116,private folder,student,Print both sides. Place a blank cover over the final year until independent practice.,no
+work-117.md,117,117 119,private folder,student,Copy for each reader. Keep separate from slips.,no
+work-119.md,119,119,private folder,student,Inside the folded repair packet for cases 2 through 9. Case 7 prints linear values beside its graph. Read only the assigned number.,no
+packet-p.md,118,118 119,private folder,student,Copy for each reader. Keep separate from slips.,no
+packet-q.md,118,118 119,private folder,student,Copy for each reader. Keep separate from slips.,no
+packet-r.md,118,118 119,private folder,student,Copy for each reader. Keep separate from slips.,no
+packet-t.md,118,118 119,private folder,student,Copy for each reader. Keep separate from slips.,no
+packet-s.md,118,118 119,private folder,student,Copy for each reader. Keep separate from slips.,no
+responses.md,118,118 119,private folder,student,First response sheet through 8b. Supply lined continuation paper.,no
+key-11.md,113,113,private folder,class,Teacher only. Keep apart from student copies. Includes a numbered grid for recording U by folder for 30 writers.,no
+key-practice.md,115,115 116 119,private folder,class,Teacher only. Keep apart from student copies.,no
+loan-notice.md,115,115,private folder,student,May 6 • Invented for practice. Issue only with the named task.,no
+investment-notice.md,115,115,private folder,student,May 7 • Invented for practice. Issue only with the named task.,no
+repair-routes.md,119,119,private folder,student,Outside of folded packet. Earlier evidence retries 24 to 28 and the claim revision line for after the exit. Conceal inner face through verification.,no
+key-budget.md,112,112 114,private folder,teacher,"Private Public accounts key. Complete local office, funding links, matching amounts and source log before copying. Keep apart from students.",no
+key-state.md,105,105 106 107,private folder,teacher,Teacher only • Washington version. Teacher only. Keep separate.,no
+key-offices.md,108,108 109 110,private folder,teacher,"Teacher only • Offices and courts. Any-state scoring table, printed Washington keys, steps for a local set and the private record.",no
+administration.md,118,118,private folder,teacher,Teacher only • Day 118. Teacher only. Keep separate.,no
+responses-budget.md,118,118 119,private folder,student,"Second response sheet, 9 through 13. Label graphs directly.",no
+day 76 follow-up guide,76,76,teacher file,room,"Adult setup and routing on day 76. Use courses/civics-government-and-civic-life/u05-4/follow-up.md for clean returns, separate checks, the row 17 strip and transfer 2 criteria. Store its new prompt rows with Find your next move and its new check rows with Guided checks.",no
+dated school guide,100,100,private folder,class,Read from the state master. Include the class school duty on the guide.,no
+class state reading,101,101,private folder,class,"Insert legislative heading, grant, limit and separate adoption account in Find the authorizing verb.",no
+reserved state summary,101,101,private folder,class,Fresh summary only on E101 backs. Keep separate until exit.,no
+private state master,100,100 101,private folder,class,"Opener. Keep the matching key, official links, standards and dated print backups in the unit folder.",no
+folded return,102,102 103,numbered folder,student,"The marked E102 sheet and half slip (s07-X102), with a private cue. Fold after marking on day 102. Return privately in the first minute of the day 103 Warm-up.",no
+folded return,104,104 105,numbered folder,student,"The marked E104 sheet and half slip (s07-X104), with a private cue. Fold after marking on day 104. Return privately in the first minute of the day 105 Warm-up.",no
+Backup Washington locator,103,103,private folder,student,"US Census Bureau 2020 detail U7-107 in the section opener. Cover the 2000 map and credit on a spare paper master of Three governments today with the credited strip. If needed, use this master for the 30 copies instead. Read the ordered clues aloud or enlarge the map.",no
+folded return,105,105 106,numbered folder,student,The same E105 duplex half slip (s07-X105). Fold after marking. Return in the first minute of day 106.,no
+folded return,106,106 107,numbered folder,student,The same E106 duplex half slip (s07-X106). Fold after marking. Return in the first minute of day 107.,no
+folded return,107,107 108,numbered folder,student,The same E107 duplex half slip (s07-X107). Fold after marking. Return in the first minute of day 108.,no
+class-state rights master,105,105 106 107,private folder,teacher,"The class state’s set or the printed Washington set, with full clean contents for day 108, standards link, teaching selections, unused exits and matching private keys. Prepare once before copying.",no
+room board,105,105 106 107,room,room,One board. Optional projector. Read from paper without a screen. Clear both for exits.,no
+clean state contents,105,105 106 107 108,private folder,teacher,One clean full official contents master kept with the dated backup. Retain through day 108 for the branches diagram.,no
+folded return,108,108 109,numbered folder,student,The same E108 duplex half slip (s07-X108). Fold after marking. Return in the first minute of day 109.,no
+folded return,109,109 110,numbered folder,student,The same E109 duplex half slip (s07-X109). Fold after marking. Return in the first minute of day 110.,no
+folded return,110,110 111,numbered folder,student,The same E110 duplex half slip (s07-X110). Fold after marking. Return in the first minute of day 111.,no
+folded return,111,111 112,numbered folder,student,The same E111 duplex half slip (s07-X111). Fold after marking. Return in the first minute of day 112.,no
+state offices master,108,108,private folder,teacher,"Washington is printed on Who can change the archive law? and E108. For another state, add a dated panel of at most 40 words before day 108, change the state on E108 and fill the private record. Save a dated backup.",no
+civil guide master,108,109 110,private folder,teacher,"Washington, Massachusetts and Montana are printed on Where is the testimony? For another state, add a dated route of at most 15 words before day 108, change the state and trial court on E109 and key the first review and highest court. Save a dated backup.",no
+room board,108,108 109 110 111 112 115 116 117 119,room,room,Continue the room board from day 107. Clear it and the optional projector before each exit. On day 116 copy the posted calculation and output problem on paper if no board is available.,no
+day 100 grid headings,100,111,private folder,student,"Retrieve the saved notebook entry on day 111. Reopen Level, Office, Duty and Shared result for the state and federal comparison.",no
+day 107 rights claim,107,111,private folder,student,Retrieve the saved notebook entry on day 111. Identify evidence and limit. Close before drafting.,no
+day 104 treaty evidence notes,104,111 117,private folder,student,Check the dated Article 3 paragraph and separate Squaxin Island cooperation entry from s07-P104-5 against the day 111 evidence panel. Use one verified detail in the shoreline argument. Retain these notes separately through day 117 revision.,no
+day 105 fair speech claim,105,111,private folder,student,Retrieve the separate state protection in s07-P105-5 during the opening. Close the claim before drafting.,no
+roster master,108,110,private folder,teacher,"Olympia is printed on Who serves this place? For another community, replace that paragraph before day 108 with a dated roster of at most 60 words and fill the private record. Save a dated backup.",no
+blank budget,112,112 114,numbered folder,student,Headings on day 112 Side 1. Use again on day 114 for a possible shift.,no
+assessment packet,118,118 119,numbered folder,student,"Hold for documented print rights on both selections. Use one folder number on P, S, both forms and every continuation. Collect and return together.",no
+city-charter.md,110,110,private folder,student,Boston • Two records. Back 30 roster sheets. The superintendent question works in every room.,no
+state-master.md,118,118 119,private folder,teacher,Private dated substitution master and matching key. Check both against the class version before copying.,no
+ordered.md,118,118 119,private folder,student,Linear graph face of S in place of diagrams. Keep data above diagrams. Return with S.,no
+records-119.md,119,119,private folder,student,"June records for 10 to 14, 17 to 21 and 29 to 30. Inside the folded repair packet. Supply only the assigned face.",no
+panel-119.md,119,119,private folder,student,June 3 graph and panel for 22 and 23. Inside the folded repair packet. Supply only the assigned face.,no
+earlier exit evidence,119,119,private folder,student,"Private folder list and matched E104, E107, E112, E114 and E117 evidence for Y, Z, W, V and J. Supply case copies if originals are missing.",no
+route reference,118,118,private folder,teacher,Teacher copy of Repair one link for assigning numbered variants. Keep with the component record.,no
+staffing cost grid master,117,117 120,teacher folder,room,"One clean work-117.md grid, apart from completed work. File for unit 8.",no
+authority map master,117,117 120,teacher folder,room,"One clean copy of day 110’s blank authority map, apart from completed maps. File for unit 8.",no

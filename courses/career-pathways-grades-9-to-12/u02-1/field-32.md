@@ -13,7 +13,7 @@ Curio Class, 2026, invented for practice.
 
 Schedule a rehearsal from cast availability. Explain what hourly pay and variable hours imply.
 
-Two 35-minute scenes can run separately. Pat available 2 to 4, Val 3 to 5. Both needed. Pay $31 per rehearsal hour. Compare one and two completed scenes.
+Each scene takes 35 minutes and needs Pat and Val. Both can attend either slot. Tuesday 3 to 4 fits one scene. Thursday 2 to 3:30 fits both. The hall allows one slot. Pay $31 per rehearsal hour. Compare scenes finished and pay. Say what changing weekly hours mean for a worker.
 
 Turn 6. Record the final action and its dated support.
 

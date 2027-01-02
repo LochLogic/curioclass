@@ -1,0 +1,9 @@
+STATUS: PASS
+Line: section math-grade-7 2.4
+RIPPLE: section 2.5
+
+Claude contributor read, 2026-12-31. The plan and its ten pieces were read whole with days 26 to 29 before any earlier report was opened. Every drawn graph was checked from its drawing code: axis headings, units, tick spacing, marked points and the line through the origin. All agree with their items. The last fix settled the earlier readers' serious findings on this section: the day 27 rotation, the second try for a repeated miss, steepness taught before the combined comparison, a new wire for independent work, and the instructional minutes. The materials rows it widened named days whose pages never name the item. They are corrected, and each note still says where the paper is returned. No serious fault is left in this section. The faults found are listed in the read of days 26 to 29 of the same date.
+
+Promise to day 30, held in field 4, the opener, day 29 and handbacks.csv: five independent minutes on every route for exit 29, with s02-P29-13 or s02-P29-14 in minute four and a recheck in minutes 6 to 7. Day 30 does not yet keep it (section 2.5).
+
+<!-- read-hashes {"section:math-grade-7:2.4": {"courses/math-grade-7/u02-4/axes.md": "e9f4e40bae908db9", "courses/math-grade-7/u02-4/graph-26.md": "b293eb3018c0a670", "courses/math-grade-7/u02-4/graph-27.md": "c5da7a34ad483cff", "courses/math-grade-7/u02-4/graph-28.md": "37025b80b4db913f", "courses/math-grade-7/u02-4/graph-29.md": "9417f042c2928fe8", "courses/math-grade-7/u02-4/opener.md": "f8ffbe36c26e085e", "courses/math-grade-7/u02-4/robots.md": "0df5a6f186ca1360", "courses/math-grade-7/u02-4/split.md": "1f28e3ec45ac24e2", "courses/math-grade-7/u02-4/starts.md": "77bf5697e26ab5b5", "courses/math-grade-7/u02-4/wire.md": "da0efd5392e124c5", "docs/courses/math-grade-7/u02-4.md": "0293fac4a0ed44dd"}} -->

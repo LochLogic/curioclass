@@ -1408,6 +1408,17 @@ def piece_questions(body, items, student):
 # A line that opens with a year ("1845. Texas joined.") is a dated note, not item 1845 of a list: markdown made it a
 # list, and the page printed "1." and lost the year (US History I sources-40, 2026-12-28).
 YEAR_LINE = re.compile(r'(?m)^([ \t]*(?:[-*+][ \t]+)?\d{4})\.[ \t]+(?=\S)')
+# The same on a separate sheet (sources, timelines, keys), where a day or item number ("117. Scan") also printed as "1."
+NUMBER_LINE = re.compile(r'(?m)^([ \t]*(?:[-*+][ \t]+)?\d{3,4})\.[ \t]+(?=\S)')
+# Words set apart by three or more typed spaces ("N 7     B 5     O 8") closed up into one run of text on the printed
+# sheet (chemistry strips, 2026-12-28). Tables, indented code and lines of markup are left alone.
+SPACED_LINE = re.compile(r'(?m)^(?! {4}|\t|[ \t]*[|<~`])([ \t]*(?:[-*+]|\d+\.)[ \t]+)?([^<\n]*\S {3,}\S[^<\n]*)$')
+
+
+def keep_gaps(text):
+    """Typed gaps of three or more spaces inside a line print as a gap; the space after a list mark stays as it is."""
+    return SPACED_LINE.sub(lambda m: (m[1] or '') + re.sub(r'(?<=\S) {3,}(?=\S)', ' &emsp; ', m[2]), text)
+
 
 
 def md(text, items, teacher=False):
@@ -2671,9 +2682,12 @@ def build_day(d, course, items, days, parts_all, errors, wrongs, pdf):
     for r in refs:
         i = byid[r]
         ws, seen = [], set()
+        # a readiness question owned by another unit uses that unit's error letters (chemistry day 41, unit 4 H and I)
+        names = errname if i.get('stretch', row['stretch']) == row['stretch'] else dict(
+            {e['letter']: err_name(e['error']) for e in errors if e['stretch'] == i['stretch']}, x=ERR_X)
         for w in (w for w in wrongs if w['item_id'] == r):
             e = w['error']
-            nm = first_lower(errname.get(e, '')) if e and e not in seen else ''
+            nm = first_lower(names.get(e, '')) if e and e not in seen else ''
             what = ('error %s' % e) + (', ' + nm if nm else '') if e else ''
             seen.add(e)
             # a note the register's name beside it already says is dropped; with no letter the note is the meaning,
@@ -3692,7 +3706,7 @@ def build_piece(p, items, wrongs, errors):
     # a blank, "__", is a line to write on, never markdown's bold: "It must keep going because __." read as
     # "__ ... __" in bold across a sentence (unit 3 openers), as md() already does for a day page
     mdh = lambda t, *more: fenced(t, lambda f: keep_drawings(typed_lines(boxes(f)), lambda x: markdown.markdown(
-        x, extensions=['tables', *more])))
+        keep_gaps(NUMBER_LINE.sub(r'\1\\. ', x)), extensions=['tables', *more])))
     blanks = lambda t: re.sub(r'_{2,}', lambda m: '<span class="blank" style="width:%.1fem"></span>'
                               % (len(m[0]) * 0.45 if len(m[0]) > 2 else 2.5), t)
     if kind in ('opener', 'family', 'story', 'blank'):
@@ -4193,6 +4207,9 @@ def self_test():
     plain = lambda x: markdown.markdown(x, extensions=['tables'])
     assert shapes_in(keep_drawings(svg, plain)) == 2          # a drawing set against other content keeps its shapes
     assert keep_drawings('One\n\nTwo', plain) == plain('One\n\nTwo')
+    dated = plain(NUMBER_LINE.sub(r'\1\\. ', '1. One.\n2. Two.\n\n1973. A law.\n\n- 117. Scan.'))   # years and day numbers print as typed
+    assert '1973. A law.' in dated and '117. Scan.' in dated and dated.count('<ol>') == 1, dated
+    assert keep_gaps('N 7     B 5\n| a     b |\n1.   One   two') == 'N 7 &emsp; B 5\n| a     b |\n1.   One &emsp; two'
     typed = fenced('See:\n```text\n a  <b\n   |\n```\nThen on.', plain)   # a typed drawing keeps its lines and spaces
     assert ' a  &lt;b\n   |</pre>' in typed and '```' not in typed and '<p>Then on.</p>' in typed
     assert fenced('One\n\nTwo', plain) == plain('One\n\nTwo')

@@ -1,0 +1,74 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1a,own,5,A,Correct in folders at opening. Use one question sequence with the stencil or leaf record.
+1,2,s01-X1b,own,0,A,Correct in folders at opening. Use one question sequence with the stencil or leaf record.
+2,3,s01-X2,own,5,D,Open in folders. Apply the search cue during the first audit or replay.
+3,4,s01-X3a,Warm-up,1,B,"Start label correction in Warm-up, during the scan on the short path. Finish in the first 15 seconds of Teach. Writers with a flagged day 3 note fix it during the scan, or before searching on the short path. Screen sequences at exit. Check each position after collection and carry unresolved repeats by feature to day 6."
+3,4,s01-X3b,own,5,D,Correct the query and retry on the index.
+4,5,s01-X4,Set-up,2,H,"Use two minutes for the result cue or five for demonstration and repair, using all three of the second pass with the exchange taken from clean-up. Keep one minute to close notebooks and open sheet one on the full path. In 30 minutes correct and close in two. Mark deferred demonstrations with L for the day 6 five-minute log visit regardless of assessment group."
+5,6,s01-E1a,repair,15,A,Return one packet in folders. Share three five-minute visits across all cells by first miss. Correct other cells between visits.
+5,6,s01-E1b,repair,0,A,Return one packet in folders. Share three five-minute visits across all cells by first miss. Correct other cells between visits.
+5,6,s01-E2,repair,0,B,Return one packet in folders. Share three five-minute visits across all cells by first miss. Correct other cells between visits.
+5,6,s01-E3a,repair,0,D,Return one packet in folders. Share three five-minute visits across all cells by first miss. Correct other cells between visits.
+5,6,s01-E3b,repair,0,D,Return one packet in folders. Share three five-minute visits across all cells by first miss. Correct other cells between visits.
+5,6,s01-E3c,repair,0,E,Return one packet in folders. Share three five-minute visits across all cells by first miss. Correct other cells between visits.
+5,6,s01-E3d,repair,0,F,Return one packet in folders. Share three five-minute visits across all cells by first miss. Correct other cells between visits.
+5,6,s01-E3e,repair,0,G,Return one packet in folders. Share three five-minute visits across all cells by first miss. Correct other cells between visits.
+5,6,s01-E4,repair,0,H,Return one packet in folders. Share three five-minute visits across all cells by first miss. Correct other cells between visits.
+6,7,s01-X6a,Warm-up,1,C,One assigned line only. Use the folder cue before opening previews.
+6,7,s01-X6b,Warm-up,0,B,One assigned line only. Use the folder cue before opening previews.
+6,7,s01-X6c,Warm-up,0,A,One assigned line only. Use the folder cue before opening previews.
+6,7,s01-X6d,Warm-up,0,A,One assigned line only. Use the folder cue before opening previews.
+6,7,s01-X6e,Warm-up,0,J,One assigned line only. Use the folder cue before opening previews.
+6,7,s01-X6f,Warm-up,0,D,One assigned line only. Use the folder cue before opening previews.
+6,7,s01-X6g,Warm-up,0,E,One assigned line only. Use the folder cue before opening previews.
+6,7,s01-X6h,Warm-up,0,F,One assigned line only. Use the folder cue before opening previews.
+6,7,s01-X6i,Warm-up,0,G,One assigned line only. Use the folder cue before opening previews.
+6,7,s01-X6j,Warm-up,0,H,One assigned line only. Use the folder cue before opening previews.
+6,7,s01-X6k,Warm-up,0,I,Return the numbered hunting log with the retry. Use the folder cue on the independent line before opening previews.
+7,8,s02-X7,own,3,A,Two minutes together first. Correct the reason and test the bell cue.
+7,8,s02-P7-1 s02-P7-2 s02-P7-3 s02-P7-4 s02-P7-5 s02-P7-6 s02-P7-7 s02-P7-8 s02-P7-9 s02-P7-10 s02-P7-11 s02-P7-12 s02-P7-13 s02-P7-14 s02-P7-15,own,0,,Return the harbor sheet with E7. Check stencil words during the search review and both matches and missing evidence during practice. Use the reverse for bell correction.
+8,9,s02-X8,own,5,B,Compare the recorder with saved duty or watcher evidence and the artist with the shift list. Revise the map inference during the five-minute audit.
+8,9,s02-P8-1 s02-P8-2 s02-P8-3 s02-P8-4 s02-P8-5 s02-P8-6 s02-P8-7 s02-P8-8,own,0,,Return bell or dock practice with E8. Save the duty or watcher evidence and Shore Letters panels for the same five-minute comparison. Give sort feedback on day 8.
+9,10,s02-X9a,own,5,B,Two minutes in Warm-up first. One shared five-minute comparison during inquiry.
+9,10,s02-X9b,own,0,D,Two minutes in Warm-up first. One shared five-minute comparison during inquiry.
+9,10,s02-P9-1 s02-P9-2 s02-P9-3 s02-P9-4 s02-P9-5 s02-P9-6 s02-P9-7 s02-P9-8 s02-P9-9 s02-P9-10 s02-P9-11 s02-P9-12,Warm-up,2,,"Return the marked search links and practice with E9. Use one cue across both in the opening two minutes. Check the new makers, final count and replacements after independent work before the day 9 exit."
+10,11,s02-X10,Set-up,2,F,Restore a title or narrow the claim. Close notebook before assessment.
+10,11,s02-P10-1 s02-P10-2 s02-P10-3 s02-P10-4 s02-P10-5 s02-P10-6 s02-P10-7 s02-P10-8,Set-up,0,,Return working notes with the original answer. Use the same two-minute credit correction before closing the notebook. Recheck revised search links during selection.
+11,12,s02-E1,repair,17,A,One packet. Three rounds shared across all cells with four more independent minutes. Safety first.
+11,12,s02-E2a,repair,0,B,One packet. Three rounds shared across all cells with four more independent minutes. Safety first.
+11,12,s02-E2b,repair,0,B,One packet. Three rounds shared across all cells with four more independent minutes. Safety first.
+11,12,s02-E3a,repair,0,C,One packet. Three rounds shared across all cells with four more independent minutes. Safety first.
+11,12,s02-E3b,repair,0,C,One packet. Three rounds shared across all cells with four more independent minutes. Safety first.
+11,12,s02-E4,repair,0,D,One packet. Three rounds shared across all cells with four more independent minutes. Safety first.
+11,12,s02-E5,repair,0,E,One packet. Three rounds shared across all cells with four more independent minutes. Safety first.
+12,13,s02-X12a,Set-up,0,A,Return closed in day 13 folder. Act on the cue in the day 14 unit 2 group.
+12,13,s02-X12b,Set-up,0,C,Return closed in day 13 folder. Act on the cue in the day 14 unit 2 group.
+12,13,s02-X12c,Set-up,0,C,Return closed in day 13 folder. Act on the cue in the day 14 unit 2 group.
+12,13,s02-X12d,Set-up,0,B,Return closed in day 13 folder. Act on the cue in the day 14 unit 2 group.
+12,13,s02-X12e,Set-up,0,D,Return closed in day 13 folder. Act on the cue in the day 14 unit 2 group.
+12,13,s02-X12f,Set-up,0,F,Return closed in day 13 folder. Act on the cue in the day 14 unit 2 group.
+12,13,s02-X12g,Set-up,0,E,Return closed in day 13 folder. Act on the cue in the day 14 unit 2 group.
+12,13,s02-X12h,Set-up,0,F,Return closed in day 13 folder. Act on the cue in the day 14 unit 2 group.
+12,13,s02-P12-1 s02-P12-2 s02-P12-3 s02-P12-4 s02-P12-5 s02-P12-6,Set-up,0,,Return fair practice with the retry in the closed day 13 folder. Check all three rounds on day 12. Revisit the cue on day 14.
+11,14,s02-E1 s02-E2a s02-E2b s02-E3a s02-E3b s02-E4 s02-E5 s02-X10,unit 2,12,,"Only if day 12 is omitted, instead of 11 to 12. Return both sheets and notebook cue in one minute. Coach Harbor fair for seven and verify for four. Include private E, B and D flags. Send both sheets home. Give the unseen assigned heron task in the shared final five."
+11,14,s02-E1 s02-E2a s02-E2b s02-E3a s02-E3b s02-E4 s02-E5,unit 2,7,,"Only for a screened day 12 makeup, instead of the omitted-day route. Return both sheets with notebook cue. Use the same seven-minute fair coaching, including practice flags. Send both sheets home. Give one heron task in the shared final five."
+14,15,s02-X12a s02-X12b s02-X12c s02-X12d s02-X12e s02-X12f s02-X12g s02-X12h,Warm-up,2,,Only for the assigned day 14 heron response after makeup or an omitted day 12. Return the marked line and act on its cue in the lantern correction.
+12,14,s02-X12a s02-X12b s02-X12c s02-X12d s02-X12e s02-X12f s02-X12g s02-X12h,unit 2,2,,"Ordinary day 12 retry misses only. Open the closed day 13 cue and try one fresh matching decision in minute one. Check and correct in minute two. A justify a choice, B infer maker and aim, C name a reference and predict evidence, D compare a claim, E rehearse privately, F limit and credit. Separate from delayed first tries."
+13,14,c13-E1a c13-E1b c13-E2a c13-E2b c13-E2c c13-E3,mid-year,9,,"One packet in the folder. Locate the mark at opening. Coach, correct and verify both sides during the three mid-year rounds. Send it home after all sittings."
+14,15,c14-X1a c14-X1b c14-X2a c14-X2b c14-X3 c14-X4 c14-X5a c14-X5b c14-X6 c14-X7 c14-X8 c14-X9 c14-X10,Warm-up,2,,One assigned notebook response in place of a delayed heron try. Share the same two opening minutes across both routes. Apply the private cue to the lantern case and check. Carry unresolved search to the winch on day 16.
+15,16,s03-X15,On your own,2,,"Open the folder in the first two minutes of On your own and compare like details. After three minutes of notes or guided entry work, coach the comparison for three minutes on the winch."
+16,17,s03-X16,On your own,1,,Trace missed fields on the strips for two minutes in Together. Restore the flagged field in the first minute of On your own. Check again during the two-minute credit audit.
+17,18,s03-X17a s03-X17b,Warm-up,2,,Repair one slip. Verify up to ten repairs during the two independent search minutes or the first 80 seconds of writing on the short path. For many misses compare together during the opening correction.
+18,19,s03-P18-1 s03-X18a s03-X18b s03-X18c,Set-up,2,,"Use one notebook cue. Cross out an unrelated detail against the question or cover and retell copied wording privately. Other routes restore a link, layout reason, credit or disputed reports. Use the corresponding rainforest evidence when applicable. Close before the check. Carry unresolved certainty to day 20. For every late writer give the two-minute correction separately before the makeup sitting. Once the packet is secure, replace the maker comparison or one short-path lantern minute with restoring both estimates and removing unsupported certainty if flagged."
+19,20,s03-E1a s03-E1b s03-E1c s03-E2a s03-E2b,Groups,5,,"Open the packet and locate the cue for one minute. After Mast, use four private feedback minutes, the last for a flagged notebook if both comparisons need repair. Begin the correction in coaching. Take five minutes alone to complete and verify the revision alongside Cart run. Close folders before the five-minute lily try."
+20,21,s03-X20a s03-X20b s03-X20c s03-X20d s03-X20e s03-X20f,Warm-up,2,,Ordinary return. Correct the circled step. Later coach the winch retry for five minutes during independent work while peers sketch wetland questions.
+20,21,s03-E1a s03-E1b s03-E1c s03-E2a s03-E2b,Warm-up,2,,"Makeup return only. Correct the circled step. Later coach on the winch for five independent minutes, then give five minutes for the held lily try."
+21,22,s03-X20a s03-X20b s03-X20c s03-X20d s03-X20e s03-X20f,Warm-up,1,,Late lily response only. Use the cue before the separate day 21 return.
+21,22,s04-X21,On your own,5,,Circle repeated targets in the opening. Separate them by the evidence needed during research.
+22,23,s04-X22a s04-X22b,On your own,5,,"Use the opening cue, then trace the search, judgment or entry to the evidence and repair it."
+23,24,s04-X23,On your own,5,,"Follow one written cue. Revise links, the survey question or the reader route in parallel."
+24,25,s04-X24a s04-X24b,On your own,5,,Act on the written request as the panel and entries are revised.
+25,26,s04-X25,Set-up,2,,Read the private written cue and fix or verify the flagged change before display.
+26,29,s04-E1a s04-E1b s04-E1c s04-E1d s04-E1e s04-E1f s04-E1g,Groups,4,,"Return the revised work, log and team sheet privately in the first station round. Trace one missed step alongside day 27. In a shortened year use the first three-minute visit."
+27,29,s04-E2a s04-E2b s04-E3,Groups,4,,Return the paper in the same first round as the performance. Group by first miss across both records. Use three four-minute rounds. In a shortened year use the first three-minute visit.
+24,25,s04-X23,On your own,2,,"Only where a link or display question is still circled after day 24. Repair it on the Team sheet at the start of the question list, before it is scored."

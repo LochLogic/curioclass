@@ -4,7 +4,11 @@
     python -X utf8 scripts/check_live.py --self-test
 
 A page fails when it loads a script, frame, picture, style or font from another site, when the web host adds a script of
-its own (/cdn-cgi/), or when the answer sets a cookie. Links a person clicks are fine. J2, 2026-12-22."""
+its own (/cdn-cgi/), or when the answer sets a cookie. Links a person clicks are fine. J2, 2026-12-22.
+
+One exception (Cory, 2026-12-28): Cloudflare's cookie-free visitor counter may load while the site is in development, and
+only while the privacy page says so (COUNTER_LINE). At go-live turn the counter off in Cloudflare and take the line off
+the page; without the line, this check fails on the counter again."""
 import re
 import sys
 import time
@@ -16,15 +20,20 @@ PAGES = ['/', '/tools/', '/search/', '/classrooms/', '/standards/', '/closet/', 
 TAG = re.compile(r'<(script|iframe|img|source|audio|video|embed|object|link)\b[^>]*>', re.I)
 ADDR = re.compile(r"""\b(?:src|href|data|poster)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))""", re.I)
 
+COUNTER = 'https://static.cloudflareinsights.com/beacon.min.js'
+COUNTER_LINE = "Cloudflare's cookie-free visitor counter"
 
-def problems(html, headers):
-    """headers: [(name, value)]. Returns what breaks a promise, in words."""
+
+def problems(html, headers, counter=False):
+    """headers: [(name, value)]. counter: the privacy page names the visitor counter. Returns what breaks a promise, in words."""
     out = ['sets a cookie: ' + v.split('=')[0] for k, v in headers if k.lower() == 'set-cookie']
     for m in TAG.finditer(html):
         if m[1].lower() == 'link' and not re.search(r'rel=["\']?[^"\'>]*(stylesheet|preload|preconnect|dns-prefetch|icon|manifest)', m[0], re.I):
             continue
         for a in ADDR.finditer(m[0]):
             url = (a[1] or a[2] or a[3] or '').strip()
+            if counter and m[1].lower() == 'script' and re.match(re.escape(COUNTER) + r'(/|$)', url):
+                continue
             if re.match(r'(https?:)?//', url) and not re.match(r'(https?:)?//curioclass\.org(/|$)', url):
                 out.append(f'<{m[1]}> loads {url[:90]}')
     if '/cdn-cgi/' in html:
@@ -46,14 +55,19 @@ def self_test():
                 '<img src="https://curioclass.org.example.com/p.gif">'):
         assert problems(ok + bad, []), bad
     assert problems(ok, [('Set-Cookie', 'id=1')])
+    beacon = f'<script type="module" src="{COUNTER}/v1"></script>'
+    assert problems(ok + beacon, []) and problems(ok + beacon, [], counter=True) == []
+    for bad in ('<script src="https://static.cloudflareinsights.com/other.js"></script>', f'<iframe src="{COUNTER}"></iframe>',
+                '<script src="https://static.cloudflareinsights.com/beacon.min.js.example.com/"></script>'):
+        assert problems(ok + bad, [], counter=True), bad
     print('check_live self-test: ok')
 
 
 def main():
     if '--self-test' in sys.argv:
         return self_test()
-    bad, seen = [], 0
-    for path in PAGES:
+    bad, seen, counter = [], 0, False
+    for path in sorted(PAGES, key=lambda p: p != '/privacy/'):  # the privacy page first: it says whether the counter is on
         for wait in (0, 5, 15):
             time.sleep(wait)
             try:
@@ -65,7 +79,9 @@ def main():
             print(f'{path}: not reached ({err})')
             continue
         seen += 1
-        bad += [f'{path}: {b}' for b in problems(html, headers)]
+        if path == '/privacy/':
+            counter = COUNTER_LINE in html.replace('&#39;', "'")
+        bad += [f'{path}: {b}' for b in problems(html, headers, counter)]
     print('\n'.join(bad) or f'check_live: {seen} live pages keep the privacy page true')
     if seen < len(PAGES) - 2:
         print(f'only {seen} of {len(PAGES)} pages were reached')

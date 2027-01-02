@@ -1,0 +1,41 @@
+STATUS: FAIL
+Line: days world-history-i 140-142
+
+I read all three days in order, the complete section and unit plans, all four section pieces, the relevant course rules and CSV rows, and both adjacent handoffs. The days teach their intended historical comparisons, use fresh exit situations and follow the sources engine. One FIRM remains in the handoff from day 142 to day 143. Two timing instructions also need clarification.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `u10-2/d142.md:102`, `u10-3/d143.md:60` | FIRM | handoff | Day 142 promises a recorded second try for **everyone** still missing A or D, explicitly including nearly writers. `u10-2.md:60` requires that same inclusion. Day 143 returns the slips and provides the initial repair, but its independent recheck selects only yesterday’s not yet group. A nearly writer who still misses the distinction after the opening repair loses the promised second try. | Change day 143 line 60 to “For the first five minutes recheck everyone still missing A or D, including nearly writers. Have them mark who can raise an issue and trace who can decide it in the rights and powers rows. Record the distinction.” Keep the subsequent evidence scan. Even 30 rechecks at 10 seconds each take five minutes, leaving the separate five-minute scan and three minutes of the 13-minute part. |
+| `u10-2/d140.md:36` | SOFT | timing | “Scan succession and acceptance for five seconds each” can mean five seconds per distinction. That reading takes 30 × 2 × 5 = 300 seconds. The opening would take 60 + 240 + 45 + 45 + 300 = 690 seconds, exceeding nine minutes by 150 seconds. The section plan at line 60 clearly budgets 150 seconds for the combined scan, which is feasible. | Write “Scan both lines together for five seconds per writer while writers explain or revise.” |
+| `u10-2/d141.md:52` | SOFT | timing | P141-3 asks for two marks. “Scan each mark” and “recheck all marks” can imply two complete scans of both marks. On that reading, 120 + (30 × 2 × 2 × 2) = 360 seconds before redirection. The section plan at line 99 specifies the proposal as the scan target, which permits a shorter reading. | Specify “Scan each writer’s proposal mark for two seconds while writers identify the audience and explain whether the proposal proves results. If many infer success, revisit ‘should,’ retry and rescan the proposal mark.” Two scans take 120 seconds altogether, leaving 60 seconds beyond the initial two minutes for the introduction, redirection and compliance question. |
+
+**Counts: 1 FIRM, 2 SOFT**
+
+| Day | FIRM | SOFT |
+|---|---:|---:|
+| 140 | 0 | 1 |
+| 141 | 0 | 1 |
+| 142 | 1 | 0 |
+
+**Data fixes for the lead:** None. `handbacks.csv:346` already routes E142 to the first five minutes of day 143. The receiving page needs to honor the additional independent recheck.
+
+**For the layer above:** None.
+
+**Checked / not checked:**
+
+- **Mechanical checks.** Both verbose `dayshape.py report` commands completed without a finding naming these days or their section plan. `frame.py check world-history-i` returned zero failures.
+- **Lesson check limitation.** The filtered `lesson.py check` stopped because the sandbox had no usable temporary directory. I ran its read-only `check_day`, `new_day_gates` and `check_piece` functions directly on all seven files. Zero failures. Each day had an informational NOTE about the kit number 21.
+- **Engine and minutes.** All three days use the required role order, visible retrieval, `Show: mark the page` with teacher action, 18 independent minutes against a 13-minute floor, and individual exits. Each totals 9 + 8 + 5 + 18 + 5 + 5 = 50 minutes. Dropping Partners gives 45. Each home route totals 39 minutes.
+- **One adult.** The intended opening totals 60 + 240 + 45 + 45 + 150 = 540 seconds. Day 142 Together totals 20 + 20 + 180 + 20 + 60 = 300 seconds. The remaining 20 speaker rechecks take 120 seconds inside independent work. The evidence scan takes 30 × 10 = 300 seconds. Six partner speakers take 270 seconds, leaving 30 for verification. Each exit takes 15 + 240 + 45 = 300 seconds. Preparation totals ten minutes and planned marking is 30 × 20 seconds = ten minutes. These are planning estimates, not classroom observations.
+- **Reading and materials.** Using `lesson.words()` on the student pages with expanded questions, complete source sheets and current exit stems gave 355, 345 and 382 words respectively. Including the preceding ticket stems gives 395, 392 and 420. Source sheets alone contain 138, 142 and 163 words. All stay within the stated limits. Checked folders, notebooks, blank frames, folded slips, record sheet, private returns, board alternative and source closure. Physical print fit was not verified.
+- **E140, `items.csv:1098`.** Day 140 lines 36–52 and 56 teach conditional legitimacy, divine authority, participation and the distinction between conduct and entitlement. `sources-140.md:14–24` supplies the historical evidence. I searched the earlier unit items, both sides of the day's page, teacher talk, source summaries and partner check. The grain dispute and rival speakers remain fresh. The key accepts a supported comparison and electoral inference.
+- **E141, `items.csv:1099`.** Day 141 lines 40–60 teach discretionary reform, enforceable limits and the Russian comparison. `sources-141.md:10–30` supplies the navy, commission, charter and parliamentary grant. I checked the mill model, guided proposal, independent chart, partner correction and earlier unit items. None supplies the completed technical-school correction.
+- **E142, `items.csv:1100`.** Day 142 lines 40–62 teach deliberation, accountability, participation and decision power. `sources-142.md:16–28` supplies the institutional evidence. I checked the ferry model, guided speaker marks, historical ratings, partner check and earlier unit items. The closed meeting and property-owner council remain fresh. Both cases require reasons about access and control.
+- **Historical evidence.** Checked [Mencius 1B.6 and 1B.8](https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter02), the [Internet Encyclopedia of Philosophy](https://iep.utm.edu/mencius/) and the [Palace of Versailles account of Louis XIV](https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/louis-xiv). Checked the [English Bill of Rights](https://avalon.law.yale.edu/17th_century/england.asp), [parliamentary franchise history](https://researchbriefings.files.parliament.uk/documents/RP13-14/RP13-14.pdf) and [Magna Carta](https://www.archives.gov/exhibits/featured-documents/magna-carta).
+- **Russian evidence.** Checked Catherine’s §§33, 252 and 269–270 and the accompanying [1767 decree on serfs](https://sourcebooks.web.fordham.edu/mod/18catherine.asp), plus [Brooks on Enlightenment reform](https://pressbooks.nvcc.edu/wcchv2/chapter/volume-2-chapter-11-the-enlightenment/). Search-indexed passages support [Peter’s navy](https://tile.loc.gov/storage-services/master/frd/frdcstdy/ru/russiacountrystu00curt/russiacountrystu00curt.pdf#page=135) and [commission membership and outcome](https://tile.loc.gov/storage-services/master/frd/frdcstdy/ru/russiacountrystu00curt/russiacountrystu00curt.pdf#page=140). The full country-study PDF was inaccessible to the web tool. Verified the [Rankin and Weise publication record](https://dc.etsu.edu/etsu-oer/13/), without independently reopening its chapter text.
+- **Safety and access.** Checked warnings, private writing, alternatives to public speech, attributed religious claims, teacher handling of the cutter and accommodations through the exit. No required personal disclosure or factual picture conflict found.
+- **Memory.** No historical finding rests on memory. The unit’s anticipated misconceptions and writing-rate estimates remain author estimates. No classroom trial or independent blind key read was performed.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"day:world-history-i:140": {"courses/world-history-i/u10-2/d140.md": "319223315be6fb7b"}, "day:world-history-i:141": {"courses/world-history-i/u10-2/d141.md": "8f5f8071e16303fd"}, "day:world-history-i:142": {"courses/world-history-i/u10-2/d142.md": "acfa34158df24d58"}} -->

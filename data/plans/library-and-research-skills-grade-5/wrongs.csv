@@ -1,0 +1,331 @@
+item_id,shown,compute,value,error,note
+s01-X1a,"Researchable, researchable",,,A,"Opinion, researchable. Accept initials throughout."
+s01-X1a,"Opinion, needs new data",,,C,"Opinion, researchable. Accept initials throughout."
+s01-X1b,Which medal looks best?,,,A,"Ask about another recorded feature beyond the dot, even after a labeling miss."
+s01-X1b,Which medal has the dot?,,,J,"Ask about another recorded feature beyond the dot, even after a labeling miss."
+s01-X2,Try bridge pictures for a clearer view.,,,D,A changed query with a reason tied to the target or weakness. A bare query lacks the reason.
+s01-X3a,"R, R, O",,,B,"Needs new data, researchable, opinion. Accept initials."
+s01-X3a,"N, N, O",,,C,"Needs new data, researchable, opinion. Accept initials."
+s01-X3a,"N, R, R",,,A,"Needs new data, researchable, opinion. Accept initials."
+s01-X3b,I would search for purple windows.,,,D,A shorter query still aimed at hanging the garland. Accept synonyms or dropped restrictions.
+s01-X4,I will repeat my failed search unchanged.,,,H,Connect an actual return or miss to a specific new action toward another bat example. Follow the student’s log.
+s01-X4,I’ll look for another kind.,,,I,Connect an actual return or miss to a specific new action toward another bat example. Follow the student’s log.
+s01-E1a,R R N R N O,,,A,"Researchable, opinion, needs new data, researchable, needs new data, opinion. Accept initials."
+s01-E1a,R O R R N O,,,B,"Researchable, opinion, needs new data, researchable, needs new data, opinion. Accept initials."
+s01-E1a,R O N N N O,,,C,"Researchable, opinion, needs new data, researchable, needs new data, opinion. Accept initials."
+s01-E1b,Which folded boat is the nicest to look at?,,,A,"A comparison using a recorded criterion, distinct in meaning from all six. Ignore label errors."
+s01-E1b,Which boat carried more washers?,,,J,"A comparison using a recorded criterion, distinct in meaning from all six. Ignore label errors."
+s01-E2,Will my next boat float for a minute?,,,B,Any answerable boat question distinct from the six and the actual rewrite. Allow a first valid question if the rewrite is missing.
+s01-E2,Which boat held the most washers in the completed test?,,,J,Any answerable boat question distinct from the six and the actual rewrite. Allow a first valid question if the rewrite is missing.
+s01-E3a,Paper again to get better results.,,,D,Plausible revised query and reason tied to the classroom boat test.
+s01-E3b,Paper art for crafts.,,,D,Another plausible revision with a reason for the task. Compare with the actual first try. Credit a valid change if the first is missing.
+s01-E3c,"Drawing on Paper, Buy a Pack of Craft Paper, Classroom Paper Projects",,,E,"Match in order or by hit. Studio Notes, Paper Stall, Paper Workshop."
+s01-E3d,Skip Classroom Paper Projects and use Buy a Pack of Craft Paper.,,,F,"Mark only the Paper Stall offer, regardless of maker transcription."
+s01-E3e,Materials,,,G,Tests to Boat Load on Paper Workshop. Accept a traced route without rewriting the maker.
+s01-E4,Search leaves again.,,,H,Tie the missing pencil comparison or an equivalent result to a specific different action seeking that comparison.
+s01-E4,Try leaf rubbing pencil comparison.,,,I,Tie the missing pencil comparison or an equivalent result to a specific different action seeking that comparison.
+s01-X6a,Needs new data,,,C,researchable. Accept initials.
+s01-X6b,Researchable,,,B,needs new data. Accept initials.
+s01-X6c,Researchable,,,A,opinion. Accept initials.
+s01-X6d,Which hoop looks best?,,,A,Any factual question answered by the rolling result.
+s01-X6e,Which hoop rolled farther?,,,J,Ask a distinct question about the result or schedule.
+s01-X6f,Try metal colors to see shades.,,,D,A targeted change with reason.
+s01-X6g,Buy Clasps and Fasteners,,,E,"Clip Cart then Craft Room, matched to the hits."
+s01-X6h,Skip Fasteners and use Buy Clasps.,,,F,Buy Clasps from Clip Cart. Either identifier works.
+s01-X6i,Colors,,,G,Joining to Fit a Clasp.
+s01-X6j,Repeat doorbells unchanged.,,,H,Tie the unsuccessful return to a new action targeting loudness.
+s01-X6j,Try louder doorbell designs.,,,I,Tie the unsuccessful return to a new action targeting loudness.
+s01-X6k,I changed my words to hunting.,,,I,Use an actual hunting return or miss to justify a new action seeking calls before detection. Exclude actions already logged.
+s01-P1-1,It will return tonight.,,,B,Accept any visible detail or one from the description.
+s01-P1-2,A book can tell tonight’s count.,,,B,"A source on navigation, personal taste and a new count tonight, in order."
+s01-P1-3,Which bat flies best?,,,A,Ask about a specific sense or observable method of finding the way beyond the general question.
+s01-P1-4,Both are already recorded.,,,B,The next gain needs that trial.
+s01-P1-5,Repeat the test.,,,C,Point to the filled cell or give its recorded gain.
+s01-P1-6,The chart settles elegance.,,,A,"Route to the record, judge, new test and record. Accept equivalent clues."
+s01-P1-7,A smile for my favorite.,,,A,Show a recorded feature that can be checked.
+s01-P1-8,Which is prettier.,,,A,Choose a different observable feature from the chart.
+s01-P2-1,Leaves. Leaves. A book.,,,x,"Accept a focused question, tentative answer and source that could test it."
+s01-P2-2,We got more choices.,,,D,With blue there were no matches. Without it there were unfinished rugs.
+s01-P2-3,Row three.,,,D,"5B, Starting a Weave. Check both row and hit."
+s01-P2-4,The Colors heading sounds useful.,,,G,Read the first action reached through Methods.
+s01-P2-5,Drop tiny.,,,I,Broaden the query and explain how the empty result prompted the change.
+s01-P2-6,Are these the nicest holes?,,,A,Use a recorded detail about the holes.
+s01-P2-7,Try cutting again after prices.,,,H,"Match patterns and sales to narrowing, prices to the swap, and Trim Shapes to a working route."
+s01-P2-8,Gallery.,,,G,Use the other working path.
+s01-P2-9,The prettiest coat wins.,,,A,Accept a prediction and a source on what the coat does.
+s01-P2-10,Is it the best leaf? Ask a book.,,,A,"Give a focused question about another leaf feature, a tentative answer and a source that could test it."
+s01-P3-1,Both give only a title.,,,x,The catalog locates Slow Travelers. The entry explains movement with a muscular foot and mucus. Accept one accurate movement detail.
+s01-P3-2,Cutting.,,,D,Identify sale.
+s01-P3-3,Mark the nicest shell as a fact.,,,A,Two distinct neutral questions beyond the printed ones. Mark according to possible evidence.
+s01-P3-4,The drawing shows which shell will break.,,,B,"Printed order is record, taste, new test, record. Match each wonder to its evidence need."
+s01-P3-5,Is white the loveliest?,,,A,"Ask a new question settled by the record, distinct in meaning from the printed questions."
+s01-P3-6,Keep silk and repeat the empty search.,,,H,"Target loom parts, seek latch instructions and broaden the tassel search. Accept equivalent revisions committed before each return. Verify the latch route and log each try."
+s01-P3-7,Choose Buy Tips.,,,F,Rankings miss. Spinning top tips brings Tip Fitting from Toy Bench. Pass Spin Shop and follow Parts to Tips.
+s01-P3-8,Tools.,,,G,Snacks miss. Paper cone rolling finds Paper Forms from Fold Room. Skip Party Tray. Follow Shapes to Cones.
+s01-P3-9,"Marked corner, Tools.",,,G,Trace back from the action to a matching heading and branch.
+s01-P3-10,The shelf letter explains warmth.,,,x,The encyclopedia gives protection against cold. The catalog locates Fox Coats.
+s01-P3-11,Which jar is nicest?,,,A,Choose what the label shows.
+s01-P3-12,Both just give a shelf.,,,x,Separate the book location from the instruction.
+s01-P4-1,"Tomorrow, five.",,,B,Only yesterday’s count is recorded.
+s01-P4-2,I know everything because I saw the bat.,,,x,"Give a known detail, a gap about navigation and a scope judgment with a brief reason. Accept explained uncertainty."
+s01-P4-3,I found the word steering in the index.,,,x,Log actual matches or misses and what followed. Navigation leads to both texts.
+s01-P4-4,Smell guides all bats in flight.,,,x,Distinguish echoes for most bats and sight in flying foxes. Allow a supported limit for each.
+s01-P4-5,All bats use sound.,,,x,Limit the sound claim to most bats and link flying fox navigation to sight. Name the makers.
+s01-P4-6,Both passages say every bat follows echoes.,,,x,Point to an evidence-based distinction or limit.
+s01-P4-7,Done.,,,x,"Accept honest ratings and reflection on learning, evidence and a specific adjustment."
+s01-P6-1,Cheap yo-yos.,,,D,Add the task to the toy name.
+s01-P6-2,We know the pin will hold.,,,B,Separate the loop material from taste and the unrun pin test.
+s01-P6-3,Use Finishes.,,,G,Focus on fitting a top handle. Pass Handle Hut and follow Turn Table through Assembly to Handles.
+s01-P6-4,Try the same failed color again.,,,H,Connect removing blue after no matches to finding the loop chart.
+s01-P6-5,The bat stops calling.,,,x,Credit the National Park Service for the calls coming closer together.
+s01-P6-6,A price explains a trick.,,,D,Compare the desired trick with the prices returned.
+s01-P1-9,I picked that one.,,,x,"Identify a record detail, taste word or unrun test clue supporting the chosen route."
+s01-P2-3,5A,,,F,Pass the marked offer at 5A. Hit 5B leads to the first step.
+s01-P3-3,What color is the smooth shell?,,,J,This repeats a printed question. Try a new feature.
+s01-P3-5,What color is the smooth shell?,,,J,This repeats a printed question. Try a new feature.
+s01-P3-13,Which top is nicest?,,,A,Give a neutral question and match it to a detail in the top record.
+s01-P6-7,R R R. Which looks best?,,,A,"Record, opinion, new data. Replace taste with a distinct question about the record."
+s01-P6-8,Kite prices to find a store.,,,D,Target the repair and explain why the change helps.
+s01-P6-9,Try patch diagrams.,,,I,Link a specific new action to the missing patch steps.
+s01-P3-14,What lifts the deck? Both sources just give shelf B.,,,x,Separate the book location from the detail that answers the chosen question.
+s02-X7,Keep it because turtles are on it.,,,A,"Tie inclusion, limited use or exclusion to what hatchling tracks reveal about the return question."
+s02-X8,The contest staff publish it to recruit artists because it has a poster notice.,,,B,Infer a plausible aim for the route leader from the assigned work. Accept supported alternatives.
+s02-X9a,A ranger runs it because the letters look official.,,,B,Connect the sketch club to recruiting walkers through the outside listing. Accept supported alternatives.
+s02-X9b,Supported because both mention the walk.,,,D,Contradicted. Compare the same walk at ten with noon independently of the publisher judgment.
+s02-X10,Nesting Map proves every turtle reaches its exact hatch spot. Coming Ashore proves they never miss.,,,F,Two relevant supported sentences with traceable credits. Accept limits from any selected set. Return missing credit privately.
+s02-E1,"Notebook, video and Wing Close-Up because all show butterflies.",,,A,"Credit each distinct usable source with its evidence separately. Require fit, date and readability across the set. Accept indirect routes and other defensible combinations."
+s02-E2a,Scientists teach us because the pictures look official.,,,B,Identify the walk team and a plausible aim supported by the schedule.
+s02-E2b,A tidy map means one expert teaches geography.,,,B,Independently infer a supported aim for the volunteer observers from the deposit slip.
+s02-E3a,I would stop at the atlas.,,,C,Identify Route Notebook by title or another unique pointer such as page 4 or Tagged sightings.
+s02-E3b,How many people wrote the atlas.,,,C,Seek locations linked to dates for the same tag or comparable fall route evidence. Score the target independently even after a wrong destination.
+s02-E4,Supported because both include October 12.,,,D,Contradicted by the earlier October 9 tag at Birch Field that fall. Accept an unambiguous implied site and season.
+s02-E5,Send just my name.,,,E,Close without sending anything and tell an adult.
+s02-X12a,The sketch because I like feathers.,,,A,Choose the watch log because it dates sightings. Do not require a limit. Accept that a sighting shows presence by its date.
+s02-X12b,Stop at the page.,,,C,Choose the watch log.
+s02-X12c,The name of the page editor.,,,C,Seek the earliest dated sighting at the pond. Accept any heron sighting there before May. Accept this target even after a route miss.
+s02-X12d,It looks official so the park must teach from it.,,,B,Support an inference about the artist and print sales from the program.
+s02-X12e,Supported because spring includes May.,,,D,Contradicted by April 28 at that pond in the same year.
+s02-X12f,The log proves all came together.,,,F,Credit the spring watch log for one limited observation.
+s02-X12g,Type the school name.,,,E,Close without sending anything and tell an adult.
+s02-X12h,The log proves the first arrival was April 28.,,,F,Credit the log for presence by April 28 without claiming the first arrival.
+s02-P7-1,pet,,,A,Target adults finding the beach.
+s02-P7-2,Shell,,,C,Follow the map reference to the dot.
+s02-P7-3,Drawing for both,,,A,Drawing for stripes and log for after lunch.
+s02-P7-4,Guide alone gives everything.,,,C,Design reaches stripes. Schedule reaches after lunch. Neither names who raised it.
+s02-P7-5,Nothing because it shows nests.,,,A,Name an unanswered part of navigation.
+s02-P8-1,Circle the comic because it looks bright.,,,B,"Timetable informs, comic entertains, postcard offer sells and is the ad."
+s02-P8-2,Three from the album,,,D,Two marks for that beach and day.
+s02-P8-3,The appeal is an ad because it has a heading.,,,B,"Report informs, appeal persuades, print offer sells and is the ad, story entertains."
+s02-P8-4,The picture proves two rings.,,,D,The view shows location. The tally counts two rings.
+s02-P8-5,A designer for artists because it looks neat.,,,B,Use the assigned keeper and boat crews.
+s02-P8-6,Both supported because both have two marks.,,,D,Same signal supports two. Next signal leaves it open.
+s02-P8-7,Six visitors means the illustrator sells six pictures.,,,B,Use the demonstration for beginners to infer the illustrator’s role or teaching aim.
+s02-P9-1,Stop at Beach Guide.,,,C,Beach Guide leads to Nesting Map.
+s02-P9-2,"Album, tables and guide because they mention turtles.",,,A,"Justify three choices and mark coverage for each. Distinguish a pointer from evidence, and nest sites from a witnessed landing. Accept other supported routes with limits."
+s02-P9-3,All three teach because the pages look polished.,,,B,"Link orders to the printer selling, duties to the recorder reporting and the demonstration to the artist teaching routes. Accept other supported inferences."
+s02-P9-4,Supported for all because all mention turtles.,,,D,Two beaches contradict one. Four nests match. Nests cannot show a path.
+s02-P9-5,Four observers prove four nests.,,,D,Partial sketch and observer count leave both open. Continuous track supports crossing.
+s02-P9-6,Album first because turtles.,,,A,Defend any alternative with relevant evidence.
+s02-P10-1,Turtles to shell pictures because turtles.,,,A,Choose a useful heading for the question.
+s02-P10-2,"A keyed map for nests, a recent video for landings and labeled drawings for an explanation. All partial.",,,A,"Require three reasons using details beyond the previews and coverage grounded in each. Weigh fit, date and readability across the set. Accept defensible alternatives."
+s02-P10-3,Official type means government orders.,,,B,Use the invitation to infer a plausible purpose.
+s02-P10-4,Supported because nests appear.,,,D,Not settled because individuals cannot be matched.
+s02-P10-5,I kept photos because turtles.,,,A,Relate the decision to needed evidence.
+s02-P10-6,Fine because turtles.,,,A,Accept honest ratings with a specific learning and change.
+s02-P12-1,One,,,C,Program in panel two.
+s02-P12-2,Time from the program and places from the drawing.,,,A,Require the afternoon opening and one accurate planned tent position. Accept equivalent descriptions.
+s02-P12-3,The tent crew posted it for helpers.,,,B,Identify the tent crew and helpers. Accept any supported explanation of the setup task.
+s02-P12-4,Inspection proves the entire row.,,,D,"The inspection leaves the full plan unsettled. Identify at least one unchecked position, Games or Food."
+s02-P12-5,Send the password.,,,E,Close without entering it and tell the adult.
+s02-P7-6,All three can be answered because they mention flags.,,,A,"Taste, recorded feature, future test."
+s02-P7-7,Which flag looks best?,,,A,Ask when the flag went up.
+s02-P7-8,Harbor because both happen there.,,,A,Narrow toward the target feature.
+s02-P7-9,A designer made both because they look alike.,,,B,Use the two maker labels.
+s02-P7-10,Skip the guide because the sale mentions flags.,,,A,Skip the ad.
+s02-P7-11,Stop at Harbor Guide.,,,C,Design to drawing.
+s02-P7-12,Search harbor again because boats belong there.,,,A,Connect a specific change to missing information.
+s02-P9-7,Send just my name.,,,E,Close without sending anything and tell an adult.
+s02-P10-7,Turtles because I like them.,,,A,"Connect a specific result to an action justified by the information needed. Accept opening a useful result, following a reference, exchanging a source or revising a search."
+s02-P9-8,Repeat both because they mention turtles.,,,A,Two changes tied to failed results with a next move for each.
+s02-P7-13,Stencil stores,,,A,Target the process of cutting a stencil.
+s02-P7-14,Both show flags so either works.,,,A,The drawing lacks a time and the log lacks a pattern.
+s02-P7-15,The flag drawing.,,,C,Seek a record linking a person to this raising.
+s02-P8-8,All three sell trips because they show a beach.,,,B,"Connect times to planning, the joke to amusement and the price to buying. Only the postcard offer asks for a purchase."
+s02-P9-9,The printer sells all three because they look professional.,,,B,Link each maker to an aim with its outside clue. Accept supported alternatives. Initials and aim words suffice with the clues marked.
+s02-P9-10,One nest at Bay Point.,,,D,Seek a path showing whether Turtle K crossed the bay on trip J.
+s02-P9-11,A sketch of one beach proves no other beach had nests.,,,D,"Contrast one beach with both, observers with nests or a trip track with a nest. For open claims seek complete survey coverage or nest counts for the same stretch and morning."
+s02-P10-8,I will do the same search again.,,,A,Identify a specific gap in the actual result and use it to guide the next step.
+s02-P12-6,Seeing Food confirms the entire row.,,,D,The reversed ends contradict the plan. The inspector did not report the Games position.
+s02-P9-12,Supported because three nests plus one hole makes four.,,,D,Contradicted. The same stretch and morning have three nests. The empty hole is not a fourth nest. Accept an arrow to three nests.
+c13-E1a,R N R R N,,,A,Use the matching unit 1 repair on day 14.
+c13-E1a,R R O R N,,,B,The first water test has not happened.
+c13-E1a,N N O R N,,,C,The rim is already described.
+c13-E1b,Which bowl has a smooth rim?,,,J,Use the matching unit 1 repair on day 14.
+c13-E1b,Which bowl looks nicest?,,,A,A taste word still decides.
+c13-E2a,Rover pictures because I like pictures.,,,D,Use the matching unit 1 repair on day 14.
+c13-E2b,Use rover again because it is short.,,,D,Use the matching unit 1 repair on day 14.
+c13-E2c,Sky Club,,,F,Use the matching unit 1 repair on day 14.
+c13-E3,Search for accordion pictures again.,,,H,Use the matching unit 1 repair on day 14.
+c13-E3,Try an accordion parts diagram.,,,I,No link to a logged result.
+c14-P1,No.,,,C,Point to the recorded pocket.
+c14-P2,Which apron looks better?,,,A,Ask what a reader can verify.
+c14-P3,Researchable.,,,B,Place the test after today.
+c14-P4,"Apron colors for choices, then blue aprons for more choices.",,,D,Trace both reasons to the job.
+c14-P5,Stage Club.,,,F,Use the sponsor label.
+c14-P6,Repeat apron tie sizes.,,,H,Join the failed result to a changed action.
+c14-P7,The map has nice lines.,,,,Use the feature that answers when.
+c14-P8,Track map.,,,,Trace the time route.
+c14-P9,The tram’s color.,,,,Match the entry to the question.
+c14-P10,A designer wants attention.,,,,Use the outside assignment.
+c14-P11,"Yes, both mention Pine.",,,,Check the event and time.
+c14-P12,The tram started on Monday.,,,,Distinguish by from first and name the source.
+c14-P13,Send a picture.,,,,Rehearse the stop privately.
+c14-X1a,"Researchable, opinion.",,,B,Return the cue for this move with the day 15 lantern record.
+c14-X1b,Which skate looks cooler?,,,A,Return the cue for this move with the day 15 lantern record.
+c14-X2a,Locket prices to find one.,,,D,Return the cue for this move with the day 15 lantern record.
+c14-X2b,Craft Circle.,,,F,Return the cue for this move with the day 15 lantern record.
+c14-X3,Look up the player list again.,,,H,Return the cue for this move with the day 15 lantern record.
+c14-X4,The supply list because I like paint.,,,,Seek a feature that locates the poster.
+c14-X5a,Room map.,,,,Follow the event reference.
+c14-X5b,The chairs.,,,,Specify the evidence.
+c14-X6,"It is shiny, so it sells tickets.",,,,Use the words of the invitation.
+c14-X7,"Yes, the counts total three.",,,,Match location as well as total.
+c14-X8,The first visitor came at noon.,,,,Leave the start open.
+c14-X9,Type the address.,,,,Practice the stop privately.
+c14-X10,They must be hanging.,,,,Separate delivery from display.
+s03-X15,Both gust counts circled.,,,C,"Mark flight time in both notes, including equivalent marks on both 46s. Exclude gusts."
+s03-X16,"Emi Tran, Checking the Dock Clock, Harbor Desk Press, book.",,,E,"Give all five details in class order. Accept equivalent separators and clear book labels. Emi Tran, Checking the Dock Clock, 2023, Harbor Desk Press, book."
+s03-X16,"Emi Tran, Checking the Dock Clock, 2023, book.",,,H,Trace the press at the foot.
+s03-X17a,12 and 14 match.,,,C,Show the difference between 12 and 14 washers in words or marks.
+s03-X17b,"Ada Ives, Bridge Trials, 2025, book.",,,H,"Restore the publisher and retain the other fields in order. Ada Ives, Bridge Trials, 2025, Span Study Press, book."
+s03-P18-1,"Height in feet: survey = video = record 252. Age in years: survey = video 860, record differs at 900. Trail marker striped.",,,A,Track each source and both measurements in brief notes with units. Mark matches and splits against the notes as recorded. For a checked rainforest set use its independent key.
+s03-X18a,The branches look pretty.,,,D,Link a feature of the actual layout to finding or comparing evidence.
+s03-X18b,"All give 252 feet. Despite the survey and video saying 860, the record proves 900 years.",,,I,Tie the shared height and competing age estimates to sources without settling the age. Follow the student’s notes for carried errors. For a checked rainforest set use its independent key.
+s03-X18c,"Lin Ortiz, Creek Tree Survey, 2025, Needle Press, book. Kai Rao, Measuring Creek Tree, Field Film Desk, video. Bo Kim, Creek Tree Record, 2025, Grove Survey Notes, web page.",,,E,"One ordered five-field entry per work used. Accept equivalent punctuation. Lin Ortiz, Creek Tree Survey, 2025, Needle Press, book. Kai Rao, Measuring Creek Tree, 2025, Field Film Desk, video. Bo Kim, Creek Tree Record, 2025, Grove Survey Notes, web page. For a checked rainforest set use its independent key."
+s03-E1a,"A: Moss 112 years, Reed 97 years. B: Moss 118 years, Reed 95 years. C: Moss 112 years, Reed 95 years. A: bowl by gate.",,,A,"Give only the six labeled lifespans in independent wording. A shared years heading works. A: Moss 112 years, Reed 97 years. B: Moss 118 years, Reed 95 years. C: Moss 112 years, Reed 95 years."
+s03-E1a,"A: Moss lived for 112 years, Reed 97 years. B: Moss 118 years, Reed 95 years. C: Moss 112 years, Reed 95 years.",,,B,Cover the sentence and retell.
+s03-E1b,All three agree on Moss. B and C match on Reed and A differs.,,,C,"Show all matching and differing reports for each animal by any clear marks. Moss, A and C agree at 112 years. B differs at 118. Reed, B and C agree at 95 years. A differs at 97. Follow the child’s recorded values, including any ties. Charge a transcription or omission only in 1a."
+s03-E1c,"Outline in years. Moss: A 112, B 118, C 112. Reed: A 97, B 95, C 95. It looks neat.",,,D,Use a visible outline or branching map and connect its grouping to comparing lifespans. Accept any workable grouping of the student’s notes.
+s03-E2a,"Jo Chen, Keeping Tortoise Records, 2021, Stone Gate Press, book. Luis Vega, Reading a Keeper's Log, Trackside Video, video. No maker listed, Two Tortoise Lives, 2025, Shell Record Bulletin, web page.",,,E,"Require all five fields per entry in order. Accept equivalent punctuation, any entry sequence and an explicit maker gap. Jo Chen, Keeping Tortoise Records, 2021, Stone Gate Press, book. Luis Vega, Reading a Keeper's Log, 2024, Trackside Video, video. No maker listed, Two Tortoise Lives, 2025, Shell Record Bulletin, web page."
+s03-E2a,"Jo Chen, Keeping Tortoise Records, 2021, Stone Gate Press, book. Luis Vega, Reading a Keeper's Log, 2024, Trackside Video, video. Shell Record Bulletin, Two Tortoise Lives, 2025, Shell Record Bulletin, web page.",,,F,Check maker separately from outlet.
+s03-E2a,"Jo Chen, Keeping Tortoise Records, 2021, book. Luis Vega, Reading a Keeper's Log, 2024, Trackside Video, video. No maker listed, Two Tortoise Lives, 2025, Shell Record Bulletin, web page.",,,H,Check maker separately from outlet.
+s03-E2b,Its date proves it.,,,G,Explain that without a name one cannot check who recorded the ages or how they knew. Score this reasoning independently of the entry.
+s03-X20a,"Book May 6, video May 6, page May 8. One flower in each. Blue pot.",,,A,"Keep only the date and flower count by source in brief independent wording. Book May 6, video May 6, page May 8. One flower in each."
+s03-X20a,"Book. The lily first bloomed on May 6. One flower opened that day. Video May 6, page May 8, one each.",,,B,Restate the book line.
+s03-X20b,"Date: book and video May 6, page May 8. Count: one in each. It looks nice.",,,D,Group reports visibly with a reason tied to the question. Accept other useful arrangements.
+s03-X20c,All dates and counts match.,,,C,"Show the date pair, different page date and shared count. Book May 6, video May 6, page May 8. One flower in each."
+s03-X20d,"Inez West, Pond Log, Garden Desk, book.",,,E,"Require only the selected entry in order. Allow equivalent separators and explicit missing maker wording. Inez West, Pond Log, 2025, Garden Desk, book. Sol Lee, Lily Watch, 2025, Field Films, video. No maker listed, First Bloom, 2025, Pond Notes, web page."
+s03-X20d,"Sol Lee, Lily Watch, 2025, video.",,,H,Keep the outlet.
+s03-X20d,"Pond Notes, First Bloom, 2025, Pond Notes, web page.",,,F,Distinguish site from maker.
+s03-X20e,The year proves the report.,,,G,Identify the missing observer or inability to check their basis for the claim.
+s03-X20f,Pond Log and Lily Watch prove May 6 despite First Bloom saying May 8.,,,I,Attribute both reported dates and keep the conflict open.
+s03-P15-1,"Location recorded, appearance needs data, wick life opinion.",,,x,The log records the location. Best-looking asks for a preference. Wick life needs a test.
+s03-P15-2,Lights again.,,,x,Look for the action.
+s03-P15-3,Colors again.,,,x,Use the link under Lighting.
+s03-P15-4,The log alone.,,,x,Use separate evidence for each job.
+s03-P15-5,The lantern always lit at dusk.,,,x,Name the log and stay with one observation.
+s03-P15-6,Upload a photo.,,,x,Practice closing and telling privately.
+s03-P15-7,"Yes, just count people.",,,x,Look for a measured height.
+s03-P15-8,A color sample. Green.,,,x,Look for a term naming one requested detail.
+s03-P15-9,Red flag.,,,A,The flag answers neither height nor age. Point to the part answered by the note.
+s03-P15-10,It looks pretty.,,,D,Name what a reader can find.
+s03-P15-11,Three.,,,x,Count repeated measurements once.
+s03-P15-12,"Place, west arch and brass hook.",,,A,The hook answers neither part.
+s03-P15-13,Lights gives colors. Colors tell time.,,,x,Follow a heading that leads to evidence.
+s03-P15-14,The sketch gives both.,,,x,Follow the time detail back to its source.
+s03-P16-1,Two and four green trays.,,,A,Leave out color.
+s03-P16-2,It gives the second count.,,,A,Point to each quantity.
+s03-P16-3,The photographer wore a hat.,,,A,Look for changes to the stream.
+s03-P16-4,Needle Press made both.,,,x,Trace the separate names.
+s03-P16-5,"One, Grove Survey Notes.",,,F,Trace the site separately.
+s03-P16-6,The date proves it is trustworthy.,,,G,Cover the year and look for a maker.
+s03-P16-7,"Hal Wu, Reel Room.",,,E,Find the year on the card.
+s03-P16-8,Both say the same height.,,,C,Connect the two distances to the same lift.
+s03-P16-9,2019 fourth and Reel Room third.,,,x,Trace the published year first.
+s03-P16-10,The word book is enough.,,,x,Choose a clue specific to this work.
+s03-P17-1,The small bell rang for six seconds.,,,B,Give the source and either restate or mark the exact words.
+s03-P17-2,No marks around the copied phrase.,,,B,Trace the comparison to Rae’s wording.
+s03-P17-3,All three report eight turns.,,,C,Check the web report separately.
+s03-P17-4,First row 5 4 1 3 2.,,,x,Follow the publisher from the title page to position four.
+s03-P17-5,"Lee Park, Trial One, Kite Shed, video.",,,E,Find the year on the strip.
+s03-P17-6,A thin stream curled around the stone.,,,B,Separate the observation from the exact words.
+s03-P17-7,The lantern flashed twice before the curtain rose.,,,B,Retell privately and credit both title and maker.
+s03-P17-8,All three because each says noon.,,,x,Check which day each report covers.
+s03-P17-9,Use prettier lettering.,,,D,Point to a change that helps locate support.
+s03-P18-2,The duty list verifies both.,,,x,Separate the job assignment from evidence about signals.
+s03-P18-3,Tree color under Bark.,,,A,Point back to what the question asks.
+s03-P18-4,Bark Patterns because it shows the tree.,,,A,Check whether the source can answer a measurement question.
+s03-P18-5,The page alone confirms its maker and measurement.,,,x,Use the outside role to identify the maker. Compare the page with the separate survey record. Agreement alone cannot establish a second measurement. For rainforest use the independent source in the host key.
+s03-P18-6,The marker shows the age.,,,x,Locate the reading behind the claim.
+s03-P18-7,Done.,,,x,Name a specific step and a change.
+s03-P20-1,The paint sample.,,,A,Match the source to the measurement.
+s03-P20-2,How tall is the mast? The sample shows paint.,,,x,Point to what you could actually inspect.
+s03-P20-3,Red flag under Height.,,,A,Use the question to remove a distraction.
+s03-P20-4,It was definitely 275 feet.,,,I,Check whether the evidence settles the disagreement.
+s03-P20-5,The year proves the page is reliable.,,,G,Cover the date and look for a maker.
+s03-P15-15,The three heights agree.,,,C,Compare one measurement across all three records.
+s03-P15-16,Open the paint offer.,,,x,Check what the advertiser offers against the question.
+s03-P15-17,The crew wants a prettier lamp.,,,x,Trace the two things the crew compares.
+s03-P15-18,Which lantern is nicest?,,,x,Look for a detail the keeper recorded.
+s03-P16-11,"Mia Day, Lift Test, Stage Desk, log.",,,E,Trace the date.
+s03-P16-12,"Reel Room, Reel Notes, 2018, Hal Wu, booklet.",,,x,Separate maker and outlet.
+s03-P17-10,9.,,,x,Trace each count to its title and find the count reported twice.
+s03-P17-11,"Eva Sun, Wing Test, Bay Studio, video.",,,E,Trace 2013 from the credits to the spot after the title.
+s03-P17-12,"Roy Lim, Fin Plan, 2011, diagram, Dune Lab.",,,x,Find Dune Lab on the label. Put the outlet fourth and the kind last.
+s03-P20-6,"Inches. Cart Log 41, red cart, tape 43, sketch 41.",,,A,Keep only what answers how far.
+s03-P20-7,"Map. Inches branches to Cart Log 41, tape 43 and sketch 41. I like branches.",,,D,Show how the arrangement helps a reader find or compare distances.
+s03-P20-8,All three agree at 41 inches.,,,C,Follow each distance back to the report of that run.
+s03-P20-9,"Track Desk, Cart Log, 2012, Track Desk, web page.",,,F,Check whether the site names a maker.
+s03-P20-10,The year proves the distance.,,,G,Cover the year and look for the person behind the report.
+s03-P20-11,The log and sketch prove 41 inches even though the tape says 43.,,,I,Keep both readings without settling the difference by vote.
+s03-P17-13,All three report 16 turns.,,,C,Trace each count back to its report. Check B against A and C.
+s04-X21,Where are books? Where are they kept? Where do they go?,,,A,Name the different evidence each part needs.
+s04-X22a,The bird count tells me how fast water moves.,,,B,Point to the actual observation. Check who made a page separately from its claim.
+s04-X22b,Plants remove everything. No source given.,,,B,Cover and retell just the evidence. Match every used work to five fields.
+s04-X23,Our jobs were drawing and writing.,,,A,Trace the two clues that prompted a new question.
+s04-X24a,Roots take up nutrients. No source or link.,,,B,Follow each panel back to its evidence.
+s04-X24b,Our list says only Marsh Desk.,,,B,Check each entry against the original credit.
+s04-X25,"We added labels, but the copies match exactly.",,,E,Find the claimed change on both versions.
+s04-E1a,We used tiny paragraphs because we like them. Our visitors cannot read them.,,,D,Follow the work as a beginning reader.
+s04-E1b,Wetlands help. No evidence appears.,,,B,Trace each part to a work on the list.
+s04-E1c,The log says we added a label but neither copy has one.,,,E,Locate the edit beside the request.
+s04-E1d,My partners know.,,,B,Show one clue beside your own finding.
+s04-E1e,All the soil disappeared.,,,B,Show what the source establishes and where it stops.
+s04-E1f,Each person did a job.,,,A,Trace a new question back to two findings.
+s04-E1g,How fast does the water move?,,,C,Identify who knows the answer.
+s04-E2a,I saw settling. My partner found root uptake. We both wrote panels.,,,A,What could you ask together that your first clue missed?
+s04-E2b,What are the two activities called?,,,C,What can you count only after asking classmates?
+s04-E3,A long speech because I love speeches.,,,D,Check the time available and what visitors need to find.
+s04-P21-1,What color is the visible water?,,,x,Ask what would require another observation.
+s04-P21-2,The drawing.,,,B,Locate time marks.
+s04-P21-3,The outlet.,,,x,Follow the direction of runoff.
+s04-P21-4,We all took soil.,,,A,Compare the evidence each researcher will need.
+s04-P21-5,Who will draw?,,,A,Replace a job with a question about water.
+s04-P21-6,Only 17.,,,B,Keep the drawing too.
+s04-P21-7,The drawing’s count.,,,x,Keep every count.
+s04-P21-8,The publisher.,,,x,Distinguish the outlet from the writer.
+s04-P21-9,"Sal Wu, Drum Speed, book.",,,B,Trace the publication details.
+s04-P21-10,Reel Room wrote Lift Record.,,,B,An outlet alone cannot establish the maker.
+s04-P21-11,The number reported.,,,B,Separate the reported number from who obtained it.
+s04-P21-12,A list of artists for speed.,,,B,Name the clue needed.
+s04-P22-1,How fast water moves.,,,C,Locate the people who hold the answer.
+s04-P22-2,Is the sketch good?,,,x,Invite more than yes or no.
+s04-P22-3,A guess about another person’s choice.,,,C,Allow an unnamed blank.
+s04-P22-4,Read a cover.,,,C,A cover can tell you a title.
+s04-P22-5,Three rings.,,,B,Count only the listener’s marks.
+s04-P23-1,The striped border.,,,B,Trace the stream.
+s04-P23-2,The time of entry.,,,B,Look at the direction of the arrow.
+s04-P23-3,My partner says so.,,,B,Find the mark in the record.
+s04-P23-4,We each did a job.,,,A,Listen for what the sources show.
+s04-P23-5,I like long reports.,,,D,Follow the route a beginning reader would take.
+s04-P23-6,I like this order.,,,D,Point out what the reader can follow.
+s04-P24-1,The art helpers.,,,x,Separate drawing from issuing.
+s04-P24-2,Beside an unrelated picture.,,,B,Trace the mark back to its own picture.
+s04-P24-3,Skip the sources entirely.,,,B,Follow a link in reverse.
+s04-P25-1,Fixed it.,,,x,Name what the reader can now see.
+s04-P25-2,The drying time.,,,B,Point to what the drawing actually shows.
+s04-P25-3,Make it my favorite color.,,,D,Choose help for a reader.
+s04-P25-4,I added a label but both copies match.,,,E,Follow the same spot across both versions.
+s04-P25-5,The sketch tells us the exact speed.,,,B,Point to the comparison and keep unknown details open.
+s04-P26-1,Only a team result.,,,x,Leave unscored. Invite a personal next step after the performance.
+s04-P26-2,"Every question is marked R, even which owl is best.",,,x,Ask whether facts could settle it. Leave unscored.

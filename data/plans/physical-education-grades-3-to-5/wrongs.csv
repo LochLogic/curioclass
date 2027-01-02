@@ -1,0 +1,79 @@
+item_id,shown,compute,value,error,note
+s01-X1-1,Holds a reach first.,,,A,
+s01-X1-1,Steps and swings at one pace.,,,J,
+s01-X2-1,Heads left into visitors.,,,B,
+s01-P2-1,Calls a leftward dodge right.,,,K,
+s01-X3-1,Warm-up.,,,G,
+s01-X4-1,Swerves at speed and tips.,,,C,
+s01-X5-1,Steps in blind.,,,D,
+s01-X5-1,Shifts the stripe.,,,E,
+s01-X5-1,Needs another call to stop.,,,F,
+s01-X6-1,Cuts through touching groups.,,,B,
+s01-P6-1,Travels until named.,,,F,
+s01-X7-1,Cuts through the crowd.,,,B,
+s01-X7-1,Shows only a held stretch at the dot.,,,A,
+s01-P7-1,Says only that they turned.,,,N,
+s01-X8-1,Turns into storage.,,,B,
+s01-X8-1,Spins too fast to stay steady.,,,C,
+s01-E9-1,Turns toward the approaching player.,,,B,
+s01-E9-1,Rushes the open turn and stumbles.,,,C,
+s01-E9-2,By the line.,,,M,
+s01-E9-3,Steps in without looking.,,,D,
+s01-E9-4,Moves the boundary.,,,E,
+s01-E9-5,Waits for a personal reminder.,,,F,
+s01-E10-1,Turns toward the approaching player.,,,B,
+s01-E10-1,Rushes the open turn and stumbles.,,,C,
+s01-E10-2,By the line.,,,M,
+s01-E10-3,After both activities.,,,G,
+s01-E10-4,Starts each with a held stretch.,,,A,
+s01-E10-5,Before both.,,,L,
+s01-E10-6,Stops abruptly.,,,H,
+s01-E10-6,Bounces in a stretch.,,,I,
+s01-X11-1,Indicates turning toward people.,,,B,
+s01-P1-1,I wait for my name.,,,F,Give a brief cue and watch the next try.
+s01-P1-2,Start with a long hold before we move.,,,A,Give a brief cue and watch the next try.
+s01-P1-3,I need to tell everyone my pulse.,,,x,Give a brief cue and watch the next try.
+s01-P2-2,I head toward the player.,,,B,Give a brief cue and watch the next try.
+s01-P2-3,By the line.,,,M,Give a brief cue and watch the next try.
+s01-P3-1,I turn into the next walker.,,,B,Give a brief cue and watch the next try.
+s01-P3-2,I stop moving all at once.,,,H,Give a brief cue and watch the next try.
+s01-P4-1,I save the warm-up for the end.,,,G,Give a brief cue and watch the next try.
+s01-P5-1,We stop because someone says so.,,,x,Give a brief cue and watch the next try.
+s01-P6-2,I step straight into the lane without looking.,,,D,Give a brief cue and watch the next try.
+s01-P7-2,I wait for my name.,,,F,Give a brief cue and watch the next try.
+s01-P7-3,I turn into a crowded strip.,,,B,Give a brief cue and watch the next try.
+s01-P8-1,I hold a stretch first.,,,A,Give a brief cue and watch the next try.
+s01-P11-1,I hold a reach before moving.,,,A,Give a brief cue and watch the next try.
+s01-P8-2,Gives the last move instead.,,,x,Review the observed order privately. No score.
+s01-P8-3,Gives the first move instead.,,,x,Review the observed order privately. No score.
+s01-P5-2,Wait for someone to tell me to stop.,,,F,
+s01-P5-3,I move into another player’s path.,,,B,
+s02-X12-1,Right throw with a right step.,,,A,
+s02-X13-1,Rigid arms knock it away.,,,B,
+s02-X14-1,The ball flies then bounces.,,,D,
+s02-X15-1,Left hand with left step.,,,A,
+s02-X16-1,Just score.,,,F,
+s02-X17-1,Looks at another station before contact.,,,H,
+s02-X18-1,Repeats the first step though neither foot moved on the last try.,,,G,
+s02-X19-1,Drops from the waist.,,,D,
+s02-E20-1,Four hits but steps on the throwing side every time.,,,A,
+s02-E20-2,Secures two middle only as stiff arms deflect the rest.,,,B,
+s02-E20-3,Rolls forward but crosses on release.,,,C,
+s02-E21-4,A waist-high release bounces over the gate.,,,D,
+s02-E21-5,Pushes from the chest.,,,E,
+s02-E21-6,Throw hard and score.,,,F,
+s02-E21-7,Marks the usual left step when both feet stayed still.,,,G,
+s02-X22-1,Chooses only a score.,,,F,
+s02-P12-1,Look only at my shoes.,,,x,Model the contrast and check the next try.
+s02-P12-2,Just get a hit.,,,F,Model the contrast and check the next try.
+s02-P12-3,Keep both arms locked.,,,B,Model the contrast and check the next try.
+s02-P12-4,At the far spot I step on the throwing side.,,,A,Model the contrast and check the next try.
+s02-P13-1,Start with the fastest steps.,,,x,Model the contrast and check the next try.
+s02-P14-1,Stop moving all at once.,,,x,Model the contrast and check the next try.
+s02-P15-1,Raise three fingers for three changes.,,,x,Model the contrast and check the next try.
+s02-P16-1,Run after it.,,,C,Model the contrast and check the next try.
+s02-P16-2,Nice roll.,,,F,Model the contrast and check the next try.
+s02-P17-1,Look only straight ahead.,,,x,Model the contrast and check the next try.
+s02-P18-1,Use the old edge.,,,x,Model the contrast and check the next try.
+s02-P19-1,Reach quickly from the very first step.,,,x,Model the contrast and check the next try.
+s02-P22-1,Begin at full speed.,,,x,Model the contrast and check the next try.

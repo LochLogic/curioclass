@@ -29,7 +29,7 @@ First field / reading-69. What percent arrive after that cutoff if all bags arri
 
 Folder number __________
 
-Barge records, tons (2025 / 2026): left 32 / 41, right 37 / 44. Target year 2026.
+Barge records, tons (2025 / 2026): left 32 / 41, right 37 / 44. Target year 2026. Write the year with your answer.
 
 First field / reading-70. What is the side-to-side load difference for the target year?  __________________________
 

@@ -6,14 +6,13 @@ stretch: 2
 version: draft 1
 credit: ours
 check: end
-room: line
 ---
 
 # What shapes a choice?
 
 ## Student
 
-<style>body.student p {line-height:1.22;margin:.10in 0} body.student p:nth-of-type(10) {break-before:page} body.student p:nth-of-type(even) {break-after:avoid} body.student p:nth-of-type(odd):not(:first-of-type) {padding-bottom:.14in;border-bottom:1px dotted #647783}</style>
+<style>body.student p {line-height:1.22;margin:.10in 0} body.student p:nth-of-type(10) {break-before:page} body.large p:nth-of-type(10) {break-before:auto} body.large p:nth-of-type(8), body.large p:nth-of-type(14) {break-before:page} body.student p:nth-of-type(even) {break-after:avoid} body.student p:nth-of-type(odd):not(:first-of-type) {padding-bottom:.14in;border-bottom:1px dotted #647783}</style>
 
 ## Teacher
 

@@ -8,7 +8,7 @@ from_day,to_day,what,where,minutes,error,note
 4,5,s01-X4,Set-up,1,I,Private feedback only. Repair in day 4 exit.
 5,6,s01-E1,repair,7,A,Return before scoring. Five minutes for main miss plus Devices round.
 5,6,s01-E1,repair,0,B,Return before scoring. Same main repair and four shared rounds. Devices
-5,6,s01-E1,repair,0,C,Return before scoring. Same main repair and four shared rounds. Devices
+5,6,s01-E1,repair,0,C,Restore the missing browser step before confirmation. Demonstrate Undo with scrap during Devices.
 5,6,s01-E2,repair,2,D,Return before scoring. Same main repair and four shared rounds. Networks
 5,6,s01-E2,repair,0,E,Return before scoring. Same main repair and four shared rounds. Networks
 5,6,s01-E2,repair,0,F,Return before scoring. Same main repair and four shared rounds. Networks
@@ -17,8 +17,8 @@ from_day,to_day,what,where,minutes,error,note
 5,6,s01-E4,repair,2,I,Return before scoring. Same main repair and four shared rounds. Effects
 5,6,s01-E5,repair,0,J,Return before scoring. Same main repair and four shared rounds. Effects
 5,6,s01-E5,repair,0,K,Return before scoring. Same main repair and four shared rounds. Effects
-6,7,s01-P1 s01-P2 s01-P3 s01-P4 s01-P5,Warm-up,1,,Return fresh work in folders before retrieval.
-7,8,s02-X7,own,5,A,Cover the unused action and run both weathers.
+6,7,s01-P1 s01-P2 s01-P3 s01-P4 s01-P5,Warm-up,1,,Return fresh work privately before retrieval. Point to the assigned device or map step as applicable.
+7,8,s02-X7,own,5,A,Cover the unused action for one minute. Then sketch both paths for the box case.
 8,9,s02-X8,own,5,C,Restore one move per start.
 9,10,s02-X9,own,5,C,"Check the event, order, count and both starts. File for day 15."
 10,11,s02-X10,Set-up,1,D,Feedback only. Repair after the day 10 claim. Clear before the check.
@@ -34,7 +34,7 @@ from_day,to_day,what,where,minutes,error,note
 15,16,s03-X15,own,5,G,First five. Restore the trigger. A flagged count or path becomes the suggestion to test in the day 16 exit.
 15,16,s03-X15,own,5,H,Second five. Restore both codes.
 16,17,s03-X16,own,5,F,Test the requested wait. The same minutes serve a test that skipped the change.
-17,18,s03-X17,own,5,D,Cover and restore Open. The same minutes serve a wrong loss.
+17,18,s03-X17,own,5,D,Cover Open for a one-minute reminder. Then explain the cat and door case alone. The same minutes serve a wrong loss.
 18,19,s03-X18,own,5,E,Combine old points and gain. A missed name or meaning or adding line is labeled in the same minutes.
 19,20,s03-X19,Set-up,1,C,Private cue only. Close before the sitting. Repair in day 21 Groups.
 20,21,s03-E1,Return,1,G,Private folder. Match marks to parallel Groups. Purpose and points share one return. Schedule additional retries separately.
@@ -46,9 +46,9 @@ from_day,to_day,what,where,minutes,error,note
 20,21,s03-E4,Return,0,E,Private folder. Match marks to parallel Groups. Purpose and points share one return. Schedule additional retries separately.
 20,21,s03-E4,Return,0,K,Private folder. Match marks to parallel Groups. Purpose and points share one return. Schedule additional retries separately.
 20,21,s03-E5,Return,1,C,Private folder. Match marks to parallel Groups. Purpose and points share one return. Schedule additional retries separately.
-20,21,s03-E5,Return,0,B,Private folder. Match marks to parallel Groups. Purpose and points share one return. Schedule additional retries separately.
+20,21,s03-E5,Return,0,B,Match the count miss to the cart repair and separate window strip. Schedule further retries separately.
 20,21,s03-E5,Return,0,A,Private folder. Match marks to parallel Groups. Purpose and points share one return. Schedule additional retries separately.
-21,22,s03-P1 s03-P2 s03-P3 s03-P4 s03-P5,Warm-up,1,,Return assigned retry in private folder. Return late builds at the next opening.
+21,22,s03-P1 s03-P2 s03-P3 s03-P4 s03-P5 s03-P6,Warm-up,1,,"Return assigned retries privately, including the separate crate or window strip. Return delayed builds next opening."
 22,23,s04-X22,own,1,A,Interval 1. Open the closed folder and compare the missing observation in row C with the available slips. Guide first flags and give additional flags the desk check.
 22,23,s04-X22,own,1,I,Interval 2. Closed folder at entry. Check heading and source for A on Evidence. Use the desk task for another flag in this interval.
 22,23,s04-X22,Before class,3,,Separate support per unlettered gap. Check availability of evidence. Recheck and return privately.
@@ -69,10 +69,10 @@ from_day,to_day,what,where,minutes,error,note
 25,26,s04-P25-8,Before class,5,D,Separate supervised second try on delivery to East only. Before the lesson or sitting. Return privately at once.
 25,26,s04-P25-8,Before class,5,E,Separate supervised second try on initials on tickets. Before the lesson or sitting. Return privately at once.
 25,26,s04-P25-8,Before class,5,J,Separate supervised second try on required mark. Before the lesson or sitting. Return privately at once.
-25,26,s04-X25,Before class,3,,Separate support for unmet components without a letter. Link gain to added examples. Recheck and return privately. Repeat separately for each further gap.
+25,26,s04-X25,Before class,3,,"For a list alone or another missing part, model a changed path. Ask how examples could alter guesses for similar tiles, with the gain or both counts. Recheck and return privately. Repeat separately per gap."
 25,27,s04-X25,repair,0,F,Join the existing one-minute panel 4 even without an item 4 miss. Give the separate second try if still needed.
 25,27,s04-X25,After panel 4,5,F,Separate supervised second try on missed striped shell after panel 4 before reassessment. Return privately at once.
-26,27,s04-E1,repair,2,A,Private return. Use panel 1 for all its flags before the fresh form.
+26,27,s04-E1,repair,2,A,Return both sheets and any outstanding coded build retry in a separate closed pocket during panel 1. Point to its cue privately. Keep the build separate from year-end scoring.
 26,27,s04-E1,repair,0,I,Private return. Use panel 1 for all its flags before the fresh form.
 26,27,s04-E2,repair,2,B,Private return. Use panel 2 for all its flags before the fresh form.
 26,27,s04-E2,repair,0,C,Private return. Use panel 2 for all its flags before the fresh form.
@@ -81,8 +81,9 @@ from_day,to_day,what,where,minutes,error,note
 26,27,s04-E3,repair,0,J,Private return. Use panel 3 for all its flags before the fresh form.
 26,27,s04-E4,repair,1,F,Private return. Use panel 4 for all its flags before the fresh form.
 26,27,s04-E5,repair,1,G,Carry the current score through the gain in panel 5.
-26,27,s04-E6,repair,1,H,Try the new choice both ways in panel 6.
-27,28,s04-P1 s04-P2 s04-P3 s04-P4 s04-P5 s04-P6,Warm-up,1,,Return assigned papers privately in folders. Read the cue and point to the change before retrieval.
+26,27,s04-E6,repair,1,H,"Compare both questions on stationary cards, open ground first. Trace both outcomes before choosing."
+26,27,s04-E1 s04-E2 s04-E3 s04-E4 s04-E5 s04-E6,repair,0,,A gap without a letter gets a written cue and joins the panel for its task.
+27,28,s04-P1 s04-P2 s04-P3 s04-P4 s04-P5 s04-P6,Warm-up,1,,"Return assigned forms privately. Point to each cue before retrieval, including test comparison or training change for the leaf note."
 28,29,s05-X28,Warm-up,1,,Open coded folder privately. Point to marked link. Close before new evidence.
 28,29,s05-X28,own,3,A,First round. Restore route action.
 28,29,s05-X28,own,3,F,Second round. Test paper stops.
@@ -93,7 +94,7 @@ from_day,to_day,what,where,minutes,error,note
 29,30,s05-X29,Partners,4,G,"Test cash against the store list. Whenever Partners is cut, use two 45-second turns in Together instead. Each child circles evidence and narrows the claim."
 29,30,s05-P29-1 s05-P29-2 s05-P29-3 s05-P29-4,Warm-up,0,,Return the practice sheet and s05-X29 together in the same private folder. Use the minute counted on the slip row to point to the flagged link across both papers.
 30,31,s05-X30,Set-up,1,,Open coded folder privately. Point to marked link. Close before new evidence.
-30,32,s05-X30,Groups,0,E,"One shared folder minute on E1 A. Star earliest check gap. Number work, time, purpose as needed including E30 even after secure item 3. For three use purpose, work, time. First gets 75 seconds in opening and 60 in Groups. Second and third get 240 and 180 seconds (short path 180 and 120). Compare for 90 seconds and cover for 30. Check account evidence separately. Log unfinished, coached or missed panels for day 32 intervention before marking. Give unscored practice in held rounds. Only affected children need one minute to model, three for written redo and one to recheck per panel, then the full assigned retry alone."
+30,32,s05-X30,Groups,0,E,"One shared folder minute on E1 A. Star earliest check gap. Number work, time, purpose as needed including E30 even after secure item 3. For three use purpose, work, time. First gets 75 seconds in opening and 60 in Groups. Second and third get 240 and 180 seconds (short path 180 and 120). Compare for 90 seconds and cover for 30. Check the baker’s problem, how the tool works and the spoken-request evidence separately. Log unfinished, coached or missed panels for day 32 intervention before marking. Give unscored practice in held rounds. Only affected children need one minute to model, three for written redo and one to recheck per panel, then the full assigned retry alone."
 30,31,s05-P30-1 s05-P30-2 s05-P30-3,Set-up,0,,Return the practice sheet and s05-X30 together in the same private folder. Use the minute counted on the slip row to point to the flagged link across both papers.
 31,32,s05-E1,repair,1,A,"One shared folder minute on E1 A. Star earliest check gap. Number work, time, purpose as needed including E30 even after secure item 3. For three use purpose, work, time. First gets 75 seconds in opening and 60 in Groups. Second and third get 240 and 180 seconds (short path 180 and 120). Compare for 90 seconds and cover for 30. Check account evidence separately. Log unfinished, coached or missed panels for day 32 intervention before marking. Give unscored practice in held rounds. Only affected children need one minute to model, three for written redo and one to recheck per panel, then the full assigned retry alone."
 31,32,s05-E1,repair,0,B,"One shared folder minute on E1 A. Star earliest check gap. Number work, time, purpose as needed including E30 even after secure item 3. For three use purpose, work, time. First gets 75 seconds in opening and 60 in Groups. Second and third get 240 and 180 seconds (short path 180 and 120). Compare for 90 seconds and cover for 30. Check account evidence separately. Log unfinished, coached or missed panels for day 32 intervention before marking. Give unscored practice in held rounds. Only affected children need one minute to model, three for written redo and one to recheck per panel, then the full assigned retry alone."

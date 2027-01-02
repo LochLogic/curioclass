@@ -1,0 +1,7 @@
+STATUS: PASS
+RIPPLE: none
+
+Small change to section 1.1. Added a paragraph after day 3 for a year when day 2 is lost. I checked it against the scope's fold-in list, day 3's own parts and the materials day 1 leaves in the folder. The parts add to 35, and the listed savings bring it to 30.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:library-and-research-skills-grade-3:1.1": {"docs/courses/library-and-research-skills-grade-3/u01-1.md": "8d8fa93786bdb09a", "courses/library-and-research-skills-grade-3/u01-1/background.md": "c2b9aba56cd16f1b", "courses/library-and-research-skills-grade-3/u01-1/camel.md": "643c1d142731602d", "courses/library-and-research-skills-grade-3/u01-1/cycle.md": "6a306b2624990885", "courses/library-and-research-skills-grade-3/u01-1/family.md": "992d48aca31553da", "courses/library-and-research-skills-grade-3/u01-1/opener.md": "4be4b41cf88f3d4b", "courses/library-and-research-skills-grade-3/u01-1/park.md": "fd11f061b7d3024d", "courses/library-and-research-skills-grade-3/u01-1/question.md": "23a18d76d08b1a5b", "courses/library-and-research-skills-grade-3/u01-1/record.md": "6a84fca8a58778e0", "courses/library-and-research-skills-grade-3/u01-1/reflection.md": "dc9014c7972844f6", "courses/library-and-research-skills-grade-3/u01-1/robots.md": "18b4c810342d913f", "courses/library-and-research-skills-grade-3/u01-1/sources.md": "db0ea7a5d08a21d9", "courses/library-and-research-skills-grade-3/u01-1/starters.md": "49ade02830ff19a6", "courses/library-and-research-skills-grade-3/u01-1/tracks.md": "eee5db3e1b7919aa"}} -->

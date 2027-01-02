@@ -10,11 +10,15 @@ teacher_note: Read headings and hard words aloud. Say that all invented records 
 
 Name ____________________
 
-Federal Election Commission, undated public guides for campaigns, 5914 to 5916. Contributions can include money or donated services. Receipts include contributions and other support. A payment goes out. Federal guidance, public domain, summarized.
+Federal Election Commission, undated public guides for campaigns. Contributions can include money or donated services. Receipts include contributions and other support. A payment goes out. Federal guidance, public domain, summarized.
 
 Invented for practice. Housing campaign, year H. Treasurer’s public cash reports.
 
-July model • $75 gift plus $225 other receipts. Room fee paid $55. A tenant group paid separately for its own message. Mark the campaign receipt base. ______
+July model • $75 gift plus $225 other receipts. Room fee paid $55. A tenant group paid separately for its own message.
+
+(a) Bracket July receipts. Draw the fee arrow and explain how to treat the tenant payment. (b) What percent of receipts was the gift? Write in your notebook.
+
+<div style="page-break-before:always"></div>
 
 August log, issued September 1
 
@@ -36,8 +40,6 @@ Period ______ Total received ______
 
 Individuals ______% Party ______% Committee ______%
 
-Explain the equal shares and limit your claim about influence. ______
+Use your notebook. (a) Give the filing period and total receipts. Find each category’s share. Explain the tie and limit your claim about influence. Where would you check for corrections? (b) Note the layout’s purpose and payer. Mark unknowns. How might placement affect attention? How could you test a voting effect and check another explanation?
 
-What might placement change? What evidence could test a voting effect? ______
-
-Check both individual entries and the sum of shares. Where would you look for corrections? ______
+Check both individual entries and the sum of shares.

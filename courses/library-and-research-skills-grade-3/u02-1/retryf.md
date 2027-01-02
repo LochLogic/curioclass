@@ -10,7 +10,11 @@ teacher_note: Give only the assigned slip.
 
 Made up for practice.
 
-A club page asks which school a reader attends. Explain a safe choice for the reader.
+A reader will post this club message for anyone to see.
+
+“We solve puzzles. Bring a pencil. School: [school name].”
+
+Which line should come out before posting? Explain why.
 
 ____________________________________
 

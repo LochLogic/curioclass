@@ -23,7 +23,7 @@ George Washington led the army and in 1779 ordered it to destroy Haudenosaunee t
 
 Black soldiers served on both sides, and many sought freedom from slavery. The day 18 petition was written by enslaved people asking lawmakers for freedom. Say that they were enslaved by people in Connecticut. Do not say what lawmakers decided until the work is collected.
 
-No student speaks for a nation or a race. No one acts out a battle, a surrender or an enslaved person's life.
+No student speaks for a nation or a race. If someone says a slur, stop it at once, say that it is not used here and go on. Check privately with anyone it hurt. No one acts out a battle, a surrender or an enslaved person's life.
 
 ## Before class
 

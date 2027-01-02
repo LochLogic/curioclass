@@ -38,7 +38,7 @@ Yoruba and Akan followers name a creator, orisa or abosom, and ancestors who are
 
 - **No one speaks for a faith, or for Africa.** Each day page has six lines to keep every day. Read them first.
 - **A student whose family’s faith was mocked, or who says that a faith is evil.** The day 21 page gives you words for both. Keep them for day 22 too.
-- **People who were taken by force.** History lines and Kept and changed tell plainly of people taken by force. Read those lines plainly, and ask nobody how they feel about them. No student is asked about their ancestors. The old empire of Ghana was in what is now Mali and Mauritania. It is not the country of Ghana, where many Akan people live today.
+- **People who were taken by force.** History lines and Kept and changed tell plainly of people taken by force. Read those lines plainly, and ask nobody how they feel about them. A student may leave them out, with no reason asked. No question needs them. No student is asked about their ancestors. The old empire of Ghana was in what is now Mali and Mauritania. It is not the country of Ghana, where many Akan people live today.
 - **Vodun.** Films show Vodun as dolls and spells. If someone raises it, read what the three followers say, and go on. The two who spoke in 2025 said that it is not about dolls, or about harming people.
 - **The church’s page.** It uses a harsh word for the older faith. Do not send students to it.
 
@@ -56,7 +56,7 @@ The counts are planned and not yet tried. If you run over, stop until the next e
 | 21 | 28 exits x 45 seconds | 21 |
 | 22 | 28 exits x 45 seconds | 21 |
 
-If more than a third of the class missed an exit, do the Second try case with everyone, and leave out Partners.
+If more than a third of the class missed an exit, Nearly and Not yet counted together, do the Second try case with everyone for five minutes, and leave out Partners.
 
 ## The errors to expect
 

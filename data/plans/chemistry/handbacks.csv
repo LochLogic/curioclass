@@ -1,31 +1,168 @@
 from_day,to_day,what,where,minutes,error,note
-1,2,s01-X1,Warm-up,5,,Private cue. Use the matching contrast before independent work.
+1,2,s01-X1,On your own,5,,"Return drawings privately in the first five minutes. Compare predicted answers, revise the question and use s01-P2-8 for continuing misses. Other students test their questions against both accounts."
 2,3,s01-X2,Warm-up,5,,Private cue. Use the matching contrast before independent work.
-3,4,s01-X3,Warm-up,5,,Private cue. Use the matching contrast before independent work.
+3,4,s01-X3,Warm-up,5,,Place both nuclei on one square. Explain the row break for copied addresses.
+3,4,day 3 placement or row explanation retry,On your own,2,,Use the first two minutes for s01-P4-5 or s01-P4-6 according to the remaining miss on s01-X3.
 4,5,s01-X4,Warm-up,5,,Private cue. Use the matching contrast before independent work.
-5,6,s01-X5,Warm-up,5,,Private cue. Use the matching contrast before independent work.
-6,7,s01-X6a,Share,5,,Private cue. Repair shielding after the opening return.
-6,7,s01-X6b,Warm-up,5,,Private cue. Use the matching contrast before independent work.
-7,8,s01-X7,Warm-up,5,,Private cue. Use the matching contrast before independent work.
-8,10,s01-P8,Together,7,,Review the private cue and mark the revision site.
-10,13,sulfur record,Partners,5,,Conference before eight minutes of independent revision.
+5,6,s01-X5,Warm-up,5,,"Return after s01-P6-1. Repair pull, distance and shielding or identical reactivity (L), taking the largest pile over a third of the class first. Default and ties go to pull."
+5,6,s01-X5 second contrast,Partners: Check the other explanation,5,,"Only if needed. Take L here if pull opened, or trace the pull on Metal sketches if L opened."
+6,7,s01-X6a,Partners: Recheck the second prediction,5,,"Only if needed. Trace distance and shielding for proton-only answers (D) if balance opened. If removal opened, rebuild the s01-X6b totals here."
+6,7,s01-X6b,Warm-up,5,,Return both after s01-P7-1. Open with charge balance unless removal has the larger pile over a third of the class. In that case take s01-X6a here and s01-X6b in Partners.
+6,7,s01-X6a retry,On your own,2,D,Day 7 minutes three and four. Use s01-P7-6 for persistent removal errors unless assigned s01-P7-8.
+6,7,s01-X6b retry,On your own,2,,Day 7 minutes one and two. Use s01-P7-8 for persistent imbalance. Give this priority over s01-P7-6 if both remain.
+7,8,s01-X7,Warm-up,5,,Return both predictions. Separate outer dots from shared pairs (M) unless isolated salt molecules (E) form the larger pile over a third of the class. Then extend the ionic row here.
+7,8,s01-X7 array,Partners,5,,"Only if needed. Extend the array for E if M opened. If E opened, separate shared pairs from outer dots for M here."
+7,8,s01-X7 retry,On your own,2,E,Day 8 minutes three and four. Use s01-P8-6 before the ten-minute model record.
 8,9,s01-X8,Warm-up,5,,Private cue. Use the matching contrast before independent work.
-9,10,s01-X9,Warm-up,5,,Private cue. Use the matching contrast before independent work.
+8,10,s01-P8,Together,7,,Review the private cue and mark the revision site.
+8,10,sulfur record,Together,1,,Distribute the record with written feedback before review.
+9,10,s01-X9,Warm-up,5,,"Return Layouts and the gap record together. Use s01-P10-1. If H exceeds a third of the class use s01-P10-7 in the same boxes, otherwise repair H in Partners."
+9,10,s01-X9 contrast,Partners,5,,"Use s01-P10-7 for a smaller H pile. If H opened, coach missing links here and check the opening revisions against the discovery panel."
+9,10,s01-X9 retry,On your own,2,H,Day 10 minutes one and two. Give s01-P10-8 to students still defending the guide after s01-P10-7. Check during minute seven and the last two minutes.
 10,11,s01-X10,Warm-up,5,,Private cue. Use the matching contrast before independent work.
+10,11,s01-X10 retry,On your own,2,,Use minutes one and two for s01-P11-7 for E or s01-P11-8 for G. Give G priority if both persist.
+10,13,sulfur record,Partners,5,,"File privately under the day 12 fold before class. Open at the start of the five-minute conference or, if Partners is omitted, at the start of the eight-minute independent revision."
 11,12,s01-X11,Warm-up,5,,Private cue. Use the matching contrast before independent work.
+11,12,s01-X11 retry,On your own,2,,Use s01-P12-7 for atom and shared pair counts.
 12,13,s01-X12,Warm-up,5,,Private cue. Use the matching contrast before independent work.
+12,13,s01-X12 retry,On your own,1,,Use s01-P13-8 during minute five for missed carbon neighbors. Keep all eight minutes for independent record revision.
 13,14,s01-X13,Warm-up,5,,Private cue. Use the matching contrast before independent work.
-14,15,s01-X14,On your own,1,Private cue before selection. Collect immediately. Repair day 16.,Private cue. Use the matching contrast before independent work.
+13,14,s01-X13 retry,On your own,1,,Use s01-P14-7 for a missing limit on evidence.
+14,15,s01-X14,On your own: selection,1,,"Return the private cue before selection, then collect it immediately. Keep the ticket for day 16 repair."
+14,15,sulfur record,On your own: selection,2,,"Return each closed folder to the correct seat. Select the record and verify name, date and seal without opening or changing it."
+14,16,s01-X14,Groups: return and sort,1,,Read the ticket cue with the record before joining the assigned group.
 15,16,s01-E1,Groups,1,,Return privately with R and both transfers during sorting. R is final.
-15,16,s01-E2,On your own,1,,Return privately with R and both transfers during sorting. Use written cue in the ten-minute revision block.
-15,16,s01-E3,On your own,1,,Return privately with R and both transfers during sorting. Use written cue in the ten-minute revision block.
-15,16,s01-E4,On your own,1,,Return privately with R and both transfers during sorting. Use written cue in the ten-minute revision block.
-15,16,s01-E5,On your own,1,,Return privately with R and both transfers during sorting. Use written cue in the ten-minute revision block.
-15,16,s01-E6,On your own,1,,Return privately with R and both transfers during sorting. Use written cue in the ten-minute revision block.
-15,16,s01-E7,On your own,1,,Return privately with R and both transfers during sorting. Use written cue in the ten-minute revision block.
+15,16,s01-E2,On your own: revision,1,,Return privately with R and both transfers during sorting. Use written cue in the ten-minute revision block.
+15,16,s01-E3,On your own: revision,1,,Return privately with R and both transfers during sorting. Use written cue in the ten-minute revision block.
+15,16,s01-E4,On your own: revision,1,,Return privately with R and both transfers during sorting. Use written cue in the ten-minute revision block.
+15,16,s01-E5,On your own: revision,1,,Return privately with R and both transfers during sorting. Use written cue in the ten-minute revision block.
+15,16,s01-E6,On your own: revision,1,,Review the original dated prediction unchanged. Only this response earns E6 points. Explain changes in E7.
+15,16,s01-E7,On your own: revision,1,,Return privately with R and both transfers during sorting. Use written cue in the ten-minute revision block.
+15,16,transfer packet,Groups,2,,Return written feedback. Revise both in the independent revision block.
 16,17,revised transfer packet,Warm-up,1,,Return final scores privately in folders.
 16,17,s02-R1,Warm-up,1,,Private folder return. Use unit 2 repair on day 18.
 16,17,s02-R2,Warm-up,1,,Private folder return. Use unit 2 repair on day 18.
-8,10,sulfur record,Together,1,,Distribute the record with written feedback before review.
-15,16,transfer packet,Groups,2,,Return written feedback. Revise both in the independent revision block.
 16,17,s01-X16a s01-X16b s01-X16c s01-X16d s01-X16e s01-X16f s01-X16g,Warm-up,1,,Return only the assigned response in the private folder with readiness on the reverse.
+17,18,s02-X17,On your own,5,,Private folder. Trace neighbors and support separately. Rewrite an untestable question.
+18,19,s02-X18a s02-X18b,Warm-up,5,,Only if more than a third of the class missed it. J cooling with motion or F processing. One priority repair only. Other students use written contrasts in parallel. Private folder. Follow section 2.2 return schedule.
+19,20,s02-X19,Warm-up,5,,Only if more than a third of the class missed it. Clock step. Require approval of individual safety corrections before wet work. Private folder. Follow section 2.2 return schedule.
+20,21,s02-X20,Warm-up,5,,"Only if more than a third of the class missed it. Describe width versus loss. Private folder. Follow section 2.2 return schedule. For explicit fastest-disappearance-means-strongest B use s02-F21-7, retry s02-F21-8. Prioritize one need, one retry total. For both give a separate minute to mark the other strip and one to check at the start of On your own after any teaching. Only students with both needs join a dry team on paper. Cut two audit minutes at 50 or two rotation minutes at 45."
+21,22,s02-X21,Warm-up,5,,"Only if more than a third of the class missed it. Describe replay versus separate starts. Private folder. Follow section 2.2 return schedule. For explicit fastest-disappearance-means-strongest B use s02-F22-11, retry s02-F22-12. Prioritize one need, one retry total. For both give a separate minute to mark the other strip and one to check at the start of On your own after any teaching. For both shorten replotting at 50 or omit separate filing at 45."
+22,23,s02-X22,Warm-up,5,,Only if more than a third of the class missed it. B vapor or practice I melt. One priority repair only. Other students use written contrasts in parallel. Private folder. Follow section 2.2 return schedule.
+23,24,s02-X23,Warm-up,5,,"Only if more than a third of the class missed it. G direction, H contact, I melt or explicit A boiling. One priority repair only. Other students use written contrasts in parallel. Private folder. Follow section 2.2 return schedule."
+24,25,s02-X24,Warm-up,5,,"Only if more than a third of the class missed the priority need. Move Share once. Two minutes to mark, one to check and two for one retry and check. Other needs use written contrasts in parallel. Pressure s02-F25-5 then s02-F24-11 or explicit B s02-F24-13 then s02-F24-14. At 45 with repair use five Groups minutes. For both needs take two more from Groups on either schedule at the start of On your own after teaching, one to mark the other strip and one to check. Keep five each for account feedback and solo tracing."
+25,26,s02-X25,On your own,5,,"Only at the start for a smaller group. Move Share once. Two minutes to mark, one to check and two for one retry and check. Other needs use written contrasts in parallel. D s02-F26-5 then s02-F26-7 or moving cores s02-F26-8 then s02-F26-9. At 45 with repair use six Teach and three Groups minutes. Keep seven tracing, one handling and eight drafting."
+25,29,investigation account,On your own,7,,Apply the written cue and seal.
+27,28,s02-X27,Warm-up,2,,Private cue and inset. One minute to restore outward arrows between negative regions and one to check. Repeat unresolved G on day 31.
+28,29,s02-X28,Warm-up,3,,Private marked tensile ticket with its own cue. Locate the missed feature and trace the chain constraint. Flag persistent E for day 31.
+28,31,s02-P28o,Groups: return and sort,1,,Private oral record returned with communication score after selection. No new turn.
+29,30,investigation account,On your own: investigation selection,5,,Select unchanged.
+29,30,communication packet,On your own: communication selection,5,,Attach the oral record unchanged.
+29,31,s02-X29,Groups: return and sort,1,,"Both checks are said aloud on day 29 after collection. Open ticket and cues privately. After six two-minute revisions give one minute each to correct and check D travel and H spacing, even when secondary."
+30,31,s02-E1,On your own: revision,2,,Return scored work privately in sorting. Use the cue during unscored revision.
+30,31,s02-E2,On your own: revision,2,,"Return original annotated packet. Give E, F and G forty seconds each. Check persistent joins and facing signs separately."
+30,31,s02-E3,On your own: revision,2,,Return scored work privately in sorting. Use the cue during unscored revision.
+30,31,s02-E4,On your own: revision,2,,Return scored work privately in sorting. Use the cue during unscored revision.
+30,31,s02-E5,On your own: revision,2,,Return scored work privately in sorting. Use the cue during unscored revision.
+30,31,s02-E6,On your own: revision,2,,Return scored work privately in sorting. Use the cue during unscored revision.
+31,32,s02-X31a s02-X31b s02-X31c s02-X31d,Warm-up,1,,"Correct the marked link in the last two parallel minutes on day 31. Return front privately in Warm-up minute one. Allow 40 seconds for the matching fresh s02-F31 retry from the section opener or an evidence check if secure, then 20 for self-check. Keep both drawing minutes separate."
+31,32,s03-R1,Warm-up,1,,Read private cue. Keep for day 33 support.
+31,32,s03-R2,Warm-up,1,,Read private cue. Keep for day 33 support.
+24,25,investigation account s02-P24,On your own,5,,"Return written feedback. Mark the heading, circle the record and write one planned change."
+26,27,conductor draft s02-P26,On your own,4,,Return written cue at opening. Rehearse revision privately.
+28,29,communication packet s02-P28,On your own,8,,Return written cues at opening. Revise three mechanisms.
+18,19,s02-X18a s02-X18b,On your own,5,,Only for a smaller group or additional cue work in separate time. J cooling with motion or F processing. Move the exchange only once. For both use five separate minutes for the other written contrast. Private folder. Follow section 2.2 return schedule.
+19,20,s02-X19,On your own,5,,Only for a smaller group or additional cue work in separate time. Clock step. Require approval of individual safety corrections before wet work. Private folder. Follow section 2.2 return schedule.
+20,21,s02-X20,On your own,5,,"Only for a smaller group or additional cue work in separate time. Describe width versus loss. Private folder. Follow section 2.2 return schedule. For explicit fastest-disappearance-means-strongest B use s02-F21-7, retry s02-F21-8. Prioritize one need, one retry total. For both give a separate minute to mark the other strip and one to check at the start of On your own after any teaching. Only students with both needs join a dry team on paper. Cut two audit minutes at 50 or two rotation minutes at 45."
+21,22,s02-X21,On your own,5,,"Only for a smaller group or additional cue work in separate time. Describe replay versus separate starts. Private folder. Follow section 2.2 return schedule. For explicit fastest-disappearance-means-strongest B use s02-F22-11, retry s02-F22-12. Prioritize one need, one retry total. For both give a separate minute to mark the other strip and one to check at the start of On your own after any teaching. For both shorten replotting at 50 or omit separate filing at 45."
+22,23,s02-X22,On your own,5,,Only for a smaller group or additional cue work in separate time. B vapor or practice I melt. Move the exchange only once. For both use five separate minutes for the other written contrast at 50 or two at 45. Private folder. Follow section 2.2 return schedule.
+23,24,s02-X23,On your own,5,,"Only for a smaller group or additional cue work in separate time. G direction, H contact, I melt or explicit A boiling. Move the exchange only once. For combined needs use three separate turns of 100 seconds at 50 or 60 seconds at 45 for other written contrasts. Private folder. Follow section 2.2 return schedule."
+24,25,s02-X24,On your own,5,,"Only at the start for a smaller group. Move Share once. Two minutes to mark, one to check and two for one retry and check. Other needs use written contrasts in parallel. Pressure s02-F25-5 then s02-F24-11 or explicit B s02-F24-13 then s02-F24-14. At 45 with repair use five Groups minutes. For both needs take two more from Groups on either schedule at the start of On your own after teaching, one to mark the other strip and one to check. Keep five each for account feedback and solo tracing."
+25,26,s02-X25,Warm-up,5,,"Only if more than a third of the class missed the priority need. Move Share once. Two minutes to mark, one to check and two for one retry and check. Other needs use written contrasts in parallel. D s02-F26-5 then s02-F26-7 or moving cores s02-F26-8 then s02-F26-9. At 45 with repair use six Teach and three Groups minutes. Keep seven tracing, one handling and eight drafting."
+26,27,s02-X26,Warm-up,5,,"Only if more than a third of the class missed the priority need. Move Share once. Two minutes to mark, one to check and two for one retry and check. Other needs use written contrasts in parallel. E s02-F27-8 then s02-F27-9 or movement s02-F27-5 then s02-F27-10. At 45 with repair use five Groups minutes. Keep six writing and four speaking preparation."
+26,27,s02-X26,On your own,5,,"Only at the start for a smaller group. Move Share once. Two minutes to mark, one to check and two for one retry and check. Other needs use written contrasts in parallel. E s02-F27-8 then s02-F27-9 or movement s02-F27-5 then s02-F27-10. At 45 with repair use five Groups minutes. Keep six writing and four speaking preparation."
+32,33,s03-X32,Warm-up,5,,Return cue privately. Track four inlet marks at the outlet or connect source to test. One priority retry. Use 50 minutes if this five-minute repair and both ten-minute cycle repairs are needed. At 45 keep every required repair. With a retry shorten only a secure cycle without widespread C (water) or D (rock). Otherwise start the lake route in Warm-up. Count atoms as intact water groups spread apart.
+33,34,s03-X33,Warm-up,5,,"Return privately with six numbered masters. In minute one verify decision and any correction on each original against its master. Use records if unresolved. One priority retry. Reconnect grains, match containers and starting water under two airflows or mark fresh starts. Written cues for other needs. Verify a secondary airflow control or independent starts in Share, in the first two copying minutes if short, or during Plan at home."
+34,35,s03-X34,Warm-up,5,,Return privately. Sort by observer and ruler step. One priority retry. Use written cues for other needs.
+35,36,s03-X35,Warm-up,5,,"Return privately. For widespread G compare breakdown, travel and settling for five opening minutes. For a smaller group confer during On your own minutes 6 and 7. One priority retry. Written cues for other needs."
+36,37,s03-X36,Warm-up,5,,"Return privately. One priority retry on identity and controls, dissolved particles or repeats. For O mark fresh starts in the rows and explain what one trial cannot establish. Confer with the smaller group in On your own minutes 1 and 2. Written cues for other needs."
+37,38,s03-X37,Warm-up,5,,Return privately. Compare spacing and material responses. One priority retry. Use written cues for other needs.
+38,39,s03-X38,Warm-up,5,,Return privately. Separate storage from warming and flow from onset. One priority retry. Use written cues for other needs.
+39,41,s03-X39,On your own: revision,2,,Return privately at sorting. Use the first two minutes of the final five for the valley branch measurement retry. Check a separate written coast cue against the original sheets in the remaining three.
+37,38,comparison account s03-P37,On your own,3,,Read written comments privately. Revise day 39.
+39,40,s03-P39,On your own: synthesis selection,5,,Give written cues in place and revise on day 39. Collect the revision and return unchanged for selection only.
+40,41,s03-E1,On your own: revision,5,,Return in private folders at sorting. Apply feedback here.
+41,45,s04-R1,Launch,10,,Return in Warm-up. Use the separate notation interval.
+40,41,s03-E2,On your own: revision,5,,Return in private folders at sorting. Apply feedback here.
+41,45,s04-R2,Launch,10,,Return in Warm-up. Use the separate notation interval.
+40,41,s03-T1a s03-T1b s03-T2a s03-T2b,Groups: return and sort,3,,Return both unscored sheets with the folder.
+41,42,s03-X41a s03-X41b s03-X41c s03-X41d s03-X41e s03-X41f s03-X41g,Warm-up,1,,"On day 41 give one cue, two minutes to correct and a separate final minute for the matching new case on Repair choices before notation. Check both attempts and flag remaining letters. Return privately in the first minute of the day 42 counter trace. Revisit missing matter with the drying stripe."
+39,40,revised comparison account s03-E1,On your own: investigation selection,5,,Return the sealed revised account with its verified unscored Comparison grid and dated originals. Select unchanged and collect before basin work.
+42,43,s04-X42,Together,8,,Return privately in Warm-up. Start the repair in the final two minutes of Teach and continue here for eight. A second miss gets one fresh case in the first two minutes of On your own.
+42,43,s04-X42,On your own,2,,For a repeated miss assign one line and check the new mark. Use s04-P43-5 for A or s04-P43-6 for D in place of two comparison minutes.
+43,44,s04-X43,Together,8,,Return privately in Warm-up. Start the repair in the final two minutes of Teach and continue here for eight. A second miss gets one fresh case in the first two minutes of On your own.
+43,44,s04-X43,On your own,2,,For a repeated miss assign one line and check the new mark. Use s04-P44-9 for C or s04-P44-10 for D in place of two written defense minutes.
+44,45,s04-X44,Together,5,,"Return privately in Warm-up and use five guided minutes here. Complete the ten-minute sequence with five opening minutes, separate from both notation repairs. A second miss gets one fresh case in the first two minutes of On your own."
+44,45,s04-X44,On your own,2,,For a repeated miss assign one line and check the new mark. Use s04-P44-11 for B or s04-P44-12 for C on retained frames instead of comparing masses during the visit. Keep the doubled count.
+45,46,s04-X45,Together,5,,Return privately in Warm-up and use five guided minutes here. Complete the ten-minute sequence with five minutes of teaching before group work.
+46,47,s04-X46,Groups,5,,Return privately in Warm-up and use five guided minutes here. Complete the ten-minute sequence with five minutes of teaching before group work.
+47,48,s04-X47,Groups,5,,Return privately in Warm-up and use five guided minutes here. Complete the ten-minute sequence with five minutes of teaching before group work.
+48,49,s04-X48,Warm-up,5,,Return privately in Warm-up and use five guided minutes here. Complete the ten-minute sequence with five station minutes in the waiting wave.
+49,50,s04-X49,Together,5,,Return privately in Warm-up and use five guided minutes here. Complete the ten-minute sequence with five minutes of teaching before group work.
+50,51,s04-X50,Together,5,,Return in Warm-up. Use five minutes each of Teach and Together. When folded return privately before day 52 outside the sitting. Retain day 51 if repair is needed.
+51,53,s04-X51,Groups: return and repair,10,,Return at sorting. Use the ten-minute J repair when it matches the first draft gap or no draft gap exists. Otherwise use the separate five-minute written slot instead. Omit both on the calendar without E51.
+52,53,reaction drafts s04-T1 s04-T2 s04-T3 s04-T4,Groups: return and sort,4,,Return both sheets with written feedback. Revise privately in Groups and Exit ticket before scoring.
+53,54,s04-P53-1 s04-P53-2 s04-P53-3 s04-P53-4,opening,0,,Read in place and give a written cue on day 53. File and return with reflection before the day 54 sitting.
+53,54,s04-X53,opening,0,,Use s04-P53-8 during the last minute of day 53 for a limit check and immediate second try for persistent K. Return privately with scored folder before the sitting. Keep closed during checks.
+45,46,s04-X45,On your own,2,,"After a repeated miss assign one fresh retry (F, H or I) instead of labeling samples in the first two minutes. Check the new mark during the visit."
+46,47,s04-X46,On your own,2,,After a repeated miss assign one fresh retry (E or G) instead of outlining the reverse calculation in the first two minutes. Check the new mark during the visit.
+47,48,s04-X47,On your own,2,,After a repeated miss assign one fresh retry (J) instead of setting up the new table in the first two minutes. Check the new mark during the visit.
+48,49,s04-X48,On your own,2,J,After a repeated miss replace two minutes of copying with the mass of 7 mol ammonia at 17 g/mol. Check the new mark and use all six posted rows directly.
+49,50,s04-X49,On your own,2,A,After a repeated miss replace two setup minutes with s04-P50-7. Scan for possible shift.
+50,51,s04-X50,On your own,2,,"After another miss replace setup with one retry. Reveal s04-P51-4 through s04-P51-6 together on one board for A, D and K. Mark only the assigned one in 30 seconds. Scan for 90 while students justify. Keep possible drift, 65 g and a limited prediction covered until all attempts finish."
+51,53,s04-X51,Groups: return and repair,5,J,"Only when another draft gap takes priority. Use the first J case instead of five initial revision minutes. Multiply for three, divide back and check for two. After another miss use s04-P53-9 in the first two minutes of On your own. Check 59.5 g. Then solve the assigned puzzle for three minutes and test for ten, even on short days. At home after retry solve for two and test for eight. Finish drafts in the final eight revision minutes."
+54,56,c1-E54a c1-E54b c1-E54c c1-E54d c1-E54e c1-E54f c1-E54g c1-E54h,Warm-up,1,,Return the sheet and numbered work with model and explanation cues in minute one. Revisit in Groups and On your own.
+55,56,c1-E55a c1-E55b c1-E55c c1-E55d,Warm-up,1,,Read the ledger cue in minute two. Use the calculation route and the independent correction for a new attempt.
+56,58,s05-R1,On your own,10,,Return both papers at the start. Use five guided and five individual minutes on equal-temperature portions. Check new motion labels.
+56,58,s05-R2,On your own,10,,Use the next five guided and five individual minutes for the cooling bead and sand. Check the nested boundaries separately.
+56,57,c1-X56,Warm-up,1,,Return privately with a written cue while teams receive grids. Corrections and a fresh retry occur on day 56 before readiness. Use the cue to restore a boundary on day 57.
+57,58,s05-X57,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+57,58,s05-X57,On your own,5,,"If more help is needed use the last five minutes, the pack annotation, with a boundary cue."
+58,59,s05-X58,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+58,59,s05-X58,On your own,5,,"Five minutes alone on motion arrows, after five guided minutes in Share on a sample log."
+59,60,s05-X59,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+59,60,s05-X59,Together,3,,"The last minute of Teach and round 1, about two minutes. Trace the solvent path into the cup reaction. Students who still miss it trace it with the teacher in the first three minutes of On your own."
+60,61,s05-X60,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+60,61,s05-X60,Together,7,,The last minute of Teach and rounds 1 to 3. Trace one marker through separation and formation. Students who still miss it are first in On your own.
+61,62,s05-X61,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+61,62,s05-X61,On your own,10,,Give gap cues on the same pack record.
+62,63,s05-X62,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+62,63,s05-X62,On your own,10,,"Five guided minutes, raising a marker from a joined pair and then tracing whole groups. Then five alone on a new case. Include anyone who reversed a move on day 61."
+63,64,s05-X63,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+63,64,s05-X63,On your own,10,,Give a spoken cue on the same log. Trace energy through a lid while matter stays.
+64,65,s05-X64,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+64,65,s05-X64,On your own,10,,Give a spoken cue on the same log. Widen the outline to include the cup.
+65,66,s05-X65,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+65,66,s05-X65,On your own,10,,Cover the start in one row beside a complete row and ask which shows a change. For error F compare a cup and a tub of water at one temperature. Keep missing data apart from error F.
+66,67,s05-X66,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+66,67,s05-X66,Together,3,,"The last minute of Teach and round 2, about two minutes. Compare one temperature rise for two capacities. Students who still miss it work their energy rows with the teacher in the first three minutes of On your own."
+67,68,s05-X67,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+67,68,s05-X67,On your own,10,,"Five guided minutes widening the outline, then five silent minutes."
+68,69,s05-X68,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+68,69,s05-X68,On your own,10,,Trace a one-way loss and its sign on paper before device turns.
+69,70,s05-X69,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+69,70,s05-X69,On your own,10,,Check outgoing signs on paper before device turns.
+70,71,s05-X70,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+70,71,s05-X70,On your own,3,,First three minutes. Error H names each part inside the boundary. Error I traces the outgoing path and points to its minus sign.
+71,72,s05-X71,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
+71,72,s05-X71,Together,2,,Round 3 models a missing path and a test of it.
+72,74,s05-X72,Groups: return and sort,1,,Give nearly and not yet a private cue in supervised study before day 73 and take the ticket back before the check. Return every ticket here.
+65,66,investigation log,Warm-up,1,,Return for use in the spoon comparison. Collect it again with the tickets.
+70,71,formula record,Warm-up,1,,Return with one written cue. Students outside the repair group apply it in the first ten minutes alone.
+71,72,formula file printout,On your own,10,,Return in Warm-up with one written cue. Keep the first formula and mark the revision.
+73,74,energy drafts s05-T1 s05-T2b s05-T3b s05-T3c,Groups: return and repair,15,,"Return all four records, on three papers, together. A student who missed day 73 takes the assessment then instead. Each missed point carries its repair row number. Corrections go on in On your own and the exit. Score only after revision."
+73,74,scores for s05-T2a s05-T3a,Groups: return and sort,1,,Return the six earlier points privately. They do not change on day 74.
+74,75,s05-P74-1 s05-P74-2 s05-P74-3 s05-P74-4,opening,0,,Read one sentence in place and mark one that does not fit. After class write a cue only where it still does not fit. File with the scored folder and return privately before class.
+74,75,s05-X74,opening,0,,Return in the scored folder privately before class. Send the day 75 teacher file a list that names the link each student still needs.
+66,67,s05-P66-1 s05-P66-2 s05-P66-3 s05-P66-4 s05-P66-5,On your own,10,,"Return the plan, Water log and Spoon log with one written piece of advice on the combined investigation. Students answer it in part 6 of the Thermal report."
+74,75,s05-P74-5 s05-P74-6 s05-P74-7 s05-P74-8 s05-P74-9 s05-P74-10,opening,0,,Checked in class with the check cards. The dated paper goes back in the scored folder privately before class.

@@ -1,0 +1,162 @@
+diff --git a/courses/civics-government-and-civic-life/u05-4/d076.md b/courses/civics-government-and-civic-life/u05-4/d076.md
+index 031f52ccaf..9d99e9be47 100644
+--- a/courses/civics-government-and-civic-life/u05-4/d076.md
++++ b/courses/civics-government-and-civic-life/u05-4/d076.md
+@@ -13,9 +13,9 @@ drop_first: Groups: evidence review
+ look_back: day 45, a reply supported by a source
+ exit: master
+ materials: canopy and comparison guide from section 5.3, leaflet guide from section 5.2, leaflet retry set, representation retry set with separate checks, numbered folder, exit card 74, pencil and numbered continuation paper, private folder, blank source log and claim sheet, practice key and check key, packet and order, component record, separate Guided checks, day 76 repair and transfer sheet, readiness sheet. Supply a notebook and showing paper per writer and a room board.
+-print: Pair first faces of repair and transfer for citizenship or roles, second faces for values or leadership. Print one assigned duplex copy and one separate readiness half sheet per writer. Use the adult’s separate stack of Guided checks. Display the student page in stages, the train only after the bus check. Copy only flagged earlier prompts and checks from the two guides.
++print: Pair first faces of repair and transfer for citizenship or roles, second faces for values or leadership. Print one assigned duplex copy and one separate readiness half sheet from section 6.1 per writer. Use the adult’s separate stack of Guided checks. Display the student page in stages, the train only after the bus check. Copy only flagged earlier prompts and checks from the two guides.
+ credit: ours
+-leans_on: docs/courses/civics-government-and-civic-life/s05.md; docs/courses/civics-government-and-civic-life/u05-4.md; courses/civics-government-and-civic-life/u05-4/opener.md; courses/civics-government-and-civic-life/u05-1/practice-key.md; courses/civics-government-and-civic-life/u05-4/key.md; courses/civics-government-and-civic-life/u05-1/record.md; courses/civics-government-and-civic-life/u05-4/packet.md; courses/civics-government-and-civic-life/u05-4/order.md; courses/civics-government-and-civic-life/u05-4/repair.md; courses/civics-government-and-civic-life/u05-4/transfer.md; courses/civics-government-and-civic-life/u05-4/readiness.md; courses/civics-government-and-civic-life/u05-2/opener.md; courses/civics-government-and-civic-life/u05-3/opener.md
++leans_on: docs/courses/civics-government-and-civic-life/s05.md; docs/courses/civics-government-and-civic-life/u05-4.md; courses/civics-government-and-civic-life/u05-4/opener.md; courses/civics-government-and-civic-life/u05-1/practice-key.md; courses/civics-government-and-civic-life/u05-4/key.md; courses/civics-government-and-civic-life/u05-1/record.md; courses/civics-government-and-civic-life/u05-4/packet.md; courses/civics-government-and-civic-life/u05-4/order.md; courses/civics-government-and-civic-life/u05-4/repair.md; courses/civics-government-and-civic-life/u05-4/transfer.md; courses/civics-government-and-civic-life/u06-1/readiness-76.md; courses/civics-government-and-civic-life/u05-2/opener.md; courses/civics-government-and-civic-life/u05-3/opener.md
+ ---
+ # Day 76: Which step changes your reasoning?
+ 
+@@ -69,7 +69,7 @@ Use saved masters and take the other turn.
+ 
+ ### At home
+ 
+-**Swap.** Use the [guide](opener.html) to number repairs and prepare retries, returns and matching [repair](repair-student.html) and [transfer](transfer-student.html). Hold [key](key.html), Guided checks and [readiness](readiness-student.html).
++**Swap.** Use the [guide](opener.html) to number repairs and prepare retries, returns and matching [repair](repair-student.html) and [transfer](transfer-student.html). Hold [key](key.html), Guided checks and [readiness](../u06-1/readiness-76-student.html).
+ 
+ **Skip.** Omit partner turns. Finish missing slips before feedback as directed.
+ 
+diff --git a/courses/civics-government-and-civic-life/u05-4/readiness.md b/courses/civics-government-and-civic-life/u05-4/readiness.md
+deleted file mode 100644
+index 7182f939bf..0000000000
+--- a/courses/civics-government-and-civic-life/u05-4/readiness.md
++++ /dev/null
+@@ -1,31 +0,0 @@
+----
+-piece: blank
+-course: civics-government-and-civic-life
+-unit: 5.4
+-version: draft
+-credit: ours
+-teacher_note: Separate half sheet. Keep face down until the last ten minutes. No grade.
+----
+-# Before the next unit
+-
+-Folder number __________
+-
+-**1.** What central conflict led to the Civil War?
+-
+-____________________________
+-
+-**2.** Match Amendments 13, 14 and 15 to all their main changes. Include any exception.
+-
+-13 __________________________________________________
+-
+-14 __________________________________________________
+-
+-_____________________________________________________
+-
+-15 __________________________________________________
+-
+-_____________________________________________________
+-
+-**3.** What change did one named civil rights action seek?
+-
+-____________________________
+diff --git a/courses/civics-government-and-civic-life/u06-1/d077.md b/courses/civics-government-and-civic-life/u06-1/d077.md
+index 2a08e4ddb6..ec613e279b 100644
+--- a/courses/civics-government-and-civic-life/u06-1/d077.md
++++ b/courses/civics-government-and-civic-life/u06-1/d077.md
+@@ -14,7 +14,7 @@ exit: master
+ materials: readiness sheet, Rights over time section 1, Rights slip 77, Rights reading 77, Rights supplies, Rights family note, Rights readiness follow-up, Rights timeline and arrows, day 76 repair and transfer sheet, Guided checks. Each writer needs a numbered folder, a notebook, lined paper and a pencil. Use a board and the private answer key.
+ print: Copy the reading for 30. For paper delivery print one bilingual family note on the back of each reading. Use only complete Exit card 77 with its folder line, two per sheet on 15 sheets. Leave card backs blank for overflow. Display one student prompt at a time.
+ credit: ours
+-leans_on: docs/courses/civics-government-and-civic-life/s06.md; docs/courses/civics-government-and-civic-life/u06-1.md; courses/civics-government-and-civic-life/u06-1/opener.md; courses/civics-government-and-civic-life/u06-1/timeline.md; courses/civics-government-and-civic-life/u06-1/organizers.md; courses/civics-government-and-civic-life/u06-1/family.md; courses/civics-government-and-civic-life/u06-1/readiness.md; courses/civics-government-and-civic-life/u05-4/readiness.md; courses/civics-government-and-civic-life/u06-1/sources-77.md; courses/civics-government-and-civic-life/u06-1/exit-77.md
++leans_on: docs/courses/civics-government-and-civic-life/s06.md; docs/courses/civics-government-and-civic-life/u06-1.md; courses/civics-government-and-civic-life/u06-1/opener.md; courses/civics-government-and-civic-life/u06-1/timeline.md; courses/civics-government-and-civic-life/u06-1/organizers.md; courses/civics-government-and-civic-life/u06-1/family.md; courses/civics-government-and-civic-life/u06-1/readiness.md; courses/civics-government-and-civic-life/u06-1/readiness-76.md; courses/civics-government-and-civic-life/u06-1/sources-77.md; courses/civics-government-and-civic-life/u06-1/exit-77.md
+ ---
+ # Day 77: What did secessionists want protected?
+ 
+diff --git a/courses/civics-government-and-civic-life/u06-1/d078.md b/courses/civics-government-and-civic-life/u06-1/d078.md
+index f36d50aa04..5478c3a18b 100644
+--- a/courses/civics-government-and-civic-life/u06-1/d078.md
++++ b/courses/civics-government-and-civic-life/u06-1/d078.md
+@@ -14,7 +14,7 @@ exit: master
+ materials: Rights over time section 1, Rights slip 77, Rights reading 77, Rights slip 78, Rights reading 78, Rights supplies, Rights readiness follow-up, Rights timeline and arrows, day 76 repair and transfer sheet, Guided checks. Each writer needs a numbered folder, a notebook, lined paper and a pencil. Use a board and the private answer key.
+ print: Copy the reading for 30. Use only complete Exit card 78 with its folder line, two per sheet on 15 sheets. Leave backs blank for overflow. Display one student prompt at a time. Include the convention frame with the comparison.
+ credit: ours
+-leans_on: docs/courses/civics-government-and-civic-life/s06.md; docs/courses/civics-government-and-civic-life/u06-1.md; courses/civics-government-and-civic-life/u06-1/opener.md; courses/civics-government-and-civic-life/u06-1/timeline.md; courses/civics-government-and-civic-life/u06-1/organizers.md; courses/civics-government-and-civic-life/u06-1/readiness.md; courses/civics-government-and-civic-life/u05-4/readiness.md; courses/civics-government-and-civic-life/u06-1/sources-77.md; courses/civics-government-and-civic-life/u06-1/sources-78.md; courses/civics-government-and-civic-life/u06-1/exit-77.md; courses/civics-government-and-civic-life/u06-1/exit-78.md
++leans_on: docs/courses/civics-government-and-civic-life/s06.md; docs/courses/civics-government-and-civic-life/u06-1.md; courses/civics-government-and-civic-life/u06-1/opener.md; courses/civics-government-and-civic-life/u06-1/timeline.md; courses/civics-government-and-civic-life/u06-1/organizers.md; courses/civics-government-and-civic-life/u06-1/readiness.md; courses/civics-government-and-civic-life/u06-1/readiness-76.md; courses/civics-government-and-civic-life/u06-1/sources-77.md; courses/civics-government-and-civic-life/u06-1/sources-78.md; courses/civics-government-and-civic-life/u06-1/exit-77.md; courses/civics-government-and-civic-life/u06-1/exit-78.md
+ ---
+ # Day 78: Whose reasons does a declaration give?
+ 
+diff --git a/courses/civics-government-and-civic-life/u06-1/d079.md b/courses/civics-government-and-civic-life/u06-1/d079.md
+index b80536a64b..d4e9f5c6aa 100644
+--- a/courses/civics-government-and-civic-life/u06-1/d079.md
++++ b/courses/civics-government-and-civic-life/u06-1/d079.md
+@@ -14,7 +14,7 @@ exit: master
+ materials: Rights over time section 1, Rights reading 77, Rights slip 78, Rights reading 78, Rights slip 79, Rights reading 79, Rights supplies, Rights readiness follow-up, readiness sheet, Rights timeline and arrows. Each writer needs a numbered folder, a notebook, lined paper and a pencil. Use a board and the private answer key.
+ print: Copy the reading for 30. Use only complete Exit card 79 with its folder line, two per sheet on 15 sheets. Leave backs blank for overflow. Display one student prompt at a time.
+ credit: ours
+-leans_on: docs/courses/civics-government-and-civic-life/s06.md; docs/courses/civics-government-and-civic-life/u06-1.md; courses/civics-government-and-civic-life/u06-1/opener.md; courses/civics-government-and-civic-life/u06-1/timeline.md; courses/civics-government-and-civic-life/u06-1/organizers.md; courses/civics-government-and-civic-life/u06-1/readiness.md; courses/civics-government-and-civic-life/u05-4/readiness.md; courses/civics-government-and-civic-life/u06-1/sources-77.md; courses/civics-government-and-civic-life/u06-1/sources-78.md; courses/civics-government-and-civic-life/u06-1/sources-79.md; courses/civics-government-and-civic-life/u06-1/exit-78.md; courses/civics-government-and-civic-life/u06-1/exit-79.md
++leans_on: docs/courses/civics-government-and-civic-life/s06.md; docs/courses/civics-government-and-civic-life/u06-1.md; courses/civics-government-and-civic-life/u06-1/opener.md; courses/civics-government-and-civic-life/u06-1/timeline.md; courses/civics-government-and-civic-life/u06-1/organizers.md; courses/civics-government-and-civic-life/u06-1/readiness.md; courses/civics-government-and-civic-life/u06-1/readiness-76.md; courses/civics-government-and-civic-life/u06-1/sources-77.md; courses/civics-government-and-civic-life/u06-1/sources-78.md; courses/civics-government-and-civic-life/u06-1/sources-79.md; courses/civics-government-and-civic-life/u06-1/exit-78.md; courses/civics-government-and-civic-life/u06-1/exit-79.md
+ ---
+ # Day 79: Who can act when a right is denied?
+ 
+diff --git a/courses/civics-government-and-civic-life/u06-1/d080.md b/courses/civics-government-and-civic-life/u06-1/d080.md
+index 7d1a0a8591..767f66ee68 100644
+--- a/courses/civics-government-and-civic-life/u06-1/d080.md
++++ b/courses/civics-government-and-civic-life/u06-1/d080.md
+@@ -14,7 +14,7 @@ exit: master
+ materials: Rights over time section 1, Rights reading 77, Rights reading 78, Rights slip 79, Rights reading 79, Rights slip 80, Rights reading 80, Rights supplies, Rights readiness follow-up, Rights timeline and arrows. Each writer needs a numbered folder, a notebook, lined paper and a pencil. Use a board and the private answer key.
+ print: Copy Three paths including the badge task and second case for 30. Use only complete Exit card 80 with its folder line, two per sheet on 15 sheets. Leave backs blank for overflow. Display one student prompt at a time.
+ credit: ours
+-leans_on: docs/courses/civics-government-and-civic-life/s06.md; docs/courses/civics-government-and-civic-life/u06-1.md; courses/civics-government-and-civic-life/u06-1/opener.md; courses/civics-government-and-civic-life/u06-1/timeline.md; courses/civics-government-and-civic-life/u06-1/organizers.md; courses/civics-government-and-civic-life/u06-1/readiness.md; courses/civics-government-and-civic-life/u05-4/readiness.md; courses/civics-government-and-civic-life/u06-1/sources-77.md; courses/civics-government-and-civic-life/u06-1/sources-78.md; courses/civics-government-and-civic-life/u06-1/sources-79.md; courses/civics-government-and-civic-life/u06-1/sources-80.md; courses/civics-government-and-civic-life/u06-1/exit-79.md; courses/civics-government-and-civic-life/u06-1/exit-80.md
++leans_on: docs/courses/civics-government-and-civic-life/s06.md; docs/courses/civics-government-and-civic-life/u06-1.md; courses/civics-government-and-civic-life/u06-1/opener.md; courses/civics-government-and-civic-life/u06-1/timeline.md; courses/civics-government-and-civic-life/u06-1/organizers.md; courses/civics-government-and-civic-life/u06-1/readiness.md; courses/civics-government-and-civic-life/u06-1/readiness-76.md; courses/civics-government-and-civic-life/u06-1/sources-77.md; courses/civics-government-and-civic-life/u06-1/sources-78.md; courses/civics-government-and-civic-life/u06-1/sources-79.md; courses/civics-government-and-civic-life/u06-1/sources-80.md; courses/civics-government-and-civic-life/u06-1/exit-79.md; courses/civics-government-and-civic-life/u06-1/exit-80.md
+ ---
+ # Day 80: Why does the level of government matter?
+ 
+diff --git a/courses/civics-government-and-civic-life/u06-1/readiness.md b/courses/civics-government-and-civic-life/u06-1/readiness.md
+index 6d95a0f4a9..768d7c22cb 100644
+--- a/courses/civics-government-and-civic-life/u06-1/readiness.md
++++ b/courses/civics-government-and-civic-life/u06-1/readiness.md
+@@ -7,7 +7,7 @@ credit: ours
+ ---
+ # Day 76 • Private follow-up
+ 
+-Use the single student half sheet in section 5.4. Do not give another test. Cover later responses separately. Note gaps without grades.
++Use each student’s completed [day 76 half sheet](readiness-76-student.html) from section 5.4. Do not give another test. Cover later responses separately. Note gaps without grades.
+ 
+ Name ______ War ______ Amendments ______ Action ______
+ 
+diff --git a/courses/civics-government-and-civic-life/u06-2/d081.md b/courses/civics-government-and-civic-life/u06-2/d081.md
+index 4ff38794d9..3c3be2cd8b 100644
+--- a/courses/civics-government-and-civic-life/u06-2/d081.md
++++ b/courses/civics-government-and-civic-life/u06-2/d081.md
+@@ -14,7 +14,7 @@ exit: master
+ materials: Rights over time section 2, Rights reading 77, Rights reading 78, Rights reading 79, Rights slip 80, Rights reading 80, Rights slip 81, Rights reading 81, Rights supplies, Rights readiness follow-up, Rights timeline and arrows. Each writer needs a numbered folder, a notebook, lined paper and a pencil. Use a board and the private answer key.
+ print: Copy the reading for 30 and the exit card twice per sheet on 15 sheets. Use only complete Exit card 81. Stage cut cards by row. Display one student prompt at a time. Use the back of the card for extra writing space.
+ credit: ours
+-leans_on: docs/courses/civics-government-and-civic-life/s06.md; docs/courses/civics-government-and-civic-life/u06-2.md; courses/civics-government-and-civic-life/u06-2/opener.md; courses/civics-government-and-civic-life/u06-1/timeline.md; courses/civics-government-and-civic-life/u06-1/organizers.md; courses/civics-government-and-civic-life/u06-1/readiness.md; courses/civics-government-and-civic-life/u05-4/readiness.md; courses/civics-government-and-civic-life/u06-1/sources-77.md; courses/civics-government-and-civic-life/u06-1/sources-78.md; courses/civics-government-and-civic-life/u06-1/sources-79.md; courses/civics-government-and-civic-life/u06-1/sources-80.md; courses/civics-government-and-civic-life/u06-2/sources-81.md; courses/civics-government-and-civic-life/u06-1/exit-80.md; courses/civics-government-and-civic-life/u06-2/exit-81.md
++leans_on: docs/courses/civics-government-and-civic-life/s06.md; docs/courses/civics-government-and-civic-life/u06-2.md; courses/civics-government-and-civic-life/u06-2/opener.md; courses/civics-government-and-civic-life/u06-1/timeline.md; courses/civics-government-and-civic-life/u06-1/organizers.md; courses/civics-government-and-civic-life/u06-1/readiness.md; courses/civics-government-and-civic-life/u06-1/readiness-76.md; courses/civics-government-and-civic-life/u06-1/sources-77.md; courses/civics-government-and-civic-life/u06-1/sources-78.md; courses/civics-government-and-civic-life/u06-1/sources-79.md; courses/civics-government-and-civic-life/u06-1/sources-80.md; courses/civics-government-and-civic-life/u06-2/sources-81.md; courses/civics-government-and-civic-life/u06-1/exit-80.md; courses/civics-government-and-civic-life/u06-2/exit-81.md
+ ---
+ # Day 81: Why did voting rules change at different times?
+ 
+diff --git a/courses/civics-government-and-civic-life/u06-2/d082.md b/courses/civics-government-and-civic-life/u06-2/d082.md
+index 6eadaeb0ac..5740d197fa 100644
+--- a/courses/civics-government-and-civic-life/u06-2/d082.md
++++ b/courses/civics-government-and-civic-life/u06-2/d082.md
+@@ -14,7 +14,7 @@ exit: master
+ materials: Rights over time section 2, Rights reading 77, Rights reading 78, Rights reading 79, Rights reading 80, Rights slip 81, Rights reading 81, Rights slip 82, Rights reading 82, Rights private retries, Rights supplies, Rights readiness follow-up, readiness sheet, Rights timeline and arrows. Each writer needs a numbered folder, a notebook, lined paper and a pencil. Use a board and the private answer key.
+ print: Copy the reading for 30 and the exit card twice per sheet on 15 sheets. Use only complete Exit card 82. Stage cut cards by row. Display one student prompt at a time. Use the back of the card for extra writing space.
+ credit: ours
+-leans_on: docs/courses/civics-government-and-civic-life/s06.md; docs/courses/civics-government-and-civic-life/u06-2.md; courses/civics-government-and-civic-life/u06-2/opener.md; courses/civics-government-and-civic-life/u06-2/retries.md; courses/civics-government-and-civic-life/u06-1/timeline.md; courses/civics-government-and-civic-life/u06-1/organizers.md; courses/civics-government-and-civic-life/u06-1/readiness.md; courses/civics-government-and-civic-life/u05-4/readiness.md; courses/civics-government-and-civic-life/u06-1/sources-77.md; courses/civics-government-and-civic-life/u06-1/sources-78.md; courses/civics-government-and-civic-life/u06-1/sources-79.md; courses/civics-government-and-civic-life/u06-1/sources-80.md; courses/civics-government-and-civic-life/u06-2/sources-81.md; courses/civics-government-and-civic-life/u06-2/sources-82.md; courses/civics-government-and-civic-life/u06-2/exit-81.md; courses/civics-government-and-civic-life/u06-2/exit-82.md
++leans_on: docs/courses/civics-government-and-civic-life/s06.md; docs/courses/civics-government-and-civic-life/u06-2.md; courses/civics-government-and-civic-life/u06-2/opener.md; courses/civics-government-and-civic-life/u06-2/retries.md; courses/civics-government-and-civic-life/u06-1/timeline.md; courses/civics-government-and-civic-life/u06-1/organizers.md; courses/civics-government-and-civic-life/u06-1/readiness.md; courses/civics-government-and-civic-life/u06-1/readiness-76.md; courses/civics-government-and-civic-life/u06-1/sources-77.md; courses/civics-government-and-civic-life/u06-1/sources-78.md; courses/civics-government-and-civic-life/u06-1/sources-79.md; courses/civics-government-and-civic-life/u06-1/sources-80.md; courses/civics-government-and-civic-life/u06-2/sources-81.md; courses/civics-government-and-civic-life/u06-2/sources-82.md; courses/civics-government-and-civic-life/u06-2/exit-81.md; courses/civics-government-and-civic-life/u06-2/exit-82.md
+ ---
+ # Day 82: Which action could a reader miss by reading only the law?
+ 
+@@ -72,7 +72,7 @@ Allow five supervised school makeup minutes for missing slips before feedback. T
+ 
+ ### At home
+ 
+-**Swap.** Take the partner turn. Use the saved [day 81 slip](exit-81-student.html) and cue, [day 76 sheet](../u05-4/readiness-student.html), [timeline](../u06-1/timeline-student.html), private [guide](../u06-1/readiness.html), [retries](retries.html) and notebook. Hide [From pressure to law](sources-82-student.html), earlier answers and [Exit card 82](exit-82-student.html) until needed.
++**Swap.** Take the partner turn. Use the saved [day 81 slip](exit-81-student.html) and cue, [day 76 sheet](../u06-1/readiness-76-student.html), [timeline](../u06-1/timeline-student.html), private [guide](../u06-1/readiness.html), [retries](retries.html) and notebook. Hide [From pressure to law](sources-82-student.html), earlier answers and [Exit card 82](exit-82-student.html) until needed.
+ 
+ **Skip.** Omit the customer comparison.
+ 

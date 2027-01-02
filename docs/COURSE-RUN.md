@@ -41,8 +41,8 @@ kit by `retro-<subject>[-n]` lanes, one per course, one unit a job (docs/pipelin
 two units per reader behind them. The first retrofit of every written core day finished on 2026-12-15.
 
 **The lanes** (how they run). Each lane is a scheduled task on the owner's PC with its own worktree and
-`lane/<lane>` branch; the runbook for starting, stopping and restarting them is on the PC
-(`_scratch\sd-lanes\README.md`); measured costs and PC gotchas are in pipeline/LANE-NOTES.md. Rules learned the hard
+`lane/<lane>` branch; the runbook for starting, stopping and restarting them is
+pipeline/shared/pc-sd-lanes/README.md; measured costs and PC gotchas are in pipeline/LANE-NOTES.md. Rules learned the hard
 way:
 
 - A lane waits on a key in `build/lanes/<lane>/WAITING` (a gate, `r2:`, `r3:`, `proof:`, `skills:`); the lead clears
@@ -75,6 +75,9 @@ way:
   Codex fix rounds, each followed by a cold re-read (a fresh Codex session on the same brief, no earlier report). The
   loop stops at the first clean re-read, a fix round that changes no file, a round whose FIRM count does not drop, or
   round N; the FAIL then waits for Claude. Contributor reads are never final and never turn a core node green.
+  Codex pushes run one round (Lemay, 2027-01-01; three before): three narrow readers (`CURIO_NARROW_READS`), a fix, the
+  three readers again, then one last Codex fix with no Codex check after it (`CURIO_LAST_FIX`, on by default). The mark at Claude's read is at most 1.0 serious fault a lesson. Writing a section's plan
+  and days in one combined job was tried 2026-12-26, missed its marks and stays off.
 - A reads-only lane runs from a `build/lanes/<lane>/READS_ONLY` file (or `CURIO_READS_ONLY`, same values as
   `CURIO_LANE_READS`; Lemay 2026-12-20). It runs no queue job, only the contributor read and fix loop over every
   section of its courses that is not green and not awaiting Claude: Claude FAILs first, then contributor FAILs, then
@@ -92,8 +95,8 @@ way:
   read holds (Lemay 2026-12-19 and 2026-12-20). The runner puts such edits back and keeps them, committed with the
   job, in docs/reviews/<course>/: scope-proposals.csv (cells), held-proposals.csv and held-proposals/*.patch (held
   pages). A pass after the run applies or drops each one, with a read for any it applies.
-- Restarting a lane is on purpose, on the owner's word for that run (since 2026-12-21, 14:12 MST: every lane soft-stopped
-  by a STOP file in its `build\lanes\<lane>\`, not permanent; remove the file, then start the task).
+- Restarting a lane is on purpose, on the owner's word for that run (docs/HANDOFF.md says what
+  runs now). A STOP file in `build\lanes\<lane>\` ends a lane after its job; to restart, remove the file and start the task.
 
 ### The same five parts at every stage
 
@@ -190,16 +193,20 @@ way:
 - **Retool:** after the probe only; then the kit is frozen for the grade.
 - **Keys after days** (Lemay, 2026-12-11; kit 18): a unit's key read runs after its days, on the printed day pages,
   after the KEYPREP step. A unit's own days do not wait for its key pass, but the next unit does
-  (Lemay, 2026-12-22; AGENTS.md, "Keys before new units"); a Codex key read is a contributor read, and Claude's key
+  (Lemay, 2026-12-22; AGENTS.md, "Keys before new units", with its exception for the pushes); a Codex key read is a contributor read, and Claude's key
   loop turns the unit green. Queues made before kit 18 keep the old order (key read first; days wait for its pass).
 - **Gate:** the plan read has passed, and `python -X utf8 scripts/keyread.py status <course>` shows a pass for every
   unit. A passing unit has every check item marked read as it now stands, and nothing open. Passes recorded before
   2026-11-30 rest on their older reports. A failure in a gate's baseline is known, not fixed.
 - **Runner:** stages 5 and 6 run unattended in `scripts/codex_lane.py`, one lane per subject (the waterfall, section
   1). The older section runner ([pipeline/SECTION-RUN.md](pipeline/SECTION-RUN.md), scripts/section_run.py) is
-  has not run since the 2026-11-27 pause.
+  retired; it has not run since 2026-11-27.
 
 ### Stage 6. Days (per grade, in order)
+
+**Standing picks** (the lead, 2026-12-21, under Lemay's delegation): ELA grade 5 unit 4 scores one piece per child and
+checks the rest in class; social studies grade 5 uses the three marks (shown, with help, not yet seen); a Respond day may
+close on its readiness check; a rehearsal day needs no exit. The last two are marked in days.csv, so the checker allows them.
 
 - **Make:** 8 to 12 days a job from the skeleton (4 to 6 until 2026-12-12; `coursegen.py --day-min/--day-max`,
   queues made before then keep their old batches). A job starts only when its ledger gate is open, and it moves its

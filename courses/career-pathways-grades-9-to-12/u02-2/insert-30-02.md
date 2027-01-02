@@ -19,7 +19,7 @@ A records check finds 18 duplicate entries among 225 entries.
 
 Second field / reading-08. What percent are duplicates?  ____________________
 
-Dated schedule (2025 / 2026), days allowed: room setup 6 / 4, equipment delivery 3 / 7. Tasks run in sequence. Target year 2026.
+Dated schedule (2025 / 2026), days allowed: room setup 6 / 4, equipment delivery 3 / 7. Tasks run in sequence. Target year 2026. Write the year with your answer.
 
 Second field / reading-09. How long is the target-year sequence?  ____________________
 

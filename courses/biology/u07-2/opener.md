@@ -30,7 +30,7 @@ Compare young raised alike. Mark prior variation. Count descendants even when pa
 
 In each five-minute contrast, use the first half to open the folder, model and respond. For day 101’s D group on either schedule, read both day 100 studies aloud instead of modeling. Spend the second half checking one correction per student at five seconds each. Students justify their corrections while you walk. If only the first letter needs another try, guide its fresh contrast in the second slot before offering any exchange.
 
-On both schedules reserve minutes 6 to 7 and 8 to 9 of On your own for the two letters in order. For each unresolved letter, read its fresh choice aloud. Students mark one answer independently within 30 seconds. Allow 90 seconds to scan at three seconds each as they work on the main task. Skip a choice already used for a guided retry. Everyone else continues independently. Record each result privately.
+On both schedules reserve minutes 6 to 7 and 8 to 9 of On your own for the two letters in order. Each student takes at most one, for the letter logged from the last ticket. Read its fresh choice aloud. Those students mark one answer independently within 30 seconds. Allow 90 seconds to scan at three seconds each as they work on the main task. Skip a choice already used for a guided retry. Everyone else continues independently. Record each result privately.
 
 ## Supplies for the section
 

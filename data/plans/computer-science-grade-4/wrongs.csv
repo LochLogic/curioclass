@@ -1,0 +1,229 @@
+item_id,shown,compute,value,error,note
+s01-X1,I opened the case to check the pad.,,,A,Use only for the stated reasoning. Clarify unclear language privately.
+s01-X1,I turned it on and finished.,,,B,Use only for the stated reasoning. Clarify unclear language privately.
+s01-X2,"Cable always wins, even for this book.",,,C,Use only for the stated reasoning. Clarify unclear language privately.
+s01-X2,Use the other network because open means safe.,,,F,Use only for the stated reasoning. Clarify unclear language privately.
+s01-X3,They are all login. Signing in opens the draft too.,,,D,Use only for the stated reasoning. Clarify unclear language privately.
+s01-X4,After pickup there's no waste left.,,,E,Use only for the stated reasoning. Clarify unclear language privately.
+s01-E1,I opened the case to check inside.,,,A,Use only for the stated reasoning. Clarify unclear language privately.
+s01-E1,I seated the loose cable and went on without typing again.,,,B,Use only for the stated reasoning. Clarify unclear language privately.
+s01-E2,Cable for both because a cable always makes a connection faster.,,,C,Use only for the stated reasoning. Clarify unclear language privately.
+s01-E2,Choose the unfamiliar network because it is open.,,,F,Use only for the stated reasoning. Clarify unclear language privately.
+s01-E3,Card 6 is login. Signing in lets me change everything.,,,D,Use only for the stated reasoning. Clarify unclear language privately.
+s01-E4,The tablet stops being waste once the truck takes it.,,,E,Use only for the stated reasoning. Clarify unclear language privately.
+s01-R1,Open the microphone case.,,,A,Use only for the stated reasoning. Clarify unclear language privately.
+s01-R1,I turned the page and stopped without looking again.,,,B,Use only for the stated reasoning. Clarify unclear language privately.
+s01-R2,"Cable is always faster, even at the order desk.",,,C,Use only for the stated reasoning. Clarify unclear language privately.
+s01-R2,Take the unknown link since it is open.,,,F,Use only for the stated reasoning. Clarify unclear language privately.
+s01-R3,Every reader who signs in can see all loans.,,,D,Use only for the stated reasoning. Clarify unclear language privately.
+s01-R4,The printer vanished at pickup.,,,E,Use only for the stated reasoning. Clarify unclear language privately.
+s01-R5,Cable always wins at both spots.,,,C,Use only for the stated reasoning. Clarify unclear language privately.
+s01-P1-1,Open the case.,,,A,Check the intended action before treating a label as a misconception.
+s01-P1-2,The timer app is hardware.,,,x,Check the intended action before treating a label as a misconception.
+s01-P1-3,The sound is fixed.,,,B,Check the intended action before treating a label as a misconception.
+s01-P1-4,Open the case.,,,A,Check the intended action before treating a label as a misconception.
+s01-P1-5,The window moved so the job is done.,,,B,Check the intended action before treating a label as a misconception.
+s01-P1-6,I pushed in the plug and stopped.,,,B,Check the intended action before treating a label as a misconception.
+s01-P1-7,I changed the caption size.,,,x,Check the intended action before treating a label as a misconception.
+s01-P1-8,The size number is enough.,,,B,Check the intended action before treating a label as a misconception.
+s01-P1-9,Both settings changed. That proves both jobs work.,,,B,Check the intended action before treating a label as a misconception.
+s01-P2-1,Skip the router on this diagram.,,,x,Check the intended action before treating a label as a misconception.
+s01-P2-2,Join because it is open.,,,F,Check the intended action before treating a label as a misconception.
+s01-P2-3,Cable always wins.,,,C,Check the intended action before treating a label as a misconception.
+s01-P2-4,The path has to follow the cord.,,,x,Check the intended action before treating a label as a misconception.
+s01-P2-5,Open the case.,,,A,Check the intended action before treating a label as a misconception.
+s01-P2-6,It reaches the nook.,,,x,Check the intended action before treating a label as a misconception.
+s01-P2-7,The wall must explain every difference.,,,x,Check the intended action before treating a label as a misconception.
+s01-P2-8,The repair proves it works.,,,B,Check the intended action before treating a label as a misconception.
+s01-P2-9,Wireless is always steady.,,,x,Check the intended action before treating a label as a misconception.
+s01-P2-10,Carry a trailing cord.,,,x,Check the intended action before treating a label as a misconception.
+s01-P3-1,Only the address gives a clue.,,,x,Check the intended action before treating a label as a misconception.
+s01-P3-2,Both are hardware.,,,x,Check the intended action before treating a label as a misconception.
+s01-P3-3,Both rooms open after signing in.,,,D,Check the intended action before treating a label as a misconception.
+s01-P3-4,Every card checks identity.,,,x,Check the intended action before treating a label as a misconception.
+s01-P3-5,Every lock means a login.,,,x,Check the intended action before treating a label as a misconception.
+s01-P3-6,Cable always wins.,,,C,Check the intended action before treating a label as a misconception.
+s01-P3-7,Choose the open offer because it needs no password.,,,F,Check the intended action before treating a label as a misconception.
+s01-P3-8,All workers can enter the kitchen.,,,D,Check the intended action before treating a label as a misconception.
+s01-P3-9,The guard becomes the clerk.,,,x,Check the intended action before treating a label as a misconception.
+s01-P3-10,The unknown offer is safe because it appears.,,,F,Check the intended action before treating a label as a misconception.
+s01-P3-11,Change River into Sky.,,,x,Check the intended action before treating a label as a misconception.
+s01-P4-1,Everyone saves time and nobody faces any risk.,,,x,Check the intended action before treating a label as a misconception.
+s01-P4-2,The map itself does.,,,x,Check the intended action before treating a label as a misconception.
+s01-P4-3,More laptops use no more resources.,,,x,Check the intended action before treating a label as a misconception.
+s01-P4-4,The truck makes the metal disappear.,,,E,Check the intended action before treating a label as a misconception.
+s01-P4-5,Each visitor can open both doors.,,,D,Check the intended action before treating a label as a misconception.
+s01-P4-6,Making more needs no energy.,,,x,Check the intended action before treating a label as a misconception.
+s01-P4-7,Recycling makes all waste vanish.,,,x,Check the intended action before treating a label as a misconception.
+s01-P4-8,"Yes, signing in opens it.",,,D,Check the intended action before treating a label as a misconception.
+s01-P4-9,Collection ends the waste.,,,E,Check the intended action before treating a label as a misconception.
+s01-P4-10,Keeping the old laptop means the new one uses no materials.,,,x,Check the intended action before treating a label as a misconception.
+s01-P6-1,Signing in opens every room.,,,D,Check the intended action before treating a label as a misconception.
+s01-P6-2,Open the case first.,,,A,Check the intended action before treating a label as a misconception.
+s01-P6-3,Use cable everywhere because it always wins.,,,C,Check the intended action before treating a label as a misconception.
+s01-P6-4,Either person can edit after signing in.,,,D,Check the intended action before treating a label as a misconception.
+s01-P6-5,Pickup ends all waste.,,,E,Check the intended action before treating a label as a misconception.
+s01-P6-6,Both distances fit.,,,x,Check the intended action before treating a label as a misconception.
+s01-P6-7,Any cable reaches every station.,,,x,Check the intended action before treating a label as a misconception.
+s01-P6-8,Cable must always win.,,,C,Check the intended action before treating a label as a misconception.
+s01-P2-11,The desk still fits.,,,x,Check the intended action before treating a label as a misconception.
+s01-P3-12,The second keys open every room.,,,D,Check the intended action before treating a label as a misconception.
+s01-P6-9,Eleven still lies beyond both cords.,,,x,Check the intended action before treating a label as a misconception.
+s01-P2-12,The old reports prove what the signal will be on each side now.,,,x,Check the intended action before treating a label as a misconception.
+s01-P3-13,Trading back makes the guard a different person.,,,x,Check the intended action before treating a label as a misconception.
+s02-X7,"1, 2, 3, 5. Ring, delivery.",,,B,Use only for this reasoning. Check omissions privately.
+s02-X7,"1, 2, 3, 4, 5. Ring, ring, welcome, delivery.",,,C,Use only for this reasoning. Check omissions privately.
+s02-X8,Wave once. Bow for stripes. Lower either flag.,,,B,Use only for this reasoning. Check omissions privately.
+s02-X8,For each flag do the bow route and then the plain route.,,,C,Use only for this reasoning. Check omissions privately.
+s02-X9,Flash before the card turns up.,,,A,Use only for this reasoning. Check omissions privately.
+s02-X9,Flash once for each card.,,,B,Use only for this reasoning. Check omissions privately.
+s02-X9,Sun says day and continues to say night too.,,,C,Use only for this reasoning. Check omissions privately.
+s02-X10,Elm both times because it comes first on the list.,,,D,Use only for this reasoning. Check omissions privately.
+s02-X10,One is fair and one is unfair.,,,E,Use only for this reasoning. Check omissions privately.
+s02-E1,Start placing prints before the star turns.,,,A,Use only for this reasoning. Check omissions privately.
+s02-E1,Place one print once and go straight to the choice.,,,B,Use only for this reasoning. Check omissions privately.
+s02-E1,Water goes through bridge and then tunnel.,,,C,Use only for this reasoning. Check omissions privately.
+s02-E2,"Ping, river.",,,B,Use only for this reasoning. Check omissions privately.
+s02-E2,"Ping, ping, hill, river.",,,C,Use only for this reasoning. Check omissions privately.
+s02-E3,Finch and Lark get both turns under each rule because they arrived first.,,,D,Use only for this reasoning. Check omissions privately.
+s02-E3,Both rules seem fair.,,,E,Use only for this reasoning. Check omissions privately.
+s02-P7-1,Stop on line 9.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-2,Card 4. Say ready.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-3,Only drivers could save time.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-4,Line 9.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-5,Line 7.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-6,Open the case.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-7,"The plug looks right, so stop.",,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-8,Waste vanishes at pickup.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-9,Mark one dot and cross out folding.,,,B,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-10,Both choices visit 5 and 6.,,,C,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-11,Say pond once and close the gate.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-1,Both actions happen before stopping.,,,C,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-2,Restart before finding out what failed.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-3,Wireless is always faster.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-4,Cable always wins.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-5,Use the unknown offer.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-6,19.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-7,Add 3 once and stop.,,,B,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-8,Stop at 22 without testing it.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-9,"Start at 2, add 3 once and stop at 5.",,,B,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-10,Mark every result.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-11,Both end at 19.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-12,"Yes, check the starting number first.",,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P8-13,Clap at both numbers.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P9-1,A gives permission and B checks a login.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P9-2,Both choices jump to the same destination and reach the same place.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P9-3,Start sliding before the tap.,,,A,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P9-4,I guessed the next line and marked it clear.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P9-5,Change the blue line without testing again.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P9-6,The first is better.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P9-7,No material remains after pickup.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P9-8,I can guess and move on.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P10-1,Move at the first shut gate.,,,A,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P10-2,Ren gets it both times by arriving first.,,,D,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P10-3,Team 2 because the captains put Ada there.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P10-4,Both early teams include Bea and Hal.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P10-5,Fern goes first each time because Fern arrived first.,,,D,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P10-6,Moss enters twice under arrival.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P10-7,Each rule fills both spaces.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P10-8,The booking is fair.,,,E,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P10-9,"Yes, anyone can take it.",,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P10-10,Both cards take both endings.,,,C,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-12,"Lift the handle, make six dots and stack.",,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P10-11,Move on the last shut gate.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-E6,Use wireless because the printer stays still.,,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-P7-13,"17 + 4 = 21, then stop.",,,x,Check the reasoning before grouping. Accept equivalent correct responses.
+s02-E4,Paper ready means the test worked.,,,,Unit 1 error B. Record under Fault for a change without a retest.
+s02-E4,I opened the case to look for paper.,,,,Unit 1 error A. Stop the unsafe trial and mark Fault.
+s02-E5,A login. B permission.,,,,Record under Access. Check for reversed labels before inferring a belief about sign-in.
+s02-E5,Both are login because signing in lets me do everything.,,,,Unit 1 error D. Record under Access.
+s02-P12-1,Stop proves that Go works.,,,,Check for a reading slip first. Track the missed feature directly on the record.
+s02-P12-2,I tapped once and picked Ren.,,,B,Check for a reading slip first. Use the unit 2 register.
+s02-P12-2,I began tapping before the turn.,,,A,Check the reasoning privately before grouping.
+s02-P12-2,I gave both people the tray on one run.,,,C,Check the reasoning privately before grouping.
+s02-P12-3,The rules are fair.,,,E,Check for a reading slip first. Use the unit 2 register.
+s02-P12-3,Ren gets both because Ren came first.,,,D,Check the reasoning privately before grouping.
+s02-P12-4,Kit gets both by arriving first.,,,D,Check for a reading slip first. Use the unit 2 register.
+s02-P12-5,The reset alone proves it works.,,,,Check for a reading slip first. Track the missed feature directly on the record.
+s02-P12-6,Signing in opens everything.,,,,Check for a reading slip first. Track the missed feature directly on the record.
+s02-P12-7,Cable reaches because the tent stays still.,,,,Check for a reading slip first. Track the missed feature directly on the record.
+s02-P12-8,Ren still wins the first run.,,,,Check for a reading slip first. Track the missed feature directly on the record.
+s02-P12-9,I moved the taps below both stops.,,,,Check for a reading slip first. Track the missed feature directly on the record.
+s02-R1,I tie both knots before the baton falls.,,,A,Check for a reading slip first. Use the unit 2 register.
+s02-R1,I tie one knot and stop.,,,B,Check the reasoning privately before grouping.
+s02-R1,I fold and then roll the long scarf.,,,C,Check the reasoning privately before grouping.
+s02-R2,"Ice, sled.",,,B,Check for a reading slip first. Use the unit 2 register.
+s02-R2,"Ice, ice, sled, sun.",,,C,Check the reasoning privately before grouping.
+s02-R3,Jo goes both times because Jo arrived first.,,,D,Check for a reading slip first. Use the unit 2 register.
+s02-R3,Both rules seem fine.,,,E,Check the reasoning privately before grouping.
+s02-R4,I lifted the flap and stopped.,,,,Check for a reading slip first. Track the missed feature directly on the record.
+s02-R5,Both are permission.,,,,Check for a reading slip first. Track the missed feature directly on the record.
+s02-R6,Use cable the whole way.,,,,Check for a reading slip first. Track the missed feature directly on the record.
+s02-R7,Nothing remains after pickup.,,,,Check for a reading slip first. Track the missed feature directly on the record.
+s03-X13,"Ribbons, 3.",,,A,Check vocabulary and reading first. Mark only this missed feature.
+s03-X13,"Label and Length (inches). P 5, R 16, Q 20.",,,B,Check vocabulary and reading first. Mark only this missed feature.
+s03-X14,"Kind and Count by twos. Round 4 spaces, Star 10 spaces, Square 6 spaces. Star has 20.",,,C,Check vocabulary and reading first. Mark only this missed feature.
+s03-X15,Which kind led? Rowboats led with eight. Speed is unknown.,,,D,Check vocabulary and reading first. Mark only this missed feature.
+s03-X15,"Which kind led? We sorted by kind, counted and entered totals. Rowboats led with eight. Rowboats are fastest.",,,E,Check vocabulary and reading first. Mark only this missed feature.
+s03-X16,Desk staff count visits by hour to schedule helpers. Someone benefits. Early visitors may wait longer with one fewer helper.,,,F,Check vocabulary and reading first. Mark only this missed feature.
+s03-X16,Desk staff count visits by hour to schedule helpers. A noon visitor might get faster help with another helper. A second noon visitor may also get faster help.,,,G,Check vocabulary and reading first. Mark only this missed feature.
+s03-X16,Visitors count visits by hour to schedule helpers. A noon visitor might get faster help with another helper. Early visitors may wait longer with one fewer helper.,,,H,Check vocabulary and reading first. Mark only this missed feature.
+s03-E1,"Label and Folds. A 3, B 6, C 9, D 12, E 15, F 18.",,,B,Check vocabulary and reading first. Mark only this missed feature.
+s03-E2,"Brush width and Number of brushes, by ones. Narrow 7, Medium 4, Wide 2. Which width was most common? We grouped by width, counted each pile and entered the totals. Everyone likes Narrow best.",,,E,Check vocabulary and reading first. Mark only this missed feature.
+s03-E2,"Brush width and Number of brushes, by ones. Narrow 7, Medium 4, Wide 2. Which width was most common? We made a chart. Narrow was most common.",,,D,Check vocabulary and reading first. Mark only this missed feature.
+s03-R2,"Tile shape and Number of tiles, by ones. Round 2, Square 6. Which shape was most common? We grouped and counted by shape, entered Round 2 and still need to enter Square 6. Everyone likes Square best.",,,E,Check vocabulary and reading first. Mark only this missed feature.
+s03-R2,"Tile shape and Number of tiles, by ones. Round 2, Square 6. Which shape was most common? We made a chart. Square was most common.",,,D,Check vocabulary and reading first. Mark only this missed feature.
+s03-E3,The repair crew counts requests by object to plan parts. Someone benefits. People bringing clocks may wait longer with fewer clock parts.,,,F,Check vocabulary and reading first. Mark only this missed feature.
+s03-E3,The repair crew counts requests by object to plan parts. A visitor might get a toy fixed sooner with more toy parts. Another visitor might get a toy fixed sooner too.,,,G,Check vocabulary and reading first. Mark only this missed feature.
+s03-E3,Visitors count requests by object to plan parts. A visitor might get a toy fixed sooner with more toy parts. People bringing clocks may wait longer with fewer clock parts.,,,H,Check vocabulary and reading first. Mark only this missed feature.
+s03-R1,"Label and Length (cm). J 11, K 14.",,,B,Check vocabulary and reading first. Mark only this missed feature.
+s03-R3,Fair desk staff count requests by map type to plan supplies. Someone benefits. People needing pocket maps may run out of copies because fewer are ordered.,,,F,Check vocabulary and reading first. Mark only this missed feature.
+s03-R3,Fair desk staff count requests by map type to plan supplies. A new visitor may spot directions sooner with more wall maps. Another visitor may also see a wall map sooner.,,,G,Check vocabulary and reading first. Mark only this missed feature.
+s03-R3,Visitors count requests by map type to plan supplies. A new visitor may spot directions sooner with more wall maps. People needing pocket maps may run out of copies because fewer are ordered.,,,H,Check vocabulary and reading first. Mark only this missed feature.
+s03-P13-1,The top book tells us.,,,,Check the reading first. Use the practice cue and retest the missed step.
+s03-P13-2,Check Mini because it is small.,,,,Check the reading first. Use the practice cue and retest the missed step.
+s03-P13-3,It gives permission for every room.,,,,Check the reading first. Use the practice cue and retest the missed step.
+s03-P13-4,Both books will keep their counts.,,,B,Check the reading first. Use the practice cue and retest the missed step.
+s03-P13-5,27.,,,B,Check the reading first. Use the practice cue and retest the missed step.
+s03-P13-6,Keep the old numbers and move just the page counts.,,,B,Check the reading first. Use the practice cue and retest the missed step.
+s03-P13-7,One row per kind is enough.,,,A,Check the reading first. Use the practice cue and retest the missed step.
+s03-P13-8,"Leaf, 2.",,,A,Check the reading first. Use the practice cue and retest the missed step.
+s03-P13-9,"44 with 22, 43 with 26, 42 with 34, 41 with 38.",,,B,Check the reading first. Use the practice cue and retest the missed step.
+s03-P13-10,"41, 42, 43, 44.",,,,Check the reading first. Use the practice cue and retest the missed step.
+s03-P14-1,Only the station builder gains.,,,,Check the reading first. Use the practice cue and retest the missed step.
+s03-P14-2,4 chimes.,,,C,Check the reading first. Use the practice cue and retest the missed step.
+s03-P14-3,Fourteen spaces.,,,C,Check the reading first. Use the practice cue and retest the missed step.
+s03-P14-4,"2 dot, 1 line, 3 dot.",,,B,Check the reading first. Use the practice cue and retest the missed step.
+s03-P14-5,Five dots and six lines.,,,,Check the reading first. Use the practice cue and retest the missed step.
+s03-P14-6,Keep both labels and both ends.,,,,Check the reading first. Use the practice cue and retest the missed step.
+s03-P14-7,There must be more poems because one has many pages.,,,,Check the reading first. Use the practice cue and retest the missed step.
+s03-P14-8,Check only that the bars add to twelve.,,,,Check the reading first. Use the practice cue and retest the missed step.
+s03-P14-9,Its count doubles when each space stands for two.,,,C,Check the reading first. Use the practice cue and retest the missed step.
+s03-P15-1,Nothing remains.,,,,Check the reading first. Use the practice cue and retest the missed step.
+s03-P15-2,Say tray.,,,,Check the reading first. Use the practice cue and retest the missed step.
+s03-P15-3,Pages.,,,E,Check the reading first. Use the practice cue and retest the missed step.
+s03-P15-4,Three and then nine.,,,C,Check the reading first. Use the practice cue and retest the missed step.
+s03-P15-5,Which kind leads? Stories lead with five. Likes are unknown.,,,D,Check the reading first. Use the practice cue and retest the missed step.
+s03-P15-6,Stories cost most because we have more of them.,,,E,Check the reading first. Use the practice cue and retest the missed step.
+s03-P15-7,Good job.,,,,Check the reading first. Use the practice cue and retest the missed step.
+s03-P15-8,Keep the first draft without checking it.,,,,Check the reading first. Use the practice cue and retest the missed step.
+s03-P15-9,Hide the chart.,,,,Check the reading first. Use the practice cue and retest the missed step.
+s03-P16-1,Both questions work for everyone.,,,,Check the reading first. Use the practice cue and retest the missed step.
+s03-P16-2,Both can reach the rulers because there are still four.,,,,Check the reading first. Use the practice cue and retest the missed step.
+s03-P16-3,The least busy listed route must be missing.,,,,Check the reading first. Use the practice cue and retest the missed step.
+s03-P16-4,Staff count walks to place a sign. One quiet-path visitor may miss it. Another quiet-path visitor may miss it too.,,,G,Check the reading first. Use the practice cue and retest the missed step.
+s03-P16-5,Shoppers count waits to choose a counter.,,,H,Check the reading first. Use the practice cue and retest the missed step.
+s03-P16-6,Everyone needed a room.,,,E,Check the reading first. Use the practice cue and retest the missed step.
+s03-P16-7,Everyone found a room because there was a notice.,,,E,Check the reading first. Use the practice cue and retest the missed step.
+s03-P16-8,Keep the room notice regardless of the count.,,,,Check the reading first. Use the practice cue and retest the missed step.
+s03-P16-9,Everyone gets help.,,,,Check the reading first. Use the practice cue and retest the missed step.
+s03-P16-10,The gate serves only the busiest path.,,,E,Check the reading first. Use the practice cue and retest the missed step.
+s03-P16-11,Just say which kind led.,,,D,Check the reading first. Use the practice cue and retest the missed step.
+s03-P16-12,The leading kind is the favorite.,,,E,Check the reading first. Use the practice cue and retest the missed step.
+s03-P18-1,A line.,,,,Check the reading first. Use the practice cue and retest the missed step.
+s03-P18-2,"41 leaf 37, then 43 leaf 33.",,,B,Check the reading first. Use the practice cue and retest the missed step.
+s03-P18-3,Blue ends at seven.,,,C,Check the reading first. Use the practice cue and retest the missed step.
+s03-P18-4,The leading color is the favorite.,,,E,Check the reading first. Use the practice cue and retest the missed step.
+s03-P18-5,People benefit.,,,F,Check the reading first. Use the practice cue and retest the missed step.
+s03-P18-6,The longest bar proves people like long books.,,,E,Check the reading first. Use the practice cue and retest the missed step.
+s03-P18-7,Both are correct.,,,,Check the reading first. Use the practice cue and retest the missed step.

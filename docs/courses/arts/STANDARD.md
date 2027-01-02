@@ -1,44 +1,46 @@
 # Arts: the standard, made usable
 
-Status: pre-work, its questions settled by Cory (Desk q-later-arts-health-pe, q-later-followups-1, q-prework-arts-1,
-q-prework-open-1, q-fix-arts-1); fixed 2026-11-19 after a cold read (docs/reviews/prework-arts-read-2026-11-19.md) and 2026-11-21
-after the second-model read (docs/reviews/prework-arts-fixes-2026-11-20.md).
+Status: the owner's settled rule (Lemay, 2026-12-29). It replaces the rules written for the old band courses. The
+program is docs/courses/arts/PROGRAM.md, and each course's scope is in docs/courses/arts/COURSES.md. How an arts unit,
+section and day are taught is docs/courses/arts/APPROACH.md. The bar is the arts part of
+docs/ADOPTION-BAR-SUBJECTS.md. The lens is docs/agents/lenses/arts.md.
 
-Written 2026-11-16 as pre-work for the arts (visual arts, music, theater, dance, media arts; 20 courses, five
-disciplines by four bands: `visual-arts-k-2`, `visual-arts-3-5`, `visual-arts-6-8`, `visual-arts-9-12`, `music-k-2`,
-`music-3-5`, `music-6-8`, `music-9-12`, `theater-k-2`, `theater-3-5`, `theater-6-8`, `theater-9-12`, `dance-k-2`,
-`dance-3-5`, `dance-6-8`, `dance-9-12`, `media-arts-k-2`, `media-arts-3-5`, `media-arts-6-8` and `media-arts-9-12` in
-data/courses.csv, none of them core; Cory, 2026-11-21, Desk q-fix-arts-1). It answers the arts row of "Before a scope and sequence in this subject" in
-docs/ADOPTION-BAR-SUBJECTS.md. The bar is the arts part of that page. The lens is docs/agents/lenses/arts.md. The
-approach page is docs/courses/arts/APPROACH.md (approved 2026-11-20, Desk q-prework-arts-1).
+- **The courses.** The arts have the 51 courses named in PROGRAM.md, section 1, whose ids match the rows of
+  data/plans/course-list.csv with subject `arts`. An id on neither list is not an arts course.
+- **Old work is scrap** (Lemay, 2026-12-29). The 20 band courses are kept on the git branch
+  `archive/arts-20-courses-2026-12-29`. Outline a new piece from the new scope first; only then may a writer look
+  there. Anything reused is new text in its new course and gets a complete new read. No old read, sign-off, score or
+  count holds.
 
-| Piece | State | Where |
-|---|---|---|
-| Which standard and edition | Done | Section 1 |
-| Read the reuse terms | Done 2026-11-16, read at source | Section 2 |
-| A written rule placing each grade's standards, and the three high school levels, in a band year | Done as a rule; high school levels, the music strand and pacing decided (Cory 2026-11-16, Desk card q-later-arts-health-pe); id count table added 2026-11-19 | Section 3 |
-| Watch the national revision twice a year | Set up: dates, places and what to do | Section 4 |
-| What is left out, and why | Done | Section 5 |
-| Leans on the core progressions | Done | Section 6 |
+| Question | Section |
+|---|---|
+| Which standard and edition | 1 |
+| What may be reused from it | 2 |
+| What a course may claim: checked, part, not taught | 3.1 |
+| High school courses and the three high school levels | 3.2 |
+| High school music and the strands we do not load | 3.3 |
+| Lessons, short plans, course checks, time gaps, cost and the ordinary room | 3.4 |
+| Mixed classes, studio order and one-room schools | 3.5 |
+| Watching the national revision | 4 |
+| What is left out, and what a school may leave out | 5 |
+| Leans on the core subjects | 6 |
 
 ## 1. The standard
 
 - National Core Arts Standards, 2014 (National Coalition for Core Arts Standards), the performance standards.
-- Loaded in data/standards/ncas-performance-standards.txt as ids only, no wording: 1,265 ids across the five
-  disciplines (visual arts 195, music 265, theater 298, dance 273, media arts 234), from the 2021-11 "at a glance"
-  handouts, fetched 2026-10-27, and the 2021-11 music composition and theory strand handout, downloaded and read
-  2026-11-21 (Cory, Desk q-fix-downloads-1). Format `DIS:<process><anchor>.<standard>.<grade><letter>`, for example
-  `DA:Cr1.1.2a`. High school levels are `.Ia`, `.IIa`, `.IIIa` (media arts cells with one statement carry no
-  letter, as `MA:Re9.1.I`).
+- Loaded in data/standards/ncas-performance-standards.txt as ids only, no wording, from the coalition's "at a glance"
+  handouts (2021-11; fetched 2026-10-27, the high school music handout 2026-11-21). An id is one lettered statement.
+  Format `DIS:<process><anchor>.<standard>.<grade><letter>`, for example `DA:Cr1.1.2a`. High school levels are `.Ia`,
+  `.IIa`, `.IIIa` (media arts cells with one statement carry no letter, as `MA:Re9.1.I`). Our ids are tidied: the visual
+  art handout prints `VA:Re.7.1`, and the media arts handout prints `MA:Re9.1.HS.I` and, by a misprint, `MA:Cn110.1`.
+- Media arts connecting ids follow the coalition's corrected handout ("Media Arts at a Glance - new copyright info",
+  opened 2026-12-30). The one-line reminders in ncas-performance-standards-words.txt are an index. Before a step claims an
+  id in full, read the whole statement at its source.
 - Eleven anchor standards in four artistic processes: creating (Cr1 to Cr3), performing, presenting or producing
   (Pr4 to Pr6), responding (Re7 to Re9), connecting (Cn10, Cn11). The bar asks for all four processes in every
   course (criterion 1).
-- scripts/standards.py checks NCAS codes by a closed pattern on discipline, process and anchor, and accepts the
-  strand letter and the grade or level (read 2026-11-19), and checks every NCAS id against the id file (data/plans/
-  later.csv L83, done 2026-11-21). Each scope and sequence still states its id count against the table in section
-  3.2, and a reader checks that each id's meaning is taught, which the script cannot see.
-- Music is loaded for pre-kindergarten to grade 8 general music and for the high school composition and theory
-  strand (63 ids, loaded 2026-11-21; Cory, Desk q-fix-arts-1 and q-fix-downloads-1), as section 3.3 says.
+- scripts/standards.py checks that an id exists. It cannot see whether a lesson teaches the id. A reader checks that.
+- Music is loaded for general music to grade 8 and for the high school composition and theory strand (section 3.3).
 
 ## 2. Reuse terms (read at source, 2026-11-16)
 
@@ -57,165 +59,194 @@ Read on the coalition's own copyright guidelines (nationalartsstandards.org, "NC
   questions are written fresh. A page that names the standards gives the citation line in the notice's form.
 - The model cornerstone assessments are not adapted. Our end-of-unit assessments are our own.
 - A plan names a performance standard by id and states its action in one line of our own words. It never quotes
-  the performance standards. The eleven anchors may be quoted in their real wording. Decided (Cory, 2026-11-20, Desk q-prework-arts-1):
+  the performance standards. The eleven anchors may be quoted in their real wording. Decided (owner, 2026-11-20):
   a one-line words file for the taught ids (id, tab, at most 14 words of what the student does, never a
-  re-sentence of the standards' phrasing), written by one agent and read by a second, in the public repository; the
-  63 strand ids joined it 2026-11-21 and MU:Cr2.1.Kb 2026-11-26, so it holds all 1,177 taught ids. The file now exists (data/standards/ncas-performance-standards-words.txt,
-  written 2026-11-20): a plan cites the id and uses the file's line for the action.
+  re-sentence of the standards' phrasing), written by one agent and read by a second, in the public repository
+  (data/standards/ncas-performance-standards-words.txt): a plan cites the id and uses the file's line for the action.
 
-## 3. The band-year rule
+## 3. What a course may claim
 
-Our arts courses are bands: one course per discipline per band (visual arts, grades K to 2, and so on). The
-standards are written grade by grade to grade 8, then in three high school levels. The rule below places them.
+### 3.1 Three states, nothing silent (Lemay, 2026-12-29)
 
-### 3.1 Kindergarten to grade 8: the grade's own standards in the grade's own year
+No arts course covers every national standard for its grade, and none says it does. Every id of a taught grade is in
+exactly one of three states:
 
-| Band | Year 1 | Year 2 | Year 3 |
-|---|---|---|---|
-| K to 2 | Kindergarten ids (`.Ka` and so on) | Grade 1 ids | Grade 2 ids |
-| 3 to 5 | Grade 3 ids | Grade 4 ids | Grade 5 ids |
-| 6 to 8 | Grade 6 ids | Grade 7 ids | Grade 8 ids |
-
-- Each year's scope and sequence lists every id of its grade in the discipline, unit by unit. Each id is taught
-  and assessed in that year. The unit of count is the lettered id, one statement (`DA:Cr1.1.2a`); the table in
-  3.2 gives each year's count. A year may revisit the year before's ids as practice that returns, but it claims
-  only its own grade.
-- Music's connecting ids (`MU:Cn10.1`, `MU:Cn11.1`) are one statement repeated in every grade, so their words lines
-  match from K to 8; each grade meets them with its own music and words, and the progression row says what changes.
-- Pre-kindergarten ids are not taught. A kindergarten unit may use one as a readiness reference.
-- Mixed-grade classes are common in the arts. A school that teaches a band as one mixed class runs the three
-  years in turn. Each year still claims only its grade's ids, so a student's record shows which grade's standards
-  they met. The scope and sequence says this once, on its first page.
-
-### 3.2 Grades 9 to 12: levels, not grades (Cory 2026-11-16, Desk card q-later-arts-health-pe)
-
-The high school standards come in three levels, defined by what a student has done, not by grade (NAfME's
-appendix to the music standards, read 2026-11-16, our words): Proficient is what most students reach in one high
-school arts course of about 120 hours beyond good pre-kindergarten to grade 8 learning; Accomplished takes a
-further sequence of courses; Advanced goes well past Accomplished, at honors or first-year college depth. The
-evidence for the structure below is docs/reviews/arts-hs-music-and-levels-2026-11-16.md: no peer-reviewed study
-compares sequenced and survey high school arts courses, so the structure follows the national descriptors and the
-state frameworks that turn them into yearlong courses.
-
-| Year of the 9 to 12 band | Level taught | Ids |
+| State | What it means | Where it is written |
 |---|---|---|
-| Level 1 | Proficient | `.Ia` |
-| Level 2 | Accomplished | `.IIa` |
-| Level 3 | Advanced, at honors depth | `.IIIa` |
-| Level 4 (optional) | Advanced, deepened: a portfolio or production year the student leads | `.IIIa`, assessed again on new, self-directed work |
+| **Checked** | A step taught in the course covers every part of the id, and a named check item shows every part | `CODE` in the `standard` cell of the step's row in data/progressions/arts.csv |
+| **Part** | Taught, but not all of it, or not checked. Never claimed | `~CODE` in that cell. It needs no later owner |
+| **Not taught** | No lesson teaches it | A row in data/progressions/arts-excluded.csv with a plain reason |
 
-- The 9 to 12 band is one course per discipline, as every other band is; its years are levels. A level is a
-  full 160-day year, which is about the 120 hours the descriptor names.
-- Entry: a student new to a discipline starts at Level 1, whatever their grade. The scope and sequence names the
-  level, never a grade. Level 1's first unit assumes no earlier arts learning.
-- Each level requires the one before, or a placement showing: the student shows work scored against the previous
-  level's end-of-course assessment, and starts at the next level if it meets it.
-- Advanced is claimed by assessed work, not by finishing Level 3. A student who ends Level 3 at "partly" has
-  Level 4 to reach it.
-- One level is a complete course and is enough for Proficient. The bar does not ask a school to offer all four.
-- In data/progressions/arts.csv only, the `grade` column writes Level 1 as `9`, Level 2 as `10`, Level 3 as `11` and
-  Level 4 as `12` (`~` only, on `.IIIa` ids), the key scripts/progression.py reads. It is a data key, never a
-  student's grade: every frame, scope and sequence and page names the level. A row lists only the ids it owns or
-  contributes to; earlier ids that return as practice are not listed.
-- Short path (Cory, 2026-11-20, Desk q-prework-arts-1): each level's scope and sequence marks an 80-day path (a semester or a rotation) that keeps every
-  unit and every id by merging the marked days. Level 1 opens with a bridge unit (Cory, 2026-11-21, Desk
-  q-fix-arts-1): it teaches the grade 8 techniques and words Level 1 needs, as readiness, and claims no grade 8 id;
-  it is at most 12 days in the full year and 6 days on the 80-day short path, and its days count toward the bar's 10
-  percent limit on days outside the course's standards (6 of 80 is 7.5 percent). Levels 2 and 3 open with a review
-  unit of at most 6 days that doubles as placement; review days count as inside the standards. The frame lists them
-  as bridge or review days. The bridge's at most 12 days in the full 160-day year is settled (Cory, 2026-11-21, Desk
-  q-fix-downloads-1): the same 7.5 percent share as its 6 days on the short path. The 6 days for review are ours,
-  untested. The short
-  path adds build work to the 15 high
-  school levels (three in each of the five 9 to 12 courses), so many schools that cannot give an arts course every
-  day can still use the course.
+- **Which grade.** K to grade 5: the course's own grade. Studios 1, 2 and 3: the grade 6, 7 and 8 ids, whatever grade
+  the student is in. High school first courses: Level I. Second courses: Level II. The optional sets: the grade 2 ids
+  for K to 2 and the grade 5 ids for 3 to 5, as part only; no other K to 5 drama or dance grade, and no
+  media arts grade below 3, is a taught grade. Pre-kindergarten ids and Level III ids are not
+  taught in any course (sections 3.2 and 5). This rule covers them, so they need no row in arts-excluded.csv.
+- **Which art.** Music courses hold music ids; visual art, visual art ids; and so on. Visual Art grades 3, 4 and 5
+  also hold the media arts ids their one media unit teaches.
+- **One owner.** At most one step owns an id in a grade, and at most one at each high school level. A step may sit in
+  several courses (data/progressions/arts-courses.csv). A course checks an id only when it places the step that owns it.
+- **Only steps that are taught.** A course claims from its lead, check and opening steps. A step that rides along is
+  never claimed (PROGRAM.md, section 2).
+- **A claim needs all three:** words in the step or the unit that teach the id; one named item in the unit's assessment
+  (unit plan field 5) that shows every required part and can be marked; and, for a responding or connecting id, the work met and the step taught,
+  both named. An id hung on a making unit that does not teach it is a false claim. When unsure, write `~`.
+- **How many.** A unit claims at most 3 ids in up to 4 lessons, 5 in 5 to 12 lessons, and 8 in more than 12.
+- **Planned, then final.** A claim is planned until the unit plan is written and a reader who did not write it passes
+  it against the official wording, read on the coalition's own page. If the reader fails it, shrink the claim to part.
+  Never weaken the item to save the claim.
+- **No counts.** No page prints a number or a share of standards, for a course, a short plan, a pair of courses or the
+  program. Scripts may print counts for our own checking.
+- **What each frame and scope lists, by id:** checked (planned or final); part; and not taught, with the reason. A high
+  school course lists only the ids of its own art and level, and for each one it does not teach says either which
+  course checks it or why none does.
+- **What a course page says:** "Each course page shows which national standards it teaches and checks, and which it
+  does not. No course here covers every standard for its grade." The page never says that a course has full coverage,
+  earns credit, raises test scores or replaces an arts teacher.
 
-### Ids owned by each course-year (counted from the id file, 2026-11-19, music 9 to 12 on 2026-11-21, MU:Cr2.1.Kb on 2026-11-26; pre-kindergarten excluded)
+**All four processes, every course.** Each course marks at least one thing in each process: creating; performing,
+presenting or producing; responding; connecting. So does the short year in music and in art. The frame names the item
+for each process. A process may be marked where no id is claimed, and the frame then says so. An optional drama and
+dance set meets this across its eight units; one unit alone does not have to. The Portfolio Year meets it through each
+student's plan.
 
-| Discipline | K to 2 (K, 1, 2) | 3 to 5 | 6 to 8 | 9 to 12, per level (`.Ia`, `.IIa`, `.IIIa`; Level 4 repeats `.IIIa`) |
+### 3.2 High school courses and levels
+
+The national levels say what a student has done, not a grade. The national music association's descriptors, in our words
+(read 2026-11-16): Proficient (I) is what most students reach in about 120 hours of high school study after good earlier
+teaching; Accomplished (II) takes a further sequence of courses; Advanced (III) goes well past that. Our first courses
+are 60 hours and take beginners. So:
+
+- **A first course** (80 lessons) is open to a beginner and assumes nothing. It gives every entry step it relies on real
+  opening lessons, counted. It may claim the Level I ids it fully teaches and checks. It never says that a student who
+  finishes is Proficient.
+- **A second course** starts where the first courses end. Its opening teaches, in counted lessons, the entry steps a
+  student may lack. It may claim a Level II id only from a student's own work, assessed in that course.
+- **The Portfolio Year** claims no id. Each student's written plan names the second-level steps and any Level II or III
+  ids aimed at. An id is recorded for that student only, and only when the student's assessed work shows every part.
+- **Entry.** The scope block of each course names who may enter (COURSES.md, "Assumes"). No entry depends on a talent
+  test or on owning an instrument at home.
+- **Names.** Write the course name and "first course" or "second course". Never write "Level 1 to 4", and never tie a
+  course to one grade. In arts.csv the `grade` cell holds 9 for first courses and 10 for second courses. That is a data
+  key, not a student's grade.
+- **Credit.** Say "Planned as 60 hours, a half credit in many places; check yours." Choreography (30 hours), Sing
+  Together (15 hours) and any course cut short are never called a half credit.
+
+### 3.3 High school music
+
+- Play an Instrument, Songwriting, Music Production, How Music Works, Music 2 and Sing Together draw only on the
+  composition and theory strand, whose ids carry the letter `C` before the level (`MU:Cr1.1.C.Ia`; the connecting ids
+  keep the anchor `.0`, as `MU:Cn10.0.C.Ia`).
+- The ensemble, harmonizing instrument and music technology strands are not loaded and nothing in them is claimed.
+  The course pages of the six courses say so. A strand is claimed only after it is loaded, the course is finished and a
+  music-trained reader has read it. Loading them is an open decision (PROGRAM.md, section 8).
+- **What a course needs is said before a school chooses it.** Play an Instrument needs one instrument for each student,
+  or one between two at the least. Music Production needs a device, software and headphones. Neither has a free path
+  without them, and each says so in the first lines of its frame and course page. How Music Works needs no instrument
+  of the student's own. Songwriting and Music 2 count a software or recorded version in full.
+- The companion strand for band, orchestra and choir students is about 24 cards a year beside a director. It is not a
+  course, has no lessons and claims nothing.
+
+### 3.4 Lessons, short plans, time and the ordinary room
+
+**Lessons.** A lesson is one course day. Set-up and clean-up are inside it, and every section plan states their minutes.
+
+| Courses | Lessons | Minutes | How they meet on our calendar | Other ways |
 |---|---|---|---|---|
-| Visual arts (VA) | 15 + 15 + 15 = 45 | 45 | 45 | 15 |
-| Music (MU) | 19 + 20 + 20 = 59 | 63 | 63 | 21 each, strand `.C`, 63 in all (3.3) |
-| Theater (TH) | 17 + 24 + 24 = 65 | 72 | 72 | 24 |
-| Dance (DA) | 21 + 21 + 21 = 63 | 63 | 63 | 21 |
-| Media arts (MA) | 18 + 18 + 18 = 54 | 54 | 54 | 18 |
+| Music and Visual Art, K to 5, each | 32 | 40 | One a week, 32 weeks | K to 2 music is written in two 20-minute halves, for one day or two |
+| Optional Drama and Dance sets, each | 48: eight units of six | 40 | Not placed in a year | One a week for six weeks, or daily for six days |
+| Studios, grades 6 to 8 | 40 | 45 | Five a week, 8 weeks | Every other day for a semester, or once a week for a year on the short plan |
+| High school first and second courses | 80 | 45 | Five a week, 16 weeks | 60-minute periods: one lesson and 15 minutes of making. 90-minute periods: two lessons |
+| Choreography | 40 | 45 | Five a week, 8 weeks | |
+| Sing Together | 20 | 45 | Once a week, 20 weeks | Daily for four weeks |
+| Portfolio Year | 48 written | 45 | Two a week, 24 weeks | The student makes work between them |
 
-An id is one lettered statement (`DA:Cr1.1.2a`). A year's scope and sequence claims every id of its grade in its
-discipline, counted in this table. The file holds 1,265 ids: 1,177 taught (K to 8 and the high school levels) and 88
-pre-kindergarten, not taught. Totals of taught ids: visual arts 180, music 248, theater 281, dance 252, media arts
-216. The header's "per grade" figures are unlettered standards and are not the count. Music and theater
-kindergarten are uneven (music K 19, grades 1 and 2 20, grades 3 to 8 21; theater K 17, grade 1 on 24), so no
-year is counted by an even spread. High school music is one of the 20 courses, not an extra one; its 63 ids are
-in the file since 2026-11-21.
+No course needs a daily arts period through grade 8 (bar criterion 9).
 
-### 3.3 Music in high school: composition and theory (Cory 2026-11-16, Desk card q-later-arts-health-pe)
+**Course checks, inside the lessons above** (sizes ours, untested). Units and course-level checks add up to the course's
+total. Nothing is added on top.
 
-Music 9 to 12 is a full composition and theory course on the national composition and theory strand, not a stub
-(settled 2026-11-16, Cory, Desk card q-later-followups-1).
-The reasons and sources are in docs/reviews/arts-hs-music-and-levels-2026-11-16.md.
+| Course | Course-level checks | Lessons |
+|---|---|---|
+| K to 5, each course | One at the end of the year | 1 check, 1 respond |
+| Studio | One at the end | 1 check, 1 respond |
+| High school, 80 lessons | One near the middle and one at the end | The "showing and second tries" lessons in the course's scope block: 1 check and 1 respond at the middle, the rest at the end with at least 1 respond |
+| Choreography; Sing Together | One at the end | The same lessons in their scope blocks (3; 2), at least 1 of them respond |
+| Portfolio Year | One near the middle and one at the end | 1 check and 1 respond each |
+| Optional sets | None. Each unit ends in its own check | |
 
-- The strand starts at Proficient (no Novice or Intermediate levels), so Level 1 follows grade 8 general music
-  directly. It runs to Advanced in the same three levels as 3.2.
-- It needs no instrument: work is shared by notation, performance or technology, and performances may be live
-  or recorded. Days use the voice (singing, sight-singing), body and found percussion, a free keyboard on any
-  device or a Curio Class tool, and the student's own instrument when they have one.
-- Ensemble, harmonizing instrument and music technology ids are not claimed. Those strands assume instruments,
-  a group or production tools and a teacher who hears technique in the room.
-- An ensemble companion page sits inside the course (no days, no ids, not a counted course): how to find a
-  school or community ensemble, a practice log and self-check, how an assignment can be written for the
-  student's own instrument or section, and a plain note that ensemble standards are met and assessed by that
-  ensemble.
-- Ids: 21 per level, 63 in all, format `MU:Cr1.1.C.Ia` (the strand letter `C` before the level); the connecting
-  ids keep the handout's anchor `.0` (`MU:Cn10.0.C.Ia`, `MU:Cn11.0.C.Ia`). scripts/standards.py accepts the strand
-  letter (read 2026-11-19). Loaded 2026-11-21 (Cory, Desk q-fix-arts-1 and q-fix-downloads-1), ids only, from the
-  coalition's strand handout downloaded and read once; each has its line in the words file (same form and limits),
-  and data/progressions/arts.csv has the music Level 1 to 4 rows (`mu-g9-invent` to `mu-g12-connect`) in the form
-  of the other disciplines' rows (3.2). The counts in 3.2 include them.
+A course-level check samples steps from several units: a making or performing item and a response to a work students
+have not studied. Each student also compares an early kept piece with a late one against the same look-for.
 
-### 3.4 Pacing (settled 2026-11-16)
+**Short plans.** A short plan teaches fewer whole units, in an order the frame gives. It never squeezes every unit. When a
+unit is left out, its lead becomes a check inside another unit's making, as one item with its own look-for. Practice
+lessons may be joined in a kept unit. The critique, the showing and the second try may not.
 
-The bar fails a plan that needs a daily arts period (criterion 9). A K to 8 arts year is 64 course days (two
-sessions a week over 32 weeks, docs/courses/CALENDAR.md). Session length is 40 minutes (ours, untested); every
-section plan states the set-up and clean-up minutes inside it. A school that meets once a week keeps every unit and
-every standard on 32 days by merging the days each unit marks. High school levels are 160 course days of 45 minutes,
-the 120 hours of the national level descriptor (3.2), and 60 hours on the 80-day short path (Cory, 2026-11-21, Desk
-q-fix-arts-1). The 160 in docs/GLOSSARY.md is the school year, not a course's days, so nothing there changes.
+- **K to 5 short year: 24 lessons** each of music and art. The course's "Short year" line in COURSES.md names the leads
+  that become checks. No step drops to nothing, and every kept step keeps the step it rests on.
+- **A studio once a week:** the frame's order comes down to 32 lessons, and says which units a class with 36 adds back.
+- **A high school course cut short:** the frame states its lowest number of lessons. Below 80 it is not a half credit.
+- **Each short plan lists** the units left out, the leads that become checks, and the ids that move from checked to part
+  or to not taught. An id stays checked only if its item still shows every part.
+- **Never cut in any plan:** in each unit taught, the look or listen at a strong work with the first step; one making or
+  rehearsal lesson with a critique; the showing (the check); and the respond time with its second try. The course's
+  final check and its respond lesson also stay.
 
-National time figures (Cory, 2026-11-21, Desk q-fix-arts-1): each K to 8 course page names its national arts
-association's recommended weekly time, read at source on the association's own site (a downloaded file is allowed,
-Cory, 2026-11-21, Desk q-fix-downloads-1), and our gap (80 minutes a week, 40 on the short path), as health and
-physical education do, so a school can add time. A figure not read at source stays off the page. Read 2026-11-21,
-each from the association's opportunity-to-learn standards, and later where a row gives another date:
+**National time figures.** Each course page names its art's figure and our gap, so a school can add time. A figure not
+read at source stays off the page. Each was read 2026-11-21 to 2026-11-26 in the association's own standards or
+checklist. Gaps are figured on 32 weeks.
 
-| Discipline | Recommended weekly time, K to 8 | Our gap (80 minutes a week; 40 on the short path) | Source |
+| Art and grades | The association's figure | Ours | Gap to state |
 |---|---|---|---|
-| Dance | K to 2: at least 60 minutes (90 at the quality level); 3 to 5 and 6 to 8: at least 90 minutes | K to 2: 20 minutes over the 60 (20 short of it on the short path) and 10 short of the 90; 3 to 8: 10 minutes short (50 on the short path) | dance educators' association, opportunity-to-learn standards, 2017 revision, posted on nationalartsstandards.org |
-| Visual arts, K to 5 | At least 50 minutes weekly through the year, taught by a certified visual arts educator | 30 minutes over (10 short on the short path) | visual arts educators' association, checklist for elementary visual arts education, 2025 posting on arteducators.org, pages 3 and 4 (read 2026-11-25) |
-| Visual arts 6 to 8 | No weekly minimum in minutes; several scheduling patterns allowed | none stated (no minute figure to compare) | visual arts educators' association, middle school opportunity-to-learn checklist, 2025 posting on arteducators.org (read at source by the second-model read, 2026-11-25) |
-| Media arts | No separate media arts weekly minimum in the association's elementary or middle school checklists or its general PreK to 12 program standards (the elementary 50 minutes is a visual arts figure) | none stated | visual and media arts educators' association, the same checklists and program standards on arteducators.org (read at source by the second-model reads, 2026-11-25) |
-| Music | General music, basic level: at least 90 minutes in each of K to 2, 3 to 5 and 6 to 8 | 10 minutes short (50 on the short path) | music educators' association, National Opportunity to Learn Standards, 2020, on nafme.org (read in a browser 2026-11-21, nothing saved) |
-| Theater | K to 5: no weekly-time figure verified (the opportunity-to-learn standards address grades 6 to 12); 6 to 8: at least 45 minutes of theater instruction in the school day for at least one semester each year, not stated as daily | K to 5: none to state; 6 to 8: read as 45 minutes a day over an 80-day semester (an assumption, so labeled), 60 hours against our 42 hours 40 minutes a year, 17 hours 20 minutes short (38 hours 40 minutes on the once-a-week path) | theater educators' association, opportunity-to-learn standards, 2016 (2022 posting on schooltheatre.org, PDF page 10; read at source by the second-model read, 2026-11-25) |
+| Music, K to 5 | At least 90 minutes a week, general music, basic level (music educators' association, 2020) | 40 minutes a week | 50 minutes a week short; in the short year, 16 hours against 48 |
+| Music, 6 to 8 | The same | 30 hours a studio | 18 hours short of 48 in a year with one studio; once a week, 45 minutes a week short |
+| Visual art, K to 5 | At least 50 minutes a week through the year, taught by a certified art teacher (visual arts educators' association, 2025) | 40 minutes a week, media unit included, any adult | 10 minutes a week short; in the short year, 16 hours against about 27 |
+| Visual art, 6 to 8 | No figure in minutes | 30 hours a studio | None to state |
+| Dance, K to 5 | K to 2: at least 60 minutes a week, 90 at the quality level. 3 to 5: at least 90 (dance educators' association, 2017) | Optional units of 4 hours | Say it plainly: we offer no weekly dance course in K to 5. All four dance units of a set are 16 hours, once in three years |
+| Dance, 6 to 8 | At least 90 minutes a week | 30 hours a studio | 18 hours short of 48 in a year with one studio; once a week, 45 minutes a week short |
+| Dance, high school | Proficient and Accomplished: 60 to 90 minutes, at least three times a week. Advanced: a 90-minute class | 225 minutes a week while the course meets | Weekly minutes are inside 180 to 270, in shorter periods, for 16 weeks (Choreography, 8) |
+| Theater, K to 5 | No figure found | Optional units of 4 hours | None to state |
+| Theater, 6 to 8 | At least 45 minutes in the school day for at least one semester a year (theater educators' association, 2016) | 30 hours a studio | 30 hours short, reading the figure as daily for 80 days. That reading is ours, and is labeled so |
+| Media arts, K to 8 | No separate figure | One unit a year in Visual Art 3 to 5; 30 hours a studio | None to state |
+| Music and visual art, high school | The same schedule as other academic subjects; no figure in minutes | 60 hours a course | None to state |
+| Theater and media arts, high school | Not read yet | 60 hours a course | None until read |
 
-High school levels give 225 minutes a week (five 45-minute periods; the 80-day short path keeps the week and halves the year):
+**Cost and the free path.** Every supply and instrument has a free or found option wherever a real one exists, and the
+unit names it. Where none exists, the frame, the course page and the family note say so before anyone chooses the
+course. A cost is never first met inside a lesson.
 
-| Discipline | Recommended time, high school | Ours against it | Source |
-|---|---|---|---|
-| Music (composition and theory) | The same schedule as other academic subjects in the school; no minute figure | none to state | music educators' association, National Opportunity to Learn Standards, 2020 (nafme.org, NAfME-Opportunity-to-Learn-Standards-2020.pdf, printed page 19; read at source by the second-model read, 2026-11-25) |
-| Visual arts | Regular instruction on a par with other academic subjects; semester and other schedules allowed; no numeric minimum | none to state | visual arts educators' association, high school opportunity-to-learn checklist, 2025 posting on arteducators.org (read at source by the second-model read, 2026-11-25) |
-| Dance | Proficient and Accomplished: 60 to 90 minutes at least three times a week (180 to 270 minutes); Advanced: a typical 90-minute class | 225 minutes a week sits inside 180 to 270, in periods shorter than 60 to 90 minutes | dance educators' association, opportunity-to-learn standards, 2017 revision, posted on nationalartsstandards.org (read 2026-11-26) |
+| Where | What is said first |
+|---|---|
+| Music, every grade | It needs its recordings, or a person who knows the songs. A room that never has pitch (no recording, singer or pitched instrument) does not teach the melody units, and their steps and ids are not claimed. Rhythm alone is never offered in place of the course |
+| Music grade 3 | Bars, a keyboard, or sung and signed notes with a paper keyboard |
+| Music grades 4 and 5 | One instrument for each child, ukulele by default; one between two at the least. With none, singing, rhythm and composing stand, and playing and chord steps are not claimed |
+| Music Studios | An instrument for each student, or one between two. No fallback for a whole class. One student without one can still join, and each frame names the steps that student cannot earn |
+| Play an Instrument | An instrument for each student, or one between two. No fallback |
+| Music Production | Device, software, headphones. No fallback |
+| Media units and media courses | A camera or device for each group. The frame says which steps its paper path reaches and which it does not |
 
-Each course frame's Days bullet states its row's figure and gap; where no minute figure was found, no gap is stated. Theater and media arts high school rows are not read yet.
+**No sound that day,** in this order: a download made ahead and played from any phone; a person in the room who knows
+the song; a rhythm lesson from the unit's printed cards, for that day only.
 
-On the 32-session path each unit keeps four things, in this order and no fewer: the demonstration with a step card,
-opened by the look or listen at a work that carries the unit's response to another artist's work and its
-connecting sentence; one making or rehearsal day with a critique; the showing (the check); and one respond day.
-Fluency days fold into the openers. The frame marks which days merge.
+**The ordinary room (bar criterion 14).** A class of about thirty needs tables or a clear floor, paper, pencils and found
+material, and what the table above names. A tool day has a printed version that does the same job. The teacher needs no
+training in the art: each teacher page says what to say, what to play or show, and what to look and listen for, in plain
+words. The page test (PROGRAM.md, section 4) decides what we do not ask of that teacher, and the course page says so.
+**One child at home** is the second room: each step that needs a group follows its `one_child` cell, or is not claimed.
 
-**The ordinary room (bar criterion 14).** A class of thirty needs a clear floor or tables, paper, pencils, found
-material and the voice; nothing is bought, and every unit lists a cheap stand-in. A tool day has a printed version
-that does the same job. The teacher needs no training in the discipline: each unit's teacher page says what to look
-and listen for, in plain words. One child at home is the second room: the parent is the audience and the critique
-partner, a showing is to the family or a recorded take, and a duet or group piece has a solo or doubled version.
+### 3.5 Mixed classes, studio order and one-room schools
+
+- **K to 5.** Each course has one grade. A class of two or three grades follows the two-year cycle in COURSES.md,
+  "One-room school": some strands every year at each child's own step, the others in turn for the whole room.
+- **Studios outside music.** Studio 1 is the way in and assumes nothing. Studios 2 and 3 come in either order and rest
+  only on Studio 1. Each opens with a counted unit that re-teaches the Studio 1 steps its leads rest on, safety step
+  first. Neither may use a step taught only in the other.
+- **Music studios** run in order. In a mixed room one piece is written at three part levels.
+- **High school.** A first course takes any grade from 9 to 12 in one room. A returning student does the harder task.
+- **What a student's record shows:** the steps, and the ids of the courses' own grade or level that the student was
+  checked on. It never shows a grade's whole list, and never a step whose base was not checked for that student. A
+  grade 8 student in Studio 1 is credited with Studio 1's grade 6 ids. A child in a cycled strand is credited with the
+  step they showed, which may be a grade behind.
 
 ## 4. Watching the national revision
 
@@ -227,7 +258,7 @@ school. No draft date is given.
 - Look twice a year, in the first week of May and the first week of November: the coalition's site (the review
   resources page and news) and its contact address for updates.
 - Record each look here in one line: date, what changed, and whether any loaded id or this rule is affected.
-- If revised standards are published: do not reload until the reuse terms are read again and Cory says so. Units
+- If revised standards are published: do not reload until the reuse terms are read again and the owner says so. Units
   already planned keep their 2014 ids, named as 2014.
 
 | Date | What was seen | Effect |
@@ -236,41 +267,42 @@ school. No draft date is given.
 
 ## 5. Left out, and why
 
-- What a school may leave out (Cory, 2026-11-20, Desk q-prework-arts-1): a school or family may leave out a unit
-  or a work for its community's reasons (for example, a unit that uses dance, masks or play-acting); each such unit
-  stands alone, and each course page says so plainly and names those units. That includes a unit that studies a
-  sacred or ceremonial tradition: one line on each course page (Cory, 2026-11-21, Desk q-prework-open-1). Swapping
-  a work for another keeps the unit's ids met; leaving out a unit means the course page and the unit's family note
-  name the ids not claimed that year (Cory, 2026-11-21, Desk q-fix-arts-1).
-- Pre-kindergarten ids: no pre-kindergarten courses.
-- The high school ensemble, harmonizing instrument and music technology strands (3.3).
-- Enduring understandings, essential questions, model cornerstone assessments and the glossary: permission
-  needed to reproduce (section 2); we write our own.
-- State arts standards: one national set is the reference. A state's own grade placement may differ; the course
-  page says the national set is ours to follow.
+- **What our pages cannot teach well or safely** is listed in PROGRAM.md, section 5, and each art's page says it in plain
+  words: choir, band and orchestra as courses; dance technique; every kind of shared weight; stage fights; rigging and
+  wall power; kilns, blades and oils; musical theater; fluent staff reading.
+- **Ids not taught** each have a reason in data/progressions/arts-excluded.csv (section 3.1). A reason is one of: no
+  lesson time in this course; cannot be checked from a page; unsafe without a trained adult; belongs to something we
+  leave out; needs years of study. "Hard" is not a reason.
+- **Strands not loaded:** high school ensembles, harmonizing instruments and music technology (section 3.3).
+- **Pre-kindergarten ids:** we have no pre-kindergarten courses.
+- **The coalition's protected text:** enduring understandings, essential questions, model cornerstone assessments and the
+  glossary (section 2). We write our own.
+- **State arts standards:** we follow one national set, and the course page says so. A state's placement may differ.
+- **What a school may leave out** (owner, 2026-11-20). A school or family may leave out a unit or a work for its
+  community's reasons, for example one that uses dance, masks or play-acting, or that studies a sacred or ceremonial
+  tradition. The course page says so and names those units. Swapping one work for another keeps the ids met. When a
+  unit is left out, the course page and the family note name the ids not claimed. If a later unit rests on a step in
+  the unit left out, the frame names the lesson that replaces it.
+- **Drama and dance in K to 5 are optional** (Lemay, 2026-12-29). A school that uses none has the full program. Nothing
+  later rests on them.
 
 ## 6. Leans on the core progressions
 
-These are places where an arts unit leans on, or gives to, a core course. The arts unit does not reteach the core
-skill. Each lean is named, with the core row or code it needs, in the `cross_subject` column of
-data/progressions/arts.csv, which scripts/progression.py checks against the core files; the codes below are those
-rows.
+An arts unit may lean on a core skill and never reteaches it. The list below says where to look. It is not a list of
+leans in use. When a step rests on a core skill, its row in data/progressions/arts.csv names the row or code in the
+`cross_subject` column, which scripts/progression.py checks. When only one unit uses it, the unit plan names it. A lean is to the same grade or
+an earlier one. If the class has not met the skill yet, the unit says what it does instead.
 
-- Music and math: beat, note values and measures lean on fractions (math 3.NF.A.1, 4.NF.A.1, 5.NF.A.1). A music
-  unit on note values is placed after the math week that teaches fractions (data/plans/calendar.csv), or uses beat
-  counts only.
-- Visual arts and math: shape, symmetry, scale and proportion lean on geometry and ratio (math 4.G.A.3, 7.G.A.1).
-- Theater and ELA: script reading and character lean on the reading literature standards (RL.K.3 to RL.7.3);
-  performing leans on the speaking and listening standards (SL.K.6 to SL.8.4). Responding in every art uses ELA's
-  class talk and claim-and-evidence writing (SL.3.1, SL.6.1, W.5.1 to W.11-12.1).
-- Dance and physical education: locomotor and nonlocomotor movement lean on the PE motor skills (SHAPE.S1; the PE
-  rows physical-education:k-in-place to g9-dance-design, one per grade of dance technique). Dance
-  in arts is the art: making, performing, responding to and connecting dance. Dance in physical education is
-  movement skill, fitness and teamwork. Arts dance units do not teach the motor skill; PE dance units do not teach
-  choreography, performing for an audience or response to dance. Each pair of units names the other in its
-  connections line.
-- Media arts and computer science: media arts teaches the one idea of privacy or copyright its unit needs, in a
-  short step of the unit, and notes the computer science unit that goes deeper
-  (computer-science:g8-attribution); it does not wait for it.
-- All arts and social studies: works are taught with their time and place (bar criterion 7), using social
-  studies' sourcing habits (social-studies:ss6-paleolithic-neolithic, ss6-silk-roads-exchange).
+- **Music and math.** Beat and note values lean on fractions (math 3.NF.A.1, 4.NF.A.1, 5.NF.A.1). Before those weeks a
+  music unit uses beat counts only.
+- **Visual art and math.** Shape, symmetry, scale and proportion lean on geometry and ratio (math 4.G.A.3, 7.G.A.1).
+- **Theater and ELA.** Script and character lean on the reading literature standards (RL.K.3 to RL.7.3), and performing
+  on speaking and listening (SL.K.6 to SL.8.4). Drama claims no reading standard, even in reading time. Responding in
+  every art uses ELA's class talk and claim-and-evidence writing (SL.3.1, SL.6.1, W.5.1 to W.11-12.1).
+- **Dance and physical education.** Dance in arts is making, performing, responding to and connecting dance. Physical
+  education teaches the motor skill (SHAPE.S1), fitness and teamwork. Neither teaches the other's part. A PE teacher
+  who hosts an optional dance unit teaches the dance steps in it. Units that sit side by side name each other.
+- **Media arts and computer science.** A media unit teaches the one idea of privacy or copyright it needs and names the
+  computer science unit that goes deeper (computer-science:g8-attribution). It does not wait for it.
+- **All arts and social studies.** Works are taught with their time and place (bar criterion 7). In K to 5 the arts
+  lesson gives the time and place itself. From grade 6 it uses social studies' sourcing habits (social-studies:ss6-paleolithic-neolithic, ss6-silk-roads-exchange).

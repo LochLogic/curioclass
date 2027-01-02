@@ -1,0 +1,58 @@
+STATUS: FAIL
+Line: section world-history-ii 3.5
+
+I read `u03-5.md` in full, all eleven accompanying pieces, the complete unit plan, the relevant course rules and ledger rows, and the three written days. The section preserves the historical inquiry, distinguishes resistance from responsibility for genocide, and protects the assessment sources. The assessment timetable leaves no time for a required exchange of papers. That needs correction before the final read.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `u03-5.md:257-260` | FIRM | timing | Day 38 requires collection of the sitting papers, return of the earlier products and five **full** minutes of revision. The reading takes 4 minutes, first responses take 36, and five one-minute checks take 5. That leaves exactly 5 minutes, all assigned to revision. Even 2 seconds per student for one exchange costs 30 × 2 = 60 seconds. There is also a final collection. This breaks the requirement to count transitions and the protected revision time in `s03.md:72`. | Before class, place each student's closed revision set separately beneath the sitting packet. Have students file completed sitting pages as they finish each item. At the signal they close the sitting folder and uncover the revision set. Collect closed sitting folders during independent revision and leave completed revision sets closed at desks for collection immediately afterward. State this arrangement on both routes, including the supervised revision route. |
+| `u03-5.md:218-222` | SOFT | timing | `s03.md:106` assigns 27 minutes to the argument including Asia and maps, then six to C37. The section's 27-minute independent block contains only 4 + 5 + 12 = 21 argument minutes, plus six for C37. The preceding one-minute retrieval, one-minute orientation and four-minute source check can account for the remaining six argument minutes, but the plan never makes that accounting explicit. | Identify those six minutes as guided argument preparation and the next 21 as independent argument production. Preserve the separate six-minute cultural comparison and both four-minute feedback and revision periods. |
+| `argument.md:32-34` | SOFT | content | C1 introduces a London museum. C2 then says “The museum’s public online catalog,” which can suggest the same institution holds both records. The [Rosetta Stone collection](https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf#page=25) and [plaque 4393](https://www.horniman.ac.uk/object/4393/) belong to different collection histories. | Begin C2 with “A different museum’s public online catalog shows plaque 4393.” Preserve the distinction between an online entry and physical exhibition. |
+| `sources-38.md:32`, `u03-5.md:63` | SOFT | content | “Soconusco paid cacao tribute to Spain” can be read as a shipment to Spain. [Byker, printed page 6](https://bpb-us-w2.wpmucdn.com/sites.brown.edu/dist/e/716/files/2025/08/2009-_-BJH-1.pdf#page=6) describes Spanish tribute demands and delivery to Tenochtitlan. The transatlantic shipment is a separate record. | Use “Spanish authorities demanded cacao tribute from Soconusco (1548).” Retain the separate 1585 Veracruz to Seville shipment. |
+| `sources-39.md:22` | SOFT | mechanical | The compulsory-order question ends “Who decides and benefits?” The corresponding `s03-P39-e` stem in `items.csv:253` ends “Who decides and benefits under the separate order?” The meaning survives, but the copies differ. | Replace the typed question with `[[s03-P39-e]]` so the sheet uses the ledger wording. |
+
+**Counts: 1 FIRM, 4 SOFT.**
+
+**Data fixes for the lead:** None. Retain the assessment component structure, the existing handback minutes and all item IDs. The wording corrections belong on the pieces and their matching plan lines.
+
+**For the layer above:** None. The unit's 50-minute assessment can retain its allocation if the section stages the papers and overlaps teacher collection with independent revision.
+
+**For the layers below:** Day 37's shortened feedback route needs separate handling time. Day 39 should clarify how students outside the teacher-led group verify map corrections. See the days report.
+
+**Checked / not checked:**
+
+- Read the entire section plan, opener, argument, three evidence slips, teacher guide, both map pieces and all three source sheets. Inspected the SVG labels, locations, control symbols and teacher overlays for content agreement.
+- Checked `s03.md` in full, the relevant frame and scope lines, `DEFAULTS.md`, the required engine and lesson rules, section-plan fields, read rules and applicable CSV rows. All 15 end-of-unit stems match the section plan. The individual record preserves the scored components and separate map feedback.
+- Both requested `dayshape.py report` commands completed. Eight findings concern other sections. None names section 3.5 or its days. `frame.py check world-history-ii` returned zero failures.
+- The original lesson check stopped because the sandbox had no usable temporary directory. The repository-wide rerun without browser printing exited 1, with zero failures in every section 3.5 file. The focused course check also returned zero failures. Rendered pagination and slip fit remain unverified.
+- The sitting's prose count is reproducible with `lesson.words()`. Sources contribute 196 words, maps 19 and assessment stems 206, totaling 421 before additional answer-sheet labels.
+- Checked the historical foundation for day 36 against [the Adwa account](https://www.open.edu/openlearn/mod/oucontent/view.php?id=142149&section=2), [Kordas and colleagues](https://openstax.org/books/world-history-volume-2/pages/9-3-colonial-empires), [the painting record](https://emuseum.colgate.edu/objects/20438/battle-of-adwa), [the 1885 treaty, Article IV](https://sammlungen.ub.uni-frankfurt.de/dsdk/download/pdf/9021165#page=19), [UNESCO's historical account](https://www.teachertaskforce.org/sites/default/files/2023-08/2023_UNESCO_Teaching-to-prevent-atrocity-crimes_EN.pdf#page=59) and [Namibia's remembrance statement](https://estatements.un.org/estatements/10.0010/20251209100000000/_Cnk-QGjTW/TeUkFJ_ne_nyc_en.pdf#page=3).
+- Checked 5A against [the parliamentary figures](https://hansard.parliament.uk/Commons/1880-07-26/debates/1fb067f5-05a1-43bd-b46e-8101acf22aae/IndianFinance%E2%80%94TaxationFrom1858To1879), [Wangxia](https://history.state.gov/milestones/1830-1860/china-1), [Naoroji](https://sourcebooks.web.fordham.edu/mod/1871britishrule.asp) and [Gupta](https://warwick.ac.uk/fac/soc/economics/research/centres/cage/manage/news/uw_cage_mag_spr_18_gupta.pdf). Checked the painting distinctions against [Japanese influence](https://www.metmuseum.org/essays/japonisme) and [African influence](https://www.metmuseum.org/essays/african-influences-in-modern-art). The cited [Cambridge account](https://specialcollections-blog.lib.cam.ac.uk/?p=23794) denied access. The alternative British Museum guide supports the circulation of casts for decipherment.
+- Checked P1 and P2 wording against [Morel, chapter 1](https://en.wikisource.org/wiki/The_Black_Man%27s_Burden/Chapter_1) and [the association's dated statement](https://dialogue-on-namibias-past.org/wp-content/uploads/2025/08/NTLA-2025-04-22-120-Years-Extermination-Order-New-negotiations-print.pdf). Checked P5 against the [punch bowl](https://www.metmuseum.org/art/collection/search/6799), [armchairs](https://www.ngv.vic.gov.au/explore/collection/work/117007/), [bedcover](https://www.metmuseum.org/art/collection/search/854573), Byker above and [Wees on colonial drinks](https://www.metmuseum.org/essays/coffee-tea-and-chocolate-in-early-colonial-america). Some collection records were available through indexed source text.
+- **Assessment teaching and answer exposure.** Checked the following against the actual packet, map labels, oral introduction, earlier source sheets and held products. The teacher keys remain private.
+
+| Item | Teaching located | Answer exposure and judgment |
+|---|---|---|
+| 1 | `d027.md:43,53,61`, `sources-27.md:16-22` | The sitting supplies neither completed causal path. |
+| 2 | `u03-2.md:99-103`, `sources-28.md:20-24`, `d029.md:36` | Student outlines omit target names and rulers. Day 28's plan and piece are available, but its day page is absent. |
+| 3 | `d029.md:46-48`, `d030.md:41,61` | Students classify examples from their own answers. |
+| 3a | `d029.md:46-48` | Strategic access was taught. The unprofitable-port application is withheld. |
+| 3b | `d029.md:56,64-66`, `sources-29.md:14-21` | Coercion, net receipts, lending, equipment investment and aggregate limits have teaching. No completed answer in the packet. |
+| 3c | `d029.md:50-52`, `sources-29.md:32-34` | Both institutional histories and the named response were taught. No completed comparison is supplied. |
+| 4 | `d030.md:41-55,61-63` | The invented official supplies the argument to diagnose. The two diagnoses remain the student's work. |
+| 5 | `d032.md:59-61`, `d033.md:39,55-57`, `d036.md:55-63` | P3 and P4 give evidence. Their comparative political and economic explanation remains open. |
+| 5A | `d031.md:40-58`, `sources-31.md:12-26` | The later fiscal and treaty details require a new comparison. Earlier annotations are covered. |
+| 6, including 6a and 6b | `d034.md:40-42,58`, `sources-34.md:12-14` | P5 supplies new objects and food records. Household consequences, transmission and inequality require synthesis. |
+| 6c | `d034.md:46-50`, `sources-34.md:16-24` | C1 and C2 supply acquisition and access evidence without the complete scholarly explanation. |
+| 6d | `d034.md:46-50,62` | The catalog entry gives a new provenance case. Audience, authority and consent still require interpretation. |
+| 6e | `d034.md:56-58`, `sources-34.md:29-31`, `d035.md:35` | C3 gives the artists and formal evidence. Movement names are withheld. |
+| 7 | `d033.md:41,49-55`, `d036.md:49-63` | P1 through P3 and the spoken context supply circumstances. Neither causal explanation nor the comparison limit is supplied. |
+| 8 | `d035.md:41-61`, `d033.md:49-53` | The stem directs attention to agency, but students must explain selection, intervention and an independent check. No complete answer is provided. |
+
+- The invented map means and contrasts calculate correctly. Geography remains feedback only here.
+- No personal disclosure, reenactment or graphic image is required. This was a contributor content read, not the separate sensitivity review, blind key read or rendered-image review.
+- No substantive historical finding rests on memory. The estimated paper-handling rate is my untested classroom estimate. The section identifies its anticipated errors as memory-based.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:world-history-ii:3.5": {"courses/world-history-ii/u03-5/argument.md": "4d0a95bacd258d3c", "courses/world-history-ii/u03-5/e36.md": "473d54d6f4d957f6", "courses/world-history-ii/u03-5/e37.md": "0304df13130bd833", "courses/world-history-ii/u03-5/e39.md": "41ecce36734de7e4", "courses/world-history-ii/u03-5/key-guide.md": "4663e6d56fbdeca7", "courses/world-history-ii/u03-5/key-maps.md": "ca1e2ec8980aa37b", "courses/world-history-ii/u03-5/maps-38.md": "7c830381c758c327", "courses/world-history-ii/u03-5/opener.md": "c40f37bdf03b02fe", "courses/world-history-ii/u03-5/sources-36.md": "8f881a21f2c4ca7a", "courses/world-history-ii/u03-5/sources-38.md": "81f28e2f973511e6", "courses/world-history-ii/u03-5/sources-39.md": "eaac0d24ce0f0619", "docs/courses/world-history-ii/u03-5.md": "9f3d400cd70fe0b6"}} -->

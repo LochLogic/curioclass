@@ -40,6 +40,7 @@ ORDER = ['Social Studies', 'Science', 'English Language Arts', 'Math']   # build
 SHORT = {'English Language Arts': 'ELA', 'Social Studies': 'Social studies'}
 GRADES = ['K'] + [str(i) for i in range(1, 13)]
 EST_DAYS, EST_UNITS = 150, 16
+ARTS_UNITS = 5          # arts courses hold 4 to 6 units until a frame says (docs/courses/arts/PROGRAM.md); a set holds 8
 CODE = {'todo': '.', 'active': 'a', 'done': 'd', 'earlier': 'e'}
 
 def slug(t): return re.sub(r'[^a-z0-9]+', '-', t.lower()).strip('-')
@@ -79,7 +80,11 @@ for _n in ORDER:
 def fid(c): return c['course']   # the course id from data/plans/course-list.csv
 def units_of(c):
     f = frames.get(fid(c), (None, None))[0]
-    return (f, False) if f else ((c['units_total'], False) if c.get('units_total') else (EST_UNITS, True))
+    return (f, False) if f else ((c['units_total'], False) if c.get('units_total') else (est_units(c), True))
+def est_units(c): return (8 if c.get('offer') == 'optional' else ARTS_UNITS) if c.get('lessons') else EST_UNITS
+def est_days(c):
+    """The planned lesson count of course-list.csv where the owner has set one (arts), else the flat estimate."""
+    return int(c.get('lessons') or EST_DAYS)
 def day_rows(c):
     """The course's real day count: the rows of data/plans/<course>/days.csv (the scope and sequence's day list), or None."""
     p_ = os.path.join(ROOT, 'data', 'plans', fid(c), 'days.csv')
@@ -93,7 +98,7 @@ def days_of(c):
     if day_rows(c):
         return day_rows(c), False
     f = frames.get(fid(c), (None, None))[1]
-    return (f, False) if f else ((c['days_total'], False) if c.get('days_total') else (EST_DAYS, True))
+    return (f, False) if f else ((c['days_total'], False) if c.get('days_total') else (est_days(c), True))
 
 def core(name): return [c for c in subj[name]['courses'] if c.get('core')]
 def courses(name): return subj[name]['courses']
@@ -113,6 +118,20 @@ electives = [c for n in SUBJ_ORDER for c in courses(n) if not c.get('core')]
 others = [s_ for s_ in CS['subjects'] if s_['name'] not in SUBJ_ORDER]
 AFTER = ([('core-electives', 'Core electives', electives, False)] if electives else []) + \
         [(slug(s_['name']), s_['name'] + (' (shelved)' if s_['name'] == 'World Languages' else ''), s_['courses'], True) for s_ in others]
+ARTS = 'arts-and-music'
+STRANDS = {'mu': 'Music', 'va': 'Visual Art', 'th': 'Theater', 'da': 'Dance', 'ma': 'Media Arts'}
+def groups(i, t, cs):
+    """[(lane title, courses)]: a subject's courses in one lane. Arts and Music is shown in four, so the optional sets
+    never read as part of the K to 5 program; an add-on says so in its name."""
+    if i != ARTS:
+        return [(t, cs)]
+    def where(c):
+        g = c['grade'].upper().replace('K', '0')
+        return 1 if c.get('offer') == 'optional' else 0 if g in '012345' else 2 if g in '678' else 3
+    cs = [dict(c, title=c['title'] + (' (add-on)' if c.get('offer') == 'add-on' else '')) for c in cs]
+    return [(t + ', ' + w, [c for c in cs if where(c) == k])
+            for k, w in enumerate(('K to 5', 'optional sets', 'grades 6 to 8', 'high school')) if any(where(c) == k for c in cs)]
+AFTER_ROWS = [(i, t2, cs2) for i, t, cs, pre in AFTER for t2, cs2 in groups(i, t, cs)]
 def sname(n): return SHORT.get(n, n)
 
 def prog_default(name, g):
@@ -138,6 +157,17 @@ def grade_closed(c):
     """A grade closes when its sample read is filed (COURSE-RUN stage 6: two fresh readers, 10 days)."""
     return close_state(c) == 'd'
 _CLOSE_FAIL = re.compile(r'\*\*[^*]*\b(?:FAIL|[Hh]old|[Rr]evise|[Rr]evisions needed|need repair)\b|\b(?:[Oo]ne|[Tt]wo|[Tt]hree|[Ff]our|[Ff]ive|[Ss]ix|[Ss]even|[Ee]ight|[1-9]\d*) (?:firm|FIRM) findings?\b')
+def closed_on(k):
+    """The report of a grade close whose two sample readers handed back inside the close itself, not in ladder-sample
+    files (ELA 6, 2026-12-24): it counts only when the close's report and its pass-marks.csv row carry the same date."""
+    with io.open(os.path.join(ROOT, 'data', 'plans', 'pass-marks.csv'), encoding='utf-8') as f_:
+        for r_ in reversed(list(csv.DictReader(f_))):
+            p_ = 'docs/reviews/%s/grade-close-%s.md' % (k, r_['date'])
+            if r_['course'] == k and os.path.exists(os.path.join(ROOT, *p_.split('/'))):
+                return p_
+    return ''
+
+
 def close_state(c):
     """A grade close's cell. A sample read on file is not a pass (2026-12-23: seven core grades showed green on reads that
     said FAIL, revise or firm findings): f while either reader of the latest sample says so in its opening lines, until a pass-marks.csv
@@ -145,6 +175,8 @@ def close_state(c):
     k = fid(c)
     fs = reviews('ladder-sample-%s-[a-z]-*.md' % k, k)
     if not any(re.search(r'-a-\d{4}-\d\d-\d\d\.md$', f) for f in fs):
+        if closed_on(k):
+            return 'd'
         return 'a' if day_files(c) else '.'
     day = lambda f: f[-13:-3]
     last = max(day(f) for f in fs)
@@ -169,8 +201,8 @@ stage('pre', '1. Pre-work', 'Once per subject: the standard in our own words, th
 
 # 2. Progression
 # A subject outside the core four gets one cell per course's slice of its progression (2026-12-02, Lemay: a cell is
-# what one read stamps, no finer and no coarser): a course chain subject's slice node (prog:<subject>:<band>:<strand>,
-# Arts and Music), else the course's grade or band, green once every grade in it holds its stamp. A subject whose
+# what one read stamps, no finer and no coarser): Arts and Music has one a strand (prog:arts-and-music:mu), else the
+# course's grade or band, green once every grade in it holds its stamp. A subject whose
 # courses name no rows keeps one cell for the whole progression.
 _ROWS = {r['id']: r.get('rows') or '' for r in csv.DictReader(io.open(os.path.join(ROOT, 'data', 'plans', 'course-list.csv'), encoding='utf-8'))}
 WORST = 'ftprcwqh'
@@ -184,6 +216,10 @@ def prog_slices(i, t, cs):
     """[node, label, state] per progression slice of subject i's courses, in course order. Courses that share a slice
     (Health and PE: one read stamps both files' grade rows) share its cell, labelled by the band."""
     import chain
+    if i == ARTS:          # under way once the strand has rows in the progression
+        with io.open(os.path.join(ROOT, 'data', 'progressions', 'arts.csv'), encoding='utf-8') as f_:
+            begun = {r_['strand'] for r_ in csv.DictReader(f_)}
+        return [N(f'prog:{i}:{s_}', STRANDS[s_], 'a' if s_ in begun else '.') for s_ in chain.ARTS_STRANDS]
     order, by = [], {}
     for c in cs:
         want = dict(kv.split(':', 1) for kv in _ROWS.get(fid(c), '').split('&') if ':' in kv)
@@ -191,10 +227,7 @@ def prog_slices(i, t, cs):
         if not gs:
             continue
         band = chain.band_of(gs)
-        if want.get('strand') and chain.is_chain_subject(i):
-            nid = f'prog:{i}:{band}:{want["strand"]}'
-        else:
-            nid = f'prog:{i}:{gs[0]}' if len(gs) == 1 else f'progband:{i}:{band}'
+        nid = f'prog:{i}:{gs[0]}' if len(gs) == 1 else f'progband:{i}:{band}'
         if nid not in by:
             order.append(nid); by[nid] = (gs, [])
         by[nid][1].append(c['title'])
@@ -225,9 +258,10 @@ lanes3.append(dict(title='Checks', nodes=[N('b1:review', 'Whole-structure review
                                           N('b1:pages', 'Course pages from the frames'), N('baseline1', 'Baseline 1: frames reviewed')]))
 lanes3.append(dict(title='Gate: owner approves the baseline', nodes=[N(f'gate3:{slug(n)}', sname(n)) for n in SUBJ_ORDER]))
 for i, t, cs, pre in AFTER:
-    lanes3.append(dict(title=t + ' frames', faint=True, nodes=[N(f'frame:{fid(c)}', c['title'], frame_default(c)) for c in cs]))
-    lanes3.append(dict(title=t + ' scopes and sequences', faint=True, nodes=[N(f'ss:{fid(c)}', c['title']) for c in cs]
-                       + [N(f'ss-review:{i}', 'Review')]))
+    for t2, cs2 in groups(i, t, cs):
+        lanes3.append(dict(title=t2 + ' frames', faint=True, nodes=[N(f'frame:{fid(c)}', c['title'], frame_default(c)) for c in cs2]))
+        lanes3.append(dict(title=t2 + ' scopes and sequences', faint=True, nodes=[N(f'ss:{fid(c)}', c['title']) for c in cs2]))
+    lanes3[-1]['nodes'].append(N(f'ss-review:{i}', 'Review'))
     lanes3.append(dict(title=t + ': gate', faint=True, nodes=[N(f'gate3:{i}', 'Owner approves the baseline')]))
 stage('frames', '3. Course frames, then scopes and sequences', 'Per course, grades in order, pilot course first. A frame holds the owned skills, dose, session count, units and source map; the scope and sequence holds every day in order, the checks and the calendar fit.', lanes3)
 
@@ -271,7 +305,7 @@ for n in SUBJ_ORDER:
     lanes4.append(dict(title=sname(n), group=True, rows=unit_lanes))
 # No subject-wide units review or stage 4 gate (Lemay, 2026-12-18): each unit plan's own final read is the gate, and
 # its read checks what the grade below teaches (docs/pipeline/kits/unit-read.md, item 7).
-for i, t, cs, pre in AFTER:
+for i, t, cs in AFTER_ROWS:
     urows = []
     for c in cs:
         tot, est = units_of(c)
@@ -352,7 +386,7 @@ for n in SUBJ_ORDER:
     for c in core(n):
         cells, est = section_cells(c)
         srows.append(dict(title=c['title'], k=fid(c), group=sname(n), est=est, cells=cells, secs=SECS.get(fid(c), [])))
-for i, t, cs, pre in AFTER:
+for i, t, cs in AFTER_ROWS:
     for c in cs:
         if day_rows(c):            # its scope and sequence has split the days into sections: draw the real ones
             cells, est = section_cells(c)
@@ -383,7 +417,7 @@ for n in SUBJ_ORDER:
         rows.append(dict(title=c['title'], k=fid(c), group=sname(n), est=est, cells=cells))
         cl.append(N(f'close:{fid(c)}', c['title'], close_state(c)))
     close_lanes.append(dict(title=sname(n) + ': grade close', nodes=cl))
-for i, t, cs, pre in AFTER:
+for i, t, cs in AFTER_ROWS:
     for c in cs:
         n_days, est = days_of(c)
         have = day_files(c)
@@ -392,7 +426,7 @@ for i, t, cs, pre in AFTER:
     # every course closes its grade, so the top-level count covers all of them (2026-12-10, Lemay: a true top-level status)
     close_lanes.append(dict(title=t + ': grade close', faint=True, nodes=[N(f'close:{fid(c)}', c['title'], close_state(c)) for c in cs]))
 bands.append(dict(type='rows', id='days', title='6. Days',
-                  sub='Per grade, in order, 4 to 6 days a job, each job waiting until its ledger rows are written. A written day is under way until its grade closes: a cleanup job, then a sample read of 10 days by two fresh readers. Faint rows are the other subjects, at about %d days a course until each frame sets its count.' % EST_DAYS,
+                  sub='Per grade, in order, 4 to 6 days a job, each job waiting until its ledger rows are written. A written day is under way until its grade closes: a cleanup job, then a sample read of 10 days by two fresh readers. Faint rows are the other subjects, at about %d days a course (arts courses at their planned lesson counts) until each frame sets its count.' % EST_DAYS,
                   lanes=close_lanes, rows=rows))
 
 # 7. Course finish: per course, the checks read as one assessment plan, a coherence pass, English learner supports,
@@ -400,7 +434,7 @@ bands.append(dict(type='rows', id='days', title='6. Days',
 # owner sign-off. Tools are drawn here as dots, one a tool, lit when live.
 lanes7 = [dict(title=sname(n), nodes=[N(f'finish:{fid(c)}', c['title']) for c in core(n)] + [N(f'continuity:{slug(n)}', 'Continuity pass')])
           for n in SUBJ_ORDER]
-lanes7 += [dict(title=t, faint=True, nodes=[N(f'finish:{fid(c)}', c['title']) for c in cs]) for i, t, cs, pre in AFTER]
+lanes7 += [dict(title=t, faint=True, nodes=[N(f'finish:{fid(c)}', c['title']) for c in cs]) for i, t, cs in AFTER_ROWS]
 tool_rows = []
 for n in SUBJ_ORDER:
     r = summ[n]
@@ -640,6 +674,8 @@ for s_ in CS['subjects']:          # a grade close opens its latest sample read
         _f = sorted(reviews('ladder-sample-%s-a-*.md' % fid(c_), fid(c_)), key=lambda f: f[-13:])
         if _f:
             flinks['close:' + fid(c_)] = ['The sample read', os.path.relpath(_f[-1], ROOT)]
+        elif closed_on(fid(c_)):
+            flinks['close:' + fid(c_)] = ['The grade close', closed_on(fid(c_))]
 _latest = stamp.latest()
 for b_ in bands:
     for n_, s_ in _cell_ids(b_):

@@ -12,8 +12,8 @@ change (Lemay, 2026-12-02; the test runs on Arts and Music only).
     python -X utf8 scripts/chain.py issues [--apply]             mirror the tree on GitHub issues (the chain workflow)
     python -X utf8 scripts/chain.py --self-test
 
-The tree of one course (`tree()`): its progression slice (prog:<subject>:<band>:<strand>, the course's rows of the
-subject's progression) -> frame -> scope and sequence (scope-and-sequence.md and days.csv) -> each unit plan (sNN.md)
+The tree of one course (`tree()`): its progression rows (prog:<subject>:<grade or band>; in arts its strand or strands,
+prog:arts-and-music:mu) -> frame -> scope and sequence (scope-and-sequence.md and days.csv) -> each unit plan (sNN.md)
 -> each section (section:<course>:<n.m>: the section plan uNN-M.md and the pieces in its folder) -> each day. Course
 check days (stretch C) hang from the scope and sequence.
 
@@ -64,7 +64,9 @@ CHAIN = {'arts': 'arts-and-music', 'math': 'math', 'science': 'science', 'social
 # core ones (Lemay, 2026-12-08: the open issue workflow covers all work outside math, science, ELA and social studies;
 # Arts and Music was the test). World languages stay shelved. Outside arts a course hangs from the grade nodes of its
 # subject's progression (prog:<slug>:<grade>); a course over several grades hangs from a band node
-# (prog:<slug>:<first>-<last>) that is green only while every grade in it is green.
+# (prog:<slug>:<first>-<last>) that is green only while every grade in it is green. An arts course hangs from its strand
+# (prog:arts-and-music:mu, 2026-12-29: a strand is read whole, kindergarten to high school); a course of two strands or
+# more hangs from a node that joins them (prog:arts-and-music:va+ma) and is green only while each of them is.
 ON = {'arts', 'computer-science', 'health-pe', 'library', 'sel', 'eld', 'cte'}
 LAYER_NAMES = (('prog', 'Progression'), ('frame', 'Course frame'), ('ss', 'Scope and sequence'),
                ('unit', 'Unit plans'), ('section', 'Sections'), ('day', 'Days'))
@@ -105,33 +107,44 @@ def is_chain_subject(slug):
 def in_chain(node):
     p = node.split(':')
     if p[0] == 'prog':
-        if len(p) == 4:
-            return p[1] == CHAIN['arts'] and is_chain_subject(p[1])
-        return len(p) == 3 and p[1] != CHAIN['arts'] and is_chain_subject(p[1])
+        if p[1:2] == [CHAIN['arts']]:     # not the slice nodes of the courses retired on 2026-12-29 (prog:...:K-2:mu)
+            return len(p) == 3 and is_chain_subject(p[1]) and set(p[2].split('+')) <= set(ARTS_STRANDS)
+        return len(p) == 3 and is_chain_subject(p[1])
     return len(p) >= 2 and is_chain(p[1])
 
 
 def is_band(node):
-    """A band node outside arts (prog:<slug>:K-2): no stamp of its own, green while every grade node in it is."""
+    """A node with no stamp of its own, green while every node in it is: a band of grades (prog:<slug>:K-2), or in arts
+    the strands of one course (prog:arts-and-music:va+ma)."""
     p = node.split(':')
-    return p[0] == 'prog' and len(p) == 3 and p[1] != CHAIN['arts'] and '-' in p[2]
+    return p[0] == 'prog' and len(p) == 3 and ('+' if p[1] == CHAIN['arts'] else '-') in p[2]
 
 
 def members(node):
-    """The grade nodes of a band node; the node itself otherwise."""
+    """The grade (in arts, strand) nodes of a band node; the node itself otherwise."""
     if not is_band(node):
         return [node]
     slug, band = node.split(':')[1:]
+    if slug == CHAIN['arts']:
+        return ['prog:%s:%s' % (slug, s) for s in band.split('+')]
     return ['prog:%s:%s' % (slug, g) for g in _band_grades(slug, band)]
 
 
 def _course_filter(course):
-    """('K-2', ['K', '1', '2'], 'mu') from the course list's rows column (grade:K|1|2&strand:mu). A course named by
-    a skill prefix (prefix:alg1-) takes its grade from the grade column."""
+    """('K-2', ['K', '1', '2']) from the course list's rows column (grade:K|1|2). A course named by a skill prefix
+    (prefix:alg1-) or placed step by step (arts, placed:) takes its grade from the grade column."""
     r = _meta()[course]
     want = dict(kv.split(':', 1) for kv in r['rows'].split('&') if ':' in kv)
     gs = (want.get('grade') or r['grade']).split('|')
-    return band_of(gs), gs, want.get('strand', '')
+    return band_of(gs), gs
+
+
+ARTS_STRANDS = ('mu', 'va', 'th', 'da', 'ma')
+
+
+def strands(course):
+    """An arts course's strands, from the course list's `strand` column (known before its frame or its rows are)."""
+    return [s for s in (_meta()[course].get('strand') or '').split('|') if s]
 
 
 def band_of(grades):
@@ -146,32 +159,9 @@ def _band_grades(slug, band):
     return gs[gs.index(a):gs.index(b) + 1] if a in gs and b in gs else []
 
 
-def slice_files(slug, band, strand):
-    gs = _band_grades(slug, band)
-    if not gs:
-        return []
-    return ['data/progressions/%s.csv#grade=%s&strand=%s' % (f, '|'.join(gs), strand)
-            for f in stamp.PROG_FILES.get(slug, (slug,))]
-
-
-def slices_for_band(slug, grades):
-    """The chain slice nodes a grade-band progression read covers (every course of the subject on exactly that band)."""
-    if not is_chain_subject(slug):
-        return []
-    out = []
-    for c in chain_courses():
-        b, gs, st = _course_filter(c)
-        if gs == list(grades) and st:
-            n = 'prog:%s:%s:%s' % (slug, b, st)
-            if n not in out:
-                out.append(n)
-    return out
-
-
 def prog_node(course):
-    b, _, st = _course_filter(course)
     slug = CHAIN[_meta()[course]['subject']]
-    return 'prog:%s:%s:%s' % (slug, b, st) if slug == CHAIN['arts'] else 'prog:%s:%s' % (slug, b)
+    return 'prog:%s:%s' % (slug, '+'.join(strands(course)) if slug == CHAIN['arts'] else _course_filter(course)[0])
 
 
 def _sec_dir(sec):
@@ -879,10 +869,8 @@ def delta_info(node):
 
 def full_line(node):
     p = node.split(':')
-    if p[0] == 'prog' and len(p) == 3:
-        return 'prog %s %s' % (p[1], p[2])
     if p[0] == 'prog':
-        return 'prog %s %s %s' % (p[1], ','.join(_band_grades(p[1], p[2])), p[3])
+        return 'prog %s %s' % (p[1], p[2])
     if p[0] in ('frame', 'ss'):
         return 'scope %s' % p[1]
     if p[0] == 'unit':
@@ -896,6 +884,8 @@ def next_line(node):
     """The cheapest read that can turn an open node green, or None when there is nothing to read yet."""
     if not all(stamp._path(f).exists() for f in stamp.files_of(node)) or not stamp.files_of(node):
         return None
+    if node.startswith('prog:') and not any('\n' in text_now(f).strip() for f in stamp.files_of(node)):
+        return None                         # the file holds its header and none of these rows yet
     s = stamp.state(node)
     r = stamp.latest().get(node)
     if s == 'changed' and regreen(node, dry=True)[0]:
@@ -1002,6 +992,13 @@ def _csv_nodes(path, course, base_root):
     return out
 
 
+def _covered(node, filed):
+    """True when node has a filed final read. A joined node (a grade band, or the strands of one arts course) carries no
+    stamp of its own, so every node in it must have one."""
+    ms = members(node)
+    return bool(ms) and all(m in filed for m in ms)
+
+
 def lock(base, head='HEAD'):
     """[(path, node, the first node above it that is not green on the base)] for every change that the lock refuses."""
     names = _git('diff', '--name-only', '%s...%s' % (base, head)).decode().split()
@@ -1028,7 +1025,7 @@ def lock(base, head='HEAD'):
                 base_green = {a for a in base_green if green(a)}
             reset()
             filed = _filed_final(base, head) | _final_on(base)
-            bad = [b for b in bad if not all(green(a) and (a in base_green or a in filed) for a in b[3])]
+            bad = [b for b in bad if not all(green(a) and (a in base_green or _covered(a, filed)) for a in b[3])]
         return [b[:3] for b in bad], len(touched)
     finally:
         _git('worktree', 'remove', '--force', t)
@@ -1213,7 +1210,9 @@ LABELS = {'chain': ('5319e7', 'Course chain: a course layer (every subject outsi
           'chain: open': ('fbca04', 'The highest layer that is not green: work and reads happen here'),
           'chain: final read': ('1d76db', 'Contributor reads passed: waits for the trusted final read'),
           'chain: blocked': ('d4d4d4', 'Waits for a layer above to turn green'),
-          'chain: queued': ('c5def5', 'Workable, but waits for the grade below to finish this layer first')}
+          'chain: queued': ('c5def5', 'Workable, but waits for the grade below to finish this layer first'),
+          'arts': ('d93f0b', 'Arts and Music courses'),
+          'gemini: next': ('e99695', 'The next Arts and Music job for Gemini: take only issues with this label')}
 # The open issue workflow (Lemay, 2026-12-08). A layer issue is outside work (label outside-ok) only while it is the
 # course's open layer, the grade below in its family has finished that layer, and the kit is ready for it: the
 # subject's profile in data/kits/subjects.csv passes scripts/kit.py's checks for that layer and the subject's pilot
@@ -1271,16 +1270,19 @@ GRADE_WORDS = re.compile(r'-(kindergarten|grade-\d+|grades-[k0-9]+-to-\d+)$')
 
 
 def family(course):
-    """Courses whose layers go serially up through the grades (Lemay, 2026-12-08: lowest grade or band first): an
-    arts strand, else the course id without its grade words (health, physical-education, computer-science, ...)."""
+    """Courses whose layers go serially up through the grades (Lemay, 2026-12-08: lowest grade or band first): the
+    course id without its grade words (health, physical-education, computer-science, ...). In arts, a strand's kindergarten
+    to grade 8 courses; an optional set and a high school course wait for nothing (STANDARD.md: no course below is
+    needed), so each is its own family."""
     m = _meta()[course]
     if m['subject'] == 'arts':
-        return 'arts:' + _course_filter(course)[2]
+        alone = m.get('offer') or grade_rank(course) > 8
+        return 'arts:' + (course if alone else strands(course)[0])
     return GRADE_WORDS.sub('', course)
 
 
 def grade_rank(course):
-    g = _course_filter(course)[1][0].upper()
+    g = _course_filter(course)[1][0].split('-')[0].upper()      # 'k-2' and '9-12' rank by their first grade
     return -1 if g in ('PK', 'TK') else 0 if g == 'K' else int(g) if g.isdigit() else 99
 
 
@@ -1316,6 +1318,44 @@ def outside_ok(course, k, st, cache=None):
     return p is None or (p[0] == course and (_kit_subject(course), k) in kit.OUTSIDE_PILOTS)
 
 
+GEMINI_TRIES = 3      # failed reads in a row before a unit goes back to Claude
+
+
+def gemini_job(course, k, st, ns, cache=None):
+    """The one next job Gemini takes on an Arts and Music layer issue (Lemay, 2026-12-28): (what, the command that
+    prints its brief), or None when there is nothing for it to do now. Units go in order, so it is the unit of the
+    first section or day that is not green; one that waits for Claude's final read holds the units after it. A failed
+    read is fixed before it is read again; after GEMINI_TRIES failed reads in a row the unit waits for Claude."""
+    if k not in ('section', 'day') or _kit_subject(course) != 'arts' or not outside_ok(course, k, st, cache):
+        return None
+    n, s = next(((n, s) for n, s, _ in ns if s != 'green'), (None, None))
+    if s != 'open':
+        return None
+    num = n.split(':')[2]
+    if k == 'section':
+        unit, what = num.split('.')[0], 'section %s (unit %s)' % (num, num.split('.')[0])
+    else:
+        rows = csv.DictReader((stamp.ROOT / 'data/plans' / course / 'days.csv').open(encoding='utf-8'))
+        unit = next(r['stretch'] for r in rows if r['day'] == num)
+        what = 'every lesson of unit %s' % unit
+    if stamp.state(n) == 'failed':
+        mine = [r for r in stamp.rows() if r['node'] == n]
+        fails = next((i for i, r in enumerate(reversed(mine)) if (r.get('result') or 'pass') != 'fail'), len(mine))
+        if fails >= GEMINI_TRIES:
+            return None
+        role = 'fix'
+    else:
+        role = 'read' if next_line(n) else 'write'
+    return '%s %s' % (role, what), 'python -X utf8 scripts/kit.py brief %s %s %s %s' % (k, role, course, unit)
+
+
+def issue_labels(course, k, st, ns, cache=None):
+    """Every label an issue carries; issues() removes any other, so a label added by hand never lasts."""
+    return (['chain', 'chain: ' + st] + (['outside-ok'] if outside_ok(course, k, st, cache) else [])
+            + (['arts'] if _kit_subject(course) == 'arts' else [])
+            + (['gemini: next'] if gemini_job(course, k, st, ns, cache) else []))
+
+
 def _gh(*a, data=None):
     import time
     if '-X' in a and a[a.index('-X') + 1] != 'GET':
@@ -1341,6 +1381,10 @@ def _body(course, title, ln, row=None, cache=None):
             lines.append('| %s | %s | %d | %d |' % (n2, s2, sum(1 for x in ns2 if x[1] == 'green'), len(ns2)))
         return '\n'.join(lines + ['', mark])
     lines = ['%s of **%s**: **%s**.' % (name, title, st), '']
+    job = gemini_job(course, k, st, ns, cache)
+    if job:
+        lines += ['**Next job for Gemini: %s.** Print its brief with `%s`. Do only this job, then stop. A read is done '
+                  'in a new chat, never by the chat that wrote or fixed the section.' % job, '']
     if st == 'blocked':
         lines.append('Waits for the layer above to turn green.')
     elif st == 'queued':
@@ -1351,7 +1395,8 @@ def _body(course, title, ln, row=None, cache=None):
                      '"Course chain work"); nothing to do on this issue until then.')
     pilot = pilot_pending(course, k, cache) if st == 'open' and kit_brief(course, k) else None
     if st == 'open' and outside_ok(course, k, st, cache):
-        lines += ['**Outside work.** Take it by CONTRIBUTING.md, "Taking an issue" and "Course chain work". The brief '
+        lines += ['Take it by CONTRIBUTING.md, "Taking an issue" and "Course chain work".', ''] if job else [
+                  '**Outside work.** Take it by CONTRIBUTING.md, "Taking an issue" and "Course chain work". The brief '
                   'prints with `%s` (one unit or a few of this course).' % kit_brief(course, k), '']
     elif pilot and pilot[0] == course:
         lines += ['**Pilot.** This course proves the kit\'s %s brief for its subjects%s; the lead runs it, and the '
@@ -1416,12 +1461,13 @@ def issues(apply=False):
         ln = issue_layers(c, cache)
         live = any(x[2] in ('open', 'final read') for x in ln)
         want = [('%s:course' % c, 'Course chain: %s' % title, _body(c, title, ln),
-                 'green' if all(x[2] == 'green' for x in ln) else 'open' if live else 'queued')]
+                 'green' if all(x[2] == 'green' for x in ln) else 'open' if live else 'queued', [])]
         for row in ln:
-            want.append(('%s:%s' % (c, row[0]), '%s: %s' % (title, row[1].lower()), _body(c, title, ln, row, cache), row[2]))
+            want.append(('%s:%s' % (c, row[0]), '%s: %s' % (title, row[1].lower()), _body(c, title, ln, row, cache), row[2],
+                         row[3]))
         made = {}
-        for key, ttl, body, st in want:
-            labels = ['chain', 'chain: ' + st] + (['outside-ok'] if outside_ok(c, key.split(':')[1], st, cache) else [])
+        for key, ttl, body, st, ns in want:
+            labels = issue_labels(c, key.split(':')[1], st, ns, cache)
             i = have.get(key)
             lazy = not live if key.endswith(':course') else st in ('blocked', 'queued', 'green')
             if not i and lazy:
@@ -1491,8 +1537,25 @@ def self_test():
         (R / 'courses' / 'demo-k-2' / 'u01-1').mkdir(parents=True)
         (R / 'docs' / 'reviews' / 'r.md').write_text('ok\n', encoding='utf-8')
         (R / 'data' / 'plans' / 'course-list.csv').write_text(
-            'id,title,subject,grade,core,catalog_id,catalog_key,rows,term,weeks,pins,legacy_plan_id,status\n'
-            'demo-k-2,"Demo, K to 2",arts,k-2,,x,x,grade:K|1|2&strand:mu,year,,,,active\n', encoding='utf-8')
+            'id,title,subject,grade,core,catalog_id,catalog_key,rows,term,weeks,pins,legacy_plan_id,status,strand,offer\n'
+            'demo-k-2,"Demo, K to 2",arts,k-2,,x,x,placed:demo-k-2,year,,,,active,mu,\n'
+            'demo-grade-3,Demo 3,arts,3,,x,x,,year,,,,active,mu,\n'
+            'demo-hs,Demo high school,arts,9-12,,x,x,,fall,,,,active,mu,\n'
+            'demo-extra,Demo set,arts,k-2,,x,x,,year,,,,active,va|ma,optional\n', encoding='utf-8')
+        (R / 'data' / 'progressions' / 'arts.csv').write_text('strand,grade,skill_id,notes\n', encoding='utf-8')
+        with at_root(t):                       # new courses, no rows and no frame yet: open at the top, nothing to read
+            assert prog_node('demo-grade-3') == 'prog:arts-and-music:mu' and tree('demo-grade-3')[1][0] == 'frame:demo-grade-3'
+            assert queue() == [] and chain_state('frame:demo-grade-3') == 'blocked'
+            assert family('demo-k-2') == family('demo-grade-3') == 'arts:mu' and family('demo-hs') == 'arts:demo-hs'
+            assert family('demo-extra') == 'arts:demo-extra' and grade_rank('demo-k-2') < grade_rank('demo-grade-3')
+            two = prog_node('demo-extra')          # a course of two strands waits for both
+            assert two == 'prog:arts-and-music:va+ma' and is_band(two) and in_chain(two)
+            assert members(two) == ['prog:arts-and-music:va', 'prog:arts-and-music:ma']
+            # the lock: a joined node counts as read only when every strand in it has its own filed final read
+            va, ma = members(two)
+            assert _covered(two, {va, ma}) and not _covered(two, {va}) and not _covered(two, {two})
+            assert _covered(va, {va}) and not _covered(va, {ma, two})
+            assert not in_chain('prog:arts-and-music:K-2:mu')          # a retired slice node stays history
         (R / 'data' / 'progressions' / 'arts.csv').write_text(
             'strand,grade,skill_id,notes\nmu,K,a,sing\nmu,1,b,clap\nmu,2,d,hum\nva,K,c,draw\n', encoding='utf-8')
         (R / 'data' / 'plans' / 'demo-k-2' / 'days.csv').write_text(
@@ -1510,19 +1573,19 @@ def self_test():
             global _vocab
             _vocab = set()
             pn = prog_node('demo-k-2')
-            assert pn == 'prog:arts-and-music:K-2:mu', pn
-            assert stamp.files_of(pn) == ['data/progressions/arts.csv#grade=K|1|2&strand=mu']
+            assert pn == 'prog:arts-and-music:mu', pn
+            assert stamp.files_of(pn) == ['data/progressions/arts.csv#strand=mu']
             assert stamp.files_of('ss:demo-k-2')[1] == stamp.days_spec('demo-k-2')
             assert stamp.files_of('section:demo-k-2:1.1') == ['docs/courses/demo-k-2/u01-1.md',
                                                                'courses/demo-k-2/u01-1/card.md']
             assert parent_of('day:demo-k-2:1') == 'section:demo-k-2:1.1' and parent_of('day:demo-k-2:3') == 'ss:demo-k-2'
             assert chain_state(pn) == 'open' and chain_state('frame:demo-k-2') == 'blocked'
-            assert queue()[0] == 'prog arts-and-music K,1,2 mu'
-            assert pn in stamp.line_nodes('prog arts-and-music K,1,2')[0]
+            assert queue() == ['prog arts-and-music mu', 'prog arts-and-music va'], queue()   # no media row yet
+            assert stamp.line_nodes('prog arts-and-music mu')[0] == [pn]
             stamp.add(pn, 'docs/reviews/r.md', 'contributor')                    # a contributor's read: ready, not green
             reset()
             assert chain_state(pn) == 'ready' and chain_state('frame:demo-k-2') == 'blocked'
-            assert queue() == [] and queue(final=True) == ['prog arts-and-music K,1,2 mu']
+            assert queue() == ['prog arts-and-music va'] and queue(final=True) == ['prog arts-and-music mu']
             assert stamp._letter(pn) == 'q'
             assert carry(pn, 'test')[0] and green(pn) and not carry(pn, 'again')[0]
             for n in (pn, 'frame:demo-k-2', 'ss:demo-k-2', 'unit:demo-k-2:1', 'section:demo-k-2:1.1', 'day:demo-k-2:1'):
@@ -1572,7 +1635,11 @@ def self_test():
             assert green('ss:demo-k-2')
             dcsv.write_text(keep_days, encoding='utf-8')
             reset()
-            # a va row changes: the music slice does not move
+            # a course of two strands: its frame opens only when both strands are green
+            stamp.add('prog:arts-and-music:va', 'docs/reviews/r.md', 'tester', trust='final')
+            reset()
+            assert chain_state('frame:demo-extra') == 'blocked' and not green(prog_node('demo-extra'))
+            # a va row changes: the music strand does not move
             (R / 'data' / 'progressions' / 'arts.csv').write_text(
                 'strand,grade,skill_id,notes\nmu,K,a,sing\nmu,1,b,clap\nmu,2,d,hum\nva,K,c,paint\n', encoding='utf-8')
             reset()
@@ -1641,7 +1708,10 @@ def self_test():
             ls = layers('demo-k-2')
             assert [x[2] for x in ls] == ['green', 'green', 'green', 'green', 'open', 'open'], [x[2] for x in ls]
             assert [x[2] for x in issue_layers('demo-k-2')] == ['green'] * 4 + ['open', 'blocked']
-            assert issues(apply=False) == ['create demo-k-2:course (open)', 'create demo-k-2:section (open)']
+            assert sorted(issues(apply=False)) == sorted(
+                ['create demo-k-2:course (open)', 'create demo-k-2:section (open)', 'create demo-grade-3:course (open)',
+                 'create demo-grade-3:frame (open)', 'create demo-hs:course (open)', 'create demo-hs:frame (open)',
+                 'create demo-extra:course (open)', 'create demo-extra:prog (open)']), issues(apply=False)
             # trusted final reads: a final pass row needs a trusted commit; a contributor row or a re-green does not
             yes, no = (lambda sha: (True, '')), (lambda sha: (False, 'a contributor'))
             assert trust_check(base, trusted=no) == []                          # this PR added no stamp row

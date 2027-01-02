@@ -57,3 +57,160 @@ from_day,to_day,what,where,minutes,error,note
 26,28,Edited episode and notes,revision,10,,Revise from written feedback before submitting the episode and trail.
 12,13,Third group for day 12,own,5,U,"Separate five minutes after the second group if needed. Take the remaining W, X or U repair."
 30,31,s01-P30-2 s01-P30-3,warm-up,0,,Return the two unmarked products with the six observations inside the five-minute assessment return. Use one priority cue.
+31,32,s02-X31,warm-up,5,A,Private return and one common repair. A AA
+31,32,Small group from day 31,own,5,AA,"Only for a smaller or separate priority, or a reader's second need. A AA"
+32,33,s02-X32,warm-up,5,A,Private return and one priority. Give Z first place if more than a third accept the claim on authority. A B Z
+32,33,Small group from day 32,own,5,B,"First five annotation minutes for a smaller or separate priority, or a reader's second need. A B Z"
+33,34,s02-X33,warm-up,5,C,Private return and one common repair. C AA
+33,34,Small group from day 33,own,5,AA,"Only for a smaller or separate priority, or a reader's second need. C AA"
+34,35,s02-X34,warm-up,5,D,"Private return. Repair a common gap in the general rule or specific job. For two needs, test the subject and predicate and explain the clause first. D"
+34,35,Small group from day 34,own,5,D,Repair a smaller gap in a general rule or specific job. Include readers with two needs for their second repair. Bracket the place phrase and explain how phrases work and what this one locates. D
+35,36,s02-X35,warm-up,5,C,Private return and one common repair. C P
+35,36,Small group from day 35,own,5,P,Only for a smaller or separate priority. Each reader takes one route. C P
+36,37,s02-X36,warm-up,5,Q,Private return and one common repair. Q P
+36,37,Small group from day 36,own,5,P,Only for a smaller or separate priority. Each reader takes one route. Q P
+37,38,s02-X37,warm-up,5,N,Private return and one common repair. N
+37,38,Small group from day 37,own,5,N,Only for a smaller or separate priority. Each reader takes one route. N
+38,39,s02-X38,warm-up,5,O,Private return and one common repair. O R N
+38,39,Small group from day 38,own,5,N,Only for a smaller or separate priority. Each reader takes one route. O R N
+39,40,s02-X39,warm-up,5,P,Private return and one common repair. P
+39,40,Small group from day 39,own,5,P,Only for a smaller or separate priority. Each reader takes one route. P
+40,41,s02-X40,warm-up,5,E,Private return and one common repair. E After the fold return E40 with separate film and graph cues on day 42 and repair the connector in this slot.
+40,41,Small group from day 40,own,5,E,Only for a smaller or separate priority. Each reader takes one route. E After the fold use the first five minutes of day 42 reading instead.
+41,42,s02-X41,warm-up,5,P,Private return and one common repair. P No E41 after the fold. Use this slot for E40.
+41,42,Small group from day 41,own,5,P,Only for a smaller or separate priority. Each reader takes one route. P After the fold use this slot for the day 40 group instead.
+42,44,s02-X42,Groups,0,F,Return with the check. Use the sentence group for the retry. F G
+42,44,discussion notes,Groups,2,Y,Return privately with the check. W restate the role and rehearse turn order. X write a probe tied to the last claim. Y reconsider the claim using a partner's detail. Save the revised record for day 52.
+43,44,s02-A1 s02-A2 s02-A3 s02-A4 s02-A5,Groups,3,,Use two minutes for private priority selection from day 43 and topic retrieval. Check reading or sentence routes for one minute.
+44,45,s02-X44,warm-up,5,,Coach one priority during scene planning. Other writers with misses apply their own written cue independently to a planning line. Recheck the corresponding move in the draft or margin. A B C AA D E F G P
+53,56,s02-A6 s02-A7 s02-A8 s02-A9 s02-A10 s02-A11 s02-A12 s02-A13 s02-A14 s02-A15 s02-A16 s02-A17 s02-A18 s02-A19 s02-A20 s02-A21,Groups,5,,One combined private folder return with E52 and the other checks. Select one priority.
+54,56,s02-A22 s02-A23 s02-A24 s02-A25 s02-A26,Groups,0,,One combined private folder return with E52 and the other checks. Select one priority.
+55,56,s02-A27 s02-A28 s02-A29 s02-A30 s02-A31,Groups,0,,One combined private folder return with E52 and the other checks. Select one priority.
+45,46,s02-X45,warm-up,5,N,"If more than a third miss one move, move Share to the opening. Use the private cue before five minutes of organization retrieval. N T U V"
+45,46,Small group from day 45,own,5,V,Coach one remaining priority group. Other writers needing repair apply their own written cues independently and mark the changes. All repairing writers skip the model annotation. Secure writers annotate. N T U V
+46,47,s02-X46,warm-up,5,H,"Return the private cue. Only if more than a third miss H, use the whole opening to match the new preview to headings. Otherwise use the evidence slot. H"
+47,48,s02-X47,own,5,I,"Return at opening. Use the first five drafting minutes for one priority. If more than a third miss a move, transfer those minutes to the opening for that move. Reserve the next five drafting minutes for a separate need. I H"
+48,49,s02-X48,own,5,J,"Return at opening. One five-minute slot at the start of drafting serves both needs, half for each. If more than a third miss the same move, three of those minutes join the opening for that repair. J K"
+48,49,Small group from day 48,own,5,K,Only after a longer opening. The smaller group meets in the first five minutes of finishing the draft. Others work independently. J K
+49,50,s02-X49,warm-up,5,L,"Read the six comments first, then repair one priority in the last two and a half minutes. L M"
+49,50,Small group from day 49,own,5,M,Second try for either need while everyone writes a new ending. L M
+50,51,s02-X50,own,5,H,"Return at opening. One five-minute slot at the start of editing serves both needs, half for each. If more than a third miss the same move, two of those minutes join the opening for that repair. H S"
+50,51,Small group from day 50,own,5,S,Only after a longer opening. The smaller group meets in the next five editing minutes. Others work independently. H S
+51,52,s02-X51,Partners,5,D,"One private priority (D E F G) with drought evidence. Coach the group while others prepare. If more than a third miss, move all five minutes to a teacher-led Warm-up. Partners check edits after Together."
+45,47,Scene draft,own,0,,"Write one cue on each map, 15 scenes after day 45 and 15 after day 46. Return all of them for the five-minute revision on day 47."
+49,50,Draft and guide,warm-up,0,,All six rows now hold comments. Read them with the slip.
+50,51,Flagged passages,warm-up,0,,Two passages with written cues and three with a tick or short cue. Return with the slip before editing.
+52,56,s02-X52,Groups,0,,Include with the single portfolio return. P
+56,57,s02-X56,Check,0,,Private folder pickup after the check. No class repair.
+32,33,s02-P32-3,own,5,Z,"When the other two routes are occupied, use five separate annotation minutes for a written repair of whichever need remains, including a reader's second. Z goes first at opening when more than ten rely on authority."
+47,48,Small group from day 47,own,5,H,Use the next five drafting minutes only for a different need. Locate and explain evidence or match preview to heading order. Others draft. I H
+46,47,Small group from day 46,own,5,H,"Only if a third or fewer miss H, coach them during the first five evidence minutes instead of the opening. Match preview to headings while placing evidence. Others tag evidence independently. H"
+48,49,Draft and guide rows 1 and 2,warm-up,0,,Return in the folder. Row 2 guides the expanded detail. Row 1 waits for the day 50 trial.
+58,59,sC-A58a sC-A58b sC-A58c,Groups,5,,"Return proofs and paragraph in the same folder as the literary check. Try one cue, then use the largest group for one common repair."
+59,60,sC-X59,Groups,5,,Return the edited report claim and apply the cue to the path prediction.
+60,61,sC-X60 sC-P60-4 sC-P60-5 sC-P60-6 sC-P60-7 sC-P60-8 sC-P60-9,Warm-up,1,,"Return the slip and unscored sheet together. Apply the cue to a lead detail. Use the five-minute reading group for follow-up. Keep other notes for days 63, 65, 70, 76 and 82."
+61,62,s03-X61,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
+62,63,s03-X62,Warm-up,5,,Return private cues. Guide the largest C or U group over a third of the class. If neither qualifies the smaller group uses its written contrast here. C goes first on ties.
+63,64,s03-X63,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
+64,65,s03-X64,Warm-up,5,,Return privately. On the folded calendar use the day 66 opening instead of the day 65 opening.
+65,66,s03-X65,Warm-up,5,,Return privately. On the folded calendar check word clues on day 64 and use this opening for the day 64 return.
+66,67,s03-X66,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group.
+67,68,s03-X67,Warm-up,5,,Return privately. Use five minutes in Warm-up for attribution.
+68,69,s03-X68,Warm-up,5,,Return privately. Use five minutes in Warm-up for the leading priority even for a few readers. Keep role practice separate from the ticket.
+69,70,s03-X69,Warm-up,5,,Return privately. Use one priority in the opening or a separate five-minute group. Use silent written repairs while E69 is owed. Withhold transmission review and feedback from returning readers until the six-minute attempt ends.
+70,71,s03-X70,Warm-up,5,,"Return privately. Use one priority in the opening or a separate five-minute group. If E70 is owed, model on A3 only and keep K3 corrections silent and private. Collect the unused K3 slip after independent reading minutes 1 to 4 before releasing cues."
+71,72,s03-X71,Warm-up,5,,Return completed work privately. Correct both claims after collection on day 71. If owed keep repairs silent. Use day 72 independent minutes 1 to 4 instead of choice reading for the sealed original with K5 or alternate with K4 after disclosure. Collect at four and correct privately in minute 6.
+72,74,s03-X72,Groups,1,,Return privately with a written cue only. If owed give a separate supervised five-minute silent attempt with I8 and strip 1 before feedback.
+73,74,s03-A1 s03-A2 s03-A3 s03-A4 s03-A5,Groups,2,,Return privately. Assign one priority after two 75-minute marking sessions. Use separate supervised sittings for omissions before feedback. Keep first responses ahead of references.
+74,75,s03-P74 s03-X74,Warm-up,5,,Return privately in the first minute. For more than a third missing focus use five Warm-up minutes to guide narrowing against headings and evidence. At 40 include the returned cue and list in those five. For few use individual cues. Keep word and citation groups separate.
+83,86,s03-A6 s03-A7 s03-A8,Groups,1,,Return privately. Return all three records together.
+84,86,s03-A9 s03-A10 s03-A11 s03-A12 s03-A13 s03-A14 s03-A15 s03-A16 s03-A21,Groups,1,,Return privately. Carry the citation result once.
+85,86,s03-A17 s03-A18 s03-A19 s03-A20 s03-A22 s03-A23 s03-A24 s03-A25 s03-A26 s03-A27 s03-A28 s03-A29 s03-A30,Groups,1,,Return privately. No second performance.
+61,62,Small group 1 from day 61,own,5,,Separate roster for one remaining priority. C
+62,63,Small group 1 from day 62,own,5,,Guide one C or U group. Take the second priority after an opening group or the larger group if neither qualified. Favor C on ties when both are small.
+63,64,Small group 1 from day 63,own,5,,Separate roster for one remaining priority. A B W
+63,64,Small group 2 from day 63,own,5,,Separate roster for one remaining priority. A B W
+64,65,Small group 1 from day 64,own,5,,Separate roster for one remaining priority. E C. On the folded calendar use the day 66 group instead.
+65,66,Small group 1 from day 65,own,5,,Separate roster for one remaining priority. D V. On the folded calendar this slot goes to the remaining day 64 group.
+68,69,Small group 1 from day 68,own,5,,Separate roster for one remaining priority. C X
+69,70,Small group 1 from day 69,own,5,,Separate roster for one remaining priority. F G H
+69,70,Small group 2 from day 69,own,5,,Separate roster for one remaining priority. F G H
+70,71,Small group 1 from day 70,own,5,,Separate roster for one remaining priority. I J
+71,72,Small group 1 from day 71,own,5,,Separate roster for one remaining priority. K C
+74,75,Small group 1 from day 74,own,5,,Separate roster for one remaining priority. A B D V F G
+75,76,s03-X75,Warm-up,1,,"Return privately during the first publication minute. If more than a third miss scope or support move the five leading source minutes to Warm-up after retrieval. Model for one minute and check three notes for one minute each. In the last minute cross out the broad topic on E75 and write a narrower question prompted by the late paragraph (I) or add the missing evidence location to the answer (C). For a completed log only, give an owed ticket five uncued minutes instead, away from the model. After absence repeat day 75 in a supervised 45-minute school research period through E75. Check and tag all entries on day 76 or in eleven supervised minutes if delayed. Return the written cue before revision. Keep judgments pending until then."
+76,77,s03-X76,Warm-up,1,,Return privately in the first preparation minute. If more than a third miss support move the five evidence minutes to Warm-up after preparation. Match a reason to a phrase and amend the note individually. Keep owed attempts separate and uncued.
+77,78,s03-X77,Warm-up,1,,Return privately in folders. If more than a third missed give the other five Warm-up minutes to one repair and skip the heading. If few missed each student writes a one-line correction and the largest group meets in planning minutes 10 to 14.
+78,79,s03-X78,Warm-up,1,,Return privately before discussion of the cue.
+79,80,s03-X79,Warm-up,1,,Return privately before discussion of the cue.
+80,81,s03-X80,Warm-up,1,,Return privately in folders with the class comment and the second written cue on the published article.
+81,82,s03-X81,Warm-up,1,,Return privately before discussion of the cue.
+82,83,s03-X82,Set-up,1,,Return the unscored practice cue with the rehearsal record before the formal talk.
+86,87,s03-X86,Warm-up,1,,Keep the day 86 private self-check after the inked response. Return the filed correction with the record after the day 87 hook. No new score.
+75,76,Source group,own,5,,"Separate roster for the other miss. Flag the gap and tag for a new reader in source minutes 1 to 5, even in Warm-up. Coach in minutes 6 to 10. Model for one minute, check three notes for one minute each, then amend E75 for one minute. Cross out the broad topic and write a narrower question from the late detail (I) or locate missing support for the answer (C). No repeat or makeup writers."
+76,77,Evidence group,own,5,C,"For few misses only, coach in revision minutes 1 to 5. Match a reason to a source phrase and revise the note. For many use Warm-up instead. Keep owed E76 separate and uncued."
+78,79,Heading group,own,5,,Reorder under the preview at the keyboard.
+78,79,Link group,own,5,,Second five minutes. Open the cited title.
+79,80,Draft group,own,5,,One assigned need in revision. Check meaning or citation.
+80,81,Meaning group,own,5,,First five minutes of revision. Identify the relationship.
+80,81,Access group,own,5,,First five minutes of reading. Test the link.
+81,82,Display group,own,5,S,If needed use minutes 6 to 10 to label the food connection. With both caption groups reuse conference records.
+57,59,sC-A57a sC-A57b sC-A57c sC-A57d sC-A57e sC-A57f,Groups,0,,"Return the story, questions and analysis with the day 58 work. Use one priority and the single five-minute group already counted for both checks."
+74,75,Day 74 written cue for s03-X72,own,5,L M,Minutes 6 to 10 after the word group. Coach a separate group during first source notes. Close and restate or trace the complete credit.
+75,76,Leading research repair,own,5,,"For few misses only, coach in source minutes 1 to 5. Model for one minute, check three notes for one minute each, then amend E75 for one minute. Cross out the broad topic and write a narrower question from the late detail (I) or locate missing support for the answer (C). For many move these minutes to Warm-up instead. No repeat or makeup writers."
+77,78,Discussion question group,own,5,Y,Use the day 77 individual request record. In planning minutes 5 to 9 reopen a closed question and obtain a reason or example. Keep reply flags separate.
+81,82,Evidence group,own,5,C,"If needed use minutes 1 and 2 to correct the conversation claim using the likelihood limit in B5, 3 and 4 to trace contaminated food to possible exposure in B3 and 5 to check the replacement caption against both. Use only one caption group per reader."
+81,82,Discussion evidence,own,5,Z,"Minutes 11 to 15 for the Z group only. Compare the saved exchange with a new qualifying detail and record what changes and why separately. Keep the original for day 85. Others continue reading and logging. Coach at most one of C, S or Z per reader and give written cues for other misses."
+86,87,E86 retry,own,5,C M N G R,"For an unsuccessful correction use the first five reading minutes before membership conferences. On a different released line cite support, restore credit, test a link, verify meaning or choose a finding. Justify and check privately. Separate from civic repair."
+85,86,Pending digital verification,Supervised lab,5,N,"Separate school lab sitting after day 86 release for every pending writer. Five minutes each outside the lesson to test original publication, live links, citations, reciprocal comments and replies. Keep unavailable evidence unfinished."
+87,88,s04-X87,Warm-up,1,,Return privately with one written cue.
+87,88,Priority from E87,own,5,A B R,"Day 88, first five solo minutes. One need each. Coach largest group, model for all above a third, others use written cues. In Pike 6 to 7 check the action Pike wants (A) or the concern and reply (B). For R use Ames 6 and 7 to test whether turning eighteen alone qualifies a resident to vote. In solo minute 5 verify the assigned move against those lines. In minute 6 replace extra rereading on a miss. Use Moss 6 for the aim of comparing plans before selection (A) or what later training can and cannot do (B). For R use Ames 8. Does a mother’s lack of a vote rule out her son’s enrollment? Check her citizen status. Retry once alone and verify with the new lines."
+88,89,s04-X88,Warm-up,1,,Return privately with one written cue.
+88,89,Priority from E88,own,5,B P A,"Day 89, first five solo minutes. One need each. Coach largest group, model for all above a third, others use written cues. Check against source. Only on a miss retry once alone and verify against new lines. B contrast in 2.37 paragraph 1 or P verify democracy. For register error A name the aim. In solo minutes 6 to 7 replace extra alignment with the privilege clause in paragraph 2 for A/B or the new language example for P."
+89,90,s04-X89,Warm-up,1,,Return privately with one written cue.
+89,90,Priority from E89,own,5,A B,"Day 90, first five solo minutes. One need each. Coach largest group, model for all above a third, others use written cues. Check against source. Only on a miss retry once alone and verify against new lines. Recover the aim (A) or contrast (B) in the open-city passage. In solo minute 6 replace the story setting check with Ames 9."
+90,91,s04-X90,Warm-up,1,,Return privately with one written cue.
+90,91,Priority from E90,own,5,Y C,"Day 91, first five solo minutes in core. One need each. Coach largest group, model for all above a third, others use written cues. Y distinct details or C locate support in Ames 6. Check against source. On a miss use the first two independent reading minutes to reread Ames 9 to 10 instead of a choice book. Verify against both passages."
+91,92,s04-X91,Warm-up,1,,Return privately with one written cue.
+91,92,Priority from E91,own,5,D C,"Day 92, first five solo minutes. One need each. Coach largest group, model for all above a third, others use written cues. Use Ames 7 and story 11 to separate invention (D) or locate support (C) for a claim with 2.37. Check the distinction and both locations by minute five before the vote task. In preparation minutes 10 to 11 replace claim rereading on a miss. Compare Ames 9 with story 35 to 37. Separate the documented invitation to speak from an invented action (D) or mark the supporting words and verify both paragraph numbers (C). Check the herald’s call against the neighbor’s movement or Meles standing. Retry once alone and verify with both texts."
+92,93,s04-X92,Warm-up,1,,Return privately with one written cue.
+92,93,Priority from E92,own,5,V C S T U,"Day 93, first five solo minutes. One need each. Coach largest group, model for all above a third, others use written cues. Check against source. Only on a miss retry once alone and verify against new lines. V weigh new evidence or C locate support for justice in 2.37. For register errors, mark evidence for S, set roles, rule, goal and deadline for T or request textual support for U. In day 93 solo minutes 6 to 7 replace mark selection with a retry on Ames 11 using a preselected media mark afterward."
+93,94,s04-X93,Warm-up,1,,Return privately with one written cue.
+93,94,Priority from E93,own,5,E F,"Day 94 solo 1 to 5. One cue each. Model for all above a third, otherwise coach the largest group. Replay Two Amounts 15. E links delivery at a word to an effect. F replaces preference with what print and audio each foreground. Check against the count in minute 5. On a miss retry on 19 in minutes 6 and 7 instead of tracing the shot list. Verify against the changed count and recorded delivery."
+94,95,s04-X94,Warm-up,1,,Return privately with one written cue.
+94,95,Priority from E94,own,5,F E,"Day 95 solo 1 to 5. One cue each. Model for all above a third, otherwise coach the largest group. Use still 2 with 43 to 44. F compares what print and frame foreground instead of ranking them. E links a shot choice to a located effect. Check against the hands in minute 5. On a miss retry on still 4 with 49 in minutes 6 and 7 instead of locating the door question. Verify against the path view."
+95,96,s04-X95,Warm-up,1,,Return privately with one written cue.
+95,96,Priority from E95,own,5,B Q,"Day 96 drafting conference, one cue each, separate from seminar feedback. Model a different case for all above a third, otherwise coach the largest group. Display clean Pike 6 and 7 and play 6. B writes how the last sentence of 7 limits the reply to the objection in 6. Q marks the delivery of ""A fair drawing could do that"" beside the same printed words. In minute 5 check for a wider pool without a guaranteed mix or verify wording and delivery against playback. Only on a miss replace drafting minutes 6 and 7 with clean, recorded 8. B explains how the practice budget answers a different concern without changing selection. Check for training inexperienced members after the draw. Q tracks ""Teach me"" and checks unchanged wording and delivery against playback."
+96,97,s04-X96,Warm-up,1,,Return privately with one written cue.
+96,97,Priority from E96,own,5,C G,Use day 97 solo minutes 1 to 5 during reading. Retry in 6 and 7 if needed. Model for all above a third. Others work independently.
+97,98,s04-X97,Warm-up,1,,Return privately with one written cue.
+97,98,Priority from E97,own,5,G H,Use day 98 solo minutes 1 to 5 during reading. Retry in 6 and 7 if needed. Model for all above a third. Others work independently.
+98,99,s04-X98,Warm-up,1,,Return privately with one written cue.
+98,99,Priority from E98,own,5,J K L,"Assign one move in the first five planning minutes. Model for all above a third. On the map and log use clean Moss 8 to fix a contrast, replace mockery with a specific concern about familiar names or repair an ending. Check in minute five. Retry only the missed move on clean Pike 6 and 7 in minutes six and seven. Others plan independently."
+99,100,s04-X99,Warm-up,1,,Return privately with one written cue.
+99,100,Priority from E99,own,5,I C,"Use the first five solo minutes, in the reading portion on days 101 and 102. Model for all above a third. Others work independently."
+100,101,s04-X100,Warm-up,1,,Return privately with one written cue.
+100,101,Priority from E100,own,5,H C,"Use the first five solo minutes, in the reading portion on days 101 and 102. Model for all above a third. Others work independently."
+101,102,s04-X101,Warm-up,1,,Return privately with one written cue.
+101,102,Priority from E101,own,5,L J,"Use the first five solo minutes, in the reading portion on days 101 and 102. Model for all above a third. Others work independently."
+102,103,s04-X102,Warm-up,1,,Return privately with one written cue.
+102,103,Priority from E102,own,5,M R,"Use the first five solo minutes, in the reading portion on days 101 and 102. Model for all above a third. Others work independently."
+103,104,s04-X103,Warm-up,1,,Return privately with one written cue.
+103,104,Priority from E103,own,5,N Z P O W X,"Use the first five solo minutes for the cue and cited preparation. Model above a third. Check corrections and write unresolved actor, only, root or separate lamp cues on the Feedback sheet for day 108."
+104,108,s04-X104,Groups,1,,Return with individual media cue. The written cue is on the Feedback sheet.
+108,109,s04-X108,opening,0,,Private folder pickup before the check. Take no assessment time.
+105,108,s04-A1 s04-A9,Groups,1,,Return component notes privately. Address one priority across records. The written cue is on the Feedback sheet.
+106,108,s04-A2 s04-A3,Groups,1,,Return component notes privately. Address one priority across records. The written cue is on the Feedback sheet.
+107,108,s04-A4 s04-A5 s04-A6 s04-A7 s04-A8 s04-A10 s04-A11 s04-A12 s04-A13 s04-A14 s04-A15 s04-A16 s04-A17 s04-A18 s04-A19 s04-A20 s04-A21 s04-A22,Groups,1,,Return component notes privately. Address one priority across records. The written cue is on the Feedback sheet.
+87,88,feature note,Warm-up,1,,Return with written feedback before revision or reuse.
+91,92,story note,Warm-up,1,,Return with written feedback before revision or reuse.
+92,93,vote comparison,Warm-up,1,,Return with written feedback before revision or reuse.
+92,96,seminar record,Warm-up,1,,Return with written feedback before revision or reuse.
+96,99,short argument,Warm-up,1,,Return with written feedback before revision or reuse.
+100,101,first draft,Warm-up,1,,Return with written feedback before revision or reuse.
+101,102,completed draft,Warm-up,1,,Return with written feedback before revision or reuse.
+103,104,sentence record,Warm-up,1,,Return with written feedback before revision or reuse.
+109,111,sC-A109a sC-A109b sC-A109c sC-A109d sC-A109e,Groups,4,,"Return answers and question sheet with both articles, one cue and a group number for the day 111 tasks."
+110,112,sC-A110a sC-A110b sC-A110c sC-A110d sC-A110e sC-A110f sC-A110g sC-A110h sC-A110i,Groups,2,,"Return the sheet, answers and word file with one cue and a group number for the day 112 tasks."
+111,112,sC-X111,Groups,1,,Return in the same folder as the day 110 check. Read one cue and fix one line on the slip.
+112,113,sC-X112 sC-P112-5,warm-up,1,,"Each reader fixes one word clue or one description marked on the slip, inside the day 113 warm-up. The unscored poem notes wait in the same folder for the three-minute poem rereading in Teach and take no warm-up time. If more than a third miss the meaning or the change, the repair is the first ten minutes of day 114."

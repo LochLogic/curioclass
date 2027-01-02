@@ -1,0 +1,23 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1-1,Warm-up,5,,Start. Build pace before reaching.
+2,3,s01-X2-1 s01-P2-1,Warm-up,2,,Return map. Use Path in Together for five minutes to bend toward room and name the side. Room and side misses left go to day 4 Weave or day 8 Weave on the 64-session path.
+3,4,s01-X3-1,Warm-up,5,,Order. Build up before brisk travel. If omitted use day 5 Order.
+4,5,s01-X4-1,Warm-up,5,,Bend. Shorten steps into the curve.
+5,6,s01-X5-1,Warm-up,2,,Return cues. On day 6 use five minutes for Entry and two more for halt checks and retries before tag. If omitted use the five-minute Entry replay on day 7 or day 8 on the shortest path.
+6,7,s01-X6-1 s01-P6-1,Warm-up,5,,Signal. Choose room and halt together.
+7,8,s01-X7-1 s01-P7-1,Warm-up,2,,"Check all private change responses before day 8. Return cards and maps in Warm-up. Use five minutes in Together for Card, including N in the repair and retry."
+8,9,s01-X8-1,Instant,1,,Read folded cue and walk round a spot. On day 11 keep the priority cue in solo rounds 1 and 3. Use round 2 for remaining space or control misses at Map and repeat from a changed approach.
+9,11,s01-E9-1 s01-E9-2 s01-E9-3 s01-E9-4 s01-E9-5,Return,4,,"Keep independent marks. Combine missed conduct cues in one replay within the visit and prompt a missed name at the end. Before grouping reserve supervised court slots after day 10 only for missing or interrupted evidence and accommodations, ten minutes per five turns. Return all checks together. Route privately to Map, Entry or Routine. At 25 minutes use three for return and finish rechecks in the first warm-up minute."
+10,11,s01-E10-1 s01-E10-2 s01-E10-3 s01-E10-4 s01-E10-5 s01-E10-6,Return,0,,"Same four minutes as day 9 returns, including the split on the shortest path. Prompt missed naming once within the visit after recording independent evidence. Reserve court slots for missing or interrupted evidence and accommodations only. Use separate supervised eight-minute picture slots as needed before grouping. Hand back picture work and retry one priority cue."
+11,11,s01-X11-1,Exit ticket,5,,"Allow 30 seconds to choose, then six 25-second visits for feedback and slip returns. Copy during other visits. Give 90 seconds for independent choices on a different turn, rechecking B first. In 30 seconds children file their skill sheets in their own numbered folders."
+12,13,s02-X12-1,Warm-up,5,A,Step opposite with empty hands. Give observed cues privately and retry together.
+13,14,s02-X13-1,Warm-up,5,B,Give on a soft self-toss. Give observed cues privately and retry together.
+14,15,s02-X14-1,Warm-up,5,D,Floor start beside a line. On the 64-session path return during day 16 Path. Give observed cues privately and retry together.
+15,16,s02-X15-1,Warm-up,3,A,Path after two minutes of roll talk. Shadow opposite steps. Give observed cues privately and retry together.
+16,17,s02-X16-1,Warm-up,5,F,Parts. Return papers and match words to actions. Move to day 18 if skipping 17 or day 19 if skipping both. Give observed cues privately and retry together.
+17,18,s02-X17-1,Warm-up,5,H,Track a slow toss into the hands. Give observed cues privately and retry together.
+18,19,s02-X18-1,Warm-up,5,G,Watch. Return sketches and compare a fresh live movement. Give observed cues privately and retry together.
+19,20,s02-X19-1,Instant,2,D,Roll. Retry on the first sending turn. Give observed cues privately and retry together.
+20,22,s02-E20-1 s02-E20-2 s02-E20-3,Return,2,,One folded return for both dates in the same two minutes. Include late visits and both cards. Retry by symbol in Groups.
+21,22,s02-E21-4 s02-E21-5 s02-E21-6 s02-E21-7,Return,0,,One folded return for both dates in the same two minutes. Include late visits and both cards. Retry by symbol in Groups.
+22,23,s02-X22-1,Warm-up,1,,"Keep immediate feedback and filing on day 22. At the start of day 23 return the folded cue in each numbered folder at the side. Allow 20 seconds to check the choice privately and close folders, then 40 seconds of easy steps while silently recalling the chosen movement. No objects or full swings. Continue the landing retrieval."

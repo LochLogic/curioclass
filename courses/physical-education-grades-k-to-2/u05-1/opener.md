@@ -17,6 +17,8 @@ Inspect covers, grips, stable tees, fitted ropes, shoes and dry footing. Clear f
 
 Use 15 short paddles, a float per child, five cone tees, soft balls, two sets of five rebound balls, wide targets, flat marks and eight ropes at one station. Keep pictures and the private record nearby. Try a plate paddle, snug socks, tape and a wide tube fixed upright on cardboard. Borrow a real rebound ball and fitted ropes. On hard floors step over a still line. Save hops for soft dry ground. Move indoors when wet. Pause for water and shade in warmth. Stay on dry land.
 
+**Hurt, dizzy or breathless.** Each day after the stop signal say “If you feel hurt, dizzy or can't catch your breath, stop and tell me.” If one does, stop and seat everyone in sight. Stay with the child. Never move a child who may have hurt the head, neck or back. Call the nurse and never send the child alone. Follow the child's own plan, including an inhaler. Call 911 or your local emergency number at once if the child struggles to breathe, talk or stay awake, has blue lips, or you are unsure. Tell the family. The child rests for the day unless the nurse or plan says otherwise.
+
 ## From the foot to the hand
 
 Recall the kick card. Show a new hand swing from the side. “Eyes on it, side to the target, swing through.” The face of the paddle touches the object partway through its trip. A hand that freezes at contact needs a path beyond it. A full swing beside the object needs a closer or larger object. Turn one shoulder toward the target if both face it. Trace up and out separately if both sends go up. Let a partner watch just the finish. “My paddle went ___.”

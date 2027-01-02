@@ -38,7 +38,7 @@ from_day,to_day,what,where,minutes,error,note
 11,12,s02-E1,Reteach,5,B,First replay covers A/B/C/G. Return trial notes privately too.
 11,12,s02-E2,Reteach,0,E,Second replay with D and F.
 11,12,s02-E3,Reteach,0,F,Second replay with D and E.
-11,12,s02-E4,Reteach,0,D,Second replay with E10. At 25 minutes hear final six during day 12 opening before returns.
+11,12,s02-E4,Reteach,0,D,Second replay with E10. At 25 minutes hear up to three unclear children during day 12 opening before returns.
 12,13,s02-X12 s02-P12-X2 s02-P12-X3 s02-P12-X4,own,1,,Return day 12 slips and Exit boxes privately with the marked next step during On your own. Keep original marks separate.
 13,14,s03-X13a s03-X13b,own,5,,One shared five-minute replay including private return.
 14,15,s03-X14,own,4,,One shared four-minute replay including private return.
@@ -49,7 +49,7 @@ from_day,to_day,what,where,minutes,error,note
 17,20,s03-E4a,reteach,0,,Return the scored job sheet with E18 and the unscored product notes.
 18,20,s03-X18a s03-X18b,reteach,5,,"One shared replay with assessment. Hear missed cues in pairs, flag unheard parts for R4. Keep oral marks blank unless heard."
 19,20,s03-E1a s03-E1b s03-E2 s03-E3 s03-E4b s03-E4c,warm-up,1,,Return face down in warm-up. Open in reteach before recording scores.
-20,21,s03-X20a s03-X20b s03-P20-X3 s03-P20-X4 s03-P20-X5 s03-P20-X6 s03-P20-X7,Warm-up,1,,Return private retry cues before any new score.
+20,21,s03-X20a s03-X20b s03-P20-X3 s03-P20-X4 s03-P20-X5 s03-P20-X6 s03-P20-X7,Warm-up,1,,"Return private retry cues before any new score. Return unfinished explanation pages without cues, with the lantern. That child finishes alone in the last three minutes of On your own and the four of Partners."
 21,22,s04-X21,own,5,,"Return tables and private ribbon cues. Compare pots and height, restore a leaf."
 22,23,s04-X22,own,5,,Return sketches before observation. Test wording against the game tally.
 23,24,s04-X23,own,5,,Return visit cues and restore missing seat votes.

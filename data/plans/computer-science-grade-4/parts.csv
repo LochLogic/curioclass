@@ -1,0 +1,14 @@
+code,part,verb,text,stretch,unit
+E4-SYS-HW-12,repair,apply,"Find a fault, make a safe change and repeat the test",1,1.1
+E4-SYS-NT-14,compare,compare,Compare wired and wireless links and justify a choice,1,1.1
+E4-SYS-SE-13,protect,distinguish,Separate identity checks from permissions and explain protection,1,1.1
+E4-SYS-IM-15,trace,explain,"Trace device life, explain resource and waste effects and link an action",1,1.1
+E4-ALG-PS-01,write,write,"Write numbered instructions with an event, repeat and choice",2,2.1
+E4-ALG-PS-01,trace,trace,Trace a written algorithm to its end,2,2.1
+E4-ALG-IM-03,compare,compare,Explain who gains and misses out under two rules,2,2.1
+E4-SYS-HW-12,repair,apply,Repair a picture fault safely and retest,2,2.1
+E4-SYS-SE-13,protect,distinguish,Distinguish login from permission,2,2.1
+E4-SYS-NT-14,compare,compare,"Only if day 6 folds, compare reach and justify a trusted link for a fixed task",2,2.1
+E4-DAT-DC-09,sort,organize,Organize records by attribute and sort whole rows in a table tool,3,3.1
+E4-DAT-DI-10,report,create,"Create a labeled chart and report the question, process and result",3,3.1
+E4-DAT-IM-11,effects,investigate,"Investigate collection, purpose and effects on a person and a group",3,3.1

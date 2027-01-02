@@ -8,12 +8,14 @@ from_day,to_day,what,where,minutes,error,note
 43,44,s03-X43-v2,read feedback,0,K,"day 43 exit: a miss on K is answered in the map feedback (made here, brought here)"
 44,45,s03-W44,claim revision,5,,"the closing claim with written feedback, marked after day 44; revised before the assessment and scored in A2d (K2)"
 44,45,s03-P44-1 s03-P44-2 s03-P44-3,assessment,0,,"the revised map with its feedback note and discussion detail, kept in the folder by the teacher and scored as A2 after class on day 45 (K2)"
+45,46,s03-P45-1,feedback,0,,the revised claim returned with the marked assessment that scores it as A2d
 44,46,s03-X44-v2,feedback,0,P,day 44 exit returned with the assessment; a P miss joins the P response group
 45,46,s03-A1-v2 s03-A2-v2 s03-A2a s03-A2b-v2 s03-A2d s03-A3-v2 s03-A4 s03-A5a s03-A5b s03-A6,feedback,10,,"the marked assessment, by component; the A2a, A2b and A2d key read aloud first; response groups from the marks"
 46,49,s03-X46-v2,feedback,0,H,"day 46 exit returned on day 49, the respond day after course-level check 1; an H miss joins the timeline group"
+46,49,s03-P46-1-v2 s03-P46-2-v2,feedback,0,,"the lined paper with both written tasks, collected with the day 46 exit and returned on day 49"
 30,31,s03-R1,own,10,B,"readiness check: salt, gold and where ancient Ghana was, with Readiness cards 31"
 30,31,s03-R2,own,0,H,"readiness check: Axum and the Swahili coast, on the same cards"
-31,32,s03-X31,own,5,,a missed word: the Words case on Second try 32
+31,32,s03-X31,own,5,,"dynasty, kingdom or empire missed: case A on Second try 32; hereditary rule or feudal society: the Words case"
 32,33,s03-X32,own,5,I,case I on Second try 33
 32,33,s03-X32b,own,0,J,on the same slip: case J on Second try 33
 33,34,s03-X33,own,5,N,case N on Second try 34
@@ -24,6 +26,7 @@ from_day,to_day,what,where,minutes,error,note
 35,36,s03-X35b,own,0,F,on the same slip: what a book adds to a witness
 36,37,s03-X36,own,5,G,section 3.3 writes the repair: turn the name of a source into a question
 36,37,s03-X36b,own,0,P,"on the same slip: name who gained and who paid, with a detail"
+36,37,s03-P36-4,warm-up,0,,"ten paragraphs go back, each with one line about the answer to the counterclaim"
 37,38,s03-X37,own,5,D,Second try 38: a market does not cancel a burned town
 37,38,s03-X37b,own,0,E,on the same slip: a number from a late writer
 38,39,s03-X38,own,5,C,Second try 39: a map with one arrow
@@ -64,7 +67,7 @@ from_day,to_day,what,where,minutes,error,note
 14,15,s01-A5a,groups,16,R,"checks on a source, with a new made-up sign"
 14,15,s01-A4a,groups,0,D,"keys for a map, with a new made-up island; a second group in the same 16 minutes"
 14,15,s01-A4b,groups,0,K,"lanes on a timeline, with a new made-up pair; a third group in the same 16 minutes"
-15,16,s01-X15,warm-up,3,S,day 15 exit: shared years; a miss is met again in the made-up towns
+15,16,s01-X15,warm-up,4,S,day 15 exit: shared years; a miss is met again in the made-up towns
 15,16,s01-X15b,warm-up,0,S,"day 15 exit: a source that could show a link, inside the X15 repair"
 15,16,s02-R1,own,5,,"readiness check: one founder; with the reference cards, in the small group. Error letter in unit 2: A"
 15,16,s02-R2,own,0,,readiness check: a carrier; in the same five minutes; met again on day 23. Error letter in unit 2: D
@@ -122,7 +125,7 @@ from_day,to_day,what,where,minutes,error,note
 30,34,s02-X30b,papers back,0,Q,"day 30 exit, on the same slip"
 47,49,sC-A47a sC-A47b sC-A47c,warm-up,1,,Return day 47 with the first missed check flagged. Keep the packet closed through day 48.
 48,49,sC-A481 sC-A482 sC-A483 sC-A484 sC-A485 sC-A486 sC-A487,warm-up,1,,Return the displays and knowledge responses with the timeline cue. Route chronology misses to the timeline group.
-49,49,sC-X49,exit ticket,2,S,Return each slip after sorting. Correct the interval and the source limit before readiness. Use piles for the next source check.
+49,49,sC-X49,exit ticket,3,S,Give back each slip for a correction in color against the interval and the source limit. Collect it and sort after class by the first answer. Use piles for the next source check.
 49,50,s04-R1,warm-up,5,,Return day 49 research results after the hook. Contrast commission with household evidence. Unit 4 error B.
 49,50,s04-R1,research repair,1,,Check the marks at the start of the research repair.
 49,50,s04-R1,On your own,4,,Test a fresh household claim independently.
@@ -133,10 +136,10 @@ from_day,to_day,what,where,minutes,error,note
 46,49,s03-P46-1-v2 s03-P46-2-v2,feedback,0,,Return both written tasks with the day 46 exit in the opening packet.
 50,51,s04-X50a s04-X50b,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
 51,52,s04-X51a s04-X51b,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
-52,53,s04-X52a s04-X52b,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
-53,54,s04-X53a s04-X53b,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
-54,55,s04-X54a s04-X54b,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
-55,56,s04-X55,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
+52,53,s04-X52a s04-X52b,On your own,5,,"Returned in the warm-up, where everyone mends one line. New case in the small group, or for the whole class in place of Partners."
+53,54,s04-X53a s04-X53b,On your own,5,,"Returned in the warm-up, where everyone mends one line. New case in the small group, or for the whole class in place of Partners."
+54,55,s04-X54a s04-X54b,On your own,5,,"Returned in the warm-up, where everyone mends one line. New case in the small group, or for the whole class in place of Partners."
+55,56,s04-X55,On your own,5,,"Returned in the warm-up, where everyone mends one line. New case in the small group, or for the whole class in place of Partners."
 56,57,s04-X56a s04-X56b,On your own,5,,"Private return and one contrast. Return at opening, repair during individual work."
 57,58,s04-X57a s04-X57b,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
 58,59,s04-X58a s04-X58b,Warm-up,5,,Private return and one contrast. Use parallel lines for related misses.
@@ -231,53 +234,135 @@ from_day,to_day,what,where,minutes,error,note
 89,90,s06-X89,Preclass clinic campaigns retry,5,B,Supervised before day 90 outside the mid-year sitting for students missing campaigns (everyone above one third). Independent second try on joint escort P89-15.
 89,90,s06-X89b,Preclass clinic registration repair,5,E,Supervised before day 90 outside the mid-year sitting for students missing registration (everyone above one third). Guided repair on missing parish P89-16.
 89,90,s06-X89b,Preclass clinic registration retry,5,E,Supervised before day 90 outside the mid-year sitting for students missing registration (everyone above one third). Independent second try on combined weeks P89-17.
+88,93,s06-A1 s06-A2 s06-A3 s06-A4 s06-A5 s06-A6 s06-A7,Warm-up,2,,Scores come back in the folder after the evenings of days 89 to 91. Writers read them during the scan.
 90,93,sC-A90a sC-A90b sC-A90c sC-A90d sC-A90e sC-A90f sC-A90g,Warm-up,1,,Return the numbered questions and responses privately with one cue. No key goes home.
 91,93,sC-A91,Warm-up,1,,Return the numbered questions and responses privately with one cue. No key goes home.
 92,93,sC-A92,Warm-up,1,,Return the numbered questions and responses privately with one cue. No key goes home.
-93,93,sC-X93,Exit ticket,1,,Return each slip privately in class after sorting. Follow up on counts with two supervised cases before day 94.
-94,95,s07-X94,Warm-up,5,A,Private return. Correct the most frequent letter first. Tie order A. Use the opener cases separately.
-95,96,s07-P95 s07-X95,Warm-up,5,,"Private return. Correct the most frequent letter first. Tie order B, I, A. Use the opener cases separately."
-96,97,s07-P96 s07-X96,Warm-up,5,,"Private return. Correct the most frequent letter first. Tie order C, J, S, U. Use the opener cases separately."
-97,98,s07-X97,Warm-up,5,,"Private return. Correct the most frequent letter first. Tie order I, T. Use the opener cases separately."
+93,93,sC-X93,Exit ticket,2,,Return each slip privately in class after sorting. Everyone writes a one-line correction. The larger group gets one repair and one retry on counts before day 94.
+94,95,s07-X94,Warm-up,5,A,"Private return in one minute. Four minutes repair the largest group. Everyone else with a letter corrects the slip from the posted line in the section 7.1 opener. A for either ruler, order, date, action or gain. Map placement stays feedback only. Record omissions in words."
+95,96,s07-P95 s07-X95,Warm-up,5,,"Private return in one minute. Four minutes repair the largest group. Everyone else with a letter corrects the slip from the posted line in the section 7.1 opener. Tie order B, I, A. B for any recruitment or service gap, I for community power or inequality, A for either affiliation or the frontier link. Record omissions in words."
+96,97,s07-P96 s07-X96,Warm-up,5,,"Private return in one minute. Four minutes repair the largest group. Everyone else with a letter corrects the slip from the posted line in the section 7.1 opener. Tie order C, J, S, U. C for chronology, J for founder, identity or community evidence, S for date, royal support or cooperating makers, U for separate textile export evidence. Record omissions in words."
+97,98,s07-X97,Warm-up,5,,"Private return in one minute. Four minutes repair the largest group. Everyone else with a letter corrects the slip from the posted line in the section 7.1 opener. Tie order I, T. I for a missing comparison or unsupported policy detail, T for attribution or a shared limit. Record omissions in words."
 98,99,s07-X98,Warm-up,5,,Private return. Combine linked gaps on one contrast. Use the first five teaching minutes for a second example if more than a third miss.
-99,100,s07-X99,Warm-up,5,,Private return. Combine linked gaps on one contrast. Use the first five teaching minutes for a second example if more than a third miss.
-100,101,s07-P100 s07-X100,Warm-up,5,,Private return. Combine linked gaps on one contrast. Use the first five teaching minutes for a second example if more than a third miss.
-101,102,s07-P101 s07-X101,Warm-up,5,,Private return. Combine linked gaps on one contrast. Use the first five teaching minutes for a second example if more than a third miss.
-102,103,s07-X102,Warm-up,5,,Private return. Combine linked gaps on one contrast. Use the first five teaching minutes for a second example if more than a third miss.
-103,104,s07-X103,Warm-up,5,,Private return. Combine linked gaps on one contrast. Use the first five teaching minutes for a second example if more than a third miss.
-104,105,s07-X104,Warm-up,5,,Private return. Combine linked gaps on one contrast. Use the first five teaching minutes for a second example if more than a third miss.
-105,106,s07-X105,Warm-up,5,,Private return. Combine linked gaps on one contrast. Use the first five teaching minutes for a second example if more than a third miss.
+99,100,s07-X99,Warm-up,5,,"Return privately. Guide the largest gap on Erasmus. For E mark Greek study and Christian purpose. For M draw an arrow from earlier text to new use. Give other writers private cues on human abilities, funding, transmission or faith."
+100,101,s07-P100 s07-X100,Warm-up,5,,Return both privately. Guide the largest need with Lise. For s07-P100 trace pattern to plate and explain how an impression could reach a distant school (s07-P101-6). For the mirror focus on predecessors or completion. Give individual cues for other misses including attribution.
+101,102,s07-P101 s07-X101,Warm-up,5,,"Return both privately. Guide one priority. Write separate cues for naming N (date both meanings), recognition N (earlier court) and F (effect on an audience). Protect origins retrieval."
+102,103,s07-X102,Warm-up,5,,Return privately. Repair one priority. Give individual cues for other gaps. Choose at most one follow-up below.
+103,104,s07-X103,Warm-up,5,,Return privately. Repair one priority. Give individual cues for other gaps. Choose at most one follow-up below.
+104,105,s07-X104,Warm-up,5,,Return privately. Repair one priority. Give individual cues for other gaps. Choose at most one follow-up below.
+105,106,s07-X105,Warm-up,5,,Return privately. Repair one priority. Give individual cues for other gaps. Choose at most one follow-up below.
 106,107,s07-X106,Warm-up,1,,Private return only. Use the first five drafting minutes for the policy repair.
 107,109,s07-X107 s07-P107,Groups,0,,Preplace with booklet. No feedback during day 108.
-108,109,s07-A1 s07-A2 s07-A3 s07-A4 s07-A4b s07-A5 s07-A6 s07-A7 s07-A8,Groups,5,,Return privately with the claim and ticket. Mark one priority.
-109,110,s07-X109 s07-P109 s08-R1 s08-R2 s08-R3 s08-R4,Warm-up,5,,Return all before repair. Combine map and agency. Save R3 for 113 and R4 for 117.
-94,95,s07-X94,Teach,5,,Second case for the priority letter only if more than a third of the class missed it.
-94,95,s07-X94,Partners,5,,Small group only. Coach the priority letter on its second case instead of whole-class teaching.
-94,95,s07-X94,After class retry A,5,A,"After all corrections, retry only a persistent miss with the fresh opener case. Log separately."
-95,96,s07-P95 s07-X95,Teach,5,,Second case for the priority letter only if more than a third of the class missed it.
-95,96,s07-P95 s07-X95,Partners,5,,Small group only. Coach the priority letter on its second case instead of whole-class teaching.
-95,96,s07-P95 s07-X95,After class 1,5,,Only for the next outstanding letter in priority order. See section 7.1 opener.
-95,96,s07-P95 s07-X95,After class 1 repeat,5,,Only above one third for that additional letter. Use its own second case.
-95,96,s07-P95 s07-X95,After class 2,5,,Only for the next outstanding letter in priority order. See section 7.1 opener.
-95,96,s07-P95 s07-X95,After class 2 repeat,5,,Only above one third for that additional letter. Use its own second case.
-95,96,s07-X95,After class retry B,5,B,"After all corrections, retry only a persistent miss with the fresh opener case. Log separately."
-95,96,s07-X95,After class retry I,5,I,"After all corrections, retry only a persistent miss with the fresh opener case. Log separately."
-95,96,s07-P95,After class retry A,5,A,"After all corrections, retry only a persistent miss with the fresh opener case. Log separately."
-96,97,s07-P96 s07-X96,Teach,5,,Second case for the priority letter only if more than a third of the class missed it.
-96,97,s07-P96 s07-X96,Partners,5,,Small group only. Coach the priority letter on its second case instead of whole-class teaching.
-96,97,s07-P96 s07-X96,After class 1,5,,Only for the next outstanding letter in priority order. See section 7.1 opener.
-96,97,s07-P96 s07-X96,After class 1 repeat,5,,Only above one third for that additional letter. Use its own second case.
-96,97,s07-P96 s07-X96,After class 2,5,,Only for the next outstanding letter in priority order. See section 7.1 opener.
-96,97,s07-P96 s07-X96,After class 2 repeat,5,,Only above one third for that additional letter. Use its own second case.
-96,97,s07-P96 s07-X96,After class 3,5,,Only for the next outstanding letter in priority order. See section 7.1 opener.
-96,97,s07-P96 s07-X96,After class 3 repeat,5,,Only above one third for that additional letter. Use its own second case.
-96,97,s07-P96,After class retry C,5,C,"After all corrections, retry only a persistent miss with the fresh opener case. Log separately."
-96,97,s07-P96,After class retry J,5,J,"After all corrections, retry only a persistent miss with the fresh opener case. Log separately."
-96,97,s07-X96,After class retry S,5,S,"After all corrections, retry only a persistent miss with the fresh opener case. Log separately."
-96,97,s07-X96,After class retry U,5,U,"After all corrections, retry only a persistent miss with the fresh opener case. Log separately."
-97,98,s07-X97,Teach,5,,Second case for the priority letter only if more than a third of the class missed it.
-97,98,s07-X97,On your own,5,,Small group only. Coach the priority letter on its second case instead of whole-class teaching.
-97,98,s07-X97,After class 1,5,,Only for the next outstanding letter in priority order. See section 7.1 opener.
-97,98,s07-X97,After class 1 repeat,5,,Only above one third for that additional letter. Use its own second case.
-97,98,s07-X97,After class retry I,5,I,"After all corrections, retry only a persistent miss with the fresh opener case. Log separately."
-97,98,s07-X97,After class retry T,5,T,"After all corrections, retry only a persistent miss with the fresh opener case. Log separately."
+108,109,s07-A1 s07-A2 s07-A3 s07-A4 s07-A4b s07-A5 s07-A6 s07-A7 s07-A8,Groups,5,,"Return privately with the claim and ticket. Prewrite corrections, distinguishing A chronology from A frontier and N recognition from N naming. Return flagged earlier letters except B with it. Star one priority for one matching panel and retry."
+109,110,s07-X109 s07-P109 s08-R1 s08-R2 s08-R3 s08-R4,Warm-up,1,,Private return only. Write one cue for open T on the revision and for open P on the claim. Writers answer beside it in day 110 On your own. Send the printed R3 to 113 and R4 to 117.
+94,95,s07-X94,Teach,5,,"The largest group's one retry, only if it is more than a third of the class. Use s07-P95-A2. An open A joins the day 109 return."
+94,95,s07-X94,Partners,5,,The largest group's one retry when it is a third of the class or less. Use s07-P95-A2. An open A joins the day 109 return.
+95,96,s07-P95 s07-X95,Teach,5,,"The largest group's one retry, only if it is more than a third of the class. Use s07-P96-B2, s07-P96-I2 or s07-P96-A2. An open B returns in Together on day 97, I at the day 98 return and A at the day 109 return."
+95,96,s07-P95 s07-X95,Partners,5,,"The largest group's one retry when it is a third of the class or less. Use s07-P96-B2, s07-P96-I2 or s07-P96-A2. An open B returns in Together on day 97, I at the day 98 return and A at the day 109 return."
+96,97,s07-P96 s07-X96,Teach,5,,"The largest group's one retry, only if it is more than a third of the class. Use s07-P97-C2, s07-P97-J2, s07-P97-S2 or s07-P97-U2. An open letter joins the day 109 return."
+96,97,s07-P96 s07-X96,Partners,5,,"The largest group's one retry when it is a third of the class or less. Use s07-P97-C2, s07-P97-J2, s07-P97-S2 or s07-P97-U2. An open letter joins the day 109 return."
+97,98,s07-X97,Teach,5,,"The largest group's one retry, only if it is more than a third of the class. Use s07-P98-I2 or s07-P98-T2. An open letter joins the day 109 return."
+97,98,s07-X97,On your own,5,,The largest group's one retry when it is a third of the class or less. Use s07-P98-I2 or s07-P98-T2. An open letter joins the day 109 return.
+98,99,s07-X98,Teach,5,,"Only above one third of the class. First five minutes, one retry with the dated silk case from the section 7.2 opener. Trace continuing trade, the loan, repayment, possible loss and a commission for a painter. Log remaining D or K for day 109."
+98,99,s07-X98,On your own,5,,"Only for a group of one third or less. First five minutes while others annotate, one retry with the dated silk case from the section 7.2 opener. Trace continuing trade, the loan, repayment, possible loss and a commission for a painter. Log remaining D or K for day 109."
+99,100,s07-X99,Teach,5,,"First five minutes above one third of the class. On short days also use this slot for a smaller group with everyone. Give s07-P100-6 once. Link funding, the earlier manuscript and possible Christian use. Two minutes to try and three to check the priority link. Log unresolved letters for day 109."
+99,100,s07-X99,On your own,5,,"First five minutes on full days only. At one third or less coach the group while others write. Give s07-P100-6 once. Link funding, the earlier manuscript and possible Christian use. Two minutes to try and three to check the priority link. Log unresolved letters for day 109."
+100,101,s07-P100 s07-X100,Together,5,,"First five minutes above one third of the class. Give one Mira retry (s07-P101-5). Select earlier pattern to new use, frame versus mural completion, or for s07-P100 the route from an adapted border through a print to a distant learner. Two minutes to try and three to check. Log unresolved letters for day 109."
+100,101,s07-P100 s07-X100,On your own,5,,"First five minutes at one third or less. Coach while others write. Give one Mira retry (s07-P101-5). Select earlier pattern to new use, frame versus mural completion, or for s07-P100 the route from an adapted border through a print to a distant learner. Two minutes to try and three to check. Log unresolved letters for day 109."
+101,102,s07-P101 s07-X101,Teach,5,,"First five above one third of the class or on short days with any misses. One retry only. Use the dated exhibit for naming, early recognition or audience effects. Keep origins separate."
+101,102,s07-P101 s07-X101,Partners,5,,"Full day only, at or below one third of the class. Coach while others compare. Use the dated exhibit for naming, early recognition or audience effects. Keep origins separate. One retry only. Log remaining gaps for day 109."
+102,103,s07-X102,Teach,5,,First five above one third of the class or on short days with any misses. One retry only. Check the editor’s responsibility.
+102,103,s07-X102,Partners,5,,"Full day only, at or below one third of the class. Coach while others compare. Check the editor’s responsibility. One retry only. Log remaining gaps for day 109."
+103,104,s07-X103,Teach,5,,First five above one third of the class or on short days with any misses. One retry only. Sort teaching and successive legal acts.
+103,104,s07-X103,Partners,5,,"Full day only, at or below one third of the class. Coach while others compare. Sort teaching and successive legal acts. One retry only. Log remaining gaps for day 109."
+104,105,s07-X104,Together,5,,"First five above one third of the class only. One retry only. Model purpose for three minutes, then try and check the evening class for two."
+104,105,s07-X104,On your own,5,,First five at or below one third of the class. Coach on evening classes while others frame a payment question. One retry only. Log remaining gaps for day 109.
+105,106,s07-X105,Teach,5,,First five above one third of the class or on short days with any misses. One retry only. Test the cart ban against independent evidence.
+105,106,s07-X105,Partners,5,,"Full day only, at or below one third of the class. Coach while others compare. Test the cart ban against independent evidence. One retry only. Log remaining gaps for day 109."
+109,110,s08-R1 s08-R2,Warm-up,5,,"After hook and private return. Crossing and refusal. Combine related gaps. Guide the largest need here above one third, with two distinct groups or on a short day. Otherwise practice independently. One guided turn per writer."
+109,110,s08-R1 s08-R2,Partners,5,,Full day only. Guide the distinct second group or a lone group at or below one third on crossing and refusal. On a short day move a lone group to Warm-up or the second group to the first five minutes of On your own. Use each route once.
+110,111,s08-X110,Warm-up,5,,"Return privately in minute one. Atlantic alternative and evidence of continuing eastern access. Combine related gaps. Guide the largest need here above one third, with two distinct groups or on a short day. Otherwise practice independently. One guided turn per writer."
+110,111,s08-X110,Partners,5,,Full day only. Guide the distinct second group or a lone group at or below one third on Atlantic alternative and evidence of continuing eastern access. On a short day move a lone group to Warm-up or the second group to the first five minutes of On your own. Use each route once.
+111,112,s08-X111,Warm-up,5,,"Return privately in minute one. Decree sequence and court jurisdiction. Combine related gaps. Guide the largest need here above one third, with two distinct groups or on a short day. Otherwise practice independently. One guided turn per writer."
+111,112,s08-X111,Partners,5,,Full day only. Guide the distinct second group or a lone group at or below one third on decree sequence and court jurisdiction. On a short day move a lone group to Warm-up or the second group to the first five minutes of On your own. Use each route once.
+112,113,s08-X112,Partners,5,,"Return privately at opening. After the independent exhibit response, use this slot only if R3 uses Warm-up (above one third). One expedition repair only."
+113,114,s08-X113,Warm-up,5,,Return privately at opening. Repair once here only above one third or on a 45-minute day.
+113,114,s08-X113,Partners,5,,Return privately at opening. Repair once here only at or below one third on a full day.
+115,116,s08-X115,Warm-up,5,,Return privately at opening. Repair once here only above one third or on a 45-minute day.
+115,116,s08-X115,Partners,5,,Return privately at opening. Repair once here only at or below one third on a full day.
+116,117,s08-X116,Partners,5,,"Return privately at opening. Repair E, L and P here only when R4 takes Warm-up and both need repair, even at 45 minutes."
+117,118,s08-X117 s08-P117,Warm-up,5,,"Return Crossing outline and calculation privately at opening. With two needs repair counts here and routes in Partners. For one need use this slot only above one third (nearly and not yet together) or at 45 minutes. Counts include base, dates and either s08-P118-6 for individual fate or s08-P118-5 for shared gains under C."
+117,118,s08-X117 s08-P117,Partners,5,,"Return Crossing outline and calculation privately at opening. With two needs repair routes here after the count repair, even at 45 minutes. For one need use this slot only at or below one third (nearly and not yet together) on a full day. Counts include base, dates and either s08-P118-6 for individual fate or s08-P118-5 for shared gains under C."
+118,119,s08-X118,Warm-up,5,,"Return privately at opening. Repair here only above one third (nearly and not yet together) or at 45 minutes. Check each independent witness and log unresolved G for day 125, round 4."
+118,119,s08-X118,Partners,5,,"Return privately at opening. Repair here only at or below one third (nearly and not yet together) on a full day. Check each independent witness and log unresolved G for day 125, round 4."
+119,120,s08-X119,Warm-up,5,,"Return privately at opening. Repair here only above one third (nearly and not yet together) or at 45 minutes. Check each time and viewpoint limit and log unresolved G or U for day 125, round 4."
+119,120,s08-X119,Partners,5,,"Return privately at opening. Repair here only at or below one third (nearly and not yet together) on a full day. Check each time and viewpoint limit and log unresolved G or U for day 125, round 4."
+120,121,s08-X120 s08-P120-4,Warm-up,5,,"Return privately at opening. Count practice I even after a passing exit. Repair here only above one third (nearly and not yet together) or at 45 minutes. Use s08-P121-6 to check safe refusal versus confinement and log I closure. In the first two independent minutes retry one remaining H, N or O with s08-P121-7, s08-P121-8 or s08-P121-9 respectively. Check while writers continue."
+120,121,s08-X120 s08-P120-4,Partners,5,,"Return privately at opening. Count practice I even after a passing exit. Repair here only at or below one third (nearly and not yet together) on a full day. Use s08-P121-6 to check safe refusal versus confinement and log I closure. In the first two independent minutes retry one remaining H, N or O with s08-P121-7, s08-P121-8 or s08-P121-9 respectively. Check while writers continue."
+121,122,s08-X121,Warm-up,5,,Return privately. Use the new supply complaint here above a third or for a small group at 45 minutes. Others sketch and test barriers.
+121,122,s08-X121,Partners,5,,Small group only at or below a third on the full day. Move to Warm-up at 45 minutes.
+122,123,s08-X122,Warm-up,5,,"Return both papers for individual dye correction. Guide the repair here only above a third, otherwise guide in the second reading."
+122,123,s08-X122,Partners,5,,"After table submission test the claim with flax. Include everyone after whole-class guidance, otherwise the smaller group. Check one explanation and log remaining C or P. At 45 minutes keep five by cutting five drafting minutes and omitting peer exchange."
+109,113,s08-R3,Warm-up,5,,Recheck independently at opening before showing the account. Repair once here only above one third. E112 takes Partners. Record closure.
+109,117,s08-R4,Warm-up,5,,Recheck before instruction and record closure. Use here above one third or for a sole short-day need. With both needs E116 takes Partners.
+122,123,Comparison table draft,Warm-up,0,,Return written comments with E122. Share its five minutes for reading before revision.
+123,125,s08-X123,Groups,0,,"Return with booklet after sitting. In round 4 use the written cue, then check an independent missing voice and limit on the foreman case regardless of assessment group."
+123,125,s08-P123,Groups,0,,Students keep the scanned claim on day 123. Return any private note with the slip after the sitting.
+124,125,s08-A1 s08-A2 s08-A3 s08-A4 s08-A5 s08-A6,Groups,5,,Return with E123 privately. Star one priority for the four rounds.
+125,126,s08-X125,Warm-up,0,,Scan the wool exit during the three-minute audit before the final two-minute checked market attendance retry on day 125. File both attempts. Retrieval only on day 126.
+112,113,s08-X112,Warm-up,5,,"Return privately at opening. After the independent exhibit response, use this slot only if R3 uses Partners (at or below one third). One expedition repair only."
+109,113,s08-R3,Partners,5,,Recheck independently at opening before showing the account. Repair once here only at or below one third. E112 takes Warm-up. Record closure.
+114,115,s08-X114,Warm-up,5,,"Return both privately at opening. D, interacting pressures. Only if both needs arise and at least as many as J, or sole need above one third or at 45 minutes."
+114,115,s08-P114,Warm-up,5,,"Return both privately at opening. J, attendance and choice plus cued revision on teaching, community evidence or consent. Only if both needs arise and more than D, or sole need above one third or at 45 minutes."
+116,117,s08-X116,Warm-up,5,,"Return privately at opening. Repair E, L and P here when R4 takes Partners or when only the map needs repair."
+114,115,s08-X114,Partners,5,,"Return both privately at opening. D, interacting pressures. Only if the other need takes Warm-up (keep at 45), or sole need at or below one third on a full day."
+114,115,s08-P114,Partners,5,,"Return both privately at opening. J, attendance and choice plus cued revision on teaching, community evidence or consent. Only if the other need takes Warm-up (keep at 45), or sole need at or below one third on a full day."
+116,125,s08-X116,Groups,5,,"Round 3 second try for E, L or P still missed on day 117. Include access versus changed fields for unresolved P in the covered silver sketch. Check against Markets at different scales and the spoken distinction."
+109,117,s08-R4,Partners,5,,Recheck before instruction and record closure. Use Partners only if at most a third missed R4 and either the day is full or both repairs remain at 45 minutes. E116 takes Warm-up.
+118,119,s08-P118-2 s08-P118-6,On your own,2,,"Return count papers privately at opening. After repair for s08-P117 or s08-X117, replace initial marking with one two-minute retry in priority order. Use s08-P119-5 for M, s08-P119-6 for F or s08-P119-7 for individual fate under C. Check as writers continue. Keep shared-gain gaps for day 125."
+118,125,s08-P118-5,Groups,0,,Shared-gain gaps (C) still open after the count repair. Second try inside round 2. No paper comes back. Take the gap from the Unit 8 record.
+119,125,s08-P119-2,Groups,0,,One-voice gaps (G) still open after the repair. Second try inside round 4 on the foreman case. No paper comes back. Take the gap from the Unit 8 record.
+120,125,s08-P120-2,Groups,0,,One-voice (G) and time (U) gaps still open after the repair. Second try inside round 4 on the visitor and foreman cases. No paper comes back. Take the gap from the Unit 8 record.
+121,125,s08-P121-6,Groups,0,,Consent gaps (I) still open after the repair. Second try inside round 2. No paper comes back. Take the gap from the Unit 8 record.
+122,125,s08-P122-2,Groups,0,,One-voice gaps (G) still open after the repair. Second try inside round 4 on the foreman case. No paper comes back. Take the gap from the Unit 8 record.
+123,125,s08-P123-3,Groups,0,,Shared-gain (C) and land-link (P) gaps still open after the flax check. Second try inside rounds 2 and 3. No paper comes back. Take the gap from the Unit 8 record.
+126,127,s09-X126 s09-P126,Warm-up,5,,Return exit privately. Practice stays in folder with cue. Combine misses for one retry and continue in first five teaching minutes.
+127,128,s09-X127 s09-P127,Warm-up,5,,Return exit privately. Practice stays in folder with cue. Combine misses for one retry and continue in first five teaching minutes.
+128,129,s09-X128 s09-P128,Warm-up,5,,Return exit privately. Practice stays in folder with cue. Combine misses for one retry and continue in first five teaching minutes.
+129,130,s09-X129 s09-P129,Warm-up,5,,Return exit privately. Practice stays in folder with cue. Combine misses for one retry and continue in first five teaching minutes.
+130,131,s09-X130 s09-P130,Warm-up,5,,Return exit privately. Practice stays in folder with cue. Combine misses for one retry and continue in first five teaching minutes.
+131,132,s09-X131 s09-P131,Warm-up,5,,Return exit privately. Practice stays in folder with cue. Combine misses for one retry and continue in first five teaching minutes.
+132,133,s09-X132 s09-P132,Warm-up,5,,Return exit privately. Practice stays in folder with cue. Combine misses for one retry and continue in first five teaching minutes.
+133,134,s09-X133 s09-P133,Warm-up,5,,Return exit privately. Practice stays in folder with cue. Combine misses for one retry and continue in first five teaching minutes.
+134,135,s09-X134 s09-P134,Warm-up,5,,Return exit privately. Practice stays in folder with cue. Combine misses for one retry and continue in first five teaching minutes.
+135,136,s09-X135,Feedback and retry,5,,"Requires a separate instructional allocation before the full sitting. Return E135 and report cue, guide, retry and check. For repeated M use the interpreter case, then a simultaneous private check. Flag gaps for day 137. Unit scheduling pending."
+135,137,s09-P135,Groups,0,,Full draft travels inside the marked booklet. Written cue already returned before day 136.
+136,137,s09-A1 s09-A2 s09-A2b s09-A3 s09-A3b s09-A3c s09-A3d s09-A4,Groups,5,,One private booklet return with report. Mark one priority.
+137,138,s09-X137 s09-P137-8,Warm-up,4,,"Place revision, exit and written cue in folders. After the hook correct independently, check against the detail and recheck any repeated miss."
+138,139,s10-X138,Warm-up,5,,Return privately at opening. Integrate one repair into current work. Count nearly and not yet together.
+139,140,s10-X139,Warm-up,5,,Return privately at opening. Integrate one repair into current work. Count nearly and not yet together.
+140,141,s10-X140,Warm-up,5,,Return privately at opening. Integrate one repair into current work. Count nearly and not yet together.
+141,142,s10-X141,Warm-up,5,,Return privately at opening. Integrate one repair into current work. Count nearly and not yet together.
+142,143,s10-X142,Warm-up,5,,Return privately at opening. Integrate one repair into current work. Count nearly and not yet together.
+143,144,s10-X143,Warm-up,5,,Return privately at opening. Integrate one repair into current work. Count nearly and not yet together.
+144,145,s10-X144,Warm-up,1,,"Return privately in numbered folders. On 145 count nearly and not yet together. If more than a third of the class missed, combine reach with branch retrieval and its teaching retry. Otherwise use a library rule protecting discussion but silent on entry in Partners, or in the first three independent minutes if Partners is cut. For remaining misses test whether a reserved speaking turn guarantees entry to a meeting. Record reach separately in the last two minutes of Partners or, if cut, in the last three minutes of On your own."
+145,146,s10-X145,Warm-up,5,,Repair the protection distinction. Use the first five independent minutes for a signing error if needed.
+146,147,s10-X146,Warm-up,5,,Return privately at opening. Integrate one repair into current work. Count nearly and not yet together.
+147,148,s10-X147,Warm-up,3,,Three minutes on the gardener. Continue with the two-minute Together scan.
+148,149,s10-X148,Together,2,,Return at opening. Test the alternative and the reach of one report in the last two minutes of the seven-minute comparison.
+149,150,s10-X149,On your own,5,,Return privately at opening. Integrate one repair into current work. Count nearly and not yet together.
+150,151,s10-X150,On your own,5,,Return privately at opening. Integrate one repair into current work. Count nearly and not yet together.
+151,152,s10-X151,On your own,5,,Return privately at opening. Use the first five minutes for purpose and result. Mark any remaining K for the day 155 fair poster in Extra comparison.
+152,153,s10-X152,On your own,5,,"Return privately at opening. Use minutes 6 to 10, the first five of sharing preparation, to test the strongest rival. Correct separately unless the account edit covers both. Flag remaining I for the day 155 vendor in Extra comparison."
+153,155,s10-X153,Groups,5,,"Hold through 154. Mark H or L or both. First five minutes before assessment priority, three on the song and two to recheck against the diary. Guide everyone if nearly and not yet exceed one third, otherwise those writers privately. Mark the retry during the last eight minutes of independent work."
+155,156,s10-X155,Check,0,,Return Folded exit 155 privately before testing outside class time. File immediately. No testing aid. Open questions go to 160 or combined 159.
+154,155,s10-A1 s10-A1b s10-A1c s10-A1d s10-A1e s10-A2 s10-A2b s10-A2c s10-A2d s10-A2e s10-A2f s10-A3 s10-A3b s10-A3c s10-A3d s10-A3e s10-A4 s10-A4b s10-A4c s10-A4d s10-A4e s10-W s10-Wb s10-Wc s10-X s10-P,Warm-up,5,,"Return sitting and three scored products. Mark one priority. Give it ten minutes after the delayed exit in Groups. Use Extra comparison for remaining K and I, then independent work on the reverse."
+148,150,Argument draft,Warm-up,3,,Private written cue starts revision.
+149,150,Practice explanation,On your own,3,,Read feedback and plan before fresh writing.
+152,153,Annotated account,On your own,5,,Use the first five minutes for the written account priority before the distinct exit correction.
+155,159,s10-X155,Groups,5,D,Both calendars. Three minutes to separate a new ferry from a binding resident veto on fares. Two minutes independently recheck free well access with consultation but ruler-set hours. Veto binds on fares only. Advice leaves hours with the ruler.
+156,159,sC-A156a sC-A156b sC-A156c sC-A156d sC-A156e sC-A156f sC-A156g sC-A156h sC-A156i,Warm-up,4,,"Return the marked set privately with one cue and its letter, one minute. Three minutes for a second try on a new case for that letter. A two-minute scan of everyone follows. Everyone corrects one line as the key’s answers are read aloud at the start of Repair the argument. No key goes home."
+157,159,sC-A157a sC-A157b sC-A157c,Warm-up,1,,Return the fully scored argument privately with its group number.
+158,160,sC-A158a sC-A158b sC-A158c sC-A158d,Groups,2,,Return the scored judgment privately with its group number. On the shorter course route it goes back on day 159.
+159,160,sC-X159,Warm-up,4,E,One minute to read the cue privately. Three for everyone to try the judges case. Guide everyone if more than a third missed.
+160,160,sC-X160,Exit ticket,5,,Return each slip in class during a four-minute walk. Everyone writes a one-line correction or check in the next minute. Nothing stays at school.

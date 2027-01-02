@@ -16,26 +16,27 @@ would stand up to a state adoption review (FOUNDATION section 1). The courses to
 school teaches from kindergarten to grade 12. Free for good: no paywall, no accounts, no ads, no tracking. Every
 course is finished to the bar; breadth is where the site ends up, not a reason to spread thin.
 
-## Where it stands (2026-12-21)
+## Where it stands (2027-01-01)
 
-- **Planning is green from the top down** in every active subject (progressions, frames, scopes, unit plans; arts
-  and music all 132 unit plans green 2026-12-17). World languages stay shelved.
-- **Sections and days run as Codex lanes** (COURSE-RUN.md). Three runs so far: the waterfall (Dec 11 to 12), the
-  retrofit run (Dec 15 to 16, kit 20) and the burn (Dec 19 to 21), which wrote and Claude-read days up through math
-  grade 3, ELA grade 5, science grade 7, social studies grade 5 and WGAC-I, and the non-core subjects' next units.
-  The burn's work is on the lane branches until their pull requests land (later.csv L214). Every lane is
-  soft-stopped since 2026-12-21; the next Codex pool opens 2026-12-26. Claude writes days itself from 2026-12-22.
-- **Days are the cost problem.** A new day costs about 0.10 to 0.15 percent of a weekly Codex pool all in, and
-  Claude's final reads are the other limit; the burn's first-pass rate was about 61 percent. The fixes that raise it
-  are later.csv L215 and L218.
+<!-- progress:begin (scripts/progress.py writes this) -->
+**Lessons written: 6,650 of 16,747 (39.7 percent).** Core courses: 5,218 of 7,544 (69.1 percent). Counted 2027-01-02; the live count is on curioclass.org/ops.
+<!-- progress:end -->
+
+- **Planning is written and read from the top down** in every active subject but the arts: progressions, frames, scopes
+  and unit plans. World languages stay shelved.
+- **Arts and Music starts again from a new design** (Lemay, 2026-12-29): 51 shorter courses replace 20 band courses
+  (docs/courses/arts/PROGRAM.md). Progressions, all 51 frames and the 14 K to 5 scopes are written and read; the first K to 5 unit
+  plan and the grades 6 to 12 scopes come next.
+- **46 courses are written in full,** among them every core course from kindergarten
+  to grade 5. Another 15 are part written.
+- **Codex writes, reads and fixes; Claude gives the final read** (docs/HANDOFF.md, "How the work runs now"). The core
+  push of 2026-12-31 closed on 2027-01-01 with 138 new lessons; the next one can start when the Codex pool refills on 2027-01-07. Claude's final reads are the limit on speed.
 - **Every subject outside the core four runs as a course chain** built from the kit (AGENTS.md, "Course chain").
-- **Tools are rebuilt around demand** (2026-12-09): the catalog is a parts bin, the instrument list is what days
-  may name, and the build order is Track 1.
-- **Work lands only by pull request** through the gate; every passing push to main deploys. The site is live, not
-  marketed, and shows no course yet.
+- **Tools are on hold** until Lemay approves a design from the tools study.
+- **Work lands only by pull request** through the gate, one combined request about every three hours during a push;
+  every passing push to main deploys. The site is live, not marketed, and shows no course yet.
 
-The state in detail and the next action: docs/HANDOFF.md. Everything parked: data/plans/later.csv, with the burn's
-list in docs/reviews/post-burn-backlog-2026-12-21.md.
+The state in detail and the next action: docs/HANDOFF.md. Everything parked: data/plans/later.csv.
 
 Counts by course: docs/COURSES-STATUS.md. The live board: curioclass.org/ops. Parked work: data/plans/later.csv.
 
@@ -47,7 +48,7 @@ Approved by Cory 2026-12-21, after the cleanroom review. The working plan, job q
 | Phase | What | Ends when |
 |---|---|---|
 | 1. Repair the base | Lesson publishing, public facts, checks, the lane pull requests, wrong facts, better writing rules, a planted-fault test | The queue's J1 to J7 are done and live |
-| 2. New days and course fixes | Science 7, World Geography I, ELA 6 and math 4, one pilot section each before going wide; the backlog's course fixes beside them | Runs on; about half of every pool |
+| 2. New days and course fixes | New lessons through the lanes, lowest grade first; the backlog's course fixes beside them | Runs on; about half of every pool |
 | 3. Tools study and site | A full study of what needs a tool, how tools teach, and how they are organized and built; search, link previews, sample packets | Cory approves a tool design |
 | 4. Regular work | Close open work first, then lessons, the approved tools and the site at a steady weekly pace | Standing |
 
@@ -60,23 +61,23 @@ Every course runs by docs/COURSE-RUN.md. Layer work goes serially up through the
 align up (AGENTS.md).
 
 1. **Core subjects first** (math, ELA, science, social studies), then the 6 core electives, then the other subjects.
-   This sets the priority, not the scope: where Codex has room, lanes for the electives and the other subjects run
-   beside the core, but when the pool is short the core four's days come first (the non-core day hold, 2026-12-12).
+   This sets the priority, not the scope: only the four core subjects run until Lemay opens something
+   else (2026-12-31), even when a core lane runs dry.
 2. **Section plans and days, a grade at a time**, with the key loop from the start (COURSE-RUN stages 5 and 6).
 3. **Each course's finish** (stage 7): one assessment plan, a coherence pass, art and voice, the tools its sections
    name, the final reads, the owner's sign-off. Before any course goes live: later.csv L101.
-4. **The other subjects' layers** from the kit, serially by grade band: unit plans are written; sections now; days
-   once the owner lifts the hold.
+4. **The other subjects' layers** from the kit, serially by grade band: unit plans are written;
+   sections and days are under way (the day hold ended 2026-12-15).
 
 | Subject | Done | Next |
 |---|---|---|
-| Social studies | Unit plans; sections K to 5; days K to 4 on main, grade 5 (160) and WGAC-I (66) on lane/social-studies | Land the lane PR, grade 5 key reads, WGAC-I on; grade 6 and up |
-| Science | Unit plans; days K to 6; K to 3 re-signed off (2026-12-16); grade 7 (41 days) on lane/science | Land the lane PR; K to 3 to live (picture art, the owner's word); grade 7 on |
-| ELA | Unit plans; days K to 3 on main; grade 4 (156) and grade 5 (160) on lane/ela; Skills content grades 3 to 5; R2 passed | Land the lane PR, ELA 5 unit 4 marking redesign, ELA 4 days 157-158, grade 6 sections and days |
-| Math | Unit plans; K and grade 1 days on main; grade 2 (160) and grade 3 (159, read through 148) on lane/math; R2 passed | Land the lane PR, grade 2 section 6.5 read, grade 3 close, grade 4 |
-| Core electives | Unit plans (Codex, 2026-12-12) | Claude final reads, then sections |
-| Arts and Music | Frames, scopes; unit plans K to 8 all green (2026-12-17) | Grades 9 to 12 with Gemini |
-| CS, health, PE, library, SEL, ELD, CTE | Unit plans green; proof units merged; the burn wrote further sections and days on each lane branch | Land the lane PRs, then sections and days up through the grades |
+| Social studies | Days K to 5, World Geography I, World History I and US History I; part of World Geography II, civics and World History II | Finish the three part-written courses |
+| Science | Days K to 8 and biology; part of chemistry | Chemistry; K to 3 to live (picture art, the owner's word) |
+| ELA | Days K to 6; part of grade 7 | Grade 7, which opens grade 8 and then 9 and 10 |
+| Math | Days K to 6; part of grade 7 | Grade 7, then grade 8 and algebra I as their gates open |
+| Core electives | Unit plans | Sections, after the core courses they build on |
+| Arts and Music | The new program: 51 courses approved 2026-12-29; progressions, frames, and scopes for K to 5 | Unit plans, lowest grades first, and the later scopes |
+| CS, health, PE, library, SEL, ELD, career | Days: CS K to 3, library K to 4, PE K to 2, health K to 2, career 6 to 12; part: SEL and ELD K to 2, ELD, PE and health 3 to 5, CS 4, library 5 | Finish the part-written courses, then the next grade band |
 
 ## The layers
 
@@ -84,7 +85,7 @@ align up (AGENTS.md).
 |---|---|---|
 | 1. Foundation | What Curio Class is for, the promises, the bar | docs/FOUNDATION.md |
 | 2. Standards | What must be learned; not ours to change | data/standards/ |
-| 3. Approach to teaching | How students learn here and why | docs/APPROACH.md and a page per subject (science and social studies owed, later.csv L27) |
+| 3. Approach to teaching | How students learn here and why | docs/APPROACH.md and a page per subject  |
 | 4. Progressions | What each grade owns, assumes and hands on | data/progressions/ |
 | 5. Frame, scope and sequence | What a course is; every day of its year in order | docs/courses/<course>/, data/plans/<course>/days.csv |
 | 6. Unit and section plans | The checks written first, what each day is for | docs/courses/UNIT-PLAN.md; docs/courses/<course>/ |
@@ -161,7 +162,7 @@ order when it resumes: the Word Wall diagram pass on grades 9 to 12; anchor char
 links, part 2; the topic kit and Sub Day lite; Break Box open items; worksheets open items (docs/WORKSHEETS-PLAN.md,
 later.csv L8); Teacher Desk next pieces; Learning Supports (how Curio Class serves students with disabilities is
 later.csv L54); the teaching map. Still owed any time: a real-printer test of every print format, the Spanish read
-(L48), family game play-tests.
+(L253), family game play-tests.
 
 ## Track 3: Reading Room
 
@@ -177,8 +178,8 @@ curriculum is written and at least 75 percent of the instruments the written day
 
 - **First course live:** science K to 3, on Cory's word, noindex until all curriculum is written.
 - **Any time:** dark mode, a request page for teachers.
-- **Before launch:** the credits and attribution wording, with one full credits list in one place (later.csv L21;
-  Lemay asked for a recommendation across the structure), the Front Office banner and noindex (L70), and whether to
+- **Before launch:** the credits and attribution wording, with one full credits list in one place (Lemay asked for a
+  recommendation across the structure), the Front Office banner and noindex (L70), and whether to
   publish a year-at-a-glance page per grade (L18).
 - **Front Office readability, held** (Lemay, 2026-12-12: "lets hold B and C for a while"). Done the same day: the
   Front Office splits each unit's "What students learn" cell into labelled parts (how it is checked, materials, not in
@@ -194,6 +195,11 @@ curriculum is written and at least 75 percent of the instruments the written day
 Funding work is kept off the public repository (moved to the owner's PC archive 2026-12-12). Funding outreach is active and the owner sends everything. Reach is measured without tracking
 (server-side request counts, teacher stories by email; never student analytics). Teacher channels and any wide
 announcement wait for marketing to start.
+
+- **Short videos, parked** (owner, 2027-01-01: "not now"). The research is done: what to show, what it costs, the rules, and a
+  small first test. It suggests the live tools on screen first, a drawn host second, and never a made-up teacher or parent.
+  No video has been made or posted. The report is kept off the public repository, on the owner's PC
+  (`drafts/marketing/video-research-2027-01.md`). Picked up from later.csv L335; the gates in Track 4 still apply.
 
 ## Track 6: Curriculum beyond the course
 
@@ -217,7 +223,8 @@ Each grown from finished courses:
 World languages are shelved (Spanish progression only; ASL waits on later.csv L93, a Deaf ASL reader). Later, a
 Languages section grows in wings: first Native languages of this land, partner-led, one community at a time, nothing
 written or filled in by AI and nothing gathered without permission; then Latin-alphabet and Cyrillic-script
-languages on the same engines. Growing Spanish across the site is L60.
+languages on the same engines. Growing Spanish across the site is L60. The idea
+note, with open questions, is [here](reviews/languages-idea-2026-12-31.md) (L334, parked).
 
 ## Ideas (documented, nothing planned or built)
 

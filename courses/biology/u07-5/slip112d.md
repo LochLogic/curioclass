@@ -15,3 +15,5 @@ Invented for practice. In two runs, marked adults rise from 7 of 14 to 12 of 36 
 Individual evidence ____________________________________
 
 ___________________________________________________
+
+After answering, use loose paper. Calculate the shares and label them by run and time. Change one final total to challenge the trend. Recalculate and revise your conclusion.

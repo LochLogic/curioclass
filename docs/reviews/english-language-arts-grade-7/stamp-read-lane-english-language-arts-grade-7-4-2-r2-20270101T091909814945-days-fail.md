@@ -1,0 +1,47 @@
+STATUS: FAIL  
+Line: days english-language-arts-grade-7 93-95
+
+I read all three days in order, including the home and short versions, their student directions, practice and exit rows, the assigned texts and the incoming and outgoing feedback records. The exit examples are withheld successfully and the individual work allocations are substantial. The day 93 written repair and retry introduce two student tasks outside the item ledger. The sequencing fault shared by all three days and the day 96 hand-off are counted in the section report.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `d093.md:48–50,111–119`; `items.csv:556–559` | FIRM | lost | `LESSON-DAY.md:54–58,291–294` requires every student question, including practice, to have an item row and key. The page independently asks students to test two specific factual claims, produce a response appropriate to their assigned error and check it. Neither claim has an item row. The four existing practice rows concern invention, revision, the speaker's return and recorded pace. The handback record supplies routing, but it does not supply these missing items. | Add `s04-P93-5` and `s04-P93-6` for the initial claim and retry. Include the V/C/S/T/U response routes, separate acceptable evidence for each and the four required T elements. Reference those ids in the teacher, student and home directions. Preserve the conditional retry and the five-minute media comparison. |
+| `d093.md:38–44,48,83` | SOFT | ladder | The pause and fading laughter receive direct effect instruction. Voice quality gets a definition and an annotation task for readers without a repair. A reader completing the full repair gets less practice connecting a vocal quality to meaning before E93. Earlier emphasis work gives a foundation, so this is not a missing rung. | Within the existing Doro model, contrast the clipped count with the measured questioning. Explain how the delivery changes the impression of the speaker while the words stay fixed. Keep the bowl and its interpretation reserved. |
+| `d094.md:38,83`; `g7-u4-02.md:103` | SOFT | content | “Print follows one man” can suggest that the second approach is absent from the writing. Paragraph 38 explicitly introduces the older man approaching from the other side. The useful distinction is when the reader discovers him. | Replace the contrast with “Meles first describes his own path, then notices the older man. The wide opening can show both approaches before Meles notices the other speaker.” |
+| `d094.md:48–50,109–116` | SOFT | other | The sound repair asks for a located delivery effect on the single word in paragraph 15 and a retry on the two words in 19. The production note specifies a clipped count but gives less guidance about the second count. A flat recording could leave the retry without a distinguishable cue. | In the playback check require a perceptible, supportable delivery choice on both counts. If the revised count has no such choice, use the complete recorded exchange around 19 and accept an effect tied to its actual phrasing. |
+| `d095.md:37,51,55,117–119`; `items.csv:567` | SOFT | key | The student directions ask how pause and stress work together, while P95-4 asks for one located effect and the sample explains stress alone. The additional technique is useful practice, but its status is uncertain for a reader using the key. | State explicitly that one accurately located delivery effect satisfies P95-4. Use the combined pause-and-stress explanation as the subsequent paired extension, or revise the item and sample together if both are required. |
+
+Counts: 1 FIRM, 4 SOFT.
+
+| Day | FIRM | SOFT |
+|---|---:|---:|
+| 93 | 1 | 1 |
+| 94 | 0 | 2 |
+| 95 | 0 | 1 |
+
+Data fixes for the lead:
+
+- Add `items.csv` row `s04-P93-5`, stretch `4`, unit `4.2`, day `93`, check `practice`, number `5`, judged `teacher`, text `g7-u4-04`, reference `2.37 paragraph 2`, `needs_text=yes`. Ask students to test the unrestricted justice claim using their assigned move. The evidence is the qualification concerning private disputes. Accept a supported qualification, located citation, complete discussion plan or relevant request for textual support according to the assigned route.
+- Add `s04-P93-6` with the same identifying fields except number `6`, text `g7-u4-01`, reference `Ames 11`. Ask students to test the all-officials-by-lot claim using the same move. The counterexample is the election of military officers. Include the corresponding planning and questioning alternatives.
+- Add matching `wrongs.csv` examples for unsupported repetition, unlocated evidence, absent preparation, incomplete planning and an irrelevant question, using V, C, S, T and U respectively. Keep the existing item ids stable.
+
+For the layer above:
+
+The individual-check sequence, day 96 repair and short-route budget, and conflicting exit-card directions are detailed in the section report. No additional higher-layer change.
+
+Checked / not checked:
+
+- **Day 93.** Opening `60 + 30 + 30 + 90 + 30 = 240` seconds. Thirty invention marks at three seconds each fit the concurrent revision window. Together uses `5 + 3 + 1.5 + 0.5 + 2 = 12` minutes. The scan needs to precede paired work. Solo repair and retry leave `3 + 2 + 5 = 10` individual minutes, excluding the model and collective check. The first and final teaching parts total 13 and 4 minutes. With Partners, the day totals 50. The short route totals 40 and the home route 37.
+- **Day 94.** Opening `60 + 60 + 30 + 90 = 240` seconds. Together uses `5 + 2 + 1 + 1.5 + 1.5 + 1 = 12` minutes. The two presentations of the 259-word scene require 518 spoken words within five minutes, about 104 words per minute before allowing for pauses. Plausible, pending actual film timing. The individual floor survives repair and retry. Full, short and home totals are 50, 40 and 38.
+- **Day 95.** Opening `60 + 45 + 45 + 90 = 240` seconds. Together uses `5.5 + 4 + 1.5 + 1 = 12` minutes. The full 460-word editorial plus approximately 57 replayed words requires about 94 words per minute within 5.5 minutes before transitions. Fifteen simultaneous pairs can complete two one-minute readings and two one-minute feedback turns in four minutes. Keep the teacher check ahead of these turns. Full, short and home totals are 50, 40 and 39.
+- **Preparation and marking.** Each preparation budget is `6 + 3 + 6 = 15` minutes, conditional on prepared masters and unattended duplex copying on day 94. Day 93 marking is `30 × 30 seconds = 15 minutes`. Day 94 is another 15 plus `30 × 20 seconds = 10` for the previously promised seminar cues, explicitly disclosed. Day 95 is `30 × 20 seconds = 10 minutes`. The estimates include cue writing and remain untested.
+- **Reading load.** Using `lesson.words()` on the student frame, question stems, exit text and relevant companion sheets gives 348, 335 and 305 words respectively, counting the existing forms in full. The long class readings are governed separately by their reading minutes under `LESSON-DAY.md:21`. All three teacher pages and home blocks fall below their word caps.
+- **E93, `s04-X93`.** Teaching is at `d093.md:38–44,50,83`, with earlier sound and emphasis work at `d003.md:52`, `d006.md:34–36` and `d088.md:58`. Checked the story, notes, practice frame, spoken model, student directions and `e93.md:10`. The bowl action is available as evidence. Its quieter voice, extended wait and contact sound are not interpreted for students beforehand. No copied answer found.
+- **E94, `s04-X94`.** Teaching is at `d094.md:36–44,50,54,83`. Checked the story, numbered still descriptions, shot list, model, media notes, student directions and `e94.md:10`. The chair scene is distinct from the assembly scene. The question permits other supported readings. No copied answer found.
+- **E95, `s04-X95`.** Teaching is at `d088.md:38,44–58` and `d095.md:31–45,51–55`. Checked Pike's complete editorial, the prior concession work, the rereading card, spoken model, student directions and `e95.md:10`. Pike discusses preparation, but the reserved argument and the effect of its particular stress and pause are not supplied as an answer. No copied answer found.
+- **Hand-offs and access.** Checked day 92's comparison and seminar records, E92–E95 handbacks, the separate day 96 discussion cue, day 104 media reuse and day 107 comparison scoring. Day 96 has a section plan but no written day file. The available pages permit written turns and deferred media evidence, avoid reenactment and require no personal disclosure.
+- **Mechanical checks.** Both engine reports had no in-scope findings. The structural frame check passed. The ordinary lesson check could not create temporary print files. Its nonprinting rerun reported zero failures on all nine in-scope files. Notes about kit numbers and the unwritten day 96 were treated as information. Physical print fit, actual recordings and classroom execution were not verified.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"day:english-language-arts-grade-7:93": {"courses/english-language-arts-grade-7/u04-2/d093.md": "0dfaaa11305ecfd9"}, "day:english-language-arts-grade-7:94": {"courses/english-language-arts-grade-7/u04-2/d094.md": "67578c4a9d55a9e3"}, "day:english-language-arts-grade-7:95": {"courses/english-language-arts-grade-7/u04-2/d095.md": "4f6c96959b895363"}} -->

@@ -1,0 +1,30 @@
+---
+piece: blank
+course: math-grade-6
+unit: 6.6
+version: draft
+credit: ours
+---
+# Repair sheet N
+
+Name ______________________
+
+Squaring both factors in 3 × 2^2 gives 36. Only 2 repeats, giving 12.
+
+[[s06-P117-3n]]
+
+______________________________________________
+
+4 × 3² = 4 × 3 × 3
+
+Mark the change. Explain why it matters.
+
+______________________________________________
+
+
+
+______________________________________________
+
+**On your own.** Wait for the signal. Use the blank back.
+
+[[s06-P117-4n]]

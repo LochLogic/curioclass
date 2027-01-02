@@ -12,6 +12,8 @@ days: 54
 
 <!-- Count the six paragraphs without numbers. Reserve the entire story for day 54. Print the title and numbered story only, facing the reserved district account. Gloss framework as a basic plan. Keep the source note off the assessment pages. -->
 
+<!-- reserved-text:start -->
+
 # The Notice
 
 **1** In 1937 Ada's father spread a newspaper beside the seed tin. A model law had gone to the governors. He read the words about local conservation districts twice.
@@ -25,6 +27,8 @@ days: 54
 **5** Her father folded the newspaper and put it under the tin so the breeze could not lift it. He would ask the neighbors what they thought, he said.
 
 **6** Ada crossed out settled and wrote beginning. She left space below it.
+
+<!-- reserved-text:end -->
 
 ## Sources and rights
 

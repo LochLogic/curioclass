@@ -262,8 +262,10 @@ s02-P31-2,60 square units.,20*3,60,x,Omits division by four.
 s02-K31-1,Three batches have 12 loops and 11 knots.,4*3,12,C,Scales only loops.
 s02-P31-3,Only the loop arrow shows ×6.,,,C,Changes just one quantity.
 s02-P31-4,"Returns to (7,65).",35//5,7,C,Divides only the ties.
-s02-P31-5,Yes. Rows must use equal jumps like tick marks.,,,D,Transfers a spacing rule to rows.
+s02-P31-5,Yes. Rows must use equal jumps like tick marks.,,,x,A table can skip batches. Compare factors in the two columns instead of spacing between rows.
 s02-P31-6,Ten batches have 60 rings and 7 hooks.,6*10,60,C,Scales only rings.
+s02-P31-7,Both cost $14 for 12 labels.,,,B,Adding six to both entries changes the rate. Double the cost with the count.
+s02-P31-8,They match because both differences are four.,,,J,Match the plain amounts by scaling both counts in each mix.
 s02-P32-1,Only the tags show ÷9.,,,C,Leaves ties unchanged.
 s02-P32-2,46 units.,2*(18+5),46,x,Finds the perimeter.
 s02-K32-1,6 bins with 100 spools.,24//4,6,C,Divides just the bins.
@@ -736,6 +738,7 @@ s04-P74-5,6 square units.,2*3,6,x,Counts overlaps as whole squares.
 s04-P74-6,9 cubes.,3**2,9,x,Counts only one layer.
 s04-P74-7,8 cubic units.,24*F(1;3),8,H,Multiplies by edge length instead of cube volume.
 s04-P74-8,The top square is the entire cube.,,,x,Leaves out the third direction.
+s04-P74-9,5/12 unit.,F(5;16)*F(4;3),5/12,G,Uses just one triangle’s area.
 s04-P75-1,16 cubic units.,4**2,16,I,Stops at one face.
 s04-P75-2,11/10 units.,F(11;12)*F(6;5),11/10,G,Omits the second copy.
 s04-P75-3,1/5 cubic unit.,F(1;5),1/5,H,Uses the edge length.
@@ -942,7 +945,7 @@ s05-P82-16,8.8,F(44;5),8.8,x,Divides the given part by five again.
 s05-P82-14,4.66,F(400+60+6;100),4.66,B,Takes the distance between digits.
 s05-P82-15,Seven tenths and four tenths made the whole.,,,x,Leaves out the tenth traded from the hundredths.
 s05-P83-8,The zero in 3.07.,,,x,Reads every zero as empty.
-s05-P83-9,6.555 is correct.,F(6555;1000),6.555,B,Accepts the distance between digits.
+s05-P83-9,6.555 is correct.,F(6555;1000),6.555,B,Subtracts the whole parts correctly but takes distances in the fractional columns only. Rename across the decimal point before subtracting.
 s05-P83-10,3.956 + 0.97 = 4.826,F(97;100),0.97,x,Leaves out the traded tenth when finding the missing digit.
 s05-P83-11,0.85,F(48+37;100),0.85,A,Keeps the final digits lined up.
 s05-P83-12,5.564 is correct.,F(5564;1000),5.564,B,Accepts the distance between digits.
@@ -964,3 +967,1036 @@ s05-P95-8,Hundredths,F(1;100),0.01,C,Keeps the smaller factor unit instead of mu
 s05-P95-9,0.4 meter,F(4;10),0.4,F,Appends the remainder as tenths instead of sharing it among nine teams.
 s05-P95-10,33,33,33,H,Treats hundredths as ones.
 s05-P95-11,30,30,30,I,Subtracts the group count instead of the amount removed.
+s06-X96,9.75 liters,,,U,Uses the whole tape length as the unknown part.
+s06-X97,All three solve the equation.,,,A,Treats an equation as true for every candidate.
+s06-X97,3 also satisfies the inequality.,,,B,Includes the boundary value in a strict inequality.
+s06-X97,Only 3 is allowed in the expression.,,,C,Treats a variable in a general expression as one fixed unknown.
+s06-X98,x = 11,,,D,Changes only one side while solving an equation.
+s06-X99,x = 6/7,,,D,Changes only one side while solving an equation.
+s06-X99,y + 0.6 = 5.1 gives 4.5,F(51-6;10),4.5,E,Represents a multiplicative relationship with addition.
+s06-X100,1.4 ÷ 3.5 = 0.4,F(14;35),0.4,S,Reverses dividend and divisor in a fraction-bar expression.
+s06-X101,"Outer terms 4, n, 2, q, 5.",,,G,"Treats every number or letter as a separate outer term, regardless of operation or grouping."
+s06-X102,35x = 7.7 gives 0.22 meter,F(77;350),0.22,T,Uses a whole-number percent as the multiplier.
+s06-X104,Equivalent because both give 11 at 1.,,,L,Uses one agreeing value as proof of equivalence.
+s06-X105,3r + 11,,,I,Distributes the outside factor to only the first term.
+s06-X106,11x + 9,,,I,Distributes the outside factor to only the first term.
+s06-X106,29x,,,K,Combines unlike terms as though they share a variable.
+s06-X107,7(3r + 28),,,J,Leaves a term undivided when taking out a common factor.
+s06-X108,28,7*4,28,M,Multiplies the base by its exponent.
+s06-X109,Both give 0.36,F(6*6;100),0.36,N,Applies an exponent to a preceding coefficient outside its base.
+s06-X109,0.4 for 0.2^2,F(2*2;10),0.4,M,Multiplies the base by its exponent.
+s06-X110,12.96,F(36*36;100),12.96,N,Applies an exponent to a preceding coefficient outside its base.
+s06-X110,98/3,F((25+24)*2;3),98/3,O,"After powers, calculates remaining operations left to right without respecting multiplication and division precedence."
+s06-X111,625 on both sides,5*5*5*5,625,V,Adds exponents when adding equal powers.
+s06-X112,Pages are independent when time is the input.,,,P,Reverses the dependent and independent variables after choosing the input.
+s06-X113,"(4.8,2) on time-then-distance axes.",,,Q,Reverses coordinates on axes with specified quantity labels.
+s06-X114,"Second starts at (0,0).",,,R,Forces an additive relationship through the origin.
+s06-M1,All three solve the equation.,,,A,Treats an equation as true for every candidate.
+s06-S1,All solve the equation.,,,A,Treats an equation as true for every candidate.
+s06-S1,1 satisfies the inequality.,,,B,Includes the boundary value in a strict inequality.
+s06-M2a,Only 3 is allowed.,,,C,Treats a variable in a general expression as one fixed unknown.
+s06-M2b,All three work.,,,A,Treats an equation as true for every candidate.
+s06-M3a,x = 8.9,,,D,Changes only one side while solving an equation.
+s06-M3b,x + 3/4 = 4.5 gives 3.75,F(450-75;100),3.75,E,Represents a multiplicative relationship with addition.
+s06-M4a,z − 19,,,F,"Reverses the order named by ""subtract from""."
+s06-M4b,6v + 11,,,I,Distributes the outside factor to only the first term.
+s06-S2a,Only 4 is allowed.,,,C,Treats a variable in a general expression as one fixed unknown.
+s06-S2b,All three work.,,,A,Treats an equation as true for every candidate.
+s06-S3a,x = 6.125,,,D,Changes only one side while solving an equation.
+s06-S3b,x + 2/5 = 3.6 gives 3.2,F(36-4;10),3.2,E,Represents a multiplicative relationship with addition.
+s06-S4a,b − 23,,,F,"Reverses the order named by ""subtract from""."
+s06-S4b,3a + 17,,,I,Distributes the outside factor to only the first term.
+s06-M5,"Terms 4, r, 9, 3, w, s, 7.",,,G,"Treats every number or letter as a separate outer term, regardless of operation or grouping."
+s06-S5,"Terms 5, t, 13, u, 9.",,,G,"Treats every number or letter as a separate outer term, regardless of operation or grouping."
+s06-S6a,A = 81 square centimeters,9*9,81,N,Applies an exponent to a preceding coefficient outside its base.
+s06-S6b,14,(18-8)//2+9,14,O,"After powers, calculates remaining operations left to right without respecting multiplication and division precedence."
+s06-S7a,14 + a,,,I,Distributes the outside factor to only the first term.
+s06-S7b,6(3x + 24),,,J,Leaves a term undivided when taking out a common factor.
+s06-S7c,12v,,,K,Combines unlike terms as though they share a variable.
+s06-S8a,Yes because both give 36 at zero.,,,L,Uses one agreeing value as proof of equivalence.
+s06-S8b,Yes because both give 12 at one.,,,L,Uses one agreeing value as proof of equivalence.
+s06-S9a,0,7*0,0,M,Multiplies the base by its exponent.
+s06-S9b,4/5,F(2*2;5),4/5,M,Multiplies the base by its exponent.
+s06-S9c,0.9,F(3*3;10),0.9,M,Multiplies the base by its exponent.
+s06-P1a,Pay is independent with hours chosen as input.,,,P,Reverses the dependent and independent variables after choosing the input.
+s06-P1b,p = h + 13.50,,,E,Represents a multiplicative relationship with addition.
+s06-P1d,Uses 2 dollars as input instead of 2 hours.,,,P,Reverses the dependent and independent variables after choosing the input.
+s06-P1c,q = h + 12,,,E,Represents a multiplicative relationship with addition.
+s06-P1e,Uses 2 dollars as input instead of 2 hours.,,,P,Reverses the dependent and independent variables after choosing the input.
+s06-P1f,"(27,2) for two hours.",,,Q,Reverses coordinates on axes with specified quantity labels.
+s06-P1g,"(24,2) for two hours.",,,Q,Reverses coordinates on axes with specified quantity labels.
+s06-P1h,"(27,2) means two hours and $27 on these axes.",,,Q,Reverses coordinates on axes with specified quantity labels.
+s06-P1i,Adds 3 to each hourly rate.,,,E,Represents a multiplicative relationship with addition.
+s06-X117a,Both,,,A,Treats an equation as true for every candidate.
+s06-X117b,Yes,,,B,Includes the boundary value in a strict inequality.
+s06-X117c,Only 2 is allowed.,,,C,Treats a variable in a general expression as one fixed unknown.
+s06-X117d,9.6,,,D,Changes only one side while solving an equation.
+s06-X117e,x + 1/4 = 2.75,,,E,Represents a multiplicative relationship with addition.
+s06-X117f,g − 31,,,F,"Reverses the order named by ""subtract from""."
+s06-X117g,"6, z, 4, 2",,,G,"Treats every number or letter as a separate outer term, regardless of operation or grouping."
+s06-X117h,83,,,H,Reads a coefficient beside a variable as concatenated digits.
+s06-X117i,9t + 2,,,I,Distributes the outside factor to only the first term.
+s06-X117j,14(2z + 42),,,J,Leaves a term undivided when taking out a common factor.
+s06-X117k,9v,,,K,Combines unlike terms as though they share a variable.
+s06-X117l,Yes because 1 works.,,,L,Uses one agreeing value as proof of equivalence.
+s06-X117m,1.2,F(4*3;10),1.2,M,Multiplies the base by its exponent.
+s06-X117n,400,20*20,400,N,Applies an exponent to a preceding coefficient outside its base.
+s06-X117o,216,(30-3)*8,216,O,"After powers, calculates remaining operations left to right without respecting multiplication and division precedence."
+s06-X117p,Time depends on distance.,,,P,Reverses the dependent and independent variables after choosing the input.
+s06-X117q,"(26,4)",,,Q,Reverses coordinates on axes with specified quantity labels.
+s06-X117r,"(0,0)",,,R,Forces an additive relationship through the origin.
+s06-X117s,5/23,F(90;414),5/23,S,Reverses dividend and divisor in a fraction-bar expression.
+s06-X117t,15x = 6,,,T,Uses a whole-number percent as the multiplier.
+s06-X117u,25 centimeters,,,U,Uses the whole tape length as the unknown part.
+s06-X117v,Both are 81,3*3*3*3,81,V,Adds exponents when adding equal powers.
+s06-P96-1,Six extra centimeters on both.,,,E,Replaces repeated pieces by an added length.
+s06-P96-2,9 clips each and 8 bundles.,,,x,Reports the given group count and size.
+s06-P96-3,18,,,x,Omits the zero tens.
+s06-P96-4,1.725,F(818+907;1000),69/40,x,Aligns the ends.
+s06-P96-5,7.722,,,x,Subtracts smaller digits from larger ones.
+s06-P96-6,17.68,F(104*17;100),442/25,x,Keeps only two places.
+s06-P96-7,0.34,F(918;2700),17/50,x,Scales only the divisor.
+s06-P96-8,51.1,51+F(1;10),511/10,x,Appends the remainder.
+s06-P96-9,0.73,F(27+46;100),73/100,x,Adds unmatched places.
+s06-P96-10,3,12/4,3,x,Takes only one part.
+s06-P96-11,5 × 9 + 4,5*9+4,49,G,Multiplies only one addend.
+s06-P96-12,30 for either piece.,,,U,Uses the whole as one part.
+s06-P96-13,"s + 8 = 56, so s = 48.",56-8,48,E,Adds the number of groups.
+s06-P96-14,Each group has 56.,,,U,Uses the total for one group.
+s06-P97-1,23,92/4,23,x,Takes only a quarter.
+s06-P97-2,3.742,F(847+2895;1000),1871/500,x,Lines up ends.
+s06-P97-3,Only 24.,6*4,24,C,Restricts the allowed inputs.
+s06-P97-4,"True, true, false.",,,B,Accepts equality.
+s06-P97-5,All three.,,,A,Accepts all without comparing.
+s06-P97-6,Both.,,,B,Includes equality.
+s06-P97-7,No number works.,,,x,Treats the list as all numbers.
+s06-P98-1,4,12/3,4,x,Finds one eighth only.
+s06-P98-2,8.814,,,x,Takes digit distances.
+s06-P98-3,18,12+6,18,x,Adds the dimensions.
+s06-P98-4,z = 18.5,,,D,Only removes from the left.
+s06-P98-5,w = 52,,,D,Divides one side only.
+s06-P98-6,b = 14.4,15-F(3;5),72/5,E,Subtracts the multiplier.
+s06-P98-7,a = 13/8,,,D,Keeps the right side unchanged.
+s06-P98-8,c = 15.2,,,D,Keeps the original total.
+s06-P98-9,Only the left needs changing.,,,D,Breaks equality.
+s06-P99-1,3,9/3,3,x,Ignores unequal denominators.
+s06-P99-2,46.2,F(308*15;100),231/5,x,Keeps two places.
+s06-P99-3,c = 14,,,D,Changes one side.
+s06-P99-4,15.2,16-F(4;5),76/5,E,Subtracts the multiplier.
+s06-P99-5,s + 9 = 11.7,,,E,Adds the share count.
+s06-P99-6,17/12,,,U,Labels the part with the total.
+s06-P99-7,w = 6.8,,,D,Divides just one side.
+s06-P99-8,19.2,F(208-16;10),96/5,E,Subtracts the multiplier.
+s06-P99-9,1.6 × 20.8,,,x,Checks with the total instead of the share.
+s06-P100-1,5/8,,,x,Reports one group.
+s06-P100-2,0.52,F(1872;3600),13/25,x,Changes only one place scale.
+s06-P100-3,One third of a group.,F(8;24),1/3,S,Reverses the amounts.
+s06-P100-4,0.75 ÷ 9,F(75;900),1/12,S,Divides by the total.
+s06-P100-5,3/7,F(3;7),3/7,S,Uses seven tenths as the group size.
+s06-P100-6,2,18/9,2,S,Reverses the order.
+s06-P100-7,6 groups,3*2,6,x,Doubles both parts of the product.
+s06-P101-1,39:45,19+39-13,45,x,Adds the same amount.
+s06-P101-2,16,,,x,Leaves out the zero tens.
+s06-P101-3,"The factors are 2, 8 and 7.",,,G,Breaks up the sum.
+s06-P101-4,3k + 6,,,I,Counts one six only.
+s06-P101-5,h − 26,,,F,Reverses the starting amount.
+s06-P101-6,12 ÷ t,,,S,Reverses the division.
+s06-P101-7,(2 × p) + 14,,,G,Doubles only p.
+s06-P101-8,"Terms 6, j and 13.",,,G,Splits the product.
+s06-P101-9,16/v,,,S,Reverses the quotient.
+s06-P101-10,"Seven times b, plus twelve.",,,G,Loses the grouped factor.
+s06-P102-1,66,132/2,66,x,Finds half.
+s06-P102-2,4.234,F(4058+176;1000),2117/500,x,Aligns the ends.
+s06-P102-3,"4,000",25*160,4000,T,Uses 25 as the factor.
+s06-P102-4,30,36*100/120,30,T,Omits the division by one hundred.
+s06-P102-5,1.2,54/45,6/5,T,Divides by 45.
+s06-P102-6,"No, 4,800.",60*80,4800,T,Uses 60 as a factor.
+s06-P102-7,57,60-60/20,57,x,Takes 5% of the half.
+s06-P103-1,1/5,F(2;10),1/5,x,Counts in reverse.
+s06-P103-2,9.455,,,x,"Subtracts the whole-number parts correctly, then takes the smaller digit from the larger in each decimal place without regrouping."
+s06-P104-1,0.71,F(26+45;100),71/100,x,Aligns the last digits.
+s06-P104-2,"Yes, because they are equal.",,,B,Allows equality.
+s06-P104-3,Only 3.05.,F(260+45;100),61/20,C,Fixes the input.
+s06-P104-4,4.15,,,D,Subtracts on one side only.
+s06-P104-5,0.85,F(135-50;100),17/20,E,Subtracts a half.
+s06-P104-6,161,23+23*6,161,x,Treats one ten as one.
+s06-P104-7,96,24+24*3,96,x,Drops the tens shift.
+s06-P104-8,p + 13,,,G,Loses an addend.
+s06-P104-9,30 + t,,,x,Trace the common height on both strips. Multiply the sum of the widths by that height.
+s06-P104-10,The match at 2 proves it.,,,L,Ignores the other input.
+s06-P104-11,The number of rows in each part stays fixed.,,,x,Confuses the whole with the parts.
+s06-P104-12,0.3,12/40,3/10,T,Uses 40 as the multiplier.
+s06-P105-1,j − 180,,,F,Reverses the order.
+s06-P105-2,"8, p and 180.",,,G,Splits the first term.
+s06-P105-3,1820,,,H,Joins symbols.
+s06-P105-4,102,8*12+6,102,I,Uses a width for the second area.
+s06-P105-5,14,,,K,Drops the variable unit.
+s06-P105-6,18p + 7,,,I,Leaves the second width unchanged.
+s06-P105-7,25b,,,K,Combines unlike terms.
+s06-P105-8,Every area counts copies of t.,,,K,Treats a fixed area as a variable one.
+s06-P105-9,They agree everywhere.,,,L,Uses just the match.
+s06-P106-1,49/128,F(7;8)*F(7;16),49/128,x,Multiplies by the unchanged divisor.
+s06-P106-2,53.17,F(409*13;100),5317/100,x,Keeps only two decimal places.
+s06-P106-3,174,17*10+4,174,I,Omits the second product.
+s06-P106-4,12h + 13,,,I,Multiplies just the first width.
+s06-P106-5,22s,,,K,Counts the constant as copies of s.
+s06-P106-6,7,,,I,Keeps the width.
+s06-P106-7,31b,,,K,Combines unlike terms.
+s06-P106-8,39c + 5,,,I,Leaves the second term alone.
+s06-P106-9,85c + 8,,,I,Drops the second multiplication.
+s06-P106-10,"They agree at one, so they always agree.",,,L,Uses one matching input as proof.
+s06-P107-1,7.75,31/4,31/4,x,Finds a quarter of the part.
+s06-P107-2,0.66,F(3168;4800),33/50,x,Scales only the divisor.
+s06-P107-3,160 and 3.,,,I,Leaves one width as an area.
+s06-P107-4,4(3x + 20),,,J,Leaves the second area undivided.
+s06-P107-5,5(2a + 15b),,,J,Leaves the second area undivided.
+s06-P107-6,8(2v + 40),,,J,Keeps the second term unchanged.
+s06-P107-7,18p + 2q,,,I,Omits the second multiplication.
+s06-P107-8,Only the first width changes.,,,J,Leaves the second area with the wrong product.
+s06-P98-10,All three work.,,,A,Accepts every candidate.
+s06-P98-11,"Yes, 23 works.",,,B,Includes equality.
+s06-P98-12,Only 3 gives an output.,,,C,Fixes one input.
+s06-P96-15,A story with 46 pages on Monday and 14 more on Tuesday.,,,x,Uses the whole as one of the parts.
+s06-P97-8,31 in the second list.,,,x,Includes a number greater than 30.
+s06-P98-13,x + 7 = 7,,,x,Puts the solution in as a part. The solution here is 0.
+s06-P99-10,w is 0.4 more than 6.8.,,,E,Represents a multiplicative relationship with addition.
+s06-P101-11,5m + 17,,,G,Leaves 17 outside the group.
+s06-P101-12,"Terms 8, d and 15.",,,G,Splits the product into two terms.
+s06-P101-13,23/r,,,S,Reverses the quotient.
+s06-P101-14,"Nine times c, plus fourteen.",,,G,Leaves the constant outside the product.
+s06-P101-15,"Seven copies of b, then add twelve.",,,G,Counts only b seven times.
+s06-P100-8,"0.8 ÷ 5.6, because 5.6 is larger.",,,S,Reads the larger denominator as the total.
+s06-P102-8,15x = 27 gives 1.8 menus,F(27;15),1.8,T,Uses 15 as the multiplier.
+s06-P103-3,7.6 × 4.1 = 31.16,F(76*41;100),31.16,x,Puts both large digits in one number.
+s06-P105-10,4j + 180,,,I,Multiplies only the first term.
+s06-P107-9,17n,,,K,Counts seven fixed units as copies of n.
+s06-P104-13,31 + t,,,x,Trace the common height on both strips. Multiply the sum of the widths by that height.
+s06-P104-14,A match elsewhere would prove equivalence.,,,L,Treats one match as proof.
+s06-P105-11,50 + 9,,,I,Uses the second width as an area.
+s06-P105-12,28d,,,K,Adds fixed units to the coefficient.
+s06-P108-1,35,13+22,35,x,Adds 22 to both entries.
+s06-P108-2,60,24*60/24,60,x,Omits the last partial quotient.
+s06-P108-3,40 and 53,10*4,40,M,Multiplies ten by the exponent.
+s06-P108-4,12 and 18,6*2|6*3,12|18,M,Multiplies six by the exponent.
+s06-P108-5,6 dots,4+2,6,x,Adds another pair to four.
+s06-P108-6,10 for the last picture,2*5,10,M,Multiplies two by five.
+s06-P108-7,3^4,,,x,Leaves the missing factor out of the count.
+s06-P108-8,"One factor, so the value is 1.",,,x,Reads the count as the value.
+s06-P108-9,Two new dots,,,x,Adds two instead of doubling.
+s06-P109-1,75/10,F(75;10),15/2,x,Uses tenths instead of hundredths.
+s06-P109-2,3.742,(837+2905)/1000,3.742,x,Aligns final figures instead of decimal points.
+s06-P109-3,2,F(2;3)*3,2,M,Multiplies the fraction by three.
+s06-P109-4,8/11 for the first,96/(12*11),8/11,x,Multiplies the divisor by eleven before dividing.
+s06-P109-5,324 square centimeters,18*18,324,N,Squares the face count too.
+s06-P109-6,31.36 for the power,F(56;10)**2,784/25,N,Includes eight in the base.
+s06-P109-7,242,2*11*11,242,x,Repeats only the last factor.
+s06-P109-8,9/5,F(3;5)*3,9/5,M,Multiplies the base by three.
+s06-P109-9,1 as the exponent,,,x,Copies the target as the exponent.
+s06-P109-10,3/2,F(3;4)*2,3/2,M,Doubles the base.
+s06-P109-11,8,19-(7+4),8,x,Groups the addition first.
+s06-P109-12,Six centimeters per edge,,,x,Treats the count as a measurement.
+s06-P110-1,27/100,F(9;10)*F(3;10),27/100,x,Multiplies by the divisor.
+s06-P110-2,9.816,,,x,"Subtracts 3 from 12, then takes the larger digit minus the smaller in each decimal place without regrouping."
+s06-P110-3,2.4 cubic centimeters,3*F(8;10),12/5,M,Multiplies by the exponent.
+s06-P110-4,9/4 square centimeters,F(6;4)**2,9/4,N,Squares the product with six.
+s06-P110-5,9/4 cubic centimeters,3*F(3;4),9/4,M,Multiplies the edge by three.
+s06-P110-6,9 square centimeters,(6*F(5;10))**2,9,N,Squares the whole product.
+s06-P110-7,9.5,(6+32)/4,19/2,O,Adds before dividing.
+s06-P110-8,3 square centimeters,6/2,3,x,Uses half for the face area.
+s06-P111-1,1/7,13/91,1/7,x,Reverses the division.
+s06-P111-2,42.3,235*18/100,42.3,x,Places the decimal one place too far right.
+s06-P111-3,144 on both sides,(3*4)**2,144,N,Includes three in the first base.
+s06-P111-4,One six on the right,,,x,Matches one occurrence twice.
+s06-P111-5,324 both times,18*18,324,N,Repeats the six even outside the base.
+s06-P111-6,16,2*8,16,x,Leaves out one eight.
+s06-P111-7,One matching input proves the rule.,,,L,Generalizes from one agreement.
+s06-P112-1,43,17+26,43,x,Adds the increase of 26 instead of scaling.
+s06-P112-2,0.39,1404/3600,39/100,x,Scales only the divisor.
+s06-P112-3,"(12,4) for the second pair",,,Q,Reads the second column horizontally.
+s06-P112-4,The time itself,,,P,Reports the input as the result.
+s06-P112-5,h = 8p,,,P,Reverses the direction and keeps the multiplier.
+s06-P112-6,The covered letter is always the output.,,,P,Lets the blank determine dependence.
+s06-P112-7,a = 4b,,,P,Swaps the input and output.
+s06-P112-8,"7, 14, 21",,,x,Uses the first output as a multiplier.
+s06-P112-9,Seats become independent.,,,P,Changes the input based on what is visible.
+s06-P113-1,110 meters,10*11,110,x,Uses the two-second distance as the unit rate.
+s06-P113-2,60,,,x,Stops after the tens.
+s06-P113-3,"(10,2)",,,Q,Places meters on the horizontal time axis.
+s06-P113-4,"(0,0)",,,R,Drops the fixed addition at zero.
+s06-P113-5,4 meters,,,x,Counts intervals without their scale.
+s06-P113-6,Both rows with input seven go together.,,,x,Sorts by time instead of rate.
+s06-P113-7,"(40,8)",,,Q,Reverses the coordinates of the first point.
+s06-P113-8,Eight spaces means eight meters.,,,x,Does not apply the vertical scale.
+s06-P114-1,"4,100",25*164,4100,T,Uses 25 as the multiplier.
+s06-P114-2,4.965,(4608+357)/1000,993/200,x,Aligns last figures rather than place values.
+s06-P114-3,"(3,15)",,,x,Decreases the output by one instead of four.
+s06-P114-4,0,,,R,Forces a fixed addition through the origin.
+s06-P114-5,24 for the plot,13+11,24,x,Adds the fixed starting amount on each step.
+s06-P114-6,"(2,2), (3,3), (4,4)",,,x,Reads each vertical interval as one.
+s06-P114-7,"(7,22)",14+8,22,x,Adds eight to the last output.
+s06-P114-8,Both start at zero.,,,R,Ignores the fixed addition.
+s06-P114-9,The last rises by eight.,,,x,Confuses the start with the change.
+s06-P115-1,1/7,17/119,1/7,x,Divides in reverse order.
+s06-P115-2,27.716,,,x,Takes each column difference in whichever order avoids regrouping.
+s06-P116-1,"3,700",370*10,3700,T,Uses ten as the multiplier.
+s06-P116-2,28.98,126*23/100,1449/50,x,Uses two decimal places in the product.
+s06-P117-1,7/64,F(7;8)*F(1;8),7/64,x,Multiplies by one eighth instead of its reciprocal.
+s06-P117-2,2.52,4536/1800,63/25,x,Scales only the divisor.
+s06-P117-3,The start is always zero.,,,R,Loses the fixed addition on the starting-point route.
+s06-P107-10,4(6n + 36),,,J,Leaves the second term undivided.
+s06-P110-9,0.38 exactly,F(38;100),0.38,x,Rounds to hundredths without checking the exact quotient.
+s06-P108-10,18 and 27 dots,9*2|9*3,18|27,M,Multiplies nine by the number of factors.
+s06-P109-13,12/7 for (b),F(4;7)*3,12/7,M,Multiplies four sevenths by the factor count.
+s06-P111-8,7744 on both sides,(11*8)**2,7744,N,Squares the leading eleven on the left too.
+s06-P112-10,"(16,60) pairs different positions.",,,x,Matches the first new input to the second new output.
+s06-P113-9,The point for 4 seconds goes at 4 meters.,,,x,Counts intervals without their scale.
+s06-P114-10,The second record starts at zero.,,,R,Drops the fixed addition at zero.
+s06-P117-4a,"(a) Yes, any input works. (b) All four work in both equations.",,,A,Same error on parts (a) and (b) of independent practice.
+s06-P117-4b,"(a) Yes, equal numbers work. (b) 17 works in both because equality counts.",,,B,Same error on parts (a) and (b) of independent practice.
+s06-P117-4c,(a) Only 5 works. (b) Delete every row except 8 from the table.,,,C,Same error on parts (a) and (b) of independent practice.
+s06-P117-4d,(a) x = 91 (b) x = 92 and y = 207.,,,D,Same error on parts (a) and (b) of independent practice.
+s06-P117-4e,(a) n + 2/3 = 18 (b) x + 3/5 = 39.,,,E,Same error on parts (a) and (b) of independent practice.
+s06-P117-4f,(a) Subtract 43 from h. (b) Subtract 62 from p in the first expression.,,,F,Same error on parts (a) and (b) of independent practice.
+s06-P117-4g,(a) Box only b. (b) Box c alone in both.,,,G,Same error on parts (a) and (b) of independent practice.
+s06-P117-4h,(a) 17 is joined to the digits of g. (b) 13a means attach the digits of a to 13.,,,H,Same error on parts (a) and (b) of independent practice.
+s06-P117-4i,(a) 13 (b) Fill 17 and 14.,13|17|14,13|17|14,I,Same error on parts (a) and (b) of independent practice.
+s06-P117-4j,(a) 39 (b) 12(7m + 60) and 12(8m + 132).,39|60|132,39|60|132,J,Same error on parts (a) and (b) of independent practice.
+s06-P117-4k,"(a) Yes, combine 5 and 19. (b) 43t and 59t.",5+19|8+14+5+16|12+11+9+27,24|43|59,K,Same error on parts (a) and (b) of independent practice.
+s06-P117-4l,(a) They match at 1 so they always match. (b) The match at 1 alone proves equivalence.,,,L,Same error on parts (a) and (b) of independent practice.
+s06-P117-4m,(a) 46 (b) 36 for the first power.,23*2|12*3,46|36,M,Same error on parts (a) and (b) of independent practice.
+s06-P117-4n,(a) 17424 (b) Both expressions give 9216.,(11*12)**2|(8*12)**2,17424|9216,N,Same error on parts (a) and (b) of independent practice.
+s06-P117-4o,(a) 71/6 (b) 516 by adding 37 and 6 first.,F(17+54;6)|(37+6)*12,71/6|516,O,Same error on parts (a) and (b) of independent practice.
+s06-P117-4p,(a) 52 → 4 (b) Draw all arrows toward h.,,,P,Same error on parts (a) and (b) of independent practice.
+s06-P117-4q,"(a) (5,12) (b) (55,5), (77,7), (99,9).",,,Q,Same error on parts (a) and (b) of independent practice.
+s06-P117-4r,(a) 0 (b) Both start at zero.,,,R,Same error on parts (a) and (b) of independent practice.
+s06-P117-4s,(a) 8.25q = 1.5 (b) 9.35q = 1.1 and 14.85q = 1.35.,,,S,Same error on parts (a) and (b) of independent practice.
+s06-P117-4t,(a) 65 (b) 2400 and 5400.,65|32*75|45*120,65|2400|5400,T,Same error on parts (a) and (b) of independent practice.
+s06-P117-4u,(a) b = 47 (b) x = 83 and y = 91.,,,U,Same error on parts (a) and (b) of independent practice.
+s06-P117-4v,(a) 12^6 (b) 15^4 and 14^6.,,,V,Same error on parts (a) and (b) of independent practice.
+s06-P117-3a,"All of 6, 9 and 12 work.",,,A,Error on the marked contrast.
+s06-P117-3b,The two numbers can be equal.,,,B,Error on the marked contrast.
+s06-P117-3c,"Only n = 2 gets an output, 14.",,,C,Error on the marked contrast.
+s06-P117-3d,Underline only the subtraction on the left.,,,D,Error on the marked contrast.
+s06-P117-3e,Draw parts of 6.5 and 0.5 units.,,,E,Error on the marked contrast.
+s06-P117-3f,Circle w as the starting amount.,,,F,Error on the marked contrast.
+s06-P117-3g,Circle the plus inside the parentheses.,,,G,Error on the marked contrast.
+s06-P117-3h,Write 37 by joining 3 and 7.,,,H,Error on the marked contrast.
+s06-P117-3i,Label the regions 5w and 9.,,,I,Error on the marked contrast.
+s06-P117-3j,Divide 15r by 5 but keep 35 as the other width.,,,J,Error on the marked contrast.
+s06-P117-3k,Label all sixteen units as variable.,,,K,Error on the marked contrast.
+s06-P117-3l,Mark the match at 1 and use one matching value as proof.,,,L,Error on the marked contrast.
+s06-P117-3m,5 × 3 and 11 × 0 = 0.,5*3|11*0,15|0,M,Error on the marked contrast.
+s06-P117-3n,Circle the whole product 4 × 3.,,,N,Error on the marked contrast.
+s06-P117-3o,Underline 8 + 3.,,,O,Error on the marked contrast.
+s06-P117-3p,Trace from d to t and say t depends on d.,,,P,Error on the marked contrast.
+s06-P117-3q,Move 18 across and 3 up.,,,Q,Error on the marked contrast.
+s06-P117-3r,"Ring (0,0) and give 13 at input 13.",,,R,Error on the marked contrast.
+s06-P117-3s,1.2 × 3 = 0.4.,,,S,Error on the marked contrast.
+s06-P117-3t,"4000/100, using 40 as the multiplier.",F(4000;100),40,T,Error on the marked contrast.
+s06-P117-3u,Label the remaining part 23.,23,23,U,Error on the marked contrast.
+s06-P117-3v,Box all four factors together and write 4^4.,,,V,Error on the marked contrast.
+sC-F118a,2 and 1/15 batches,2+F(1;15),31/15,M,Uses the leftover in liters as a fraction of a batch (unit 4 error D).
+sC-F118b,11/18 m,F(11;12)*F(2;3),11/18,N,Multiplies area by width (unit 4 error C).
+sC-F118c,L = area × width,,,N,Multiplies by the given width without undoing it (unit 4 error C).
+sC-L118,26,2*10+6,26,O,Skips the empty tens place (unit 5 error E).
+sC-D118a,7.127,F(2368;1000)+F(4759;1000),7.127,P,Aligns the rightmost figures instead of matching units (unit 5 error A).
+sC-D118b,46.644,40+6+F(644;1000),46.644,Q,Takes the smaller from the larger in each column (unit 5 error B).
+sC-D118c,55.42,326*17/100,55.42,R,Uses only the larger count of decimal places (unit 5 error C).
+sC-D118d,0.84,F(1932;100)/23,0.84,S,Scales only the divisor (unit 5 error G).
+sC-R118a,Elm at 1/16 m/s beats Oak at 1/17 m/s.,13/208|11/187,1/16|1/17,A,Computes seconds per meter but labels them as meters per second.
+sC-R118b,Small because $14.34 is less than $20.52.,,,K,Compares the pack prices without matching amounts.
+sC-R118c,Dock 2 with 21 small packs because the pack price is lower.,126/6,21,K,Disregards unit cost and switches to the cheaper pack after correctly comparing the unit costs.
+sC-X119,25.257,F(26043;1000)-F(786;1000),25.257,P,"Aligns final figures, shifting 7.86 to 0.786 (unit 5 error A)."
+sC-X119,21.823,20+1+F(823;1000),21.823,Q,Takes the larger minus the smaller in each column (unit 5 error B).
+s07-X120,B is +12 m.,,,A,Use the matching repair on the first missed step.
+s07-X121,The double opposite is +1.75.,,,B,Use the matching repair on the first missed step.
+s07-X121,Zero has no opposite.,,,P,Use the matching repair on the first missed step.
+s07-X121,Stretch one unit to fit thirds.,,,L,Use the matching repair on the first missed step.
+s07-X122,-3.2 is greater because 3.2 is larger.,,,C,Use the matching repair on the first missed step.
+s07-X123,Put -1.2 before -5/4.,,,C,Use the matching repair on the first missed step.
+s07-X124,-9 is greater than -2.,,,C,Use the matching repair on the first missed step.
+s07-X124,-31 dollars means credit.,,,A,Use the matching repair on the first missed step.
+s07-X125,The marker is -10.5 meters away.,,,D,Use the matching repair on the first missed step.
+s07-X126,A is closest because it is lowest.,,,E,Use the matching repair on the first missed step.
+s07-X126,|-5.5| = -5.5.,,,D,Use the matching repair on the first missed step.
+s07-X127,Closed endpoint.,,,F,Use the matching repair on the first missed step.
+s07-X127,Right ray.,,,G,Use the matching repair on the first missed step.
+s07-X128,Reject -1.25 because it is fractional.,,,H,Use the matching repair on the first missed step.
+s07-X128,Accept -1.5.,,,F,Use the matching repair on the first missed step.
+s07-X129,Reject 7.5.,,,R,Use the matching repair on the first missed step.
+s07-X129,Accept -1 meter.,,,S,Use the matching repair on the first missed step.
+s07-X131,"Plot the first point at (2.5, 1.5).",,,I,Use the matching repair on the first missed step.
+s07-X132,"Horizontal image (2.5, 1.5).",,,J,Use the matching repair on the first missed step.
+s07-X132,Unequal half-unit gaps.,,,L,Use the matching repair on the first missed step.
+s07-X133,"Plot K at (1.5, -2).",,,I,Use the matching repair on the first missed step.
+s07-X134,First distance 2.5 meters.,F(45;10)-2,2.5,K,Use the matching repair on the first missed step.
+s07-X134,Second distance 9 meters.,7+2,9,Q,Use the matching repair on the first missed step.
+s07-X135,Horizontal side 3 meters.,5-2,3,K,Use the matching repair on the first missed step.
+s07-X136,Greatest width 5.,,,M,Use the matching repair on the first missed step.
+s07-X137,First match 48.,6*8,48,N,Use the matching repair on the first missed step.
+s07-X138,At most 8 packets.,,,M,Use the matching repair on the first missed step.
+s07-X138,Stop at 4(10 + 14).,,,M,Use the matching repair on the first missed step.
+s07-M1,+9 m below sea level.,,,A,Use the matching repair on the first missed step.
+s07-M2,Double opposite is +2.5.,,,B,Use the matching repair on the first missed step.
+s07-M2,Zero has no opposite.,,,P,Use the matching repair on the first missed step.
+s07-M3,-1.6 > -0.8.,,,C,Use the matching repair on the first missed step.
+s07-M4,-4.5°C is warmer.,,,C,Use the matching repair on the first missed step.
+s07-M5,The first distance is -13 meters.,,,D,Use the matching repair on the first missed step.
+s07-M6,The lower balance means less owed.,,,E,Use the matching repair on the first missed step.
+s07-M7,Close the strict endpoints.,,,F,Use the matching repair on the first missed step.
+s07-M7,Shade left for the first condition.,,,G,Use the matching repair on the first missed step.
+s07-M7,Plot only integer dots.,,,H,Use the matching repair on the first missed step.
+s07-F1,+11 m below sea level.,,,A,Use the matching repair on the first missed step.
+s07-F2,Double opposite is +7.,,,B,Use the matching repair on the first missed step.
+s07-F2,Zero has no opposite.,,,P,Use the matching repair on the first missed step.
+s07-F3,Use equal gaps between consecutive listed points.,,,L,Use the matching repair on the first missed step.
+s07-F4,-5/6 > -1/3.,,,C,Use the matching repair on the first missed step.
+s07-F5,-6.25°C is warmer.,,,C,Use the matching repair on the first missed step.
+s07-F6,The first distance is -9.5 meters.,,,D,Use the matching repair on the first missed step.
+s07-F7,The lower balance means less owed.,,,E,Use the matching repair on the first missed step.
+s07-F8,Close the strict endpoints.,,,F,Use the matching repair on the first missed step.
+s07-F8,Shade left for the first condition.,,,G,Use the matching repair on the first missed step.
+s07-F8,Plot only integer dots.,,,H,Use the matching repair on the first missed step.
+s07-F9,Greatest common factor 12.,,,M,Use the matching repair on the first missed step.
+s07-F9,Least common multiple 96.,8*12,96,N,Use the matching repair on the first missed step.
+s07-F9,Stop at 6(9 + 15).,,,M,Use the matching repair on the first missed step.
+s07-P1a,"Horizontal reflection gives (3.5, 2).",,,J,Use the matching repair on the first missed step.
+s07-P1a,"Plot A at (2, -3.5).",,,I,Use the matching repair on the first missed step.
+s07-P1a,Uneven unit spacing.,,,L,Use the matching repair on the first missed step.
+s07-P1b,AB measures 1 m.,F(35-25;10),1,K,Use the matching repair on the first missed step.
+s07-P1b,Tree to gate measures 4 m.,3+1,4,Q,Use the matching repair on the first missed step.
+s07-P1c,Edging is 21 square meters.,6*F(7;2),21,O,Use the matching repair on the first missed step.
+s07-X141a,Giving +17 reverses direction,,,A,Use the matching repair on the first missed step.
+s07-X141b,Giving +8.5 stops early,,,B,Use the matching repair on the first missed step.
+s07-X141c,Giving -2.8 > -2.3 follows magnitude,,,C,Use the matching repair on the first missed step.
+s07-X141d,Giving -15.5 makes a length negative,,,D,Use the matching repair on the first missed step.
+s07-X141e,Choosing 37 uses signed order,,,E,Use the matching repair on the first missed step.
+s07-X141f,Accepting it includes the endpoint,,,F,Use the matching repair on the first missed step.
+s07-X141g,Shading right reverses order,,,G,Use the matching repair on the first missed step.
+s07-X141h,Rejecting a noninteger restricts the domain,,,H,Use the matching repair on the first missed step.
+s07-X141i,"Plotting (4.5, -1) swaps entries",,,I,Use the matching repair on the first missed step.
+s07-X141j,"Giving (6, 1) changes the parallel coordinate",,,J,Use the matching repair on the first missed step.
+s07-X141k,Subtraction gives 5,,,K,Use the matching repair on the first missed step.
+s07-X141l,Equal gaps misrepresent distances,,,L,Use the matching repair on the first missed step.
+s07-X141m,Stopping at 7(6 + 10) leaves a shared 2,,,M,Use the matching repair on the first missed step.
+s07-X141n,The product 80 skips it,,,N,Use the matching repair on the first missed step.
+s07-X141o,Giving 28 square meters finds area,,,O,Use the matching repair on the first missed step.
+s07-X141p,Denying an image misses the fixed point,,,P,Use the matching repair on the first missed step.
+s07-X141q,Adding gives 14,,,Q,Use the matching repair on the first missed step.
+s07-X141r,Rejecting it excludes the endpoint,,,R,Use the matching repair on the first missed step.
+s07-X141s,Accepting it from the upper bound alone ignores the domain,,,S,Use the matching repair on the first missed step.
+s07-X141t,Using a factor gives 2 minutes,,,T,Use the matching repair on the first missed step.
+s07-R1,"Draw 8, 12 and 20 symbols with a four-shape key.",,,L,Use the matching repair on the first missed step.
+s07-R2,Use one paper per interval.,,,L,Rebuild groups of four.
+s07-R2a,Count 4 intervals as 4 papers.,7-3,4,L,Use the matching repair on the first missed step.
+s07-R2b,Count 5 intervals as 5 papers.,3+7-5,5,L,Use the matching repair on the first missed step.
+s07-P120-1,15 measures of lime and 17 of water.,,,x,Check the given units and repeat the step independently.
+s07-P120-2,503.,,,x,Check the given units and repeat the step independently.
+s07-P120-3,It always means nothing.,,,A,Trace the direction from the reference before signing.
+s07-P120-4,Both marks above zero.,,,A,Trace the direction from the reference before signing.
+s07-P120-5,0.407 > 0.47.,,,x,Check the given units and repeat the step independently.
+s07-P120-6,6.39.,,,x,Check the given units and repeat the step independently.
+s07-P120-7,Downward arrow.,,,A,Trace the direction from the reference before signing.
+s07-P120-8,7.385.,,,x,Check the given units and repeat the step independently.
+s07-P120-9,Twenty-seven meters above sea level.,,,A,Trace the direction from the reference before signing.
+s07-P120-10,There is no position.,,,A,Trace the direction from the reference before signing.
+s07-P121-1,40.,,,x,Check the given units and repeat the step independently.
+s07-P121-2,3.825.,,,x,Check the given units and repeat the step independently.
+s07-P121-3,-3.05.,,,L,Copy one fixed interval.
+s07-P121-4,-19 meters.,,,A,Trace the direction from the reference before signing.
+s07-P121-5,Use two ticks for the next unit.,,,L,Copy one fixed interval.
+s07-P121-6,Eight fifths to the right.,,,A,Trace the direction from the reference before signing.
+s07-P121-7,1.09.,,,L,Copy one fixed interval.
+s07-P121-8,Finish at +6.5.,,,B,Trace both reflections.
+s07-P121-9,Both must be positive.,,,B,Trace both reflections.
+s07-P122-1,48 tags.,,,x,Check the given units and repeat the step independently.
+s07-P122-2,28.823.,,,x,Check the given units and repeat the step independently.
+s07-P122-3,-2.6°C.,,,C,Read the positions in increasing order.
+s07-P122-4,Stop at -7.4.,,,B,Trace both reflections.
+s07-P122-5,No point stays.,,,P,Compare each mark with its image under the fold or flipped tracing.
+s07-P122-6,Eight spaces.,,,L,Copy one fixed interval.
+s07-P122-7,Keep the claim because 2.4 is greater.,,,C,Read the positions in increasing order.
+s07-P122-8,One tick right.,,,C,Read the positions in increasing order.
+s07-P122-9,The top becomes the left end.,,,C,Read the positions in increasing order.
+s07-P123-1,22 measures of the first color and 17 of the second.,,,x,Check the given units and repeat the step independently.
+s07-P123-2,90.48.,,,x,Check the given units and repeat the step independently.
+s07-P123-3,Put -7/5 on the right.,,,C,Read the positions in increasing order.
+s07-P123-4,+3/5.,,,C,Read the positions in increasing order.
+s07-P123-5,To the right.,,,C,Read the positions in increasing order.
+s07-P123-6,One eighth right of -1.,,,C,Read the positions in increasing order.
+s07-P123-7,Left of 3/2.,,,C,Read the positions in increasing order.
+s07-P123-8,To the left of both.,,,C,Read the positions in increasing order.
+s07-P123-9,Use a different unit at the end.,,,L,Copy one fixed interval.
+s07-P124-1,13 to 85.,,,x,Check the given units and repeat the step independently.
+s07-P124-2,3.06.,,,x,Check the given units and repeat the step independently.
+s07-P124-3,The shallower dot is -26 m.,,,C,Read the positions in increasing order.
+s07-P124-4,-11/5 > -2.1.,,,C,Read the positions in increasing order.
+s07-P124-5,Both decrease.,,,A,Trace the direction from the reference before signing.
+s07-P124-6,The stall has 34 dollars in credit.,,,A,Trace the direction from the reference before signing.
+s07-P124-7,-13.5°C.,,,C,Read the positions in increasing order.
+s07-P124-8,-18.8 degrees Celsius is two tenths to the right.,,,C,Read the positions in increasing order.
+s07-P124-9,An increase always means a positive balance.,,,A,Trace the direction from the reference before signing.
+s07-P125-1,64 tags per sheet.,,,x,Check the given units and repeat the step independently.
+s07-P125-2,504.,,,x,Check the given units and repeat the step independently.
+s07-P125-3,7 spaces.,,,L,Copy one fixed interval.
+s07-P125-4,-6.9.,,,C,Read the positions in increasing order.
+s07-P125-5,-29 dollars.,,,A,Trace the direction from the reference before signing.
+s07-P125-6,Put the start at one end.,,,L,Copy one fixed interval.
+s07-P125-7,Only the positive position can be that distance away.,,,D,Measure the segment in positive units.
+s07-P125-8,The length is -17.5.,,,D,Measure the segment in positive units.
+s07-P125-9,A negative length identifies the left side.,,,D,Measure the segment in positive units.
+s07-P126-1,39 measures and 27 measures.,,,x,Check the given units and repeat the step independently.
+s07-P126-2,26.461.,,,x,Check the given units and repeat the step independently.
+s07-P126-3,A balance of +33 dollars.,,,A,Trace the direction from the reference before signing.
+s07-P126-4,-11.5 units.,,,D,Measure the segment in positive units.
+s07-P126-5,|-35| = -35 dollars.,,,D,Measure the segment in positive units.
+s07-P126-6,The second debt is -25 dollars.,,,D,Measure the segment in positive units.
+s07-P126-7,A lower balance means less owed.,,,E,Separate order from distance.
+s07-P126-8,Zero has no opposite.,,,P,Follow the crease through zero.
+s07-P127-1,The second entry is 68.,,,x,Check the given units and repeat the step independently.
+s07-P127-2,49.612.,,,x,Check the given units and repeat the step independently.
+s07-P127-3,p > 14.5.,,,G,Test one value on each side.
+s07-P127-4,-24.5 units.,,,D,Measure the segment in positive units.
+s07-P127-5,The negative point is nearer because it is smaller.,,,E,Separate order from distance.
+s07-P127-6,Allow 18.5 even though it lies above the limit.,,,G,Test one value on each side.
+s07-P127-7,A filled circle at -8.2.,,,F,Test the boundary for equality.
+s07-P127-8,p < 26.,,,G,Test one value on each side.
+s07-P127-9,Equality satisfies either rule.,,,F,Test the boundary for equality.
+s07-P127-10,Choose the left side because 27 works.,,,G,Test one value on each side.
+s07-P128-1,88 tags.,,,x,Check the given units and repeat the step independently.
+s07-P128-2,88.92.,,,x,Check the given units and repeat the step independently.
+s07-P128-3,Both candidates work.,,,x,Check the given units and repeat the step independently.
+s07-P128-4,None because there is no integer inside.,,,H,Find a fractional point in a gap.
+s07-P128-5,Include 11.2.,,,F,Test the boundary for equality.
+s07-P128-6,Right toward zero.,,,G,Test one value on each side.
+s07-P128-7,Keep only the integer dots.,,,H,Find a fractional point in a gap.
+s07-P128-8,Choose -6 as a solution.,,,G,Test one value on each side.
+s07-P128-9,No point fits between consecutive integers.,,,H,Find a fractional point in a gap.
+s07-P128-10,Consecutive integers have no other solution between them.,,,H,Find a fractional point in a gap.
+s07-P129-1,55 measures of lime and 19 of water.,,,x,Check the given units and repeat the step independently.
+s07-P129-2,264.,,,x,Check the given units and repeat the step independently.
+s07-P129-3,Begin at 18.,,,R,Check whether equality works.
+s07-P129-4,Include the endpoint.,,,F,Test the boundary for equality.
+s07-P129-5,"No whole number fits, so there is no solution.",,,H,Find a fractional point in a gap.
+s07-P129-6,Allow 29.5 tiles.,,,S,Name the possible quantities first.
+s07-P129-7,Leave -11.4 open.,,,R,Check whether equality works.
+s07-P129-8,Both graphs need only whole numbers.,,,H,Find a fractional point in a gap.
+s07-P129-9,Both must advance by whole units.,,,S,Name the possible quantities first.
+s07-P130-1,67.,,,x,Check the given units and repeat the step independently.
+s07-P130-2,905.,,,x,Check the given units and repeat the step independently.
+s06-P117-5,"(b) 17.5 hours, from 2.50 + h = 20. (c) Above D because 21 is more than 17.50.",F(35;2),35/2,x,Adds the hourly difference to the hours and reads $21 as an hourly rate.
+s07-P121-10,None.,,,P,Check which mark lies on the crease.
+s07-P122-10,Start with -0.1.,,,C,Read the positions in increasing order.
+s07-P122-11,The first tick above -2 is greater than -0.6.,,,C,Read the positions in increasing order.
+s07-P123-10,Put -2/5 left of -4/5.,,,C,Read the positions in increasing order.
+s07-P122-12,+23 m.,,,A,Trace from the chosen zero.
+s07-P123-11,Stop at +5.3.,,,B,Trace both reflections.
+s07-P123-12,No fixed mark.,,,P,Check which mark lies on the crease.
+s07-P123-13,Give the second unit four spaces.,,,L,Repeat the same unit.
+s07-P123-14,Six tenths to the right.,,,C,Read the positions in increasing order.
+s07-P123-15,One tick left.,,,C,Read the positions in increasing order.
+s07-P120-11,Both dots go up.,,,A,Trace from the chosen zero.
+s07-P121-11,Eight tenths left.,,,L,Repeat the same unit.
+s07-P122-13,Down becomes right.,,,C,Read the positions in increasing order.
+s07-P123-16,Double the steps but keep their size.,,,L,Repeat the same unit.
+s07-P123-17,-3/2 lies right of -7/5.,,,C,Read the positions in increasing order.
+s07-P124-10,-5.7 is warmer.,,,C,Read the positions in increasing order.
+s07-P124-11,-12 m is deeper.,,,C,Read the positions in increasing order.
+s07-P124-12,-29.8°C is warmer.,,,C,Read the positions in increasing order.
+s07-P125-10,Zero has a different partner on the left.,,,D,Measure the segment in positive units.
+s07-P125-11,Only +3.75 works.,,,D,Measure the segment in positive units.
+s07-P125-12,The length on the left is -2.25.,,,D,Measure the segment in positive units.
+s07-P126-9,The smaller balance means less owed.,,,E,Separate order from distance.
+s07-P126-10,The first debt is larger.,,,E,Separate order from distance.
+s07-P126-11,-4.4°C is warmer.,,,C,Read the positions in increasing order.
+s07-P126-12,Mark -41 dollars.,,,A,Trace the direction from the reference before signing.
+s07-P125-13,-12.75 units.,,,D,Measure the segment in positive units.
+s07-P126-13,-26.5 units.,,,D,Measure the segment in positive units.
+s07-P126-14,The left point has the shorter span.,,,E,Separate order from distance.
+s07-P127-11,Try only a larger value.,,,F,Substitute the boundary.
+s07-P127-12,Close the point at 4.35.,,,F,Substitute the boundary.
+s07-P128-11,Only whole numbers above 7.35 work.,,,H,Insert a fractional solution.
+s07-P128-12,Use 8.35 for u > 8.35.,,,F,Substitute the boundary.
+s07-P129-10,Allow 24.5 weights.,,,S,Name possible values first.
+s07-P131-31,+35 meters.,,,A,Start at the reference and trace direction.
+s07-P131-32,End at +9.6.,,,B,Trace both reflections.
+s07-P131-33,No point stays fixed.,,,P,Check the point on the crease.
+s07-P131-34,-8.1 is higher.,,,C,Read positions in increasing order.
+s07-P131-35,-5.8 > -5.65.,,,C,Read positions in increasing order.
+s07-P132-31,-38.5 units.,,,D,Count positive lengths from zero.
+s07-P132-32,The -39 balance means more debt.,,,E,Separate position from debt size.
+s07-P132-33,16.2 qualifies.,,,F,Test equality and mark the endpoint.
+s07-P132-34,Only -15 works.,,,G,Test one value on each side and draw the ray toward the solution.
+s07-P132-35,Show only integers.,,,H,Insert a fractional solution.
+s07-P132-36,Shade left from 9.35.,,,G,Test one value on each side.
+s07-P129-11,Fill 18.75.,,,F,Substitute the boundary.
+s07-P129-12,Shade right.,,,G,Test one value on each side.
+s07-P127-13,Shade left from 11.5.,,,G,Test one value on each side.
+s07-P129-13,"Draw dots at 0, 1, 2 and 3 only.",,,R,Substitute the boundary.
+s07-P131-41,Include 11.7.,,,F,Substitute the boundary.
+s07-P131-42,Only whole numbers work.,,,H,Insert a fractional solution.
+s07-P132-41,Leave 22.6 open.,,,R,Test equality at the stated limit.
+s07-P132-42,"Yes, since 17.4 is below 18.",,,S,Name possible values first.
+s07-P133-41,+63 meters.,,,A,Start at the reference and trace direction.
+s07-P133-42,Finish at +8.65.,,,B,Trace both reflections.
+s07-P133-43,Neither point stays fixed so there is no fixed point.,,,P,Check the point on the crease.
+s07-P133-44,-7.85 is farther right.,,,C,Read positions in increasing order.
+s07-P134-41,-42.75 units.,,,D,Count positive lengths from zero.
+s07-P134-42,The 47-dollar debt is larger.,,,E,Separate position from debt size.
+s07-P134-43,Close 25.8.,,,F,Substitute the boundary.
+s07-P134-44,Shade right.,,,G,Test one value on each side.
+s07-P134-45,Only integer dots work.,,,H,Insert a fractional solution.
+s07-P131-1,Go two right and three up.,,,I,Trace horizontally first.
+s07-P131-2,Go one right and five up.,,,I,Trace horizontally first.
+s07-P131-3,"(3, -4) in IV.",,,I,Trace horizontally first.
+s07-P131-4,Exclude 12.6.,,,R,Test equality.
+s07-P131-5,"Yes, since -3 is below capacity.",,,S,Name the possible values first.
+s07-P131-6,"(6, 0).",,,I,Trace horizontally first.
+s07-P131-7,"Place the flag at (-5, 6).",,,I,Trace horizontally first.
+s07-P131-8,The point belongs to both neighboring quadrants.,,,x,Trace each step against the given quantities.
+s07-P131-9,"Record (-7, 2) for two right and seven down.",,,I,Trace horizontally first.
+s07-P131-10,Left on a standard horizontal line.,,,x,Trace each step against the given quantities.
+s07-P131-11,"(-5, -2) in III.",,,I,Trace horizontally first.
+s07-P131-12,Put both points in IV.,,,I,Trace horizontally first.
+s07-P132-1,Nine more units to the right.,,,x,Trace each step against the given quantities.
+s07-P132-3,"(2.25, -3).",,,J,Follow a perpendicular path across the mirror.
+s07-P132-4,Three left and six up.,,,I,Trace horizontally first.
+s07-P132-5,Reach 2 in six gaps.,,,L,Repeat one fixed interval.
+s07-P132-6,"First (3.75, 1).",,,J,Follow a perpendicular path across the mirror.
+s07-P132-7,Both change the first coordinate.,,,J,Follow a perpendicular path across the mirror.
+s07-P132-8,The last fold cancels the first.,,,J,Follow a perpendicular path across the mirror.
+s07-P132-9,"(1.75, 4).",,,J,Follow a perpendicular path across the mirror.
+s07-P132-10,"First (3.25, -2).",,,J,Follow a perpendicular path across the mirror.
+s07-P133-1,21 and 16.,,,x,Trace each step against the given quantities.
+s07-P133-2,44.556.,,,x,Trace each step against the given quantities.
+s07-P133-3,"(-4, 8).",,,I,Trace horizontally first.
+s07-P133-4,"(7, 4).",,,J,Follow a perpendicular path across the mirror.
+s07-P133-5,"Label the three marks 1, 2 and 3.",,,L,Repeat one fixed interval.
+s07-P133-6,Return north and west.,,,x,Trace each step against the given quantities.
+s07-P133-7,"The drum still reads (-5, 2).",,,x,Trace each step against the given quantities.
+s07-P133-8,Move the drum three units too.,,,x,Trace each step against the given quantities.
+s07-P133-9,Go west again.,,,x,Trace each step against the given quantities.
+s07-P133-10,"(-7, -6).",,,I,Trace horizontally first.
+s07-P133-11,"The drum still reads (-5, 2).",,,x,Trace each step against the given quantities.
+s07-P134-1,304 tags.,,,x,Trace each step against the given quantities.
+s07-P134-2,55.224.,,,x,Trace each step against the given quantities.
+s07-P134-3,Highlight from 2 to 8.,,,x,Trace each step against the given quantities.
+s07-P134-4,Five east and seven south.,,,I,Trace horizontally first.
+s07-P134-5,Both second coordinates equal -4.,,,I,Trace horizontally first.
+s07-P134-6,Draw the second strip at x = 1.,,,x,Trace each step against the given quantities.
+s07-P134-7,Add the lengths for 6 units.,,,Q,Cover the shorter shared stretch.
+s07-P134-8,The distance becomes negative.,,,x,Trace each step against the given quantities.
+s07-P134-9,From x = -10 to x = -6.,,,x,Trace each step against the given quantities.
+s07-P134-10,The first strip measures 1 unit.,,,K,Join both distances to zero.
+s07-P135-1,44 and 17.,,,x,Trace each step against the given quantities.
+s07-P135-2,85.86.,,,x,Trace each step against the given quantities.
+s07-P135-3,x = 4.,,,I,Trace horizontally first.
+s07-P135-4,5 units.,,,K,Join both distances to zero.
+s07-P135-5,17 units.,,,Q,Cover the shorter shared stretch.
+s07-P135-6,The bottom side measures 1 unit.,,,K,Join both distances to zero.
+s07-P135-7,The side is 4 units.,,,K,Join both distances to zero.
+s07-P135-8,Both measurements use square units.,,,O,Trace the boundary in linear units.
+s07-P135-9,The bottom grows when the triangle grows.,,,x,Trace each step against the given quantities.
+s07-P135-10,Leave the final gap open.,,,x,Trace each step against the given quantities.
+s07-P135-11,The side is 2 units long.,,,K,Join both distances to zero.
+s07-P135-12,The side is 6 units.,,,K,Join both distances to zero.
+s07-P135-41,Two right and eight down.,,,I,Trace horizontally first.
+s07-P135-42,"(-6, -5).",,,J,Follow a perpendicular path across the mirror.
+s07-P135-43,"Label the four marks 1, 2, 3 and 4.",,,L,Repeat one fixed interval.
+s07-P136-1,464 tags.,,,x,Trace each step against the given quantities.
+s07-P136-2,3.78.,,,x,Trace each step against the given quantities.
+s07-P136-3,"List only 1, 2, 3 and 6.",,,x,Trace each step against the given quantities.
+s07-P136-4,5 units.,,,K,Join both distances to zero.
+s07-P136-5,"Mark (-6, 7).",,,I,Trace horizontally first.
+s07-P136-6,18 square units.,,,O,Trace the boundary in linear units.
+s07-P136-7,Record 4 by 6.,,,x,Trace each step against the given quantities.
+s07-P136-8,Miss 14 in both lists.,,,M,Check all common factors.
+s07-P136-9,Stop at 7.,,,M,Check all common factors.
+s07-P136-10,Count the square twice.,,,x,Trace each step against the given quantities.
+s07-P136-11,Miss 3 by 6 and call 19 composite.,,,x,Trace each step against the given quantities.
+s07-P136-12,Call 57 prime.,,,x,Trace each step against the given quantities.
+s07-P136-13,Stop at 5.,,,M,Check all common factors.
+s07-P137-1,65 and 16.,,,x,Trace each step against the given quantities.
+s07-P137-2,804.,,,x,Trace each step against the given quantities.
+s07-P137-3,Circle 50.,,,N,Look for the first positive match.
+s07-P137-4,Circle 3.,,,M,Check all common factors.
+s07-P137-5,Circle only 60.,,,x,Trace each step against the given quantities.
+s07-P137-6,Circle only 36.,,,x,Trace each step against the given quantities.
+s07-P137-7,Both first matches must be products.,,,N,Look for the first positive match.
+s07-P137-8,Add just four to get 40.,,,x,Trace each step against the given quantities.
+s07-P137-9,2 units.,,,K,Join both distances to zero.
+s07-P137-10,"Mark (-9, 4).",,,I,Trace horizontally first.
+s07-P137-11,21 square units.,,,O,Trace the boundary in linear units.
+s07-P137-12,Use 27 for threes.,,,N,Look for the first positive match.
+s07-P137-13,"Yes, at 120.",,,N,Look for the first positive match.
+s07-P137-14,20 units.,,,Q,Cover the shorter shared stretch.
+s07-P138-1,34 and 26.,,,x,Trace each step against the given quantities.
+s07-P138-2,46.122.,,,x,Trace each step against the given quantities.
+s07-P138-3,One minute because 1 divides both.,,,T,Compare the repeating times.
+s07-P138-4,Ring 40.,,,N,Look for the first positive match.
+s07-P138-5,Both answers divide the inputs.,,,T,Compare the repeating times.
+s07-P138-6,Use 11 dots per row for both.,,,x,Trace each step against the given quantities.
+s07-P138-7,2(8 + 20) gives 16 + 20.,,,x,Trace each step against the given quantities.
+s07-P138-8,Stop at 2(8 + 20) because it gives the right sum.,,,M,Check all common factors.
+s07-P138-9,Both answers divide the given numbers.,,,T,Compare the repeating times.
+s07-P138-10,3 × 8 and 12 give both areas.,,,x,Trace each step against the given quantities.
+s07-P138-11,Circle 5.,,,M,Check all common factors.
+s07-P138-12,Rows of 105 from a common multiple.,,,T,Decide whether the answer divides the counts.
+s07-P138-13,Stop at 3(12 + 21).,,,M,Check all common factors.
+s07-P139-1,496 tags.,,,x,Trace each step against the given quantities.
+s07-P139-2,74.835.,,,x,Trace each step against the given quantities.
+s07-P140-1,42 and 23.,,,x,Trace each step against the given quantities.
+s07-P140-2,132.37.,,,x,Trace each step against the given quantities.
+s07-P141-1,2 and 12.,,,x,Trace each step against the given quantities.
+s07-P141-2,The first true equality is enough.,,,M,Check all common factors.
+s07-P141-3,Subtract across the axis.,,,K,Join both distances to zero.
+s07-P141-4,52 and 78 work because both divide by 13.,,,M,Check all common factors.
+s07-P141-5,Keep +15 meters.,,,A,Trace each step against the given quantities.
+s07-P141-6,Keep +6.5.,,,B,Trace each step against the given quantities.
+s07-P141-7,Keep the downward arrow.,,,C,Trace each step against the given quantities.
+s07-P141-8,Leave -14 units.,,,D,Trace each step against the given quantities.
+s07-P141-9,Keep -18 as nearer.,,,E,Trace each step against the given quantities.
+s07-P141-10,Leave it filled.,,,F,Trace each step against the given quantities.
+s07-P141-11,Keep the left ray.,,,G,Trace each step against the given quantities.
+s07-P141-12,Keep only dots.,,,H,Trace each step against the given quantities.
+s07-P141-13,Move it to another point.,,,P,Trace each step against the given quantities.
+s07-P141-14,Leave the end open.,,,R,Test equality.
+s07-P141-15,Keep -1.,,,S,Name the possible values first.
+s07-P141-16,Go three right and four down.,,,I,Trace horizontally first.
+s07-P141-17,"Keep (4, 3).",,,J,Follow a perpendicular path across the mirror.
+s07-P141-18,Keep 3 units.,,,K,Join both distances to zero.
+s07-P141-19,Keep 3.,,,L,Repeat one fixed interval.
+s07-P141-20,Keep square meters.,,,O,Trace the boundary in linear units.
+s07-P141-21,Keep 11 units.,,,Q,Cover the shorter shared stretch.
+s07-P141-22,Keep 7.,,,M,Check all common factors.
+s07-P141-23,Keep 54.,,,N,Look for the first positive match.
+s07-P141-24,Keep the divisor.,,,T,Compare the repeating times.
+s07-P141-25,Only -17 works.,,,H,Insert a fraction between two values that work.
+s07-P141-26,W and V are 0 units apart because 13 - 13 = 0.,,,K,Join both distances to zero.
+s07-P141-27,The lower balance is always farther from zero.,,,E,Compare positions and distances in two columns.
+s07-P141-28,"A 7 by 3 meter rectangle, because its area also equals 21 square meters.",,,O,Trace the boundary in linear units.
+s08-X142,Both plans ask for numbers.,,,A,Predict answers for one sheet and for assorted shapes.
+s08-X143,Only three dots.,,,B,Match one slip to each dot.
+s08-X143,Blue goes at 2 centimeters.,,,C,Sort finishes separately from widths.
+s08-X143,"Equal gaps between 1, 2 and 4.",,,D,Label intervening ticks.
+s08-X143,No unit in caption.,,,P,Restore the ruler label and annotate a fresh reading of 21 centimeters.
+s08-X144,Only 3 centimeters.,,,Q,Compare two equal-center practice plots.
+s08-X145,Count 3 twice.,,,E,Move one slip across a bin edge.
+s08-X145,"Heights 3, 6, 9.",,,F,Stack marks and trace the count axis.
+s08-X146,Only a typical length.,,,Q,Compare two equal-center practice plots.
+s08-X147,2.5 counters from dividing by eight.,F(20;8),2.5,R,Label one share per place.
+s08-X148,The balance point measures spread.,,,H,Trace the point and an arrow separately.
+s08-X148,4.5 counters using distinct sizes.,F(9;2),4.5,G,Outline each original place.
+s08-X149,0 by cancellation.,5+1-3-3,0,I,Align paper spans in one direction.
+s08-X149,3 is the mean length.,,,H,Trace the point and an arrow separately.
+s08-X150,Equal means imply equal spreads.,,,J,Compare original and extended arrows.
+s08-X151,6.5 before sorting.,F(4+9;2),6.5,K,Order five shuffled cards and match ends.
+s08-X151,15 from addition.,6+9,15,L,Fold a marked span.
+s08-X152,Always use the mean.,,,N,Restore the end and compare centers.
+s08-X153,12 from extremes.,14-2,12,M,Trace just the bracket between quartiles.
+s08-X153,"Quartiles 4 and 9, with 6 in both halves.",9-4,5,x,Use the single median once. Split a fresh odd list without it.
+s08-X154,Box from 1 to 9.,,,O,Match five labels to parts on an existing drawing. Then move the maximum from 21 to 22. Keep quartiles at 13 and 19.
+s08-X154,No units in caption.,,,P,Restore a missing axis label from the ruler. Then label a second reading of 12 as 12 centimeters.
+s08-P1a,How long is the first strip? It asks for a number.,,,A,Predict answers for one sheet and for assorted shapes.
+s08-P1b,Only a center of 6.,,,Q,Compare two equal-center practice plots.
+s08-P1c,One dot per distinct value.,,,B,Match one slip to each dot.
+s08-P1c,Compress the gap to 24.,,,D,Label intervening ticks.
+s08-P1f,5 distinct lengths.,1+1+1+1+1,5,B,Match one slip to each dot.
+s08-P1g,"Strip length measured with a ruler, without units.",,,P,Restore a missing axis label from the ruler. Then label a second reading of 12 as 12 centimeters.
+s08-P1h-1,One dot per distinct value preserves every reading.,,,B,Match one slip to each dot.
+s08-P1h-2,Always use the mean regardless of shape.,,,N,Restore the end and compare centers.
+s08-P1e-1,20 centimeters using extremes.,24-4,20,M,Trace just the bracket between quartiles.
+s08-P1e-2,Only a middle of 6 centimeters.,,,Q,Compare two equal-center practice plots.
+s08-P1d,The median measures spread.,,,H,Trace the point and an arrow separately.
+s08-P1h-3,The mean is always best.,,,N,Restore the end and compare centers.
+s08-F1-a,It is statistical just because it asks for a number.,,,A,Predict answers for one sheet and for assorted shapes.
+s08-F1-b,It is statistical just because it asks for a number.,,,A,Predict answers for one sheet and for assorted shapes.
+s08-F2,Only a center near 10.,,,Q,Compare two equal-center practice plots.
+s08-F3-a,Count 4 in both adjoining bins.,,,E,Move one slip across a bin edge.
+s08-F3-a,Use endpoints as frequencies.,,,F,Stack marks and trace the count axis.
+s08-F3-b,Box from 2 to 12.,,,O,Match five labels to parts on an existing drawing. Then move the maximum from 21 to 22. Keep quartiles at 13 and 19.
+s08-F3-c,The box spans the full range.,,,O,Match five labels to parts on an existing drawing. Then move the maximum from 21 to 22. Keep quartiles at 13 and 19.
+s08-F4-a,Divide by 9 to get 8/3 centimeters.,F(24;9),8/3,R,Label one share per place.
+s08-F4-b,0 by cancellation.,3+1-1-3,0,I,Align paper spans in one direction.
+s08-F4-c,12 by adding the middle two.,5+7,12,L,Fold a marked span.
+s08-F4-d,6 centimeters from extremes.,9-3,6,M,Trace just the bracket between quartiles.
+s08-F4-e,Mark MAD as a center.,,,H,Trace the point and an arrow separately.
+s08-F4-f,The mean is the width.,,,H,Trace the point and an arrow separately.
+s08-X157a,Any number makes it statistical.,,,A,Predict answers for one sheet and for assorted shapes.
+s08-X157b,Only two dots.,,,B,Match one slip to each dot.
+s08-X157c,Color has a length position.,,,C,Sort finishes separately from widths.
+s08-X157d,Use equal gaps.,,,D,Label intervening ticks.
+s08-X157e,Put both fives in both bins.,,,E,Move one slip across a bin edge.
+s08-X157f,Height 15.,,,F,Stack marks and trace the count axis.
+s08-X157g,6 from dividing by two sizes.,F(12;2),6,G,Outline each original place.
+s08-X157h,8 measures spread.,,,H,Trace the point and an arrow separately.
+s08-X157i,0 from cancellation.,3-3,0,I,Align paper spans in one direction.
+s08-X157j,Equal spreads because means match.,,,J,Compare original and extended arrows.
+s08-X157k,3 before sorting.,,,K,Order five shuffled cards and match ends.
+s08-X157l,16 from adding.,5+11,16,L,Fold a marked span.
+s08-X157m,17 from extremes.,19-2,17,M,Trace just the bracket between quartiles.
+s08-X157n,Mean always works best.,,,N,Restore the end and compare centers.
+s08-X157o,Box from 2 to 17.,,,O,Match five labels to parts on an existing drawing. Then move the maximum from 21 to 22. Keep quartiles at 13 and 19.
+s08-X157p,Leave off centimeters.,,,P,Restore a missing axis label from the ruler. Then label a second reading of 12 as 12 centimeters.
+s08-X157r,1.875 from dividing by eight.,F(15;8),1.875,R,Label one share per place.
+s08-X157q,Only center 5.,,,Q,Compare two equal-center practice plots.
+s08-P142-1,One strip settles it for all strips.,,,A,Compare more than one strip.
+s08-P142-2,Records inches.,,,P,Check the unit.
+s08-P142-3,Every strip must match.,,,A,Compare the shortest and longest readings.
+s08-P142-4,14 to 18.,,,x,Double both amounts.
+s08-P142-5,35 with 23 left.,,,x,Compare the remainder with the divisor.
+s08-P142-6,All three are needed.,,,A,Trace the word first.
+s08-P142-7,2¼ inches.,F(1;2)+F(3;4)+1,9/4,B,Keep both repeated readings.
+s08-P142-8,At the second step.,,,D,Count forward from 31.
+s08-P142-9,Only one width in each record.,,,A,Retain all three readings.
+s08-P142-10,One reading for every card.,,,A,Find which sheets each question includes.
+s08-P142-11,How long is this edge in inches?,,,A,Change the objects observed.
+s08-P142-12,"25, 28, 31 without units.",,,P,Name the unit.
+s08-P142-13,34.,,,x,Double to check.
+s08-P142-14,All readings together.,,,A,Find the reading labeled third.
+s08-P142-15,"Yes, the readings must differ.",,,A,Consider the expectation before collecting.
+s08-P143-1,48 dots.,52-4,48,x,Multiply the share by four to check.
+s08-P143-2,5.21.,,,x,Regroup ten tenths.
+s08-P143-3,Both give measured positions.,,,C,Point to what a ruler measures.
+s08-P143-4,2 plus 4 gives 6 objects.,,,x,Read each interval as five.
+s08-P143-5,One dot at 21.,,,B,Keep a place for each observation.
+s08-P143-6,"Yes, because length is a number.",,,A,Hold the same edge fixed.
+s08-P143-7,Adjacent stacks.,,,D,Check all the intervening ticks.
+s08-P143-8,Four dots only.,,,B,Check off every slip.
+s08-P143-9,Six band lengths by ruler.,,,P,Include the unit.
+s08-P143-10,61.,,,x,Regroup the ones.
+s08-P143-11,One dot for both.,,,B,Point to both marks.
+s08-P143-12,Five intervals.,,,D,Count spaces from 27.
+s08-P144-1,29 plain strips.,15+21-7,29,x,Use the same multiplier.
+s08-P144-2,7.52.,,,x,Trade one whole before subtracting.
+s08-P144-3,No difference is possible.,,,Q,Look at both outlines.
+s08-P144-4,Both peak at 42.,,,Q,Trace up from each tick.
+s08-P144-5,Two dots total.,,,B,Keep one dot per slip.
+s08-P144-6,Glossy at 23.,,,C,Label the width axis.
+s08-P144-7,No space left for 53.,,,D,Count the missing units.
+s08-P144-8,21 alone.,,,P,Restore the unit.
+s08-P144-9,Only one pattern.,,,Q,Hold the endpoints fixed and move the tallest stack.
+s08-P144-10,Both bunch only at 20.,,,Q,Compare the middle stacks.
+s08-P144-11,A has a smaller range because most dots are near 20.,,,Q,Use the two ends.
+s08-P144-12,33.,,,x,Multiply the share by three.
+s08-P144-13,Both claims follow from the center.,,,Q,Compare the middle with the two ends.
+s08-P144-14,Move the only dot at 22 inward.,,,Q,Keep the extreme positions occupied.
+s08-P145-1,77 markers.,84-7,77,x,Divide into equal groups.
+s08-P145-2,31.2.,24*13/10,156/5,x,Estimate before placing the decimal point.
+s08-P145-3,"2, 4 and 5 papers.",,,x,Count threes per interval.
+s08-P145-4,Every width must equal the height.,,,F,Read widths horizontally.
+s08-P145-5,Both neighboring bins.,,,E,Check the lower edge.
+s08-P145-6,"The center is still near 20, with no other description.",,,Q,Trace the outermost dots.
+s08-P145-7,Heights 39 and 46.,,,F,Use counts for heights.
+s08-P145-8,18 in two bins.,,,E,Cross off each reading once.
+s08-P145-9,"Heights 2, 24 and 30.",,,F,Trace each count up from zero.
+s08-P145-10,Six observations.,3+2+1,6,E,Find a repeated boundary.
+s08-P145-11,46.,92/2,46,x,Halve twice.
+s08-P145-12,18 in both neighboring groups.,,,E,Start the new interval with its boundary.
+s08-P145-13,18 centimeters.,,,E,Stop before the upper edge.
+s08-P146-1,4¼.,F(17;2)/2,17/4,x,Count two halves per whole.
+s08-P146-2,78.,936/12,78,x,Scale both numbers equally.
+s08-P146-3,All heights five.,,,F,Use counts vertically.
+s08-P146-4,Both widths are 2 centimeters.,,,F,Read the horizontal interval.
+s08-P146-5,Both match because the ends coincide.,,,x,Compare the heights in each pair.
+s08-P146-6,Both readings count twice.,,,E,Move each slip once.
+s08-P146-7,Height 18.,,,F,Count remaining marks.
+s08-P146-8,Two symmetric patterns.,,,x,Change one pair while preserving the total.
+s08-P146-9,C has no gap.,,,x,Find its missing bar.
+s08-P146-10,It must be 20 centimeters.,,,x,Choose values inside the interval.
+s08-P146-11,It is always occupied.,,,x,Trace each bar from the same endpoints.
+s08-P146-12,68.,,,x,Regroup the ones.
+s08-P146-13,"Yes, the gap includes 30.",,,E,Check the left edge of the next bin.
+s08-P146-14,"Yes, the inside pair matches.",,,x,Check both pairs.
+s08-P147-1,33 and 16.,,,x,Use the same factor twice.
+s08-P147-2,45 with 21 left.,,,x,Compare the remainder with 21.
+s08-P147-3,4 meters each.,,,x,Share the total.
+s08-P147-4,Make two piles of six.,(3+3+6)/2,6,G,Retain all original places.
+s08-P147-5,"Seven, the largest count.",,,R,Match each dot to a sharing place.
+s08-P147-6,The whole gap remains.,,,Q,Trace the newly occupied bin.
+s08-P147-7,Two equal piles only.,,,G,Retain three places.
+s08-P147-8,One counter for each different size.,,,G,Count all four original places.
+s08-P147-9,Divide 24 by 8.,24/8,3,R,Count places instead of counters in the largest pile.
+s08-P147-10,All pile sizes stayed fixed.,,,x,Compare the initial and final drawings.
+s08-P147-11,42.,84/2,42,x,Halve twice.
+s08-P147-12,Add a new counter.,,,x,Account for every transfer.
+s08-P147-13,Two counters total.,,,G,Count four places.
+s08-P148-1,17%.,,,x,Scale the whole to 100.
+s08-P148-2,9.23.,,,x,Regroup ten tenths.
+s08-P148-3,Move 18 counters.,,,H,Use the distance to the target.
+s08-P148-4,The totals are 2 and 1.,,,H,Count intervals along arrows.
+s08-P148-5,"Three, counting distinct sizes.",,,G,Keep both threes.
+s08-P148-6,Change the divisor to five.,,,R,Count the places before and after.
+s08-P148-7,Any three counts because there are three places.,,,H,Check both sums.
+s08-P148-8,Shortage two and excess one.,,,H,Trace arrow lengths.
+s08-P148-9,Put it at 21.,,,H,Compare the two totals.
+s08-P148-10,Equal numbers of dots mean equal distances.,,,H,Follow every counter to a place.
+s08-P148-11,74.,,,x,Regroup the ones.
+s08-P148-12,It takes equal numbers on each side.,,,H,Join the shorter arrows.
+s08-P148-13,Both totals increase by one.,,,H,Measure from the new dot to the balance point.
+s08-P149-1,24 quarters.,6*4,24,x,Count the half too.
+s08-P149-2,13.45.,,,x,Trade across the decimal point.
+s08-P149-3,They cancel to zero.,3-3,0,I,Lay strips end to end.
+s08-P149-4,The first and last cancel.,,,I,Count spaces without signs.
+s08-P149-5,Mark 5 and 6 as the starting points.,,,H,Distinguish a place from the length of an arrow.
+s08-P149-6,Serve only one pile of eight.,,,G,Keep two sharing places below ten.
+s08-P149-7,Zero by cancellation.,6-6,0,I,Point both spans the same way.
+s08-P149-8,Share only between two places.,8/2,4,G,Reserve a place for the middle dot.
+s08-P149-9,Average distance 18 centimeters.,,,H,Separate point from span.
+s08-P149-10,Ignore it because it adds nothing.,,,G,Count all the dots.
+s08-P149-11,30.,,,x,Identify the whole.
+s08-P149-12,A half each with nothing left.,,,x,Check the sum of the shares.
+s08-P149-13,All marks at 36.,,,H,Move two marks equally far in opposite directions.
+s08-P150-1,68 stars.,72-4,68,x,Check by multiplying by four.
+s08-P150-2,61.2.,36*17/10,306/5,x,Estimate first.
+s08-P150-3,40 centimeters.,80/2,40,G,Count all four places.
+s08-P150-4,26 centimeters.,,,H,Measure from the mean.
+s08-P150-5,Mean 18 and MAD 3 centimeters.,,,J,Redraw all distances.
+s08-P150-6,Zero because the spans were on opposite sides.,4-4,0,I,Face both strips the same way.
+s08-P150-7,33 centimeters measures the span.,,,H,Count the intervals.
+s08-P150-8,Four dots at 28.,,,J,Keep the equal distances nonzero.
+s08-P150-9,The MAD stays zero.,,,J,Include both nonzero distances.
+s08-P150-10,Nothing changed because the means match.,,,J,Compare distance totals.
+s08-P150-11,54.,,,x,Double to check.
+s08-P150-12,Move just one dot outward.,,,J,Preserve the total.
+s08-P150-13,Use only dots at 40.,,,J,Keep a positive distance total.
+s08-P143-13,One step after 60.,,,D,Count intervals starting at zero steps.
+s08-P143-14,Copies yesterday’s result without checking.,,,x,Use the written cue on the new value.
+s08-P144-15,"Yes, any number can vary.",,,A,Hold one sheet fixed and count once.
+s08-P145-14,Only one dot at 46 centimeters.,,,B,Preserve each mark as its label shifts.
+s08-P145-15,Only a center.,,,Q,Read across every bin.
+s08-P146-15,The span still ends at 25 centimeters.,,,x,Check both outermost dots.
+s08-P146-16,Width bars also need gaps.,,,x,Trace the shared edge.
+s08-P142-16,"2 and 2, because every note must match.",,,A,Fold two scraps differently and count both.
+s08-P142-17,How many keys are in the drawer?,,,A,Ask about each key instead of the whole drawer.
+s08-P143-15,"One dot each at 24, 26 and 27.",,,B,Check off every reading.
+s08-P144-16,The range is 5 centimeters because five values have dots.,,,Q,Subtract the smallest from the largest.
+s08-P147-5,Four distinct sizes.,,,G,Count both dots at two.
+s08-P147-14,Divide by the biggest pile.,,,R,Check the pile count and retrace the moves.
+s08-P148-14,Restore every hidden dot at the balance point.,,,H,Use the missing span to locate the dot.
+s08-P149-14,The outside distances cancel.,,,I,Align the strips in one direction.
+s08-P150-14,Both spreads are equal because both means are 18.,,,J,Check the distance total for each move.
+s08-P147-15,Put 31 in both adjoining bins.,,,E,Include only the left edge.
+s08-P147-16,The center is near 25 cm.,,,Q,A center leaves out the circled features. Trace each occupied and empty bin.
+s08-P148-15,No gap remains.,,,Q,Find the bin still empty between occupied bins.
+s08-P148-16,The center is near 35 cm.,,,Q,A center leaves out the starred features. Trace each occupied and empty bin.
+s08-P149-15,Three distinct sizes.,,,G,Outline each six separately.
+s08-P149-16,Divide by nine.,,,R,Match a place to each pile.
+s08-P150-15,Start at 8.,,,H,Place the point before measuring the span.
+s08-P150-16,Give all four to one pile.,,,G,Match each shortage to a separate transfer.
+s08-P151-1,15.,,,x,Find one tenth and half of that tenth.
+s08-P151-2,1.02.,,,x,Scale both numbers by ten.
+s08-P151-3,16 centimeters.,,,K,Order before choosing.
+s08-P151-4,38.,,,L,Halve the sum.
+s08-P151-5,Zero.,,,I,Both distances count.
+s08-P151-6,Distance 26 centimeters.,,,H,Trace the span separately.
+s08-P151-7,37 centimeters.,,,L,Halve the total.
+s08-P151-8,Both spreads are zero.,,,J,Measure the spans.
+s08-P151-9,24 remains.,,,K,Sort all five first.
+s08-P151-10,13 and 19 remain.,,,x,Stop only at the middle pair.
+s08-P151-11,32 centimeters.,,,L,Use the halfway point.
+s08-P151-12,43.,,,x,Share the last unit too.
+s08-P151-13,The median changes.,,,K,Match outer cards again.
+s08-P151-14,Changing an end always changes the median.,,,K,Check the middle positions.
+s08-P152-1,39 to 17.,,,x,Scale both amounts.
+s08-P152-2,38.,,,x,Check the product against the dividend.
+s08-P152-3,Median 19 centimeters.,,,K,Count positions from both ends.
+s08-P152-4,Equal spreads.,,,J,Trace each distance.
+s08-P152-5,Both move to 28 centimeters.,,,N,Check the third dot.
+s08-P152-6,19 and 23.,,,K,Insert the new card in order.
+s08-P152-7,40.,,,L,Match the endpoints.
+s08-P152-8,The median stays 20.,,,K,Locate the new third dot.
+s08-P152-9,Median 17 centimeters.,,,K,Count to the third reading.
+s08-P152-10,Use the mean regardless of the gap.,,,N,Compare both centers with the cluster.
+s08-P152-11,58.,,,x,Halve twice.
+s08-P152-12,The mean always wins.,,,N,Mark the left tail.
+s08-P152-13,25 centimeters.,,,x,Multiply the increase by the number of places.
+s08-P153-1,104 marks.,,,x,Share instead of subtracting four.
+s08-P153-2,19.25.,,,x,Regroup ten tenths as one whole.
+s08-P153-3,11 and 21 centimeters.,,,M,Match ends within each half.
+s08-P153-4,Both are 10 centimeters.,,,M,Subtract the two inner marks.
+s08-P153-5,Include 16 on both sides.,,,x,Give each observation at most one place.
+s08-P153-6,The mean must be typical.,,,N,Locate the four close readings.
+s08-P153-7,15 to 25 centimeters.,,,M,Track the two inner markers.
+s08-P153-8,The printed groups have two more entries than the original seven readings.,,,x,Compare eight printed entries with seven original readings. Then remove the median from both halves.
+s08-P153-9,24 and 40 centimeters.,,,L,Halve each inner sum.
+s08-P153-10,14 centimeters.,,,M,Subtract the quartiles.
+s08-P153-11,20.,,,x,Use one fifth of the whole.
+s08-P153-12,The bracket grows by two.,,,M,Trace the inner endpoints.
+s08-P153-13,Move the largest up one.,,,M,Move a quartile while keeping the order.
+s08-P154-1,21 thirds.,,,x,Include the two remaining thirds.
+s08-P154-2,14.66.,,,x,Align the decimal points and regroup.
+s08-P154-3,10 centimeters.,,,M,Use the inner marks.
+s08-P154-4,11 centimeters.,,,M,Move only the minimum.
+s08-P154-5,Edges at 11 and 21.,,,O,Label the two quartiles separately.
+s08-P154-6,Box from 14 to 24 centimeters.,,,O,Shift the quartiles.
+s08-P154-7,Extend the box to 22.,,,O,Keep its right edge at the upper quartile.
+s08-P154-8,A whisker must extend left.,,,O,Check the repeated smallest measurement.
+s08-P154-9,Six bands without units.,,,P,Include centimeters.
+s08-P154-10,One per length.,,,B,Trace each stacked dot.
+s08-P154-11,66.,,,x,Double the tens and ones.
+s08-P154-12,There is only one band at 19.,,,B,Trace the stack.
+s08-P154-13,The box grows with every new reading.,,,O,Leave the single middle reading out.
+s08-P155-1,26 to 18.,,,x,Scale both quantities.
+s08-P155-2,44.8.,,,x,Estimate with 3 times 2.
+s08-P156-1,22 halves.,,,x,Include the final half.
+s08-P156-2,1.02.,,,x,Check by multiplication.
+s08-P157-1,16 dots.,,,x,Multiply back by four.
+s08-P157-2,35.,,,x,Check for a remaining group.
+s08-P157-3,Any count varies.,,,A,Name the object that changes.
+s08-P157-4,Draw one mark per size.,,,B,Match every slip.
+s08-P157-5,Glossy goes at 20.,,,C,Keep category names off the length scale.
+s08-P157-6,Put 21.5 at 22.,,,D,Bisect one interval.
+s08-P157-7,Keep 24 in both bins.,,,E,Use each slip once.
+s08-P157-8,The height stays 18.,,,F,Count the marks.
+s08-P157-9,Divide by two.,,,G,"Count places, including repeats."
+s08-P157-10,The center becomes five.,,,H,Separate the point from its arrows.
+s08-P157-11,Zero after each change.,,,I,Lay spans end to end.
+s08-P157-12,Unchanged spread.,,,J,Check arrow lengths.
+s08-P157-13,Keep the card at the printed middle.,,,K,Sort before removing ends.
+s08-P157-14,46 centimeters.,16+30,46,L,Fold endpoint to endpoint.
+s08-P157-15,The inner width grows too.,,,M,Check both quartiles.
+s08-P157-16,The mean always fits.,,,N,Locate the cluster.
+s08-P157-17,Move the box ends instead.,,,O,Keep the inner labels fixed.
+s08-P157-18,Write bare numbers only.,,,P,Check the ruler unit.
+s08-P157-19,Divide by nine.,,,R,Count places.
+s08-P157-20,Only the middle matters.,,,Q,Trace the two stacks.
+s08-P157-21,Keep only the extremes fixed.,,,M,Check each half median.
+s08-P151-15,Change the pair to 15 and 19 and claim the midpoint stayed the same.,,,L,Remove one card from each end twice. Compare the new midpoint to the original.
+s08-P153-14,57 centimeters.,,,L,Sort first and halve the sum of the middle pair.
+s08-P153-15,Mean 32 must be typical.,,,N,Compare both centers with the cluster.
+s08-P154-14,12 centimeters from the extremes.,,,M,Subtract the lower quartile from the changed upper quartile.
+s08-P154-15,Quartiles 43.5 and 48 with 46 in both halves.,,,x,Use the single median once. Take it out before halving each side.
+sC-R158a,15 and 19 tabs,11+4|11+8,15|19,B,An equal additive change is taken to preserve a ratio.
+sC-R158b,"(11, 4) first",,,E,Coordinates are reversed on labeled axes.
+sC-R158c,Second design because 19 is below 32.,11+8,19,B,An equal additive change is taken to preserve a ratio.
+sC-R158d,Seven for $10.50,,,K,Chooses a smaller package price without comparing equal amounts.
+sC-R158e,1/29 meter per second,7/203,1/29,A,Gives the reciprocal number with the original rate's units.
+sC-R158f,261 meters per second,203*9/7,261,D,Keeps a rate's time divisor after multiplying by time.
+sC-P158a,35 tails,35,35,F,Treats the percentage number as the measured quantity.
+sC-P158b,25.2 flags,84*30/100,25.2,G,Uses the given part as 100 percent when finding the whole.
+sC-P158c,500/3 percent,95*100/57,500/3,H,Reverses part and whole when finding the percentage.
+sC-F158a,1 and 3/16 sails,1+F(3;16),19/16,M,Names a leftover as a fraction of the original whole rather than of one group.
+sC-F158b,49/90 meter,F(14;15)*F(7;12),49/90,N,Multiplies dividend by divisor instead of dividing.
+sC-F158c,x = (14/15)(7/12),,,N,Multiplies dividend by divisor instead of dividing.
+sC-L158a,22,2*10+2,22,O,Omits a zero quotient digit when the current place has no complete groups.
+sC-L158b,30.6,30+6/10,30.6,T,Writes the last remainder as decimal figures.
+sC-L158c,41.9,41+9/10,41.9,T,Writes the last remainder as decimal figures.
+sC-D158a,3.10,F(47;100)+F(263;100),3.10,P,Aligns final digits instead of equal place values.
+sC-D158b,5.64,5+F(64;100),5.64,Q,Subtracts the smaller digit from the larger digit in every column.
+sC-D158c,90.65,245*37/100,90.65,R,Uses the greater of the two factors' decimal-place counts instead of adding both counts.
+sC-D158d,0.56,F(672;100)/12,0.56,S,Scales the divisor alone when making it a whole number.
+sC-E159a,13n + 29,,,U,Multiplies only the first term by the outside factor.
+sC-E159b,21(2n + 63),,,V,Leaves the second term unchanged after factoring.
+sC-E159c,64n,11+37+16,64,W,Combines unlike terms as counts of the variable.
+sC-E159d,Yes because both give 874 at one.,23*(1+37),874,X,Uses agreement at one input as proof for every input.
+sC-Q159a,w = 14.2,F(142;10),14.2,Y,Undoes the operation on only one side.
+sC-Q159b,s = 25/8,F(25;8),25/8,Y,Undoes the operation on only one side.
+sC-I159a,x ≥ 4.85,,,Z,Includes the boundary in a strict inequality.
+sC-I159b,"Filled circle at 4.85, ray right",,,Z,Includes the boundary in a strict inequality.
+sC-G159a,"A at (4, −7)",,,E,Coordinates are reversed on labeled axes.
+sC-G159b,1 meter,7-6,1,AC,Subtracts distances from zero when the segment crosses zero.
+sC-G159c,1 meter,5-4,1,AC,Subtracts distances from zero when the segment crosses zero.
+sC-A159a,−18.74 meters,-F(1874;100),-18.74,AB,Keeps the negative sign on a distance.
+sC-I159c,No whole number fits.,,,AA,Counts only whole numbers on a solution ray.
+sC-X160,0.33 meter,F(726;100)/22,0.33,S,Scales the divisor alone when making it a whole number.

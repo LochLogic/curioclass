@@ -11,6 +11,6 @@ credit: ours
 
 **J.** This list is made up. It says, "60 jars of oil, 25 captives, 10 rolls of silk." Write one sentence that begins "Twenty-five people." Tell what was done to them.
 
-**Two empires.** Use the table on Side 1 of Gold, salt and people. Write one thing that Mali held and Ghana did not.
+**One more way.** This place is made up. Traders carry salt and copper through Orm, and the king taxes both. The road is long, and robbers wait beside it. What else could the king do to gain from this trade? Write one more way.
 
 Answer the question for your letter in your notebook. Leave this sheet on the table.

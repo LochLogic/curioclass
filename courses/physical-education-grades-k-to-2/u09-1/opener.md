@@ -15,6 +15,8 @@ Inspect shoes, footing, flat secure mats and ropes. Clear six spaces for five. L
 
 Confirm paired carries, surfaces and forward turns with local rules and the safety review first. Use one light mat, fitted ropes, flat lines, pictures, pencils, scraps and private records. Use only approved soft surfaces for floor work and jumping. On hard floors use standing balances and arm paths. Use flat string for a still line only. Until turns are permitted and clear, trace with empty hands. Leave unavailable observations open. Move inside in unsafe weather. Offer water and shade in warmth. Follow family and nurse guidance. Offer supported movement or seated watching during rest.
 
+**Hurt, dizzy or breathless.** Each day after the stop signal say “If you feel hurt, dizzy or can't catch your breath, stop and tell me.” If one does, stop and seat everyone in sight. Stay with the child. Never move a child who may have hurt the head, neck or back. Call the nurse and never send the child alone. Follow the child's own plan, including an inhaler. Call 911 or your local emergency number at once if the child struggles to breathe, talk or stay awake, has blue lips, or you are unsure. Tell the family. The child rests for the day unless the nurse or plan says otherwise.
+
 ## What to watch
 
 Watch first tries. Record the first shift before feedback. Read one picture cue aloud at a time. At the mat stations use the palms for a gentle press, the seat for settling from hands and knees and the forearms for lowering from sitting. Reset between links. Use the stripe and broad spot separately. Cover pictures before exits and put them away before day 98.

@@ -7,17 +7,17 @@ from_day,to_day,what,where,minutes,error,note
 3,4,s01-P3-1 s01-P3-2 s01-P3-3,own,1,,Reopen the locator slip and trace a title to its detail before following the new routes.
 4,5,s01-X4,Set-up,1,L,Circle the action before closing the notebook.
 4,5,s01-P4-1 s01-P4-2 s01-P4-3,Set-up,0,,"Return notebook with X4. Circle the chosen action on the work in the same minute, then put it away."
-5,6,s01-E1,repair,5,A,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
-5,6,s01-E2,repair,0,B,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
-5,6,s01-E3,repair,0,C,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
-5,6,s01-E4,repair,0,D,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
-5,6,s01-E5,repair,0,D,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
-5,6,s01-E6,repair,0,E,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
-5,6,s01-E7,repair,0,D,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
-5,6,s01-E8,repair,0,I,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
-5,6,s01-E9,repair,0,F,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
-5,6,s01-E10,repair,0,G,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
-5,6,s01-E11,repair,0,H,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag also gets four minutes on its row in group work."
+5,6,s01-E1,repair,5,A,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag gets the last four of the five minutes on its row. The starred line is finished during group coaching."
+5,6,s01-E2,repair,0,B,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag gets the last four of the five minutes on its row. The starred line is finished during group coaching."
+5,6,s01-E3,repair,0,C,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag gets the last four of the five minutes on its row. The starred line is finished during group coaching."
+5,6,s01-E4,repair,0,D,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag gets the last four of the five minutes on its row. The starred line is finished during group coaching."
+5,6,s01-E5,repair,0,D,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag gets the last four of the five minutes on its row. The starred line is finished during group coaching."
+5,6,s01-E6,repair,0,E,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag gets the last four of the five minutes on its row. The starred line is finished during group coaching."
+5,6,s01-E7,repair,0,D,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag gets the last four of the five minutes on its row. The starred line is finished during group coaching."
+5,6,s01-E8,repair,0,I,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag gets the last four of the five minutes on its row. The starred line is finished during group coaching."
+5,6,s01-E9,repair,0,F,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag gets the last four of the five minutes on its row. The starred line is finished during group coaching."
+5,6,s01-E10,repair,0,G,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag gets the last four of the five minutes on its row. The starred line is finished during group coaching. Everyone flagged G or H also joins the four-minute record exchange."
+5,6,s01-E11,repair,0,H,"One packet. Revise the first flagged line beside the original, then any other flagged line. A second flag gets the last four of the five minutes on its row. The starred line is finished during group coaching. Everyone flagged G or H also joins the four-minute record exchange."
 6,7,s01-X6a,Warm-up,1,A,One assigned retry. Act on the private cue in the folder.
 6,7,s01-X6b,Warm-up,0,B,One assigned retry. Act on the private cue in the folder.
 6,7,s01-X6c,Warm-up,0,C,One assigned retry. Act on the private cue in the folder.
@@ -76,6 +76,7 @@ from_day,to_day,what,where,minutes,error,note
 14,15,sC-E14-9,repair,0,F,One packet. Act on the marked line in the opening and revise in Groups. Start once from each kind.
 14,15,sC-E14-10,repair,0,G,One packet. Act on the marked line in the opening and revise in Groups. Follow the listing through to a specific finding.
 14,15,sC-E14-11,repair,0,H,One packet. Act on the marked line in the opening and revise in Groups. Replace praise with what the route let you do.
+12,15,s02-E1 s02-E2 s02-E3 s02-E4 s02-E5 s02-E6 s02-E7 s02-E8,fresh try,3,,Groups 3 and 4 only. Revise the flagged line beside the first marks before the retry opens.
 15,16,sC-X15a,Warm-up,2,A,One assigned retry. Use the private cue and change that step. Choose one feature and link both questions to it.
 15,16,sC-X15b,Warm-up,0,C,One assigned retry. Use the private cue and change that step. Offer a possible answer.
 15,16,sC-X15c,Warm-up,0,E,One assigned retry. Use the private cue and change that step. Follow the need to the right source.
@@ -120,10 +121,10 @@ from_day,to_day,what,where,minutes,error,note
 19,20,s03-P19-4 s03-P19-5 s03-P19-6 s03-P19-7,Set-up,0,,Check in class and return with the other practice in the same folder and time.
 21,22,s03-P21-2 s03-P21-3 s03-P21-4 s03-P21-5 s03-P21-6 s03-P21-7 s03-P21-8 s03-P21-9 s03-P21-10 s03-P21-11 s03-P21-12,Warm-up,0,,Return only the practice used for the assigned repair with the retry. Share its two minutes and cue.
 16,17,s03-P16-5,own,0,,Discuss during the sketch model. Return with the other practice.
-22,23,s04-X22,own,5,E,"Return chosen question with written reader cue. Revise reader or question and record changes. Include planning for the reader. Repeat E, three supervised classroom writing minutes before day 24 for the lost hats case s04-P23-7. Without that time, use three minutes of day 23 Share."
-23,24,s04-X23,own,5,A,"Link each finding to the question and verify support. Repeat A or D, three supervised classroom writing minutes before day 25 for seeds s04-P24-5. Without that time, use three minutes of day 24 Share."
-24,25,s04-X24,own,5,D,"Return clean draft with separate written cue. Coach for four minutes to clarify the spot. Each writer checks the mark independently against a source for one minute. Repeat F or D, three supervised classroom writing minutes before day 26 for bins s04-P25-6. Without that time, use three minutes of day 25 Share."
-25,26,s04-X25,Warm-up,3,F,"Return reader cue privately. Retry the missed note. Release only screened advice. For a repeated F on the button retry, give three separate supervised classroom writing minutes before day 27 for the wish on s04-P26-6. Without that time, use three minutes of day 26 Partners."
+22,23,s04-X22,own,5,E,"Return chosen question with written reader cue. Revise reader or question and record changes. Include planning for the reader. Repeat E, three supervised classroom writing minutes before day 24 for the lost hats case s04-P23-7. Without that time, use three minutes of day 23 Share for one child and book separate library minutes for any others."
+23,24,s04-X23,own,5,A,"Link each finding to the question and verify support. Repeat A or D, three supervised classroom writing minutes before day 25 for seeds s04-P24-5. Without that time, use three minutes of day 24 Share for one child and book separate library minutes for any others."
+24,25,s04-X24,own,5,D,"Return clean draft with separate written cue. Coach for four minutes to clarify the spot. Each writer checks the mark independently against a source for one minute. Repeat F or D, three supervised classroom writing minutes before day 26 for bins s04-P25-6. Without that time, use three minutes of day 25 Share. On the short path, or for each further child, book three separate library minutes before day 26."
+25,26,s04-X25,Warm-up,3,F,"Return reader cue privately. Retry the missed note. Release only screened advice. For a repeated F on the button retry, give three separate supervised classroom writing minutes before day 27 for the wish on s04-P26-6. Without that time, use three minutes of day 26 Partners. On the short path, or for each further child, book three separate library minutes before day 27."
 26,27,s04-X26,Set-up,2,B,"Open and correct the slip privately in two minutes. On the short path use one minute of Set-up and the first portfolio minute. After feedback, give repeat B or D misses three separate supervised classroom writing minutes for s04-P27-1. Without that time, use the day 28 Decision or Support route. Clear practice before independent work."
 27,28,s04-E1,repair,9,A,One shared nine-minute independent repair after the one-minute group contrast. Apply the first missed step to the sign before the fresh exhibit.
 27,28,s04-E2,repair,0,C,One shared nine-minute independent repair after the one-minute group contrast. Apply the first missed step to the sign before the fresh exhibit.
@@ -135,10 +136,25 @@ from_day,to_day,what,where,minutes,error,note
 28,29,s04-X28b,Set-up,0,B,Already returned by the classroom teacher before day 29. Two minutes at classroom writing time for the private cue. No check-day minutes.
 28,29,s04-X28c,Set-up,0,C,Already returned by the classroom teacher before day 29. Two minutes at classroom writing time for the private cue. No check-day minutes.
 28,29,s04-X28d,Set-up,0,D,Already returned by the classroom teacher before day 29. Two minutes at classroom writing time for the private cue. No check-day minutes.
-25,26,s04-P25-1,Warm-up,0,A,"Same slip and three minutes. Return a private cue and retry the takeaway. For a repeated A on the button retry, give three separate supervised classroom writing minutes before day 27 for the takeaway on s04-P26-6. Without that time, use three minutes of day 26 Partners."
+25,26,s04-P25-1,Warm-up,0,A,"Same slip and three minutes. Return a private cue and retry the takeaway. For a repeated A on the button retry, give three separate supervised classroom writing minutes before day 27 for the takeaway on s04-P26-6. Without that time, use three minutes of day 26 Partners. On the short path, or for each further child, book three separate library minutes before day 27."
 22,23,s04-P22-2 s04-P22-3,Warm-up,0,,Return retained practice with the same folder and private cue. No separate task.
 23,24,s04-P23-1 s04-P23-5,Warm-up,0,,Return retained practice with the same folder and private cue. No separate task.
 24,25,s04-P24-1 s04-P24-3,Warm-up,0,,Return retained practice with the same folder and private cue. No separate task.
 25,26,s04-P25-2,Warm-up,0,,Return retained practice with the same folder and private cue. No separate task.
 26,27,s04-P26-1 s04-P26-4,Set-up,0,,Return retained practice with the same folder and private cue. No separate task.
 26,27,s04-P26-5,Set-up,1,,Read written feedback on the revision and log for one minute immediately after the two-minute slip correction. On the short path use the second portfolio minute. File cues before any repeat practice and independent work.
+29,30,sC-E29-1,Warm-up,2,D,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Cross off what the overview already tells you. Find a gap for each aid."
+29,30,sC-E29-2,Warm-up,0,E,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Match each source to the detail you want from it."
+29,30,sC-E29-3,Warm-up,0,A,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Point to what helped each toy. Leave out the rest."
+29,30,sC-E29-4,Warm-up,0,C,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Replace numbers with labels that tell what belongs together."
+29,30,sC-E29-5,Warm-up,0,E,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Look past the topic to what each writer wants readers to know, feel or do."
+29,30,sC-E29-6,Warm-up,0,H,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Ask who made each part. Separate making a rhyme from performing it."
+29,30,sC-E29-7,Warm-up,0,B,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Try answering with just yes or no. Open up any question that allows that."
+29,30,sC-E29-8,Warm-up,0,A,"One packet, two opening minutes together. Revisit one flagged line in the group and try the matching new case. Match the evidence to whose choices you need."
+30,30,sC-X30a,Clean-up,2,E,One assigned slip per child. Return all together and use the cue before leaving. Draw a link from each job to an unknown.
+30,30,sC-X30b,Clean-up,0,A,One assigned slip per child. Return all together and use the cue before leaving. Keep just the action that slowed the drop.
+30,30,sC-X30c,Clean-up,0,C,One assigned slip per child. Return all together and use the cue before leaving. Give each box a name that explains the group.
+30,30,sC-X30d,Clean-up,0,E,One assigned slip per child. Return all together and use the cue before leaving. Name what each writer wants the reader to do.
+30,30,sC-X30e,Clean-up,0,H,One assigned slip per child. Return all together and use the cue before leaving. Separate teaching a game from inventing it.
+30,30,sC-X30f,Clean-up,0,B,One assigned slip per child. Return all together and use the cue before leaving. Make room for an idea beyond yes or no.
+30,30,sC-X30g,Clean-up,0,A,One assigned slip per child. Return all together and use the cue before leaving. Match evidence to the finish rather than a preference.

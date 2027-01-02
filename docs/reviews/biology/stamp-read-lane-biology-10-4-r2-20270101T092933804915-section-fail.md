@@ -1,0 +1,34 @@
+STATUS: FAIL  
+Line: section biology 10.4
+
+I read the complete section plan, all seven pieces, both days, the unit plan, the relevant course rules and ledger rows, and the earlier teaching and return routes. The transfer calculations, biological reasoning, separate portfolio scoring and response cases are sound. The preparation budget does not accommodate the required offline assessment files using the preparation times established in this unit. That needs correction before the final read.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `u10-4.md:82,92-94,104,114-115`, `transfer.md:11-31` | FIRM | timing | The eight-minute station allowance loses required preparation. Days 150 through 153 each budget four minutes for ten stations and cords, 30 seconds per station for three private copies, and three minutes to open them. That is 4 + 10 × 0.5 + 3 = 12 minutes. Day 154 therefore needs at least 7 + 12 = 19 minutes before creating the new assessment master, rehearsing switches or staging papers. Day 155 needs 12 + 2 + 5 = 19 minutes under the same copying procedure. Unlike `u10-3/trials.md:11-19`, Transfer grid supplies a layout without downloadable individual files. The eight minutes cannot cover even the established copying procedure on either lesson length. | Supply the isolated assessment and response masters, with the faulty bird relation and otherwise blank assessment outputs. Budget the actual distribution and opening operations. Set both preparation allowances to at least 19 minutes using the existing station procedure, then add measured master preparation, rehearsal and any uncovered staging time. Synchronize the opener and both day headers. |
+| `u10-4.md:25,35,48,60` | SOFT | content | The quoted questions differ from `items.csv:1009-1012`. For example, item 1A specifies the bird cell here, while the delivered prompt says “bird correction.” The section also reproduces assessment items where `UNIT-PLAN.md:250-253` calls for their numbers. Two versions make changes difficult to track. | Keep the item numbers, coverage, scoring and reserve instructions. Refer to the canonical assessment stems by ID. Reproduce the revised exit stem exactly, including its practice label. Resolve the separate item 3C fault in the days report. |
+| `u10-4.md:143` | SOFT | other | Earlier sections are described collectively as “planned only.” The earlier day files now exist, including the actual species-count teaching on `d063.md:47` and the criteria screen on `d126.md:43-45`. | Replace the blanket qualification with the actual day references. Retain the instruction to rebuild a missing prerequisite when necessary. |
+| `opener.md:23-28` | SOFT | timing | Five minutes gives 300 ÷ 10 = 30 seconds per station to transcribe two rows containing eight checks and fold each entry separately. Even allowing no time for folding gives 3.75 seconds per entry. The longer return entries make that preparation estimate doubtful. | Prepare reusable concealed check strips once, with separate openings for each answer. Count their initial fabrication and subsequent distribution separately, or time the complete copying and folding procedure and update the allowance. |
+| `u10-4.md:106`, `transfer.md:11-31` | SOFT | handoff | The short version removes access to files during explanations. Students have paper for calculations, but the plan does not explicitly require a portable record of each saved result before relinquishing the device. | Name the loose-leaf record each editor retains, with run name, changed input, two closes, relevant outputs and a save identifier. Include recording in the switch rehearsal. |
+
+Counts: 1 FIRM, 4 SOFT.
+
+Data fixes for the lead: none for the section preparation fault. The preparation fields belong to the section plan and day headers. See the separate assessment stem correction in the days report.
+
+For the layer above: `s10.md:78-84` should complete the three meeting samples against the component requirements in lines 74-76. Item 1 needs the justified improvement. Item 2 needs the ordinary-use comparison, annual base, recovery cutoff and a justified modeling choice. Item 3 needs the prediction comparison, changed-start mechanism and explicit treatment of the remaining criteria. The fuller `items.csv` samples show that the required evidence can be expressed without changing the assessment goals.
+
+For the layers below: Day 154 loses the specified starting condition in the delivered item 3C. Both days inherit the station preparation problem counted above. Day 155 also needs the additional renewal trial recorded in the item ledger.
+
+Checked / not checked:
+
+- Read the section plan, Bay packet front and reverse, Transfer grid, Component grid, Repair cards, Inlet trial and opener in full. Checked unit fields, applicable scope and frame lines, course defaults, engine and lesson rules, and relevant CSV entries.
+- Recomputed ordinary fish stocks of 98 and 95.8, reduced stocks of 101 and 102.1, and the three bird trajectories of 51/50, 52/54 and 50/50. The corridor package costs 11 and meets the five numerical limits at the original start. The low start gives 61/52 and 50/50.
+- Confirmed the portfolio weights total 20 and transfer weights total 80. The prediction earns credit once.
+- Verified the earlier portfolio's reported catch figures against [Fisheries and Oceans Canada, 2025 assessment, Table 2](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41302710.pdf) and autumn survey indices against [Fisheries and Oceans Canada, 2017 stock update, page 4](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/40626271.pdf). Section 10.4's new records are expressly invented. The proposed student misconceptions are marked from memory in the unit register.
+- Both verbose `dayshape.py` reports completed without a finding naming this section or these days. Direct read-only piece checks found no failures.
+- `lesson.py check` stopped because the sandbox has no usable temporary directory. `frame.py check biology` passed with zero failures.
+- No classroom rehearsal, live instrument test or rendered print inspection was performed. Preparation comparisons use the unit's own published timings. No files were changed.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:biology:10.4": {"courses/biology/u10-4/front.md": "c18c3025331e6fff", "courses/biology/u10-4/grid.md": "3b1c9060112e3d36", "courses/biology/u10-4/inlet.md": "683f4cd7a446d7df", "courses/biology/u10-4/opener.md": "a01b2dd078129840", "courses/biology/u10-4/repair.md": "302bed950d32c958", "courses/biology/u10-4/reverse.md": "1652aa214487f0cf", "courses/biology/u10-4/transfer.md": "76f4bfad2b21108d", "docs/courses/biology/u10-4.md": "c5e2095b8fedbeb7"}} -->

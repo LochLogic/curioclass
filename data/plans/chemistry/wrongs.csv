@@ -48,3 +48,636 @@ s01-X16e,Four hydrogen atoms must attach regardless of the ring bonds.,,,F,Only 
 s01-X16f,One O3 forms and the other three atoms disappear.,,,G,Only for the assigned response. No assessment points.
 s01-X16f,The trusted report must stand without qualification.,,,H,Only for the assigned response. No assessment points.
 s01-X16g,The nuclei touch and push each other directly.,,,K,Only for the assigned response. No assessment points.
+s01-P1-1,An observer saw why the atoms changed.,,,x,Describe the gap without an error group.
+s01-P1-2,Only two CO groups remain and the other oxygen atoms vanish.,,,G,Check the specific reasoning in this response.
+s01-P1-3,Two hydrogen atoms disappear.,,,G,Check the specific reasoning in this response.
+s01-P1-4,This proves the environment caused the change.,,,x,Describe the gap without an error group.
+s01-P1-5,I put two together because I like their names.,,,x,Describe the gap without an error group.
+s01-P1-6,What color is my folder?,,,x,Describe the gap without an error group.
+s01-P1-7,I copied the bubbles without a possible atom feature.,,,x,Describe the gap without an error group.
+s01-P2-1,Both water molecules leave only one hydrogen pair and an oxygen pair.,,,G,Check the specific reasoning in this response.
+s01-P2-2,Two positive charges cancel.,,,x,Describe the gap without an error group.
+s01-P2-3,The center has seven positive particles.,,,x,Describe the gap without an error group.
+s01-P2-4,Both electrons sit in the nucleus.,,,A,Check the specific reasoning in this response.
+s01-P2-5,The two oxygens disappear when separated.,,,G,Check the specific reasoning in this response.
+s01-P2-6,The center has zero charge because the atom is neutral.,,,x,Describe the gap without an error group.
+s01-P2-7,A neutron adds one positive charge.,,,x,Describe the gap without an error group.
+s01-P3-1,The negative charge goes inside the nucleus.,,,A,Check the specific reasoning in this response.
+s01-P3-2,The neutron count identifies it.,,,B,Check the specific reasoning in this response.
+s01-P3-3,"The order is N, B, O, C.",,,x,Describe the gap without an error group.
+s01-P3-4,Different neutron counts require different squares.,,,B,Check the specific reasoning in this response.
+s01-P3-5,Both have three electrons because they share a column.,,,C,Check the specific reasoning in this response.
+s01-P4-1,Four neutrons set the position.,,,B,Check the specific reasoning in this response.
+s01-P4-2,Every place in the period holds equally tightly.,,,N,Check the specific reasoning in this response.
+s01-P4-3,All three metals have the same total electrons.,,,C,Check the specific reasoning in this response.
+s01-P4-4,One row means exactly the same pull everywhere.,,,N,Check the specific reasoning in this response.
+s01-P5-1,The centers exert the same pull because the atoms share a row.,,,N,Check the specific reasoning in this response.
+s01-P5-2,Both arrows point toward the center.,,,x,Describe the gap without an error group.
+s01-P5-3,All three metals must react equally readily.,,,L,Check the specific reasoning in this response.
+s01-P5-4,Extra protons always make removal harder.,,,D,Check the specific reasoning in this response.
+s01-P6-1,Only the number of protons matters.,,,D,Check the specific reasoning in this response.
+s01-P6-2,One column means identical reactivity.,,,L,Check the specific reasoning in this response.
+s01-P6-3,LiO works because the names occur once each.,,,x,Describe the gap without an error group.
+s01-P6-4,One Li⁺ balances one O²⁻.,,,x,Describe the gap without an error group.
+s01-P6-5,Only the number of lithium ions doubles.,,,x,Describe the gap without an error group.
+s01-P6-6,It proves what every metal forms in oxygen.,,,x,Describe the gap without an error group.
+s01-P7-1,One oxygen nucleus disappears when charges balance.,,,G,Check the specific reasoning in this response.
+s01-P7-2,Each pair forms its own separate shared molecule.,,,E,Check the specific reasoning in this response.
+s01-P7-3,Each nitrogen needs five lines because it starts with five outer electrons.,,,M,Check the specific reasoning in this response.
+s01-P7-4,Each line represents only one electron.,,,x,Describe the gap without an error group.
+s01-P7-5,The crop shows separate molecules made of pairs of ions.,,,E,Check the specific reasoning in this response.
+s01-P8-1,The nucleus shields the outer electron from itself.,,,x,Describe the gap without an error group.
+s01-P8-2,Six outer electrons mean six bonds.,,,M,Check the specific reasoning in this response.
+s01-P8-3,The two have equal shielding because each has one outer electron.,,,x,Describe the gap without an error group.
+s01-P8-4,It shows two different pairs because there are two atoms.,,,x,Describe the gap without an error group.
+s01-P8-5,Sharing a column guarantees equally vigorous reactions.,,,L,Check the specific reasoning in this response.
+s01-P9-1,Every question is already settled.,,,x,Describe the gap without an error group.
+s01-P9-2,The name should rhyme with aluminum.,,,x,Describe the gap without an error group.
+s01-P9-3,A trusted prediction cannot fail.,,,H,Check the specific reasoning in this response.
+s01-P9-4,They differ by a whole gram per cubic centimeter.,,,x,Describe the gap without an error group.
+s01-P9-5,This one match guarantees every other property.,,,x,Describe the gap without an error group.
+s01-P10-1,The early table must be right regardless of measurements.,,,H,Check the specific reasoning in this response.
+s01-P10-2,Chlorine needs seven sodium atoms because it has seven outer electrons.,,,x,Describe the gap without an error group.
+s01-P10-3,I will copy the entire drawing without checking my cue.,,,x,Describe the gap without an error group.
+s01-P10-4,The chlorine pair loses a nucleus during transfer.,,,G,Check the specific reasoning in this response.
+s01-P10-5,The ions confirm that separate covalent molecules formed.,,,E,Check the specific reasoning in this response.
+s01-X6b,Three aluminum ions for two oxide ions.,,,x,The ratio is reversed. Nine positive units and four negative units do not balance. Compare the charge totals in the assigned day 7 repair.
+s01-P1-8,"Potassium bubbled the most, so my explanation must be right.",,,x,The original order alone cannot distinguish the causes.
+s01-P2-8,Can we see more dots?,,,x,Both accounts predict more visible dots.
+s01-P2-9,Six atoms prove someone paired them by hand.,,,x,The count alone cannot establish the cause.
+s01-P4-5,The second belongs at nitrogen because it has seven neutrons.,,,x,Check which count fixes the square.
+s01-P4-6,A row ends whenever there are two outer electrons.,,,x,Distinguish filling the first level from occupying a new level.
+s01-P2-10,"Yes, because every atom is neutral.",,,x,Describe the gap without an error group.
+s01-P7-6,More protons alone make magnesium hold tighter.,,,D,Check the specific reasoning in this response.
+s01-P8-6,Each pair stops at its own molecule.,,,E,Check the specific reasoning in this response.
+s01-P6-7,Three lithium ions balance three oxide ions.,,,x,Describe the gap without an error group.
+s01-P7-7,Stop at the last separate molecule.,,,E,Check the specific reasoning in this response.
+s01-P10-6,A lithium nucleus moves to chlorine.,,,G,Check the specific reasoning in this response.
+s01-P7-8,One A⁺ and three B³⁻ balance.,,,x,Describe the gap without an error group.
+s01-P8-7,The second nucleus moves one square because it has another neutron.,,,B,Check the specific reasoning in this response.
+s01-P10-7,Keep the rule because the guide is trusted.,,,H,Check the specific reasoning in this response.
+s01-P10-8,The trusted chart must stand despite the test.,,,H,Check the specific reasoning in this response.
+s01-P11-1,One counter can be discarded.,,,G,Use only for this reasoning.
+s01-P11-2,Oxygen counts six bonds because it has six outer electrons.,,,M,Use only for this reasoning.
+s01-P11-3,Carbon disappears when the gas forms.,,,G,Use only for this reasoning.
+s01-P11-4,Each oxygen needs six lines.,,,M,Use only for this reasoning.
+s01-P11-5,The three oxygen molecules supply just three oxygen atoms in the product.,,,G,Use only for this reasoning.
+s01-P11-6,The six outer electrons of oxygen mean six bonds.,,,M,Use only for this reasoning.
+s01-P11-7,Seven separate covalent molecules form.,,,E,Use only for this reasoning.
+s01-P12-1,The outside dot has no charge.,,,x,Describe this miss without assigning a group.
+s01-P12-2,Four hydrogens must attach to any carbon.,,,F,Use only for this reasoning.
+s01-P12-3,Four bonds always require four hydrogens.,,,F,Use only for this reasoning.
+s01-P12-4,Four hydrogens still belong on each carbon.,,,F,Use only for this reasoning.
+s01-P12-5,Eight different pairs are needed because each carbon needs four hydrogen neighbors.,,,F,Use only for this reasoning.
+s01-P12-6,The structure must be wrong because every carbon needs four hydrogens.,,,F,Use only for this reasoning.
+s01-P12-7,One atom counts six pairs because it has six outer electrons.,,,M,Use only for this reasoning.
+s01-P13-1,Ten neutrons set the position.,,,B,Use only for this reasoning.
+s01-P13-2,A trusted finding must apply everywhere.,,,H,Use only for this reasoning.
+s01-P13-3,Neither link matters because carbon must attach to four hydrogens.,,,F,Use only for this reasoning.
+s01-P13-4,"The first report must be complete, so the later positive signals cannot count.",,,H,Use only for this reasoning.
+s01-P13-5,"None, because the first team is trustworthy.",,,H,Use only for this reasoning.
+s01-P13-6,A reliable first team makes revision impossible.,,,H,Use only for this reasoning.
+s01-P13-7,I used neutrons to decide the atomic number.,,,B,Use only for this reasoning.
+s01-P13-8,There must still be four hydrogens at each site.,,,F,Use only for this reasoning.
+s01-P14-1,The first bracket is the outside.,,,x,Describe this miss without assigning a group.
+s01-P14-2,The order alone gives exact rates.,,,x,Describe this miss without assigning a group.
+s01-P14-3,Members of the same column must react identically.,,,L,Use only for this reasoning.
+s01-P14-4,The three metals must react identically.,,,L,Use only for this reasoning.
+s01-P14-5,More protons alone force potassium to hold its outer electron more tightly.,,,D,Use only for this reasoning.
+s01-P14-6,Nuclei have to touch for a surface to resist.,,,K,Use only for this reasoning.
+s01-P14-7,One trusted test settles all oxygen supplies.,,,H,Use only for this reasoning.
+s01-P16-1,"Only the proton count matters, so shielding can be ignored down the group.",,,D,Use only for this reasoning.
+s01-P16-2,A different neutron count moves the atom to a different square.,,,B,Use only for this reasoning.
+s01-P16-3,The nuclei have to touch first.,,,K,Use only for this reasoning.
+s01-P16-4,A column must have identical reactivity.,,,L,Use only for this reasoning.
+s01-P16-5,Salt forms separate covalent molecules.,,,E,Use only for this reasoning.
+s01-P16-6,A trustworthy record holds at every oxygen supply.,,,H,Use only for this reasoning.
+s01-P16-7,A second presence signal alone gives the number.,,,x,Describe this miss without assigning a group.
+s01-P11-8,Nitrogen B disappears when the pair breaks.,,,G,Use only for a lost atom.
+s02-X17,The bead proves stronger pulls inside that liquid.,,,,"Record in words because this claim falls outside A through J. Route it to the first five minutes of day 18 independent work. Mark neighbor and support pulls separately. If still confused, retry on the tile after the overlay check."
+s02-X18a,Cooling leaves eight loose atoms.,,,J,Use only for this claim. Note other gaps in words.
+s02-X18b,Natural oil rules out a synthetic coating.,,,F,Use only for this claim. Note other gaps in words.
+s02-X19,Write 15.000 seconds to make the clock more precise.,,,C,Use only for this claim. Note other gaps in words.
+s02-X20,The larger width proves faster drying.,,,x,Describe this response in words. Use B only for an explicit claim that fastest disappearance proves strongest attraction.
+s02-X21,The replay counts as a third trial.,,,x,Describe this response in words. Use B only for an explicit claim that fastest disappearance proves strongest attraction.
+s02-X22,Fastest disappearance proves the strongest pulls.,,,B,Use only for this claim. Note other gaps in words.
+s02-X23,Like charges pull together.,,,G,Use only for this claim. Note other gaps in words.
+s02-X23,Nuclei touch to stop compression.,,,H,Use only for this claim. Note other gaps in words.
+s02-X23,Melting separates every atom.,,,I,Use only for this claim. Note other gaps in words.
+s02-X24,The second must have stronger attractions regardless of pressure.,,,x,Describe this response in words. Use B only for an explicit claim that fastest disappearance proves strongest attraction.
+s02-X25,All solids conduct because they have electrons.,,,D,Use only for this claim. Note other gaps in words.
+s02-X25,Positive cores travel down the wire.,,,x,Record moving cores descriptively. Track the fixed core and shifting electrons against site letters.
+s02-X26,All long chains spring back.,,,E,Use only for this claim. Note other gaps in words.
+s02-X27,The two positive patches attract.,,,G,Use only for this claim. Note other gaps in words.
+s02-X28,All long chains recover automatically.,,,E,Use only for this claim. Note other gaps in words.
+s02-X29,Every solid conducts because electrons are present.,,,D,Use only for this claim. Note other gaps in words.
+s02-X29,Nuclei must touch to stop compression.,,,H,Use only for this claim. Note other gaps in words.
+s02-E1,Fastest disappearance proves strongest pulls.,,,B,Use only for this claim. Note other gaps in words.
+s02-E2,Every solid contains electrons so every solid conducts.,,,D,Use only for this claim. Note other gaps in words.
+s02-E2,Matching charges attract.,,,G,Use only for this claim. Note other gaps in words.
+s02-E3,Melting splits both molecules into atoms.,,,I,Use only for this claim. Note other gaps in words.
+s02-E4,Append decimals to make every reading more precise.,,,C,Use only for this claim. Note other gaps in words.
+s02-E5,Electrons in every solid guarantee conduction.,,,D,Use only for this claim. Note other gaps in words.
+s02-E5,Nuclei touch to resist compression.,,,H,Use only for this claim. Note other gaps in words.
+s02-E6,Both must work because all solids have electrons.,,,D,Use only for this claim. Note other gaps in words.
+s02-X31a,Melting breaks the tag into atoms.,,,I,Use only for this claim. Note other gaps in words.
+s02-X31a,Escape splits the molecules.,,,A,Use only for this claim. Note other gaps in words.
+s02-X31a,Condensation splits the molecules.,,,J,Use only for this claim. Note other gaps in words.
+s02-X31b,Faster loss proves stronger attraction.,,,B,Use only for this claim. Note other gaps in words.
+s02-X31b,Adding decimal places improves the clock.,,,C,Use only for this claim. Note other gaps in words.
+s02-X31c,The beads attract.,,,G,Use only for this claim. Note other gaps in words.
+s02-X31c,Nuclei must touch first.,,,H,Use only for this claim. Note other gaps in words.
+s02-X31c,Every solid conducts because it contains electrons.,,,D,Use only for this claim. Note other gaps in words.
+s02-X31d,Foam made from beet sugar cannot be synthetic.,,,F,Use only for this claim. Note other gaps in words.
+s02-X31d,All long chains spring back.,,,E,Use only for this claim. Note other gaps in words.
+s03-R1,Evaporation destroys water.,,,A,Use only for this claim. Note other gaps in words.
+s03-R2,Every rock must melt first.,,,B,Use only for this claim. Note other gaps in words.
+s02-P24,Fastest loss proves strongest attraction.,,,B,Use only for this claim. Note other gaps in words.
+s02-P26,The cores carry current down the wire.,,,x,Record moving cores descriptively. Track the fixed core and shifting electrons against site letters.
+s02-P28o,The cores travel through copper.,,,x,Record moving cores descriptively. Keep cores at their sites and trace electron travel.
+s02-P28,Matching signs attract.,,,G,Use only for this claim. Note other gaps in words.
+s02-P17-1,The patches push apart.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P17-2,One drying prediction covers all three changes.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P17-3,Only a bond within one group is marked.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P17-4,A new property requires extra oxygen atoms.,,,x,Check oxygen in both glucose and oxygen gas. Compare equal counts with changed connections.
+s02-P17-5,The plot proves why trial two lasted longer.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P17-6,I saw the strength of the pull.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P17-7,The sketch labels an invisible pull as a measured result.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P18-1,The atoms separate during evaporation.,,,A,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P18-2,The condensed group becomes separate atoms.,,,J,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P18-3,Grinding follows the flour.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P18-4,A natural resource cannot yield a synthetic material.,,,F,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P18-5,Both arrows are evaporation.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P18-6,The higher boiling liquid must give more vapor at this temperature.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P18-7,The shape proves a stronger internal pull.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P19-1,The prediction tests itself.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P19-2,More decimals give greater precision.,,,C,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P19-3,Stop when the liquid seems ready.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P19-4,Start timing after the edge is gone.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P19-5,Both options are better in every way.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-F19-6,Cooling splits each pair.,,,J,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-F19-7,The plant source rules out a manufactured product.,,,F,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P20-1,The proposed pull was observed directly.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P20-2,Move paper to the edge of the tray.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P20-3,A broad patch is a finished drying event.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P20-4,Include Gray as a matched pair.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-F20-5,Recording 8.700 adds precision.,,,C,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P20-6,Both edges disappeared together at 360 s.,,,x,Record only this claim. Describe other gaps separately.
+s02-P21-1,Use 16 neutrons.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P21-2,Vary the height to keep delivery constant.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P21-3,Replace E with the nearest complete count.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-F21-4,A broad film tells us the drying time.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P21-5,A count measures surface tension directly.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P22-1,Circle an empty space outside the pair.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P22-2,The loss was exactly halfway between looks.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P22-3,Compare both because the liquids are pure.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P22-4,The pure value applies directly to the mixture.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P22-5,Melting splits molecules into atoms.,,,I,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-F22-6,Each observer starts a new trial.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P22-7,Treating the fastest disappearance as proof of strongest attraction settles the comparison.,,,B,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P23-1,The nuclei touch to resist the push.,,,H,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P23-2,Split a connected sheet at every mark.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P23-3,Argon atoms split when the solid melts.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-F23-4,The higher pressure means stronger attraction.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-F23-5,Melting separates the atoms.,,,I,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P23-6,The squeezed argon sketch proves its thickness fell by half.,,,x,Record only this claim. Describe other gaps separately.
+s02-P24-1,Glass proves it will spread on waxed paper.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P24-2,Any pair of points can be compared without checking the rows.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-F24-3,The same charges pull together.,,,G,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P25-1,The center is the electron.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P25-2,The whole grid has to move.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P25-3,All solids conduct because they have electrons.,,,D,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P25-4,The display gives 12 units of current.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-F25-5,A sample name alone sets the conditions.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P25-6,Move the positive cores through the whole sample.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P26-1,The isolated letter b marks a pair.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P26-2,A turn requires cutting a link.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P26-3,The easy bend alone shows equal toughness.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P26-4,All long chains automatically spring back.,,,E,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-F26-5,Every solid conducts because it contains electrons.,,,D,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P26-6,Call both tests bending distance.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P27-1,Like charges attract.,,,G,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P27-2,Every long chain springs back fully.,,,E,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P27-3,A match guarantees attachment.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P27-4,The two negatives attract.,,,G,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-F27-5,The chains slide equally because their lengths match.,,,x,Check the specific reasoning in this response.
+s02-P27-6,The first encounter proves it always stays.,,,x,Check the specific reasoning in this response.
+s02-P27-7,Name the metal without connecting a feature to a result.,,,x,Use this description only for the stated response. Check the marked feature against the evidence.
+s02-P18-8,Each row on the left forms a separate group.,,,x,Follow the vertical links between rows.
+s02-P18-9,The right pairs are bonded across the row gap too.,,,x,Check for a drawn link across each gap.
+s02-P18-10,Both row cuts break four links.,,,x,Count only links actually drawn across each cut.
+s02-P18-11,I marked two pulls between liquid neighbors.,,,x,Check the endpoints. One interaction must reach the tile.
+s02-P17-8,The oil is strongest.,,,x,Turn the claim into a question tied to the visible mark.
+s02-P18-12,The row cut on the right breaks no links.,,,x,Trace the five vertical links crossing the row cut on the right. The column cut passes between the groups.
+s02-X23,Boiling breaks molecules into atoms.,,,A,Record only this response. Describe other gaps separately.
+s02-P19-8,Write 16.600 to increase precision.,,,C,Record only this response. Describe other gaps separately.
+s02-P19-9,Four losses still leave three.,,,x,Record only this response. Describe other gaps separately.
+s02-P22-8,A draft makes the comparison more reliable.,,,x,Record only this response. Describe other gaps separately.
+s02-P22-9,Repeating makes the clock tick smaller.,,,x,Record only this response. Describe other gaps separately.
+s02-F24-4,The nuclei collide first.,,,H,Record only this response. Describe other gaps separately.
+s02-F24-5,Melting splits t from u.,,,I,Record only this response. Describe other gaps separately.
+s02-F24-6,Boiling breaks v from w.,,,A,Record only this response. Describe other gaps separately.
+s02-F19-10,Each q moves alone.,,,J,Record only this response. Describe other gaps separately.
+s02-F19-11,Plant materials are never synthetic.,,,F,Record only this response. Describe other gaps separately.
+s02-F20-7,37.200 increases precision.,,,C,Record only this response. Describe other gaps separately.
+s02-F21-6,Narrow means gone.,,,x,Record only this response. Describe other gaps separately.
+s02-F22-10,Five observers mean five trials.,,,x,Record only this response. Describe other gaps separately.
+s02-F23-7,The fastest loss proves the strongest pulls.,,,B,Record only this response. Describe other gaps separately.
+s02-F23-8,Each k separates from l.,,,I,Record only this response. Describe other gaps separately.
+s02-F24-7,Positive regions attract.,,,G,Record only this response. Describe other gaps separately.
+s02-F24-8,Nuclei collide first.,,,H,Record only this response. Describe other gaps separately.
+s02-F24-9,The four rings split into separate atoms on melting.,,,I,Record only this claim. Describe other gaps separately.
+s02-F24-10,Six separate atoms form.,,,A,Record only this response. Describe other gaps separately.
+s02-F24-11,Altitude never matters.,,,x,Record only this response. Describe other gaps separately.
+s02-P23-9,The mark proves that graphite melted.,,,x,Ask what evidence shows a change of state. Return to the observation.
+s02-P19-12,Count all five drops through E.,,,x,Record only this claim. Describe other gaps separately.
+s02-F21-7,"The first dries fastest, proving it has the strongest pulls.",,,B,Record only this claim. Describe other gaps separately.
+s02-F21-8,"The second dries fastest, proving it has the strongest pulls.",,,B,Record only this claim. Describe other gaps separately.
+s02-F22-11,"The second dries fastest, proving it has the strongest pulls.",,,B,Record only this claim. Describe other gaps separately.
+s02-F22-12,"The first dries fastest, proving it has the strongest pulls.",,,B,Record only this claim. Describe other gaps separately.
+s02-F24-13,"The first dries fastest, proving it has the strongest pulls.",,,B,Record only this claim. Describe other gaps separately.
+s02-F24-14,"The second dries fastest, proving it has the strongest pulls.",,,B,Record only this claim. Describe other gaps separately.
+s02-F26-7,All solids conduct because they contain electrons.,,,D,Check the specific reasoning in this response.
+s02-F26-8,The cores move right through the sample.,,,x,Check the specific reasoning in this response.
+s02-F26-9,Core V travels to U.,,,x,Check the specific reasoning in this response.
+s02-F27-8,Long chains always recover fully.,,,E,Check the specific reasoning in this response.
+s02-F27-9,Any long chain will spring back fully.,,,E,Check the specific reasoning in this response.
+s02-F27-10,The chains slide as before because their length has not changed.,,,x,Check the specific reasoning in this response.
+s02-P28-3,The negative regions attract.,,,G,Check the link in the drawing or record before interpreting a missing word.
+s02-P28-4,The broken loop matches the lit lamp.,,,x,Check the link in the drawing or record before interpreting a missing word.
+s02-P29-1,All long chains must spring back.,,,E,Check the link in the drawing or record before interpreting a missing word.
+s02-P29-2,Positive cores travel along the metal to make current.,,,x,Record the reversal descriptively. Check that cores stay near sites while electrons drift.
+s02-P29-3,Any remaining mark identifies every substance.,,,x,Check the link in the drawing or record before interpreting a missing word.
+s02-P29-4,The fastest disappearance proves the strongest attraction.,,,B,Check the link in the drawing or record before interpreting a missing word.
+s02-P31-1,The appearance of a rim is already an explanation.,,,x,Check the link in the drawing or record before interpreting a missing word.
+s02-P31-2,Matching a performance limit proves the structures are identical.,,,x,Check the link in the drawing or record before interpreting a missing word.
+s02-F31-A,X and Y separate.,,,A,Check the corrected front against the fresh retry in the day 32 return minute.
+s02-F31-B,The fastest loss proves the strongest attraction.,,,B,Check the corrected front against the fresh retry in the day 32 return minute.
+s02-F31-C,More zeros improve precision.,,,C,Check the corrected front against the fresh retry in the day 32 return minute.
+s02-F31-D,Every solid conducts because it has electrons.,,,D,Check the corrected front against the fresh retry in the day 32 return minute.
+s02-F31-E,Every long chain springs back.,,,E,Check the corrected front against the fresh retry in the day 32 return minute.
+s02-F31-F,Natural origin rules out synthetic materials.,,,F,Check the corrected front against the fresh retry in the day 32 return minute.
+s02-F31-G,The lower patch is positive because opposite charges push apart.,,,G,Check the corrected front against the fresh retry in the day 32 return minute.
+s02-F31-H,Nuclei must touch first.,,,H,Check the corrected front against the fresh retry in the day 32 return minute.
+s02-F31-I,The melt splits UVW into atoms.,,,I,Check the corrected front against the fresh retry in the day 32 return minute.
+s02-F31-J,Condensation splits RS into atoms.,,,J,Check the corrected front against the fresh retry in the day 32 return minute.
+s02-C29,The higher boiling temperature settles it. We can ignore vapor pressure.,,,x,Ask which inference each matched pattern supports before ranking.
+s02-C31,Both melt at high temperatures so both have the same structure.,,,x,Ask which observation the two drawings would have to explain differently.
+s03-X32,Dissolved calcium no longer exists.,,,E,Use only for this claim. Ask about omissions.
+s03-X33,Steeper slopes for harder rocks isolate composition.,,,M,Use only for this claim. Ask about omissions.
+s03-X33,Rock must melt to make grains.,,,B,Use only for this claim. Ask about omissions.
+s03-X33,One run proves consistency.,,,O,Use only for this claim. Ask about omissions.
+s03-X34,The film counts as my own bottle measurement.,,,N,Use only for this claim. Ask about omissions.
+s03-X34,A ruler marked in millimeters shows hundredths of a millimeter.,,,P,Use only for this claim. Ask about omissions.
+s03-X35,Moving loose grains is weathering.,,,G,Use only for this claim. Ask about omissions.
+s03-X36,All rocks respond equally in acid.,,,H,Use only for this claim. Ask about omissions.
+s03-X36,One replacement trial will prove consistency.,,,O,Use only for this claim. Ask about omissions.
+s03-X37,Each molecule grew when frozen.,,,F,Use only for this claim. Ask about omissions.
+s03-X37,All rocks dissolve equally.,,,H,Use only for this claim. Ask about omissions.
+s03-X38,Little warming proves no storage.,,,I,Use only for this claim. Ask about omissions.
+s03-X38,Composition differences cannot matter here.,,,M,Use only for this claim. Ask about omissions.
+s03-X38,No light enters water.,,,J,Use only for this claim. Ask about omissions.
+s03-X38,Dissolved particles disappear.,,,E,Use only for this claim. Ask about omissions.
+s03-X38,First melt measures viscosity.,,,L,Use only for this claim. Ask about omissions.
+s03-X39,Magnesium disappears in solution.,,,E,Use only for this claim. Ask about omissions.
+s03-X39,Frozen molecules swell.,,,F,Use only for this claim. Ask about omissions.
+s03-X39,The pool stores no heat.,,,I,Use only for this claim. Ask about omissions.
+s03-X39,All light stops at the surface.,,,J,Use only for this claim. Ask about omissions.
+s03-X39,Easier flow measures melting onset.,,,L,Use only for this claim. Ask about omissions.
+s03-P37,Crossing slope with moisture isolates moisture.,,,M,Use only for this claim. Ask about omissions.
+s03-P37,Copied values count as my readings.,,,N,Use only for this claim. Ask about omissions.
+s03-P37,One trial proves repeatability.,,,O,Use only for this claim. Ask about omissions.
+s03-P37,An unmarked cup reads 0.01 mL.,,,P,Use only for this claim. Ask about omissions.
+s03-P39,Dissolved ions cease to exist.,,,E,Use only for this claim. Ask about omissions.
+s03-P39,Ice molecules enlarge.,,,F,Use only for this claim. Ask about omissions.
+s03-P39,Transport means weathering.,,,G,Use only for this claim. Ask about omissions.
+s03-P39,All rock must melt.,,,B,Use only for this claim. Ask about omissions.
+s03-P39,Water stores no heat.,,,I,Use only for this claim. Ask about omissions.
+s03-P39,Light never enters.,,,J,Use only for this claim. Ask about omissions.
+s03-P39,Rain melts cold cliffs.,,,K,Use only for this claim. Ask about omissions.
+s03-P39,Flow is melting onset.,,,L,Use only for this claim. Ask about omissions.
+s03-E1,Crossing slope with moisture isolates moisture.,,,M,Use only for this claim. Ask about omissions.
+s03-E1,Copied values count as my readings.,,,N,Use only for this claim. Ask about omissions.
+s03-E1,One trial proves repeatability.,,,O,Use only for this claim. Ask about omissions.
+s03-E1,An unmarked cup reads 0.01 mL.,,,P,Use only for this claim. Ask about omissions.
+s03-E2,Dissolved ions cease to exist.,,,E,Use only for this claim. Ask about omissions.
+s03-E2,Ice molecules enlarge.,,,F,Use only for this claim. Ask about omissions.
+s03-E2,Transport means weathering.,,,G,Use only for this claim. Ask about omissions.
+s03-E2,All rock must melt.,,,B,Use only for this claim. Ask about omissions.
+s03-E2,Water stores no heat.,,,I,Use only for this claim. Ask about omissions.
+s03-E2,Light never enters.,,,J,Use only for this claim. Ask about omissions.
+s03-E2,Rain melts cold cliffs.,,,K,Use only for this claim. Ask about omissions.
+s03-E2,Flow is melting onset.,,,L,Use only for this claim. Ask about omissions.
+s03-T1a,Salt ceased to exist.,,,E,Use only for this claim. Ask about omissions.
+s03-T1a,Ice molecules grew.,,,F,Use only for this claim. Ask about omissions.
+s03-T1a,Movement is weathering.,,,G,Use only for this claim. Ask about omissions.
+s03-T1a,Every rock dissolves equally.,,,H,Use only for this claim. Ask about omissions.
+s03-T1b,Unequal contact times isolate material.,,,M,Use only for this claim. Ask about omissions.
+s03-T1b,One run proves consistency.,,,O,Use only for this claim. Ask about omissions.
+s03-T1b,Report extra decimals beyond scale marks.,,,P,Use only for this claim. Ask about omissions.
+s03-T2a,Water cannot store energy.,,,I,Use only for this claim. Ask about omissions.
+s03-T2a,No light enters the water.,,,J,Use only for this claim. Ask about omissions.
+s03-T2b,Pressure need not match.,,,M,Use only for this claim. Ask about omissions.
+s03-T2b,Rain melts cold rock.,,,K,Use only for this claim. Ask about omissions.
+s03-T2b,Viscosity is melting temperature.,,,L,Use only for this claim. Ask about omissions.
+s03-X41a,Evaporation destroys water.,,,A,Use only for this claim. Ask about omissions.
+s03-X41a,Sand must melt first.,,,B,Use only for this claim. Ask about omissions.
+s03-X41b,Negative ends attract.,,,C,Use only for this claim. Ask about omissions.
+s03-X41b,Mantle is entirely liquid.,,,D,Use only for this claim. Ask about omissions.
+s03-X41c,Dissolved crust ceases to exist.,,,E,Use only for this claim. Ask about omissions.
+s03-X41c,Movement is weathering.,,,G,Use only for this claim. Ask about omissions.
+s03-X41c,All crusts dissolve equally.,,,H,Use only for this claim. Ask about omissions.
+s03-X41d,Each molecule grows.,,,F,Use only for this claim. Ask about omissions.
+s03-X41e,Water stores no energy.,,,I,Use only for this claim. Ask about omissions.
+s03-X41e,Light stops at the surface.,,,J,Use only for this claim. Ask about omissions.
+s03-X41f,Water melts the cold ledge.,,,K,Use only for this claim. Ask about omissions.
+s03-X41f,Drain time measures onset.,,,L,Use only for this claim. Ask about omissions.
+s03-X41g,Change both factors again.,,,M,Use only for this claim. Ask about omissions.
+s03-X41g,Copy the partner's row.,,,N,Use only for this claim. Ask about omissions.
+s03-X41g,One run proves consistency.,,,O,Use only for this claim. Ask about omissions.
+s03-X41g,Read hundredths of a centimeter.,,,P,Use only for this claim. Ask about omissions.
+s04-R1,6.2 × 10⁷ particles.,,,H,Use only for this exponent error.
+s04-R2,8 × 10²⁰ particles.,,,I,Use only for this exponent error.
+s03-P32-1,I can see weaker pulls.,,,x,Check the marked evidence before assigning a cause.
+s03-P32-2,Only a direct blow can change rock.,,,x,Check the marked evidence before assigning a cause.
+s03-P32-3,The whole mantle is liquid.,,,D,Check the marked evidence before assigning a cause.
+s03-P32-4,Ice proves how the gap began.,,,x,Check the marked evidence before assigning a cause.
+s03-P32-5,Both drawings prove the same cause.,,,x,Check the marked evidence before assigning a cause.
+s03-P33-1,One oxygen atom vanishes.,,,A,Check the marked evidence before assigning a cause.
+s03-P33-2,Like ends attract.,,,C,Check the marked evidence before assigning a cause.
+s03-P33-3,Sediment must melt first.,,,B,Check the marked evidence before assigning a cause.
+s03-P33-4,Compare quartz in stirred water with salt in still water to isolate stirring.,,,M,Check the marked evidence before assigning a cause.
+s03-P33-5,One trial establishes consistency.,,,O,Check the marked evidence before assigning a cause.
+s03-P34-1,One long observation establishes consistency.,,,O,Check the marked evidence before assigning a cause.
+s03-P34-2,Read from above first and below later.,,,x,Check the marked evidence before assigning a cause.
+s03-P34-3,Add decimal places beyond the ruler marks.,,,P,Check the marked evidence before assigning a cause.
+s03-P35-1,I measured the distance myself by copying the ruler entry.,,,N,Check the marked evidence before assigning a cause.
+s03-P35-2,Make the wetter bed steeper to show the effect of moisture.,,,M,Check the marked evidence before assigning a cause.
+s03-P35-3,The movement of loose grains measures weathering directly.,,,G,Check the marked evidence before assigning a cause.
+s03-P36-1,Both looks at A give independent trials.,,,x,Check the marked evidence before assigning a cause.
+s03-P36-2,Change liquid and rock together.,,,M,Check the marked evidence before assigning a cause.
+s03-P36-3,No bubbles means every rock dissolves equally.,,,H,Check the marked evidence before assigning a cause.
+s03-P36-4,The moving grain is undergoing weathering just because it travels.,,,G,Check the marked evidence before assigning a cause.
+s03-P37-1,It must have emptied instantly.,,,x,Check the marked evidence before assigning a cause.
+s03-P37-2,Any new band height gives a comparable width.,,,x,Check the marked evidence before assigning a cause.
+s03-P37-3,Each molecule grows in the solid.,,,F,Check the marked evidence before assigning a cause.
+s03-P38-1,Each piece must shrink.,,,x,Check the marked evidence before assigning a cause.
+s03-P38-2,Water stores no energy after heating.,,,I,Check the marked evidence before assigning a cause.
+s03-P38-3,Light stops completely at the surface.,,,J,Check the marked evidence before assigning a cause.
+s03-P38-4,This is a flow test on existing melt.,,,L,Check the marked evidence before assigning a cause.
+s03-P38-5,Farther travel measures the melting temperature.,,,L,Check the marked evidence before assigning a cause.
+s03-P38-6,All deep melting can be explained by rain on cold rock.,,,K,Check the marked evidence before assigning a cause.
+s03-P39-1,A single outline change isolates the cause.,,,x,Check the marked evidence before assigning a cause.
+s03-P39-2,The series measures the rate for every cave.,,,x,Check the marked evidence before assigning a cause.
+s03-P39-3,Our bottle shows the exact force that split a boulder.,,,x,Check the marked evidence before assigning a cause.
+s03-P41-1,Both sides must have the same number of groups.,,,x,Check the marked evidence before assigning a cause.
+s03-P41-2,A copied measurement establishes my personal observation.,,,N,Check the marked evidence before assigning a cause.
+s03-P32-3,Like charge regions attract.,,,C,Orient opposite partial-charge regions on day 33.
+s03-P33-6,I faced the two oxygen sides together.,,,C,Check the marked evidence before assigning a cause.
+s03-P33-7,The evaporated water stops existing.,,,A,Check the marked evidence before assigning a cause.
+s03-P35-4,The spare proves moisture alone caused the difference.,,,M,Check for a claim that ignores the slope change.
+s03-P35-4,Count hidden and lost grains as zero.,,,x,A missing view or a loss beyond the scale is not a measured zero.
+s03-P36-5,Pair 1 tests stirring alone even though salt changes to chalk.,,,M,The material changes along with stirring.
+s04-X42,Atoms disappear on leaving the first chamber.,,,A,Use only for this reasoning. Count a carried error once.
+s04-X42,Gas has no mass.,,,D,Use only for this reasoning. Count a carried error once.
+s04-X43,Oxygen turned into nitrogen.,,,C,Use only for this reasoning. Count a carried error once.
+s04-X43,Leave out gas because it weighs nothing.,,,D,Use only for this reasoning. Count a carried error once.
+s04-X44,Change NO to NO₂ to balance.,,,B,Use only for this reasoning. Count a carried error once.
+s04-X44,Convert spare O atoms into N.,,,C,Use only for this reasoning. Count a carried error once.
+s04-X45,Equal counts always weigh the same.,,,F,Use only for this reasoning. Count a carried error once.
+s04-X45,3.011 × 10²³ becomes 30.11 × 10²¹ by one shift.,,,H,Use only for this reasoning. Count a carried error once.
+s04-X45,Two groups of 3.011 × 10²³ give 6.022 × 10⁴⁶.,,,I,Use only for this reasoning. Count a carried error once.
+s04-X46,0.250 mol must be 0.250 g.,,,E,Use only for this reasoning. Count a carried error once.
+s04-X46,Grams times g/mol give moles.,,,G,Use only for this reasoning. Count a carried error once.
+s04-X47,"The masses are 2 g, 1 g and 2 g because those are the coefficients.",,,J,Use only for this reasoning. Count a carried error once.
+s04-X48,Reject it because all three coefficients require equal gram amounts.,,,J,Use only for this reasoning. Count a carried error once.
+s04-X49,The falling display proves atoms disappeared.,,,A,Use only for this reasoning. Count a carried error once.
+s04-X50,Matter disappeared.,,,A,Use only for this reasoning. Count a carried error once.
+s04-X50,Gas adds no mass.,,,D,Use only for this reasoning. Count a carried error once.
+s04-X50,One match proves all reactions conserve mass.,,,K,Use only for this reasoning. Count a carried error once.
+s04-X51,Two grams split into one gram of each product because of the coefficients.,,,J,Use only for this reasoning. Count a carried error once.
+s04-T1,Change the product to MgO₂.,,,B,Use only for this reasoning. Count a carried error once.
+s04-T1,O becomes Mg.,,,C,Use only for this reasoning. Count a carried error once.
+s04-T1,Oxygen gas has no mass.,,,D,Use only for this reasoning. Count a carried error once.
+s04-T2,One mole always weighs one gram.,,,E,Use only for this reasoning. Count a carried error once.
+s04-T2,Multiply 4.86 g by 24.3 g/mol to get moles.,,,G,Use only for this reasoning. Count a carried error once.
+s04-T3,Twice as many moles means twice as many grams.,,,J,Use only for this reasoning. Count a carried error once.
+s04-T3,Equal moles must weigh equally.,,,F,Use only for this reasoning. Count a carried error once.
+s04-T4,The difference proves atoms were destroyed.,,,A,Use only for this reasoning. Count a carried error once.
+s04-T4,One run proves the law everywhere.,,,K,Use only for this reasoning. Count a carried error once.
+s04-P53-1,Y disappears.,,,A,Use only for this reasoning. Count a carried error once.
+s04-P53-1,Change Y₂ to Y.,,,B,Use only for this reasoning. Count a carried error once.
+s04-P53-1,Y becomes X.,,,C,Use only for this reasoning. Count a carried error once.
+s04-P53-1,Y₂ has no mass.,,,D,Use only for this reasoning. Count a carried error once.
+s04-P53-2,15.6 g always gives 15.6 mol.,,,E,Use only for this reasoning. Count a carried error once.
+s04-P53-2,Multiply grams by g/mol to get mol.,,,G,Use only for this reasoning. Count a carried error once.
+s04-P53-3,Equal moles of X₂ and X₂Y must weigh equally.,,,F,Use only for this reasoning. Count a carried error once.
+s04-P53-3,Two X₂ per Y₂ means two grams per gram.,,,J,Use only for this reasoning. Count a carried error once.
+s04-P53-4,One run proves all others.,,,K,Use only for this reasoning. Count a carried error once.
+s04-X53,One reading settles every case.,,,K,Use only for this reasoning. Count a carried error once.
+s04-P42-1,The water atoms disappear.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P42-2,The particles cease to exist.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P42-3,I left the gas out because it has no mass.,,,D,Use only for the reasoning shown. Practice stays in the folder.
+s04-P42-4,A lower reading proves atoms vanished.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P42-5,The mass is destroyed when gas appears.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P42-6,A drop proves atoms disappeared.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P43-1,Three pairs contain three atoms.,,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P43-2,I changed a subscript to add another copy.,,,B,Use only for the reasoning shown. Practice stays in the folder.
+s04-P43-3,The gas contributes nothing to the combined mass.,,,D,Use only for the reasoning shown. Practice stays in the folder.
+s04-P43-4,Carbon atoms disappear when the reading falls.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P43-5,The dot vanishes at the flask wall.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P43-6,7.3 g because gas has no mass.,,,D,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-1,I circled the bond alone.,,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-2,Replace NH₃ with NH₆.,,,B,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-3,One H₂F₂ replaces two HF groups.,,,B,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-4,Two hydrogen atoms become oxygen.,,,C,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-5,Replace one element with another to keep the total.,,,C,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-6,Extra hydrogen turns into nitrogen.,,,C,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-7,Only 8.6 g counts because gas is weightless.,,,D,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-8,The O turns into C.,,,C,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-9,Hydrogen turns into carbon.,,,C,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-10,Neither pocket counts because gases have no mass.,,,D,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-11,F₁₀ replaces the five pairs.,,,B,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-12,The remaining oxygen turns into carbon.,,,C,Use only for the reasoning shown. Practice stays in the folder.
+s04-P45-1,Two copies give NH₆.,,,B,Use only for the reasoning shown. Practice stays in the folder.
+s04-P45-2,I counted seven shifts.,,,H,Use only for the reasoning shown. Practice stays in the folder.
+s04-P45-3,The exponent becomes twenty.,,,I,Use only for the reasoning shown. Practice stays in the folder.
+s04-P45-4,Both rows weigh the same because each has eight objects.,,,F,Use only for the reasoning shown. Practice stays in the folder.
+s04-P45-5,I doubled the exponent to 46.,,,I,Use only for the reasoning shown. Practice stays in the folder.
+s04-P46-1,It reads 5.61 g.,,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P46-2,"It is 1,500,000 kg.",,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P46-3,Multiply 6 g by 12 g/mol to get moles.,,,G,Use only for the reasoning shown. Practice stays in the folder.
+s04-P46-4,The exponent becomes 69.,,,I,Use only for the reasoning shown. Practice stays in the folder.
+s04-P46-5,The masses must match.,,,F,Use only for the reasoning shown. Practice stays in the folder.
+s04-P46-6,One mole weighs one gram so 42 g gives 42 mol.,,,E,Use only for the reasoning shown. Practice stays in the folder.
+s04-P47-1,Two H atoms turn into another element.,,,C,Use only for the reasoning shown. Practice stays in the folder.
+s04-P47-2,The coefficient two makes the oxygen mass 2 g.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+s04-P47-3,Three H₂ groups mean 3 g.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+s04-P47-4,One mole of ammonia and one mole of nitrogen both weigh 17 g.,,,F,Use only for the reasoning shown. Practice stays in the folder.
+s04-P48-1,The bubbles prove the same reaction occurs in every vial.,,,K,Use only for the reasoning shown. Practice stays in the folder.
+s04-P48-2,The factor is one half going from 28 g to 56 g.,,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P48-3,Four product groups mean 4 g.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+s04-P48-4,Nine groups alone establish 9 g.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+s04-P49-1,The equation ratio gives 0.50 g ammonia directly.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+s04-P49-2,Change drop volume too.,,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P49-3,The gas adds no mass.,,,D,Use only for the reasoning shown. Practice stays in the folder.
+s04-P49-4,The ratio gives 12 g of ammonia because it gives 12 mol.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+s04-P49-5,A display drop proves destruction.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P50-1,They are exactly equal.,,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P50-2,The range is the number of bags.,,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P50-3,The gas carbon vanishes.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P50-4,One agreement proves all reactions conserve mass.,,,K,Use only for the reasoning shown. Practice stays in the folder.
+s04-P51-1,Five pairs contain five atoms.,,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P51-2,Two product groups give 2 g.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+s04-P51-3,Eight ammonia groups mean 8 g.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-5,Some X atoms change into another element.,,,C,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-6,A matching repeat proves all reactions conserve mass.,,,K,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-13,One H₄F₄ group replaces the HF groups.,,,B,Use only for the reasoning shown. Practice stays in the folder.
+s04-P44-14,I traced only four H atoms.,,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P45-6,One A stands for all 56 g.,,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P45-7,Five of each means equal masses.,,,F,Use only for the reasoning shown. Practice stays in the folder.
+s04-P45-8,7.3 × 10⁶ particles.,,,H,Use only for the reasoning shown. Practice stays in the folder.
+s04-P45-9,9 × 10¹² particles.,,,I,Use only for the reasoning shown. Practice stays in the folder.
+s04-P46-7,Equal counts mean equal mass.,,,F,Use only for the reasoning shown. Practice stays in the folder.
+s04-P46-8,3,,,H,Use only for the reasoning shown. Practice stays in the folder.
+s04-P46-9,12,,,I,Use only for the reasoning shown. Practice stays in the folder.
+s04-P47-5,Two moles must weigh 2 g.,,,E,Use only for the reasoning shown. Practice stays in the folder.
+s04-P47-6,A gives moles when I multiply grams by g/mol.,,,G,Use only for the reasoning shown. Practice stays in the folder.
+s04-P48-5,The four groups mean 4 g.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+s04-P48-6,I added 140 and 24 to get 164 g ammonia.,,,x,Use only for the reasoning shown. Practice stays in the folder.
+s04-P49-6,Seven moles in the equation give 7 g.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+s04-P50-5,Gas atoms disappear so mass must fall.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P50-6,It proves every case.,,,K,Use only for the reasoning shown. Practice stays in the folder.
+s04-P50-7,The lower reading proves atoms vanished.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P51-4,The jar lost atoms for certain.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P51-5,Only 63 g counts because the gas weighs nothing.,,,D,Use only for the reasoning shown. Practice stays in the folder.
+s04-P51-6,One matching dye test proves every reaction.,,,K,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-7,The new drop proves atoms disappeared.,,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-8,One result guarantees every reading.,,,K,Use only for the reasoning shown. Practice stays in the folder.
+s04-P49-7,A negative change means atoms vanished.,,,A,Oral comparison only. No paper to collect.
+s04-P53-10,"Five groups leave, so ten atoms disappear.",,,A,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-11,H₆O balances the same way as three waters.,,,B,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-12,One C can change to H during regrouping.,,,C,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-13,The trap stays at 9.6 g because gas weighs nothing.,,,D,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-14,One mole of hydrogen always weighs one gram.,,,E,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-15,Equal mole amounts must both weigh 2.5 g.,,,F,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-16,Multiply 9.6 g by 32 g/mol to get moles.,,,G,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-17,The gram ratio is 1 to 3 to 2.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-18,Two matching trials prove every reaction conserves mass.,,,K,Use only for the reasoning shown. Practice stays in the folder.
+s04-P53-9,3.5 mol means 3.5 g.,,,J,Use only for the reasoning shown. Practice stays in the folder.
+c1-E54a,The neutron count puts Q at number 48.,,,B,Use only for the reasoning shown. Keep other gaps in words.
+c1-E54b,More protons always raise first ionization energy.,,,D,Use only for the reasoning shown. Keep other gaps in words.
+c1-E54c,Separate Q₂O molecules share electrons.,,,E,Use only for the reasoning shown. Keep other gaps in words.
+c1-E54d,Six outer electrons always mean six bonds.,,,M,Use only for the reasoning shown. Keep other gaps in words.
+c1-E54e,The nuclei touch and push back.,,,K,Use only for the reasoning shown. Keep other gaps in words.
+c1-E54f,Each carbon needs four hydrogen neighbors even when bonded to carbon.,,,F,Use only for the reasoning shown. Keep other gaps in words.
+c1-E54g,The carbon vanished in the flame.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+c1-E54h,A trustworthy first test makes the caption final.,,,H,Use only for the reasoning shown. Keep other gaps in words.
+c1-E55a,"Two oxygen atoms disappeared, so the entry works.",,,G,Use only for the reasoning shown. Keep other gaps in words.
+c1-E55b,"The first coefficient means one gram of fuel, so there are 27 batches of one mole each.",,,J,Use only for the reasoning shown. Keep other gaps in words.
+c1-E55c,The products weigh 5 g and 6 g per batch because their coefficients are five and six.,,,J,Use only for the reasoning shown. Keep other gaps in words.
+c1-E55d,The uncollected carbon atoms were destroyed.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+c1-P56-1,A reliable gas test settles every product claim.,,,H,Use only for the reasoning shown. Keep other gaps in words.
+c1-P56-2,Fifty neutrons fix its table number.,,,B,Use only for the reasoning shown. Keep other gaps in words.
+c1-P56-3,The oxide consists of separate shared pairs of ions.,,,E,Use only for the reasoning shown. Keep other gaps in words.
+c1-P56-4,Every carbon still needs four H neighbors.,,,F,Use only for the reasoning shown. Keep other gaps in words.
+c1-P56-5,A trusted guide cannot need a narrower claim.,,,H,Use only for the reasoning shown. Keep other gaps in words.
+c1-P56-6,Two LT groups mean two grams of product.,,,J,Use only for the reasoning shown. Keep other gaps in words.
+c1-P56-7,The two input masses must each be half the product mass because the coefficients match.,,,J,Use only for the reasoning shown. Keep other gaps in words.
+c1-P56-8,The front numbers alone give the gram ratio.,,,J,Use only for the reasoning shown. Keep other gaps in words.
+c1-P56-9,A different neutron count changes the table number.,,,B,Use only for the reasoning shown. Keep other gaps in words.
+c1-X56,Two metal atoms per bromine pair means 1.30 g Z.,,,J,Use only for the reasoning shown. Keep other gaps in words.
+c1-P56-10,Two R per iodine pair means 1.70 g R.,,,J,Use only for the reasoning shown. Keep other gaps in words.
+c1-P56-11,Five outer electrons mean five bonds.,,,M,Use only for the reasoning shown. Keep other gaps in words.
+s05-R1,"The temperature gives the total thermal energy, so both totals match.",,,F,Use only for the reasoning shown. Keep other gaps in words.
+s05-R2,The energy the stone lost was destroyed.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-X57,The energy the block lost disappeared.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-X58,"The reading gives the total energy of each sample, so the larger cool sample gets longer arrows.",,,F,Use only for the reasoning shown. Keep other gaps in words.
+s05-X58,"The wall is closed, so no energy can pass.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s05-X59,The surroundings of S lost energy that no longer exists.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-X60,Breaking the old pair releases energy.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-X60,Forming the new pair takes energy in.,,,B,Use only for the reasoning shown. Keep other gaps in words.
+s05-X60,"One bond breaks and one forms, so the energy changes cancel.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s05-X61,"Two bonds break and two form, so no energy moves.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s05-X61,Separating the old pairs releases the energy that warms the bath.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-X61,Forming the new pairs takes energy in.,,,B,Use only for the reasoning shown. Keep other gaps in words.
+s05-X62,Breaking the bonds inside the water molecules releases the warmth.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-X63,Closing the cup stops any energy transfer.,,,E,Use only for the reasoning shown. Keep other gaps in words.
+s05-X63,Use 95 mL of warm water and read the 0.2 °C change.,,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-X64,The missing energy was destroyed.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-X64,"The cup is closed, so no energy could leave.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s05-X65,A final temperature alone gives the total thermal energy.,,,F,Use only for the reasoning shown. Keep other gaps in words.
+s05-X65,Average more final readings to find the start.,,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-X66,Equal final temperatures mean equal energies.,,,D,Use only for the reasoning shown. Keep other gaps in words.
+s05-X66,"The changes add to zero, so zero loss is certain.",,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-X67,140 J was destroyed.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-X67,"The loop is closed, so no energy can cross it.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s05-X68,60 + 15 − 20 = +55 J,,,I,Use only for the reasoning shown. Keep other gaps in words.
+s05-X69,"35 + 5 − 12 = +28 J, then 35 + 9 − 12 = +32 J",,,I,Use only for the reasoning shown. Keep other gaps in words.
+s05-X70,"0 − 30 − (−210) = +180 J, so 90 J is possible",,,H,Use only for the reasoning shown. Keep other gaps in words.
+s05-X70,"0 + 30 − (−210) − 140 = +100 J, so 90 J is possible",,,I,Use only for the reasoning shown. Keep other gaps in words.
+s05-X71,The 15 J difference was destroyed.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-X71,"The values are close, so they agree within 3 J.",,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-X72,The cooling object’s energy is destroyed.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-X72,Forming crystals of the same molecules is a chemical reaction.,,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-X74,The measured holder gain can stay out of the account.,,,H,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-1,Separating the chain releases energy.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-1,Forming the new connections takes energy in.,,,B,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-1,The count of bonds alone settles the energy change.,,,C,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-2,Equal temperatures mean both store the same energy.,,,D,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-2,The temperature is the total energy.,,,F,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-3,"The drum is closed, so energy cannot leave it.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-3,The difference vanished.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-4,"−57 + 27 = −30 J, so 30 J leaves",,,H,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-4,The −17 J total means 17 J enters,,,I,Use only for the reasoning shown. Keep other gaps in words.
+s05-T1,Breaking H–H and Br–Br releases energy.,,,A,Use only for this reasoning. Count a carried error once.
+s05-T1,Forming H–Br takes energy in.,,,B,Use only for this reasoning. Count a carried error once.
+s05-T1,"Two bonds break and two form, so the energy changes cancel.",,,C,Use only for this reasoning. Count a carried error once.
+s05-T2a,A group result copied without the student’s own readings.,,,,Use only for this reasoning. Count a carried error once.
+s05-T2b,All three parts hold equal energy at 24 °C.,,,D,Use only for this reasoning. Count a carried error once.
+s05-T2b,"The carrier is sealed, so no energy can leave.",,,E,Use only for this reasoning. Count a carried error once.
+s05-T2b,The 24 °C reading gives the total energy.,,,F,Use only for this reasoning. Count a carried error once.
+s05-T2b,90 J disappeared.,,,G,Use only for this reasoning. Count a carried error once.
+s05-T2b,"−900 + 720 = −180 J, so 180 J leaves",,,H,Use only for this reasoning. Count a carried error once.
+s05-T3a,A partner’s formula with no expression of the student’s own.,,,,Use only for this reasoning. Count a carried error once.
+s05-T3b,Ledger A is 0 − 60 − 480 = −540 J and ledger B is 0 − 480 = −480 J,,,H,Use only for this reasoning. Count a carried error once.
+s05-T3b,Ledger A is 0 + 60 − 480 − 70 = −490 J,,,I,Use only for this reasoning. Count a carried error once.
+s05-T3c,"The carrier is sealed, so nothing limits the gain.",,,E,Use only for this reasoning. Count a carried error once.
+s05-T3c,Any energy the account misses was destroyed.,,,G,Use only for this reasoning. Count a carried error once.
+s05-P57-4,The other 30 units are gone for good.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-P58-3,"Both have the same temperature, so both have the same total.",,,D,Use only for the reasoning shown. Keep other gaps in words.
+s05-P58-4,"The jar is closed, so no energy can cross it.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s05-P58-4,The energy was destroyed as the bead cooled.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-P59-5,Breaking the bonds sent out the energy.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P60-2,Breaking a pair releases energy.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P60-2,Forming a pair takes energy in.,,,B,Use only for the reasoning shown. Keep other gaps in words.
+s05-P60-4,"The warmer’s long strip is for breaking, which gives off the warmth.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P60-6,"One bond breaks and one forms, so the changes cancel.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s05-P61-2,"One bond breaks and one forms, so the arrows are the same length.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s05-P61-5,Pulling the pair apart lets energy out.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P61-6,Y–Z sits above the separated atoms because forming it takes energy.,,,B,Use only for the reasoning shown. Keep other gaps in words.
+s05-P62-4,Breaking the bonds inside the particles let out the warmth.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P63-6,The Z–Z bonds broke and gave out energy.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P64-4,"The lid is closed, so no energy can cross it.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s05-P65-4,The energy disappeared as the water cooled.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-P66-4,"Both end at the same temperature, so both have the same energy.",,,D,Use only for the reasoning shown. Keep other gaps in words.
+s05-P67-3,"Both warm by 2 °C, so both gain the same energy.",,,D,Use only for the reasoning shown. Keep other gaps in words.
+s05-P67-4,The missing energy was destroyed.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-P68-4,−26 + 38 − 6 = 6 J,,,I,Use only for the reasoning shown. Keep other gaps in words.
+s05-P69-3,"The water changes by −224 J, because the spoon does.",,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-P69-7,24 J was destroyed.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-P69-5,A number typed in the water cell in place of a formula,,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-P70-3,16 + 8 + 96 − 73 = +47 J,,,I,Use only for the reasoning shown. Keep other gaps in words.
+s05-P70-3,Only the spoon and the water are inside the line,,,H,Use only for the reasoning shown. Keep other gaps in words.
+s05-P70-5,96 + 19 = 115 J,,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-P71-3,"11 − 7 + 83 = +87 J, with the pad left out",,,H,Use only for the reasoning shown. Keep other gaps in words.
+s05-P71-5,"Both fit, so my formula is exactly right.",,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-P72-3,The warming shows that a new substance formed.,,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-P72-4,21 J was destroyed.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-P72-7,The heat was destroyed in the cold pack.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-5,Both pairs have a star after the split,,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-P68-3,900 ÷ 3 = 300 J,,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-P59-5,"The bonds broke, and that made the liquid change temperature.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-10,"−600 + 500 = −100 J, with the tray left out",,,H,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-8,It is 90 J for every boundary,,,,Use only for the reasoning shown. Keep other gaps in words.
+s05-P74-3,"The drum is closed, so nothing limits what the jacket can gain.",,,E,Use only for the reasoning shown. Keep other gaps in words.

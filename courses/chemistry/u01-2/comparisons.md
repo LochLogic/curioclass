@@ -11,9 +11,11 @@ teacher_note: Before class seal the comparison key separately. Release each expl
 
 ## First try
 
-Li [2] [1]     Na [2] [8] [1]
+Mark the more shielded outer electron.
 
-Mark the more shielded outer electron. ____________
+Li [2] [1]
+
+Na [2] [8] [1]
 
 ## Next try
 
@@ -23,4 +25,4 @@ How many shared pairs does the line show? ____________
 
 ## Return to the observations
 
-How does the order of vigor test the column prediction? ____________
+Compare your notebook claim with the explanation your teacher reads.

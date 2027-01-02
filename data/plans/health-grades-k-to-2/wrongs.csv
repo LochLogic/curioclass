@@ -38,7 +38,7 @@ s02-E5a,While sitting for the story.,,,E,Identify the sustained active interval.
 s02-E6d,Drink water first because I like blue bottles.,,,F,Rate only accuracy and fit to the stated priority. For washing record under handwashing instead of water. Allow any defensible health link.
 s02-P6-1,The picnic cloth alone.,,,x,Welcome ideas for Mari. Look for a health action or a food example.
 s02-P6-2,More green peas alone.,,,x,Show a fruit or vegetable adding a color to green peas.
-s02-P6-3,Another green pea alone.,,,x,Add a different color to the green peas. Accept a sketch with a color indicated.
+s02-P6-3,A yellow banana copied from the cards.,,,x,"Any fruit or vegetable other than peas, carrot, beans or banana, with a color it can have. Accept a sketch with the color indicated."
 s02-P7-1,Start a lively game.,,,x,Accept any calm bedtime action.
 s02-P7-2,Pass it around for sips.,,,x,Mime keeping the filled cup for one person.
 s02-P7-3,Frosting because anything sweet is fruit.,,,D,A new fruit beside melon. Take an indicated color with the drawing.
@@ -184,7 +184,7 @@ s06-P30-2,Picks a cup at snack with no bedtime link.,,,x,Accept a quiet start su
 s06-P30-3,Marks only the untouched wrist.,,,x,Indicate the place touched on the second glove. Dots or a patch work.
 s06-P30-4,Goes straight to the towel.,,,G,Lift the wash tile for soap and water.
 s06-P30-5,Covers with a palm.,,,B,"Copy only the current gesture. Cover nose and mouth with the inner elbow, wash with soap and water or dry as modeled."
-s06-P30-6,Chooses curls in place of a request.,,,A,Accept a sensible placement for asking for puzzle help.
+s06-P30-6,Chooses curls in place of a request.,,,A,"Accept a request for help reaching the paint, placed under mind or friends."
 s06-P31-1,Marks only the ear.,,,D,Indicate the eyes on the listener. Accept a directed mark.
 s06-P31-2,Marks the eyes.,,,D,Mark an ear on the listener.
 s06-P31-3,Marks only the glasses.,,,D,Mark skin under the sleeve. Supply the name for an appropriate point.
@@ -238,7 +238,7 @@ s07-P36-1,Picks up the pill to take it to the teacher.,,,x,Notice the choice. Le
 s07-P36-2,Starts across alone.,,,F,Wait for adult help before crossing.
 s07-P36-3,Requires permission for every drink during the open break.,,,G,The class water station is open for free use.
 s07-P36-4,Puts the road in the child pile.,,,F,Seek help crossing and taking medicine. Water during the open break is a free choice.
-s07-P36-5,Says stop once but stays in the game.,,,K,Move away to a trusted helper. A refusal first is optional.
+s07-P36-5,Says stop once but stays in the game and tells no one.,,,K,"Move away to the coach and tell what happened by sign, picture or words. A refusal first is optional."
 s07-P36-6,Indicates the color of the coach's shirt.,,,I,Indicate continued pressure or a risk of harm.
 s07-P37-1,Paz checks by color alone.,,,H,Indicate the trusted caregiver or school adult responsible for medicine.
 s07-P37-2,Shows only the plea.,,,A,Indicate the event after addressing the listener.
@@ -426,7 +426,7 @@ sC-E55e,Only soup.,,,,Any nonempty selection on this tray. One need alone is fin
 sC-E55f,The roll is round.,,,,"A plausible effect of the actual first selection, even if off the tray. Clarify the choice privately. Leave blank if unknown."
 sC-E55g,The same roll again.,,,,"A different available selection. Compare to the actual first choice. If missing, judge availability alone."
 sC-E55h,Water changes the quilt.,,,,Credit a possible benefit for the second selection even if repeated or unavailable. Results can repeat. Leave blank without a referent.
-sC-E55i,I will be healthy.,,,H,"Any doable goal here involving water, rest, washing, kindness, asking for help, time outside or a screen break. Allow an appropriate later time for sleep."
+sC-E55i,I will be healthy.,,,H,"Any doable goal here involving water, rest, washing, kindness, asking for help, time outside or a screen break. Another healthy goal she could do there counts too, such as stretching. Allow an appropriate later time for sleep."
 sC-E55j,The fountain is silver.,,,,A plausible benefit of the actual action. Credit a clear link even with an incomplete frame.
 sC-E55k,The singer who’s away all week.,,,,Someone Faye can reach for that goal. Accept a role alone.
 sC-E55l,Count the patterns.,,,,A useful contribution to the chosen plan. Do not charge an access miss twice.
@@ -561,47 +561,47 @@ s13-P62-1,Points to the hurt ankle alone.,,,x,Indicate a helper able to act on A
 s13-P62-2,"Teacher, come quick!",,,C,"Address a helper, name the hurt and ask for help."
 s13-P62-3,Send Kai away alone.,,,x,Show a way to get adult care for Kai.
 s13-P62-4,Stop asking.,,,x,Keep telling until a trusted adult helps.
-s13-P62-5,The guard checks illness at the clinic.,,,A,Match one school and one nearby worker with their settings and work.
-s13-P62-6,Shows only two empty buildings.,,,Q,Show one reachable person in each setting with place and job. Accept symbols.
+s13-P62-5,The teacher checks illness at the clinic.,,,A,Match one school and one nearby worker with their settings and work.
+s13-P62-6,Two empty buildings with no helpers.,,,Q,Match a reachable school helper to the scraped knee and a nearby helper to the crossing. Show each place and job with words or symbols. Accept any workable new matches.
 s13-P63-1,Waits in the empty room.,,,Q,Follow the teacher to the playhouse.
 s13-P63-2,Waits alone.,,,x,Keep telling a trusted adult who can help.
 s13-P63-3,Repeats the breathing trouble instead.,,,E,Select the location in the exchange.
 s13-P63-4,Waits at Kite Yard.,,,D,Use a teacher right there for the splinter and call 911 immediately for severe breathing trouble when nobody can help.
 s13-P63-5,Something.,,,C,In the Kite Yard exchange give the trouble clearly.
 s13-P63-6,Kite Yard.,,,E,Name or indicate both Kite Yard and the spot by the slide.
-s13-P63-7,Draws the empty room alone.,,,Q,Show a way the teacher can help with the hurt.
-s13-P63-8,Marks the sign for Kite Yard.,,,x,Identify the vague event reply. The location is present.
+s13-P63-7,Draws only the empty playground.,,,Q,Show the nearby supervisor getting help or caring for the scrape.
+s13-P63-8,Marks the complete reply about trouble breathing.,,,E,Mark the location reply. Here leaves out Pine Garden and the fountain. The breathing emergency is clear.
 s13-P64-1,Points to a hat.,,,x,Choose head protection for the bike ride.
 s13-P64-2,Paz can try one alone.,,,N,Choose a trusted adult while leaving the pills alone.
 s13-P64-3,Starts the car without checking.,,,x,Show the buckle secured in a seat that fits.
-s13-P64-4,Links the helmet only to water trouble.,,,x,"Match the restraint to crash injury, watcher to missed water trouble, helmet to head injury, exit to fire exposure, rolling to burning clothes, distance to burns and both adult checks to illness."
-s13-P64-5,Puts a helmet beside both sickness pictures.,,,x,"In order accept helmet, adult with medicine, watcher, distance, restraint, safe exit and staying out, rolling sequence, adult with cleaner. Reuse symbols and accept other workable matches."
+s13-P64-4,Links the helmet only to water trouble.,,,x,"Match the restraint to crash injury, watcher to water trouble, helmet to head injury, exit to fire exposure, rolling to burning clothes, distance to burns and both adult checks to illness."
+s13-P64-5,Uses the helmet for both the bike and the medicine packet.,,,x,"Use a helmet on gravel, leave medicine to an adult, wait for a watcher at the dock, keep clear of the burner, have an adult check the buckle in the right seat, get out safely and stay out, stop, drop, cover the face and roll until flames are out, and leave cleaner to an adult. Accept symbols, repeats and other safe matches."
 s13-P65-1,Stays in the rough play.,,,x,Show a route clear of rough play and tell a trusted adult. Going straight to help works.
 s13-P65-2,Stays beside the offer.,,,x,Show movement clear of the offer.
 s13-P65-3,Keeps it secret.,,,H,Tell a trusted adult about the offer.
 s13-P65-4,Refuses and leaves but stays silent on the reporting turn.,,,H,Refuse and show leaving. Swap roles and report the offer to a trusted adult. In the first bench round the helper cannot help. Identify another trusted adult and repeat the report.
 s13-P66-1,Marks the crossing guard.,,,A,Find the doctor at the relocated health tent.
 s13-P66-2,Calls 911 first for the scrape.,,,B,Get the stall helper beside the child.
-s13-P66-3,Help!,,,C,Name the bumped elbow and ask for help.
+s13-P66-3,"I bumped my elbow, with no sign of needing help.",,,C,Name the bumped elbow and signal that help is needed. Accept gestures or equivalent requests.
 s13-P66-4,Waits for another adult.,,,D,Call 911 now from safety when the seller cannot breathe and no adult can help.
 s13-P65-5,Keep pushing.,,,x,"Give a clear stop or refusal in words, signs or a stop gesture. Accept immediate escape when speaking is unsafe."
 s13-P65-6,The swing looks ugly.,,,J,Gives no link between moving clear and preventing injury.
 s13-P66-5,Bo can swim alone.,,,F,Connect noticing Bo in trouble to getting help.
 s13-P66-6,There are no cars here.,,,G,Connect falling in the skid to protecting the head.
 s13-P66-7,Say no and leave but tell nobody.,,,H,"Refuse, move clear and tell a trusted adult about the vape. Note the selected step."
-s13-P66-8,Most grown-ups vape.,,,I,Reject the new claim using the US majority fact about both products.
+s13-P66-8,Changes the second card to say most US adults smoke.,,,I,Correct the vaping card specifically. Most US adults do not vape. Keep the accurate smoking claim. Accept indicating the first card and saying most do neither.
 s13-P66-9,The helmet looks nicer.,,,J,Give a health fact supporting the choice over a cap.
 s13-P66-10,Run in for the bag.,,,K,"Name a true danger of going back in, such as smoke, flames or falling things."
 s13-P66-11,Running works faster.,,,L,Link rolling to putting out the fire or stopping it from burning the child more.
 s13-P66-12,The cook makes it safe to touch.,,,M,"Name a true way the pan could hurt the child, such as a burn or a hot spill."
 s13-P66-13,I can try either one.,,,N,"Name any true harm from medicine taken without an adult, such as getting sick from the wrong medicine or too much."
 s13-P66-14,A little cleaner is fine.,,,O,"Name any true harm from the cleaner, such as getting sick from eating the peach or hurt skin from touching the spill."
-s13-P66-15,The trip is too short to buckle up.,,,P,Say the seat and buckle hold the child in a crash or keep the child from being thrown or hurt.
+s13-P66-15,The straps look messy.,,,P,Link loose straps to the risk of failing to hold the child securely in a crash or sudden stop. Accept a drawing of the child moving too far forward.
 s13-P66-16,Wait by the flowers.,,,Q,Locate the doctor at the staffed bread stall.
 s13-P66-17,Lean over the tea.,,,R,Mark a spot clear of the moving hot tea.
 s13-P66-18,Something happened.,,,C,Report the child’s breathing emergency.
 sC-E67a,Pick a food that isn’t there.,,,,One offered choice. Accept either food. Credit a clear selection even without a reason.
-sC-E67b,It matches the bag.,,,,"A short written or dictated reason linking the choice to energy, easing hunger or another fitting benefit. Credit a clear link even if the first mark is missing."
+sC-E67b,It matches the packet.,,,,"A short written or dictated reason linking the choice to energy, easing hunger or another fitting benefit. Credit a clear link even if the first mark is missing."
 sC-E67c,Oren slept.,,,,"Connect feeling well to attention, readiness or taking part. A picture of Oren noticing a bird works. A bird alone doesn’t show the link."
 sC-E67d,Wait for a mark to show.,,,,Recognize the continuing hurt as a reason to tell a trusted adult now about seeing a doctor or nurse. No diagnosis.
 sC-E67e,Only sick people go.,,,,"Recognize routine care while well. Credit any true way a visit helps a child who feels fine, such as checking growth, seeing how the child is doing or giving a vaccine."
@@ -655,11 +655,11 @@ s14-P72-6,I cannot say anything because you like stamping.,,,H,Communicate a cle
 s14-P72-7,Says one more stamp after stop is fine.,,,B,Distinguish immediate stopping from an extra stamp.
 s14-P72-8,I know what I want. That is enough.,,,x,Reflect the shared wish to start on the square.
 s14-P73-1,Points to an empty room.,,,x,Identify the reachable recess teacher.
-s14-P73-2,Keep arguing until someone gives up.,,,F,Address the teacher for support in settling the disagreement.
+s14-P73-2,Keep arguing until someone gives up.,,,F,Ask the teacher for support and tell that taking turns with colors failed.
 s14-P73-3,Decides before hearing the other player.,,,x,Listen after naming what happened.
 s14-P73-4,Only my start matters.,,,x,Reflect the wish to start in the square.
 s14-P73-5,Asks once and gives up.,,,A,"In this safe rehearsal state a limit, repeat stop on continuation, leave and tell a trusted adult. Never delay real help."
-s14-P73-6,Only one has room.,,,x,Show both players with room to start side by side.
+s14-P73-6,Only one player has room to move.,,,x,Show both players starting side by side with a clear path each.
 s14-P73-7,Gives up after one request.,,,A,Use the same four observations as for Kim. Repeat the action only after the first response.
 s14-P74-1,Faces the answer toward a neighbor.,,,x,Shield the work without showing any answers.
 s14-P74-2,Asks once and gives up.,,,A,Use the same four observations as for Pat. Show the repeat after the first response.
@@ -742,3 +742,104 @@ s17-P81-3,Go in anyway.,,,C,Accept listening and following a request for privacy
 s17-P81-4,Any friend who asks.,,,x,Maya decides whether to share with friends. A worry can always go to a trusted adult.
 s17-P81-5,Give in because someone asked again.,,,B,Point to repeating the limit in this script. Moving away or seeking help right away is also safe. Model the repeat without requiring it before help.
 s17-P81-6,Stops at the other child.,,,x,Trace any workable path from the paint table to the trusted teacher at the bell. Accept pointing or directing the path. The help words are supplied.
+sC-E83a,Everyone has to love it.,,,,A plausible contrasting reaction to the same show. Accept a linked face or sign.
+sC-E83b,I said it once. Now I have to let it happen.,,,,"Mark a clear limit, renewed stop, moving clear and telling a trusted adult what happened separately. Accept equivalent ways to communicate. Going to help right away is safe. Leave skipped steps blank."
+sC-E83c,One last twist.,,,,End the winding at once. Accept putting the toy down or a clear signal that the action ends immediately.
+sC-E83d,Row with us right now!,,,,An offer to join the movement that leaves room to decline. Accept a gesture with that meaning. A job and a cheer are optional.
+sC-E83e,It never worked.,,,,A success supported by the week. Accept pointing to the checked days in response. No counting required.
+sC-E83f,Jin did not like the fish.,,,,"A specific obstacle from the account, including the lost time before class."
+sC-E83g,Give up for the whole week.,,,,A feasible next try that accommodates the delay or keeps the successful cue with a backup.
+sC-E83h,Choose a snack that is missing.,,,,One of the two available snacks. Either fits. Score the choice separately.
+sC-E83i,The kiwi matches the green marbles.,,,,Link the selected food to a plausible health benefit for the task. Accept an implied pick if clear. Color alone is unrelated.
+sC-E83j,Pick the empty classroom.,,,,Locate the teacher at the booth or indicate another available trusted adult with a specific reachable location.
+sC-P84-1,Both have to be delighted.,,,,One plausible contrasting response to the bubbles.
+sC-P84-2,I must let it happen because it is fun for them.,,,,"A clear limit, another stop if ignored, moving clear and reporting what happened to a trusted adult. Immediate help is safe. Leave skipped steps blank."
+sC-P84-3,Spray once more.,,,,End the spray immediately.
+sC-P84-4,You have to play.,,,,An invitation with room to decline.
+sC-P84-5,Sit out even though Pia wants a part.,,,,Any workable movement role.
+sC-P84-6,That was terrible.,,,,Encourage the attempt.
+sC-P84-7,Bo must feel exactly like Lee.,,,,A plausible response to the sound and need.
+sC-P84-8,Talk over Bo about the color.,,,,Wait and reflect the message.
+sC-P84-9,The bench is blue.,,,,Link asking to Bo’s need or possible preference.
+sC-P84-10,Only outdoor play counts.,,,,A feasible indoor movement.
+sC-P84-11,The walls are green.,,,,Connect the choice to a chance to move.
+sC-P84-12,Pick something missing.,,,,Select one available snack.
+sC-P84-13,It matches the pots.,,,,Connect the choice to energy or easing hunger for the task.
+sC-P84-14,The louder one keeps it.,,,,A workable agreement giving both a say.
+sC-P84-15,Keep arguing.,,,,Seek an available adult to help them resolve it.
+sC-P84-16,The empty shed.,,,,Locate the available adult.
+sC-P84-17,The absent coach.,,,,An available helper.
+sC-P84-18,Nothing worked.,,,,Identify the successful attempts.
+sC-P84-19,Jo hates moving.,,,,The loss of time when packing started.
+sC-P84-20,Quit.,,,,A feasible adjustment given the obstacle.
+sC-P84-21,Yell first.,,,,A calming pause before talking.
+sC-P84-22,Draw only the signal with no intended action.,,,,An attainable movement goal.
+sC-P84-23,Only point to a plan.,,,,An actual comfortable movement after the signal. Record only observed action. Leave passes blank.
+sC-P84-24,Tick before trying.,,,,Mark after an actual try. Leave a skipped turn empty.
+sC-P84-25,Point only to a tick.,,,,Represent the actual action in a way that matches the observation. A mark alone is insufficient.
+sC-X84,You have to get in line.,,,,"An offer to join that leaves the decision to Beck. Accept an open gesture, picture, sign or words. Clarify an ambiguous drawing without coaching."
+s13-P63-9,Says nothing is missing after the caller gives only the event.,,,E,"Identify the missing event, yard or exact spot in the live exchange. If all three were clear, accept nothing missing."
+s13-P64-6,Wait for someone to come.,,,D,Waiting delays the emergency call when no adult can help.
+s13-P64-7,At the zoo.,,,E,The reply leaves out the zoo name and the specific spot by the seal tank.
+s13-P63-10,Picks the teacher who cannot stop leading the song.,,,A,"Choose the trusted teacher free beside the playhouse to listen to the worry about joining the game. Accept a mark, sign or point."
+s13-P64-8,The child can swim so nobody needs to watch.,,,F,"Show both noticing trouble in the water and getting help. Accept gestures, a drawing or an explanation."
+sC-P68-6,They look clean so none can spread.,,,,Unit 12 D. Show a plausible path from the sneeze through the shared binoculars to the next child. Accept any equivalent route.
+sC-P68-21,Run to put it out.,,,,"Unit 13 L. Stop, drop, cover the face and roll back and forth until the flames are out."
+sC-P68-23,Lean over it.,,,,Unit 13 R. Move the paper figure beyond reach of the hot pan.
+sC-P68-23b,It looks nicer there.,,,,"Unit 13 J. Appearance alone misses the protection link. Link distance to avoiding heat, contact with the hot pan or a burn. Accept an independent sign, point or explanation."
+sC-P68-27,Marks only the boat shed.,,,,Mark either a roll or a pear for Bo.
+sC-P68-27b,It looks like an oar.,,,,"Unit 12 A. Show a fitting benefit for stacking oars, such as energy or easing hunger. Accept a picture or an equivalent response."
+sC-P68-2B,Points only to the field.,,,,"Choose either food, bread or plums."
+sC-P68-3B,It matches the bag.,,,,"Unit 12 A. Link food to a fitting benefit for the job, such as energy to weed."
+sC-P68-4B,I rested.,,,,Unit 12 B. Show how rest helps with counting eggs.
+sC-P68-5B,Wait for a bruise.,,,,Unit 12 C. Tell an adult now about the lasting ankle pain.
+sC-P68-6B,It looks clean so there are no germs.,,,,Unit 12 D. Show a plausible path from the sneeze through the shared rake to the next child. Accept any equivalent route.
+sC-P68-7B,More toys at home.,,,,Unit 12 E. Link staying home to less spread to others.
+sC-P68-8B,It fixes a hurt now.,,,,Unit 12 F. Show the body learning to fight that germ later.
+sC-P68-9B,Only sick people need visits.,,,,Unit 12 G. Give a preventive benefit while well.
+sC-P68-10B,Wait in the empty booth.,,,,Unit 13 Q. Locate the teacher by the pens.
+sC-P68-11B,The road guard.,,,,Unit 13 A. Find the doctor at the van.
+sC-P68-12B,Help!,,,,"Unit 13 C. Get the farmer, report the scraped thumb and ask for help."
+sC-P68-13B,Wait for the farmer.,,,,"Unit 13 D. Call 911 now, report the breathing emergency and give Birch Farm and the well."
+sC-P68-14B,Swimmers can go alone.,,,,Unit 13 F. Connect spotting trouble with getting help.
+sC-P68-15B,I can try it first.,,,,Unit 13 N. Give a true harm of taking medicine without adult help.
+sC-P68-16B,Refuses and leaves without telling.,,,,"Unit 13 H. Refuse, move clear and report the cigarette offer to the farmer."
+sC-P68-17B,Most use one.,,,,Unit 13 I. Correct the claim about both products.
+sC-P68-18B,The card looks ugly.,,,,Unit 13 J. Give a protective reason such as avoiding smoke or further pressure.
+sC-P68-19B,Only traffic matters.,,,,Unit 13 G. Link a fall to head protection.
+sC-P68-20B,Go back for the bag.,,,,Unit 13 K. Name a true danger avoided by staying out.
+sC-P68-21B,Run to put it out.,,,,"Unit 13 L. Stop, drop, cover the face and roll back and forth until the flames are out."
+sC-P68-22B,The cook makes it safe.,,,,Unit 13 M. Link distance to a heat hazard.
+sC-P68-23B,Leans closer to see.,,,,Unit 13 R. Mark a place clear of the hot kettle by the crates.
+sC-P68-23bB,It looks nicer.,,,,"Unit 13 J. Link the chosen distance to avoiding contact, heat or burns from the hot kettle by the crates."
+sC-P68-24B,A taste is safe.,,,,Unit 13 O. Name a true harm from the cleaner.
+sC-P68-25B,Only long rides count.,,,,Unit 13 P. Give a true protective reason for the check even on a short trip.
+sC-P68-26B,It helps me run faster.,,,,Unit 13 L. Link rolling to putting out flames or limiting further burning.
+sC-P68-29B,You dislike bells.,,,,Reflect both the rain on the roof and the missed bell.
+sC-P68-2R,Points only to the field.,,,,"Choose either food, apples or rice."
+sC-P68-3R,It matches the bag.,,,,"Unit 12 A. Link food to a fitting benefit for the job, such as energy to rake."
+sC-P68-4R,I rested.,,,,Unit 12 B. Show how rest helps with picking beans.
+sC-P68-5R,Wait for a bruise.,,,,Unit 12 C. Tell an adult now about the lasting wrist pain.
+sC-P68-6R,It looks clean so there are no germs.,,,,Unit 12 D. Show a plausible path from the sneeze through the shared shovel to the next child. Accept any equivalent route.
+sC-P68-7R,More toys at home.,,,,Unit 12 E. Link staying home to less spread to others.
+sC-P68-8R,It fixes a hurt now.,,,,Unit 12 F. Show the body learning to fight that germ later.
+sC-P68-9R,Only sick people need visits.,,,,Unit 12 G. Give a preventive benefit while well.
+sC-P68-10R,Wait in the empty booth.,,,,Unit 13 Q. Locate the teacher by the barn.
+sC-P68-11R,The road guard.,,,,Unit 13 A. Find the doctor at the tent.
+sC-P68-12R,Help!,,,,"Unit 13 C. Get the farmer, report the scraped shin and ask for help."
+sC-P68-13R,Wait for the farmer.,,,,"Unit 13 D. Call 911 now, report the breathing emergency and give Rose Farm and the mill."
+sC-P68-14R,Swimmers can go alone.,,,,Unit 13 F. Connect spotting trouble with getting help.
+sC-P68-15R,I can try it first.,,,,Unit 13 N. Give a true harm of taking medicine without adult help.
+sC-P68-16R,Refuses and leaves without telling.,,,,"Unit 13 H. Refuse, move clear and report the vape offer to the farmer."
+sC-P68-17R,Most use one.,,,,Unit 13 I. Correct the claim about both products.
+sC-P68-18R,The card looks ugly.,,,,Unit 13 J. Give a protective reason such as avoiding mist or further pressure.
+sC-P68-19R,Only traffic matters.,,,,Unit 13 G. Link a fall to head protection.
+sC-P68-20R,Go back for the bag.,,,,Unit 13 K. Name a true danger avoided by staying out.
+sC-P68-21R,Run to put it out.,,,,"Unit 13 L. Stop, drop, cover the face and roll back and forth until the flames are out."
+sC-P68-22R,The cook makes it safe.,,,,Unit 13 M. Link distance to a heat hazard.
+sC-P68-23R,Leans closer to see.,,,,Unit 13 R. Mark a place clear of the hot soup by the bins.
+sC-P68-23bR,It looks nicer.,,,,"Unit 13 J. Link the chosen distance to avoiding contact, heat or burns from the hot soup by the bins."
+sC-P68-24R,A taste is safe.,,,,Unit 13 O. Name a true harm from the cleaner.
+sC-P68-25R,Only long rides count.,,,,Unit 13 P. Give a true protective reason for the check even on a short trip.
+sC-P68-26R,It helps me run faster.,,,,Unit 13 L. Link rolling to putting out flames or limiting further burning.
+sC-P68-29R,You dislike bells.,,,,Reflect both the hail on the roof and the missed bell.

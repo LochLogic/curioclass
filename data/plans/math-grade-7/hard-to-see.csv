@@ -1,0 +1,47 @@
+day,idea,kind,note
+1,Longer arms can enclose the same turn.,moves,Move one traced corner onto the other without changing the opening.
+2,Reversing the starting length changes the multiplier.,hidden,Follow one matched pair out and back.
+3,The gap between two points scales even before anyone joins them.,hidden,Mark the midpoints before drawing the gap.
+4,A reduction becomes an enlargement on the return trip.,moves,Track the known quantity before choosing the factor.
+5,One old tile corresponds to a whole block of new unit squares.,hidden,Outline one enlarged tile and count rows and cells per row.
+6,A small square on paper can represent many square meters.,hidden,Follow one row of meters along each edge of the square.
+7,The distance keeps growing when the route turns.,moves,Straighten the three legs end to end on scrap.
+8,More meters per centimeter make the drawing smaller.,hidden,Keep the actual long edge fixed and change the size of each group.
+9,The drawn area changes while the floor stays the same.,hidden,Track the missing corner through both drawings.
+10,A ratio with no printed units still compares counts of the same unit.,hidden,Restore a common unit to both entries before comparing.
+11,The same actual lengths must be recoverable from both drawings.,hidden,Look for the link between measurements only after collection.
+12,One correct side can hide an inconsistent drawing.,hidden,Check both sides against the same scale.
+13,Doubling just one quantity changes the mixture.,hidden,Pair each number of scoops with its own cup count before comparing.
+14,Unequal steps can conceal a common rate.,hidden,"Rebuild each total, then divide to recover the rate."
+15,A gap can stay fixed while a quotient changes.,hidden,Compare the product predicted by the first pair with a later output.
+16,The same length can have different numerical measures.,hidden,Trace one length expressed in two units before pairing distance with time.
+17,A single letter can stand for any allowed input.,hidden,Replace a particular group count with a letter while keeping the group size fixed.
+18,The same row answers two different unit questions.,moves,Read the forward unit pair and scale both quantities to make the other entry one.
+19,The requested quantity determines which equation saves work.,hidden,Start with the requested unit and check the time by combining known groups.
+20,Many possible next rows share the same beginning.,many tries,Compare two possible outputs for the same unobserved input.
+21,The two directions describe the same delivery.,hidden,Follow one delivery from minutes to liters and back when reading the completed record.
+22,The same calculation can be labeled in the wrong direction.,hidden,Follow a unit label back through a product to find the direction of the rule.
+23,Equal steps in the outputs can hide a starting amount.,hidden,Doubling the input leaves the added amount unchanged.
+24,A thermometer reading includes the starting temperature.,hidden,Subtract the same start from every reading before comparing changes per minute.
+25,The same length multiplier acts on both dimensions.,picture is enough,A square in the drawing represents rows and columns of squares at actual size.
+26,Separating alignment from the zero start,picture is enough,Passing through zero and being straight are separate tests.
+27,Finding one input across two intervals,hidden,One input unit need not be one grid interval.
+28,Distinguishing speed from distance traveled,hidden,A taller mark may come from a longer trip.
+29,Keeping measurements paired while exchanging coordinates,moves,Coordinates reverse while the measurements stay paired.
+30,A proposed rule can match just one row,hidden,A matching first pair can hide a wrong equation.
+31,Distinguishing the total used from the work accomplished,hidden,A water total cannot tell us what was cleaned.
+32,Distinguishing similar evidence across several representations,hidden,Similar-looking records can require different decisions.
+33,A steady change can coexist with a nonzero starting total,hidden,A correct rule for change may fail for the total amount.
+34,A fixed ratio can give different readings.,hidden,Lifting and resetting can move a reading without changing the square.
+35,The turning pencil stays the same distance from the pivot.,moves,Check the original opening at several points of the sweep.
+36,A curved length can be measured straight.,moves,The marked endpoints must stay the same distance apart along the thread.
+37,A straight cut can become part of the outside path.,picture is enough,A finger tracing the boundary follows the cut as well as the curve.
+38,Counting every partial tile as full adds outside space.,hidden,Two different counts trap the area between them.
+39,A longer radius changes coverage in two directions.,hidden,Each tile in a doubled disk grows to cover four original tiles.
+40,The area stays fixed as narrower sectors make a straighter strip.,moves,Each piece appears once and each curved edge carries half the rim.
+41,Keeping part of a disk leaves its radius unchanged.,picture is enough,The full radial edges still reach the original rim.
+42,The requested job determines the unit.,hidden,Lengths follow a path while tiles cover a surface.
+43,A rearrangement preserves area while two dimensions approach known lengths.,hidden,The two views must account for every piece.
+44,A correct rim calculation can conceal a missing area factor.,hidden,The two dimensions explain the difference between length and coverage.
+45,Why changing the scale changes both lengths but leaves the actual lawn fixed,picture is enough,Two outlines labeled with the same actual dimensions show what stays fixed.
+46,One scale operates in opposite directions for missing map and actual lengths,picture is enough,Arrows between matching columns show which amount is given and where the missing length belongs.

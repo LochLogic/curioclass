@@ -19,6 +19,6 @@ C ___ Crusaders massacre Jewish residents along the Rhine.
 
 D ___ Crusaders plunder the Byzantine capital, Constantinople.
 
-E ___ Crusaders seize Jerusalem and kill residents.
+E ___ Crusaders seize Jerusalem and kill Muslim and Jewish residents.
 
 Campaign chronology and World History, chapter 13.

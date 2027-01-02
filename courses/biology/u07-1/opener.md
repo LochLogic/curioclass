@@ -18,13 +18,21 @@ Send the family note on day 95. Compare outlines before the six-minute retrieval
 
 Print and say “invented for practice” with each constructed record. Offer a public pass. Keep later records covered. Give missed checks privately for the full interval before feedback.
 
+## If beliefs or people come up
+
+Teach evolution as well-tested science. Never ask about a belief, debate it or grade it. If a student objects, say, “People bring different ideas. In science class we look at what the evidence shows.” Many religious people accept evolution. A student can explain the evidence without giving up a faith.
+
+If a student asks about people, say that humans share ancestors with other living things too. No living group is more primitive or higher than another. If a student uses selection to rank people, say, “Leaving more young in one setting does not make anyone better.” Then use the note about people in the section 6.1 opener.
+
 ## The errors, in plain words
 
 Trace tips back. Mark when variation appears. Compare a hunch with a prediction tested in several ways.
 
 ## Supplies for the section
 
-Use fish, runners, alignment, stages and layers. Keep the cross for day 101. Provide numbered folders, pencils and loose paper.
+Provide numbered folders, pencils and loose paper. After students compare, confirm a complete marine row and a few lake plates near the front. Save the filled parent table.
+
+**Day 101 only.** With Evidence from the fish cross, show the saved table and add this Cross 1 result. Among descendants with one version from each grandparent at the major region, average plate counts varied more than twofold across genetic groups. Condensed from [Colosimo and colleagues, 2004](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0020109), results and figure 3, [CC BY](https://creativecommons.org/licenses/by/4.0/).
 
 ## A room with nothing
 
