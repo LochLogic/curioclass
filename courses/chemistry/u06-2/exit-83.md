@@ -17,10 +17,11 @@ teacher_note: Print one behind each day 83 exit slip. Keep covered until the exi
 
 Invented for practice.
 
-| Trial | Product groups at equilibrium | Minutes to equilibrium |
-|---|---|---|
-| Unchanged | 22 | 14 |
-| Warmer, same volume | 34 | 9 |
-| Compressed, same temperature | 10 | 6 |
+<table>
+<tr><th>Trial</th><th>Product groups at equilibrium</th><th>Minutes to equilibrium</th></tr>
+<tr><td>Unchanged</td><td>22</td><td>14</td></tr>
+<tr><td>Warmer, same volume</td><td>34</td><td>9</td></tr>
+<tr><td>Compressed, same temperature</td><td>10</td><td>6</td></tr>
+</table>
 
 </div>

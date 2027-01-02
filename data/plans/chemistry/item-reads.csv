@@ -157,8 +157,8 @@ s06-X79,b0871fe2583ebeff,b0b0211fa4b7839d,chemistry-u06-20270102-1,2027-01-02,
 s06-X80,4c70e0241f5abc8b,0c5f03ff85c6479b,chemistry-u06-20270102-1,2027-01-02,
 s06-X81,23a6656d7c680f51,671262014d854bb5,chemistry-u06-20270102-1,2027-01-02,
 s06-X82,e3f4a0ee53e39c6b,4d55577c0489e546,chemistry-u06-20270102-1,2027-01-02,
-s06-X83,22d289ea6bf1ab89,a26448c1d0244666,chemistry-u06-20270102-1,2027-01-02,courses/chemistry/u06-2/exit-83.md=be3b0c44298fc1c14.83d8a74c938e259c
-s06-X84,4c4fc974c522f34d,516c32c9d5ee36eb,chemistry-u06-20270102-1,2027-01-02,courses/chemistry/u06-3/exit-84.md=be3b0c44298fc1c14.cd0629bcd9342bff
+s06-X83,22d289ea6bf1ab89,a26448c1d0244666,chemistry-u06-20270102-1,2027-01-02,courses/chemistry/u06-2/exit-83.md=be3b0c44298fc1c14.56798a5b6153d3a8
+s06-X84,4c4fc974c522f34d,516c32c9d5ee36eb,chemistry-u06-20270102-1,2027-01-02,courses/chemistry/u06-3/exit-84.md=be3b0c44298fc1c14.b01e12d1ea0e91ed
 s06-X85,ecbdb99a8e47c453,f89099c40f23962c,chemistry-u06-20270102-1,2027-01-02,
 s06-X87,e0858c6dc3f508e0,f736b98f9a64f903,chemistry-u06-20270102-1,2027-01-02,courses/chemistry/u06-3/design-record.md=be3b0c44298fc1c14.bd528cf43c8cb652; courses/chemistry/u06-3/repair.md=be3b0c44298fc1c14.a24d41f5d514f2b2
 s07-R1,a3a2519e09619dd7,94570b9dcf6aa769,chemistry-u07-20270102-1,2027-01-02,courses/chemistry/u06-3/readiness.md=be3b0c44298fc1c14.2d9ceb31eeb384d9
@@ -193,11 +193,11 @@ s08-T4a,52ef8f8f5731106a,e563953c0c90ff50,chemistry-u08-20270102-2,2027-01-02,co
 s08-T4b,e907c985aec308d2,fb79fcb58b1b1745,chemistry-u08-20270102-1,2027-01-02,courses/chemistry/u08-3/linen-and-dose.md=be3b0c44298fc1c14.862f0466721e4b68
 s08-T4c,63a19a53d052fcb7,7e5e35e3d5bd5807,chemistry-u08-20270102-1,2027-01-02,courses/chemistry/u08-3/linen-and-dose.md=be3b0c44298fc1c14.1996ae14409f39ed
 s08-X103,710467a7a320639c,1bcbd5fa079c5f33,chemistry-u08-20270102-1,2027-01-02,courses/chemistry/u08-1/anchor-sheet.md=be3b0c44298fc1c14.aa5c7d71ad177d38
-s08-X104,f799064c8ab2e964,b38c45063523c792,chemistry-u08-20270102-1,2027-01-02,courses/chemistry/u08-1/exit-104.md=be3b0c44298fc1c14.857c4c6b2765b0b5; courses/chemistry/u08-1/path-fan.md=be3b0c44298fc1c14.9bc40e4af61eaf04
+s08-X104,f799064c8ab2e964,b38c45063523c792,chemistry-u08-20270102-1,2027-01-02,courses/chemistry/u08-1/exit-104.md=be3b0c44298fc1c14.a8deab6c1872dbe2; courses/chemistry/u08-1/path-fan.md=be3b0c44298fc1c14.9bc40e4af61eaf04
 s08-X105,bea0ff41f873fec8,5d90c91d2d603a78,chemistry-u08-20270102-2,2027-01-02,courses/chemistry/u08-1/exit-105.md=be3b0c44298fc1c14.b53fa9510de5e054
 s08-X106,00ff8393b0e19d5a,b486774609072db5,chemistry-u08-20270102-1,2027-01-02,courses/chemistry/u08-2/decay-sheet.md=be3b0c44298fc1c14.98c95e8b1a0f4773; courses/chemistry/u08-2/emission-frames.md=be3b0c44298fc1c14.2c6a1158d1e4af71; courses/chemistry/u08-2/exit-106.md=be3b0c44298fc1c14.2a1378ab39ca5761
-s08-X107,72c0481c4a875ab7,a23221e6c9f844f5,chemistry-u08-20270102-1,2027-01-02,courses/chemistry/u08-2/dice-record.md=be3b0c44298fc1c14.a3021e68a30082e0; courses/chemistry/u08-2/exit-107.md=be3b0c44298fc1c14.36068df6270136eb; courses/chemistry/u08-2/repair-strips.md=be3b0c44298fc1c14.19aac2c8b8f23ab8
-s08-X108,aedeb1f100932a17,5a4792d86e475373,chemistry-u08-20270102-1,2027-01-02,courses/chemistry/u08-2/clock-frames.md=be3b0c44298fc1c14.cbcfa32a2bb82e4e; courses/chemistry/u08-2/clock-sheet.md=be3b0c44298fc1c14.5e4a14d28c754368; courses/chemistry/u08-2/exit-108.md=be3b0c44298fc1c14.ec7d62533ae2dd32
+s08-X107,72c0481c4a875ab7,a23221e6c9f844f5,chemistry-u08-20270102-1,2027-01-02,courses/chemistry/u08-2/dice-record.md=be3b0c44298fc1c14.a3021e68a30082e0; courses/chemistry/u08-2/exit-107.md=be3b0c44298fc1c14.79f80d5124acb519; courses/chemistry/u08-2/repair-strips.md=be3b0c44298fc1c14.19aac2c8b8f23ab8
+s08-X108,aedeb1f100932a17,5a4792d86e475373,chemistry-u08-20270102-1,2027-01-02,courses/chemistry/u08-2/clock-frames.md=be3b0c44298fc1c14.cbcfa32a2bb82e4e; courses/chemistry/u08-2/clock-sheet.md=be3b0c44298fc1c14.5e4a14d28c754368; courses/chemistry/u08-2/exit-108.md=be3b0c44298fc1c14.9837b8a87e8cb1aa
 s08-X109,f47e79724ffa3a4f,72271518aa5f073f,chemistry-u08-20270102-1,2027-01-02,courses/chemistry/u08-3/energy-cards.md=be3b0c44298fc1c14.30f5d9b5d48b697d; courses/chemistry/u08-3/exit-109.md=be3b0c44298fc1c14.30026c33b7f2fa4d
-s08-X110,1686fd6ac8e2a334,beb42af1130ef730,chemistry-u08-20270102-2,2027-01-02,courses/chemistry/u08-3/exit-110.md=be3b0c44298fc1c14.a505ba33a79fbf23
+s08-X110,1686fd6ac8e2a334,beb42af1130ef730,chemistry-u08-20270102-2,2027-01-02,courses/chemistry/u08-3/exit-110.md=be3b0c44298fc1c14.7a3f36e9daf17ee5
 s08-X112,94c87a49e8d4d0e0,dc473b7152928a8d,chemistry-u08-20270102-1,2027-01-02,courses/chemistry/u08-3/fresh-cases.md=be3b0c44298fc1c14.8f947cbbc544f786

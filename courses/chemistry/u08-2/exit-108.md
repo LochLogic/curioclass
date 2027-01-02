@@ -19,9 +19,10 @@ Name ____________________   Date __________
 
 Invented for practice. Nothing gets into this sample or out of it.
 
-| Time (years) | 0 | 4 | 8 | 12 |
-|---|---|---|---|---|
-| Parents left | 96 | 48 | 24 | 12 |
+<table>
+<tr><th>Time (years)</th><th>0</th><th>4</th><th>8</th><th>12</th></tr>
+<tr><td>Parents left</td><td>96</td><td>48</td><td>24</td><td>12</td></tr>
+</table>
 
 Draw your model here.
 
@@ -33,9 +34,10 @@ Draw your model here.
 
 Invented for practice. Nothing gets into this sample or out of it.
 
-| Time (years) | 0 | 4 | 8 | 12 |
-|---|---|---|---|---|
-| Parents left | 96 | 48 | 24 | 12 |
+<table>
+<tr><th>Time (years)</th><th>0</th><th>4</th><th>8</th><th>12</th></tr>
+<tr><td>Parents left</td><td>96</td><td>48</td><td>24</td><td>12</td></tr>
+</table>
 
 Draw your model here.
 

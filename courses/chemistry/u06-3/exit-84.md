@@ -17,11 +17,12 @@ teacher_note: Print one behind each day 84 exit slip. Keep covered until the exi
 
 Invented for practice.
 
-| Change | Product units at equilibrium | Cost units | Safety |
-|---|---|---|---|
-| None | 16 | 0 | Safe |
-| Add reactant | 19 | 5 | Safe |
-| Compress | 23 | 9 | Unsafe |
-| Add catalyst | 16 | 4 | Safe |
+<table>
+<tr><th>Change</th><th>Product units at equilibrium</th><th>Cost units</th><th>Safety</th></tr>
+<tr><td>None</td><td>16</td><td>0</td><td>Safe</td></tr>
+<tr><td>Add reactant</td><td>19</td><td>5</td><td>Safe</td></tr>
+<tr><td>Compress</td><td>23</td><td>9</td><td>Unsafe</td></tr>
+<tr><td>Add catalyst</td><td>16</td><td>4</td><td>Safe</td></tr>
+</table>
 
 </div>
