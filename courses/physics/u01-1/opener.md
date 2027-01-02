@@ -8,10 +8,16 @@ credit: ours
 
 # Section 1.1: What changed besides position?
 
-## What the section does
+Days 1 to 4. Send the family note. Ask “How can two skaters push apart and glide at different speeds?” Everything about the skaters is invented for practice. Say so, and leave the forces open until day 14.
 
-Days 1 to 4. Start with the skater strips before offering any explanation. Keep motion, causes and the pair in separate columns on the question board. File the first drawing unchanged. Have everyone write the first response on the single ticket and collect it before readiness. Return both privately on day 2. Use the four panels for balance and mass, contact, slope and price. Check new attempts before leaving each panel. Then align the cart windows before tracing slopes on day 4. Keep the labeled graphs for the next investigation.
+**Day 1.** Show Two trails on the rink before you explain anything. Keep three columns on the question board: motion, causes and the pair. File the first drawing unchanged. Collect the ticket before the readiness check opens. Give one minute of directions, then 2, 1, 2, 2 and 2 minutes for the five questions. Students work alone. Keep five separate decisions for each student. They choose tomorrow’s panels. There is no total.
 
-## How the days run
+**Day 2.** Return both records privately. Point each student to the panels they need on Four ways to check a model. Check the fresh try in a panel before a student leaves it.
 
-Print and say “Invented for practice” for each invented record. Allow written turns in place of talk. Partners each have 45 seconds at once across the room. Allow four minutes for a group of five to go around. Keep checks private until collection. Return each ticket at the next opening. Use a five-minute contrast with everyone if more than a third missed it, otherwise meet during individual work.
+**Day 3.** Axes and the edge of a system come back from earlier years. Say both meanings again: an axis names a quantity and its unit, and a system is what you choose to study. On One clock, two records, line up the two graphs by time.
+
+**Day 4.** Trace slopes on Height and change. Then collect or cover that page before the ticket, because it shows the rate equation. Keep the labeled graphs for day 5.
+
+**When something is wrong.** If a student acts out the push, stop it and point to the marks. Nobody skates, rides or shoves in this section. If a student draws the forces as facts on day 1, ask “Which mark shows that?” and have them write “guess” beside the arrow.
+
+**How the days run.** Partners each get 45 seconds, all pairs at once. A group of five goes around in four minutes. A written turn counts. Collect tickets without comment. Sort them in nine minutes and return them at the next opening. If more than a third missed one point, use the five-minute contrast with everyone. If fewer did, meet that group during On your own.

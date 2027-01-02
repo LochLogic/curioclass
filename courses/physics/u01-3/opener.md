@@ -8,12 +8,24 @@ credit: ours
 
 # Section 1.3: What stays the same when objects push apart?
 
-## What the section does
+Days 10 to 14. Return to Two trails on the rink. Ask “What could we add up that stays at zero?” Keep a separate row for the pair in every table.
 
-Days 10 to 14. Reopen the original strips. Compare sums of speeds, velocities and signed products. Keep a separate row for the pair. On day 11 use the guarded cart stations and protection from the previous section. Only the teacher fits soft bumpers. Test each lane beforehand. If equipment or a reading fails, switch to complete matched records. Use invented windows if measured runs are unavailable. Release a fourth invented target reading of +0.28 m/s only on request.
+**Day 10.** Students measure the gaps and try three sums: speeds, velocities and mass times velocity with signs. Let them find which one works. Name it momentum only after that.
 
-Save the class totals. Use pair balances to change the observer before changing the boundary. On day 14 give the original push a duration of 0.75 s from rest with negligible outside horizontal forces. Revisit the first drawing with the mass and collision evidence.
+**Before day 11.** Use the same six guarded lanes, loads and eye protection as day 5. Only the teacher cuts and fits the soft bumpers. Cart A is 1.50 kg and cart B is 0.75 kg in all. Try one slow run in every lane. Everyone wears impact protection with side shields from set-up until the carts are put away.
 
-## How the days run
+**Day 11, what to expect.** Push A at about 0.6 m/s. Cart A loses a third or more of its momentum and B gains nearly the same amount. The pair’s total falls by about 5 to 20 percent, because friction acts on both carts between the windows. So “each cart changes a lot and the total changes a little” is the honest result. It is calculated, not tried on a bench.
 
-Print and say “Invented for practice” for each invented record. Allow written turns in place of talk. Partners each have 45 seconds at once across the room. Allow four minutes for a group of five to go around. Keep checks private until collection. Return each ticket at the next opening. Use a five-minute contrast with everyone if more than a third missed it, otherwise meet during individual work.
+**If the result is not clear,** look at the windows first. Each should be at least 0.20 s and start just clear of contact. Next check that the track is level and the wheels turn freely. Then run again a little faster, never above a walking pace. If the pair still loses more than a quarter, use the records for every trial.
+
+**Share the reading.** Three trials need twelve velocities. Each person works out two or three from the frames, and the team checks the signs together.
+
+**Records.** The invented carts are lighter and A bounces back a little. Keep the fourth reading, +0.25 m/s for B, private until a group asks. Never adjust a class total to make it agree.
+
+**When something is wrong.** Stop all lanes for a loose load, a shaking board, a loose bumper or an escaped cart. Nobody reaches in until every cart is still. Use the records if it cannot be fixed in a minute, or if eye protection is short. If a cart hits someone, stop, check the student and follow the school’s first aid steps.
+
+**Days 12 and 13.** Two views of contact has one side for each day. Day 13 prints one invented trial, so every student can change the observer even after a measured day 11.
+
+**Day 14.** Tell students the invented push lasted 0.75 s from rest, with negligible outside horizontal force. They put the first drawing beside a cart comparison and a collision total. Keep first drawings unchanged.
+
+**How the days run.** As in section 1.1.

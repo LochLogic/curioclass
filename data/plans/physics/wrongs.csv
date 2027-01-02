@@ -22,7 +22,7 @@ s01-X12,The buffer keeps +0.40 m/s throughout.,,,H,Each object's momentum stays 
 s01-X13,Belt contact is internal to the trays.,,,I,The boundary makes no difference to external forces.
 s01-X14,The parcel gets a larger force.,,,B,Unequal motion means unequal interaction forces.
 s01-X15,Repeated small changes prove exact conservation.,,,M,Repeated agreement proves a law exactly.
-s01-X16,The faster float requires more force.,,,B,Unequal motion means unequal interaction forces.
+s01-X16,The float whose velocity changes more needs the greater force.,,,B,Unequal motion means unequal interaction forces.
 s01-X16,Final total is +1.35 from magnitudes.,,,G,Total momentum adds speed magnitudes.
 s01-E1,B has acceleration 8 from its final velocity.,,,C,Acceleration equals a velocity reading.
 s01-E1,Double mass doubles acceleration.,,,D,Greater mass gives greater acceleration at fixed net force.

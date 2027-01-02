@@ -8,32 +8,31 @@ credit: ours
 
 # Choose a controlled pair
 
-Name ______________    Date __________    Invented for practice.
+Name ____________________   Date __________
 
-Wear impact protection with side shields through clearing. Use a clear, level, guarded lane with a stop on the floor or low table. Hands out. No riders, catches or high releases. Stop for a loose load, unstable track or escape. Switch to records if unsafe or unresolved.
+Invented for practice.
 
-1. Check zero and calibration. Estimate resistance with a steady-speed pass for each load on the same surface over comparable speeds.
-2. Calculate the net column. Choose two settings before uncovering velocities. Day 5 fixes mass. Day 6 fixes net force. Take right as positive. Check both forces including their uncertainty.
-3. Keep three runs per setting. Save raw positions and times in your notebook. Use scaled frames at verified intervals of 0.05 s or less. Divide displacement by duration in equal windows. Plot at window midpoints. Use the stopwatch for travel time only.
-4. Flag failures. Replace the whole comparison with matched records if needed. Keep real and invented results separate.
+The track is level. Each run starts from rest and lasts 1.00 s with steady forces. Right is positive. A separate force sensor was marked every 0.01 N. Velocities were read to 0.01 m/s. Cover the last column. Work out the net forces, choose two rows, then uncover.
 
-## Invented for practice
-
-Level surface, steady forces, start from rest, duration 1.00 s. Steps are 0.05 N and 0.01 m/s. Cover the last column first.
-
-| Day | kg | Pull right N | Resistance left N | Net N | Final m/s |
+| Day | Mass (kg) | Pull right (N) | Resistance left (N) | Net force (N) | Final velocities (m/s) |
 |---|---|---|---|---|---|
-| 5 | 0.40 | 0.15 | 0.05 | ___ | .24, .25, .26 |
-| Both | 0.40 | 0.25 | 0.05 | ___ | .49, .50, .51 |
-| 5 | 0.40 | 0.35 | 0.05 | ___ | .74, .75, .76 |
-| 6 | 0.50 | 0.25 | 0.05 | ___ | .39, .40, .41 |
-| 6 | 0.80 | 0.30 | 0.10 | ___ | .24, .25, .26 |
+| 5 | 0.40 | 0.15 | 0.05 | ____ | 0.24, 0.25, 0.26 |
+| 5 and 6 | 0.40 | 0.25 | 0.05 | ____ | 0.49, 0.50, 0.51 |
+| 5 | 0.40 | 0.35 | 0.05 | ____ | 0.74, 0.75, 0.76 |
+| 6 | 0.50 | 0.26 | 0.06 | ____ | 0.39, 0.40, 0.41 |
+| 6 | 0.80 | 0.30 | 0.10 | ____ | 0.24, 0.25, 0.26 |
 
-Draw straight endpoint models. Record six slopes per day. Request one extra trial and update the range.
+Draw a straight line from rest to the middle reading for each setting you chose. Label its mass and net force.
 
-| Setting | Slopes (m/s²) | Spread | Status and reason |
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="210" viewBox="0 0 620 210" role="img" aria-label="Two empty grids, one for day 5 and one for day 6. Time from 0 to 1 second and velocity from 0 to 0.8 meters per second." font-family="sans-serif" font-size="14"><text x="165" y="16" text-anchor="middle">Day 5</text><text x="475" y="16" text-anchor="middle">Day 6</text><path d="M50 28L50 168" stroke="black" stroke-width="0.5" fill="none"/><path d="M107.5 28L107.5 168" stroke="black" stroke-width="0.5" fill="none"/><path d="M165 28L165 168" stroke="black" stroke-width="0.5" fill="none"/><path d="M222.5 28L222.5 168" stroke="black" stroke-width="0.5" fill="none"/><path d="M280 28L280 168" stroke="black" stroke-width="0.5" fill="none"/><path d="M50 168L280 168" stroke="black" stroke-width="0.5" fill="none"/><path d="M50 150.5L280 150.5" stroke="black" stroke-width="0.5" fill="none"/><path d="M50 133L280 133" stroke="black" stroke-width="0.5" fill="none"/><path d="M50 115.5L280 115.5" stroke="black" stroke-width="0.5" fill="none"/><path d="M50 98L280 98" stroke="black" stroke-width="0.5" fill="none"/><path d="M50 80.5L280 80.5" stroke="black" stroke-width="0.5" fill="none"/><path d="M50 63L280 63" stroke="black" stroke-width="0.5" fill="none"/><path d="M50 45.5L280 45.5" stroke="black" stroke-width="0.5" fill="none"/><path d="M50 28L280 28" stroke="black" stroke-width="0.5" fill="none"/><text x="50" y="185" text-anchor="middle">0.0</text><text x="165" y="185" text-anchor="middle">0.5</text><text x="280" y="185" text-anchor="middle">1.0</text><text x="43" y="173" text-anchor="end">0.0</text><text x="43" y="138" text-anchor="end">0.2</text><text x="43" y="103" text-anchor="end">0.4</text><text x="43" y="68" text-anchor="end">0.6</text><text x="43" y="33" text-anchor="end">0.8</text><path d="M50 28L50 168" stroke="black" stroke-width="2" fill="none"/><path d="M50 168L280 168" stroke="black" stroke-width="2" fill="none"/><text x="165" y="204" text-anchor="middle">Time (s)</text><text x="16" y="18" text-anchor="start">Velocity (m/s)</text><path d="M360 28L360 168" stroke="black" stroke-width="0.5" fill="none"/><path d="M417.5 28L417.5 168" stroke="black" stroke-width="0.5" fill="none"/><path d="M475 28L475 168" stroke="black" stroke-width="0.5" fill="none"/><path d="M532.5 28L532.5 168" stroke="black" stroke-width="0.5" fill="none"/><path d="M590 28L590 168" stroke="black" stroke-width="0.5" fill="none"/><path d="M360 168L590 168" stroke="black" stroke-width="0.5" fill="none"/><path d="M360 150.5L590 150.5" stroke="black" stroke-width="0.5" fill="none"/><path d="M360 133L590 133" stroke="black" stroke-width="0.5" fill="none"/><path d="M360 115.5L590 115.5" stroke="black" stroke-width="0.5" fill="none"/><path d="M360 98L590 98" stroke="black" stroke-width="0.5" fill="none"/><path d="M360 80.5L590 80.5" stroke="black" stroke-width="0.5" fill="none"/><path d="M360 63L590 63" stroke="black" stroke-width="0.5" fill="none"/><path d="M360 45.5L590 45.5" stroke="black" stroke-width="0.5" fill="none"/><path d="M360 28L590 28" stroke="black" stroke-width="0.5" fill="none"/><text x="360" y="185" text-anchor="middle">0.0</text><text x="475" y="185" text-anchor="middle">0.5</text><text x="590" y="185" text-anchor="middle">1.0</text><text x="353" y="173" text-anchor="end">0.0</text><text x="353" y="138" text-anchor="end">0.2</text><text x="353" y="103" text-anchor="end">0.4</text><text x="353" y="68" text-anchor="end">0.6</text><text x="353" y="33" text-anchor="end">0.8</text><path d="M360 28L360 168" stroke="black" stroke-width="2" fill="none"/><path d="M360 168L590 168" stroke="black" stroke-width="2" fill="none"/><text x="475" y="204" text-anchor="middle">Time (s)</text><text x="326" y="18" text-anchor="start">Velocity (m/s)</text></svg>
+
+Ask for one extra trial. Say which row needs it and why. Then give each setting’s lowest and highest acceleration.
+
+| Day and setting | Lowest to highest (m/s²) | Kept the same | Result |
 |---|---|---|---|
-| ___ | __________ | ___ | __________ |
-| ___ | __________ | ___ | __________ |
+| ____________ | __________ | __________ | ____________ |
+| ____________ | __________ | __________ | ____________ |
+| ____________ | __________ | __________ | ____________ |
+| ____________ | __________ | __________ | ____________ |
 
-Measurement note. Each rounded force may differ by half a step. A difference can carry both errors. A common offset may survive every repeat. Wheels and friction can affect readings. Limit your claim to resolved changes.
+**Measurement note.** A reading can be off by half a step. A net force uses two readings, so it can carry both errors. If the scale starts high, every run shifts together and the repeats still agree. Wheels and friction can also change a result. Claim only a difference larger than the spread.

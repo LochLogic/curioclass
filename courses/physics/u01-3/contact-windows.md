@@ -8,32 +8,48 @@ credit: ours
 
 # Keep the contact out of the readings
 
-Name ______________    Date __________    Invented for practice.
+Name ____________________   Date __________
 
-Wear impact protection with side shields through clearing. Use a clear, level, guarded lane with a stop on the floor or low table. Hands out. No riders, catches or high releases. Stop for a loose load, unstable track or escape. Switch to records if unsafe or unresolved.
+**Safety.** Wear impact protection with side shields from set-up until every cart is put away. Keep the lane clear and your hands out of it. Nobody rides, catches or drops a cart. Stop and call your teacher for a loose load, a shaking board or an escaped cart.
 
-Use soft bumpers. Select one clear window on each side of contact. Compare 1 to 3, 3 to 5, 5 to 7 and 7 to 9. Shaded frames show contact. One step is 0.05 s.
+## Choose the windows
 
-<pre>
- 0  1  2  3 <span style="background:#ccc"> 4  5  6 </span> 7  8  9 10
-</pre>
+Invented for practice. Each box is one frame, 0.05 s after the last. The carts touch in the gray frames.
 
-Before ______ After ______ Rejected because __________________
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="56" viewBox="0 0 560 56" role="img" aria-label="Eleven numbered frames from 0 to 10. Frames 4, 5 and 6 are gray." font-family="sans-serif" font-size="14"><rect x="12" y="10" width="48" height="36" fill="none" stroke="black" stroke-width="2"/><text x="36" y="33" text-anchor="middle">0</text><rect x="60" y="10" width="48" height="36" fill="none" stroke="black" stroke-width="2"/><text x="84" y="33" text-anchor="middle">1</text><rect x="108" y="10" width="48" height="36" fill="none" stroke="black" stroke-width="2"/><text x="132" y="33" text-anchor="middle">2</text><rect x="156" y="10" width="48" height="36" fill="none" stroke="black" stroke-width="2"/><text x="180" y="33" text-anchor="middle">3</text><rect x="204" y="10" width="48" height="36" fill="#ccc" stroke="black" stroke-width="2"/><text x="228" y="33" text-anchor="middle">4</text><rect x="252" y="10" width="48" height="36" fill="#ccc" stroke="black" stroke-width="2"/><text x="276" y="33" text-anchor="middle">5</text><rect x="300" y="10" width="48" height="36" fill="#ccc" stroke="black" stroke-width="2"/><text x="324" y="33" text-anchor="middle">6</text><rect x="348" y="10" width="48" height="36" fill="none" stroke="black" stroke-width="2"/><text x="372" y="33" text-anchor="middle">7</text><rect x="396" y="10" width="48" height="36" fill="none" stroke="black" stroke-width="2"/><text x="420" y="33" text-anchor="middle">8</text><rect x="444" y="10" width="48" height="36" fill="none" stroke="black" stroke-width="2"/><text x="468" y="33" text-anchor="middle">9</text><rect x="492" y="10" width="48" height="36" fill="none" stroke="black" stroke-width="2"/><text x="516" y="33" text-anchor="middle">10</text></svg>
 
-For measured runs use a scale and verified frame times. Save both positions and times for each cart. Divide signed displacement by duration. Move each endpoint half a division to test sensitivity. Friction may affect totals. Never estimate impact force from travel time. Replace a failed trial with a complete matched record.
+Four windows are offered: 1 to 3, 3 to 5, 5 to 7 and 7 to 9.
 
-## Invented for practice
+Before ______ After ______ Why the other two fail ________________________
 
-Use these velocities directly in the track frame, right positive. In all three trials cart A (0.30 kg) goes from +0.40 to -0.10 m/s. B (0.50 kg) starts still and leaves at +0.29, +0.30 and +0.31 m/s in order. Choose whether to request a fourth run.
+**With the carts.** Load cart A to 1.50 kg and cart B to 0.75 kg. B starts at rest with a soft bumper facing A. Give A a slow push and let go well before contact. Use frames 0.05 s apart or less. Choose one window of at least 0.20 s on each side of contact. For each cart, divide the signed change in position by the time. Make three trials. If a reading fails, replace the whole trial.
 
-Copy per trial. Keep arithmetic places separate from measurement precision.
+## Records
 
-| Momentum (kg·m/s) | Before | After | Change |
-|---|---|---|---|
-| A | ___ | ___ | ___ |
-| B | ___ | ___ | ___ |
-| Pair | ___ | ___ | ___ |
+Invented for practice. These are velocities against the track, with right positive. Cart A is 0.30 kg and cart B is 0.50 kg. In every trial A goes from +0.40 to -0.05 m/s. B starts at rest. It leaves at +0.26, then +0.27, then +0.28 m/s. You may ask for a fourth trial.
 
-Note. With given masses and rounding to 0.01 m/s, a total can shift by (0.30 + 0.50) × 0.005 = 0.004 kg·m/s. Two totals allow twice that difference. Mark one interval. Flag anything rounding alone cannot explain.
+<div style="page-break-before:always"></div>
 
-Range ______ Evidence for a repeat __________________
+## Totals
+
+Cart A ______ kg &emsp; Cart B ______ kg &emsp; These readings are &ensp; measured / invented
+
+| Momentum (kg·m/s) | Trial 1 | Trial 2 | Trial 3 | Trial 4 |
+|---|---|---|---|---|
+| A before | _____ | _____ | _____ | _____ |
+| A after | _____ | _____ | _____ | _____ |
+| B before | _____ | _____ | _____ | _____ |
+| B after | _____ | _____ | _____ | _____ |
+| Pair before | _____ | _____ | _____ | _____ |
+| Pair after | _____ | _____ | _____ | _____ |
+| Change in pair | _____ | _____ | _____ | _____ |
+
+**Measurement note, records.** Each velocity can be off by 0.005 m/s. One total can be off by (0.30 + 0.50) × 0.005 = 0.004 kg·m/s. Two totals can differ by 0.008 kg·m/s from rounding alone.
+
+**Measurement note, carts.** Move one position by 0.005 m and find the velocity again. That shows how much one reading matters. Friction with the track also changes the pair’s total.
+
+Lowest and highest total after contact ______ to ______
+
+Compare the largest change in the pair with the change in cart A. ________________________
+
+Is there a change that rounding cannot explain? Use the note. ________________________
