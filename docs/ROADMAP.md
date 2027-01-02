@@ -196,6 +196,11 @@ Funding work is kept off the public repository (moved to the owner's PC archive 
 (server-side request counts, teacher stories by email; never student analytics). Teacher channels and any wide
 announcement wait for marketing to start.
 
+- **Short videos, parked** (owner, 2027-01-01: "not now"). The research is done: what to show, what it costs, the rules, and a
+  small first test. It suggests the live tools on screen first, a drawn host second, and never a made-up teacher or parent.
+  No video has been made or posted. The report is kept off the public repository, on the owner's PC
+  (`drafts/marketing/video-research-2027-01.md`). Picked up from later.csv L335; the gates in Track 4 still apply.
+
 ## Track 6: Curriculum beyond the course
 
 Each grown from finished courses:
