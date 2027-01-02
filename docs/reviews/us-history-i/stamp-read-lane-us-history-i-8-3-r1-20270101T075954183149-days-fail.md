@@ -74,16 +74,16 @@ The seven section-level FIRMs are counted only in the section report.
 
 | Item | Exact CSV change |
 |---|---|
-| `s08-P133-2`, `s08-P133-3` | `items.csv:1147-1148`, move the unasked additional legal and fairness conclusions out of required steps. Update `wrongs.csv:1251-1252` consistently. |
-| `s08-P133-4` | `items.csv:1149`, replace speaker labeling alone with the attribution and reporting-clue task. Update answer, steps and samples, and `wrongs.csv:1253`. |
-| `s08-P133-5` | `items.csv:1150`, use the fresh independent evidence and supported-priority criteria described in the section report. |
-| `s08-P134-1` | `items.csv:1152`, clarify the aim-versus-first-step question. |
-| `s08-P134-3` | `items.csv:1154`, require the causal explanation in the revised meeting question. Update `wrongs.csv:1258`. |
-| `s08-P134-4` | `items.csv:1155`, require selection and explanation of the counterexample before the teacher resolves it. Update `wrongs.csv:1259`. |
-| `s08-P134-5` | `items.csv:1156`, separate common look-fors from the three conditional route keys. Update the samples and `wrongs.csv:1260` so every appropriate route can earn full credit. |
-| `s08-P135-1` | `items.csv:1157`, add the explicit question about why the order alone is insufficient. |
-| `s08-P135-2` | `items.csv:1158`, add the explicit question about the geographic limit. |
-| `s08-P135-4` | `items.csv:1160`, add the required unequal-outcomes chain revision to steps and the successful sample. Update `wrongs.csv:1264` consistently. |
+| `s08-P133-2`, `s08-P133-3` | `items.csv:1147-1148`: move the unasked additional legal and fairness conclusions out of required steps. Update `wrongs.csv:1251-1252` consistently. |
+| `s08-P133-4` | `items.csv:1149`: replace speaker labeling alone with the attribution and reporting-clue task. Update answer, steps and samples, and `wrongs.csv:1253`. |
+| `s08-P133-5` | `items.csv:1150`: use the fresh independent evidence and supported-priority criteria described in the section report. |
+| `s08-P134-1` | `items.csv:1152`: clarify the aim-versus-first-step question. |
+| `s08-P134-3` | `items.csv:1154`: require the causal explanation in the revised meeting question. Update `wrongs.csv:1258`. |
+| `s08-P134-4` | `items.csv:1155`: require selection and explanation of the counterexample before the teacher resolves it. Update `wrongs.csv:1259`. |
+| `s08-P134-5` | `items.csv:1156`: separate common look-fors from the three conditional route keys. Update the samples and `wrongs.csv:1260` so every appropriate route can earn full credit. |
+| `s08-P135-1` | `items.csv:1157`: add the explicit question about why the order alone is insufficient. |
+| `s08-P135-2` | `items.csv:1158`: add the explicit question about the geographic limit. |
+| `s08-P135-4` | `items.csv:1160`: add the required unequal-outcomes chain revision to steps and the successful sample. Update `wrongs.csv:1264` consistently. |
 
 **For the layer above:** none beyond the section findings already reported. The existing course and unit goals support the proposed repairs.
 

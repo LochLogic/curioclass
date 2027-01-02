@@ -49,15 +49,15 @@ I read the complete section plan, all eight supporting pieces, the unit plan, th
 
 **Data fixes for the lead:**
 
-- `items.csv:1043` (`s08-X133`) and `wrongs.csv:1135-1136`, align the required attribution and timing with the enlarged exit selection. Preserve H and K.
-- `items.csv:1044` (`s08-X134`) and `wrongs.csv:1137`, require evidence of action following the proposal and explain its relevance.
-- `items.csv:1045` (`s08-X135`) and `wrongs.csv:1138`, replace “An inquiry proves no hiring” with “The inquiry leaves hiring unknown.” Make the two example limitations alternatives.
-- `items.csv:1150` (`s08-P133-5`) and `wrongs.csv:1254`, distinguish supported priorities from matters the selections leave unresolved.
-- `items.csv:1159` (`s08-P135-3`) and `wrongs.csv:1263`, use the revised map interpretation question and key.
-- `items.csv:1160` (`s08-P135-4`), retain the requirement for a justified source limit. Remove the supplied answer from the student sheet.
-- `sources.csv:629-630`, record the additional Washington and Du Bois passages, separating teaching and exit selections.
-- `sources.csv:634`, add the Oklahoma provision quoted on pages 357-358 to U8-22’s teaching selections.
-- `sources.csv:647`, retain U8-36 for the historical account of the association’s work and victory.
+- `items.csv:1043` (`s08-X133`) and `wrongs.csv:1135-1136`: align the required attribution and timing with the enlarged exit selection. Preserve H and K.
+- `items.csv:1044` (`s08-X134`) and `wrongs.csv:1137`: require evidence of action following the proposal and explain its relevance.
+- `items.csv:1045` (`s08-X135`) and `wrongs.csv:1138`: replace “An inquiry proves no hiring” with “The inquiry leaves hiring unknown.” Make the two example limitations alternatives.
+- `items.csv:1150` (`s08-P133-5`) and `wrongs.csv:1254`: distinguish supported priorities from matters the selections leave unresolved.
+- `items.csv:1159` (`s08-P135-3`) and `wrongs.csv:1263`: use the revised map interpretation question and key.
+- `items.csv:1160` (`s08-P135-4`): retain the requirement for a justified source limit. Remove the supplied answer from the student sheet.
+- `sources.csv:629-630`: record the additional Washington and Du Bois passages, separating teaching and exit selections.
+- `sources.csv:634`: add the Oklahoma provision quoted on pages 357-358 to U8-22’s teaching selections.
+- `sources.csv:647`: retain U8-36 for the historical account of the association’s work and victory.
 
 **For the layer above:** none. Unit plan lines 63, 65 and 104-106 permit these repairs while preserving the intended comparison, investigation and qualified judgment.
 

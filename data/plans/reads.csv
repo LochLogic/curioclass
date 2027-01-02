@@ -1964,6 +1964,11 @@ english-language-arts-grade-7,3,key,2026-12-31,pass,yes,docs/reviews/english-lan
 world-history-i,9,key,2026-12-31,fail,yes,docs/reviews/world-history-i/answer-key-world-history-i-u09-2026-12-25.md,world-history-i-u09-20261231-1,"Supply or identify the missing day pages for 126, 128, 134 and 136 so that single printing and release of the questions with their inserts can be checked.; not settled: s09-A3b, s09-A3d, s09-X127, s09-X128; not solved: s09-X137"
 civics-government-and-civic-life,5,key,2026-12-31,pass,yes,docs/reviews/civics-government-and-civic-life/key-read-u5-20261231-a.md,civics-government-and-civic-life-u05-20261231-1,
 civics-government-and-civic-life,5,key,2026-12-31,pass,yes,docs/reviews/civics-government-and-civic-life/key-read-u5-20261231-b.md,civics-government-and-civic-life-u05-20261231-2,
+world-history-i,9,key,2026-12-31,fail,yes,docs/reviews/world-history-i/answer-key-world-history-i-u09-2026-12-25.md,world-history-i-u09-20261231-1,"Supply or identify the missing day pages for 126, 128, 134 and 136 so that single printing and release of the questions with their inserts can be checked.; not settled: s09-A3b, s09-A3d, s09-X127, s09-X128; not solved: s09-X137"
+us-history-i,6,key,2027-01-01,pass,yes,docs/reviews/us-history-i/key-read-u6-20270101-a.md,us-history-i-u06-20270101-1,
+us-history-i,8,key,2027-01-01,incomplete,yes,docs/reviews/us-history-i/answer-key-us-history-i-u08-2026-12-25.md,us-history-i-u08-20270101-1,"not solved: s08-E7, s08-E8, s08-X130"
+us-history-i,8,key,2027-01-01,incomplete,yes,docs/reviews/us-history-i/key-read-u8-20270101-a.md,us-history-i-u08-20270101-1,
+us-history-i,8,key,2027-01-01,pass,yes,docs/reviews/us-history-i/key-read-u8-20270101-b.md,us-history-i-u08-20270101-2,
 math-grade-6,8,key,2027-01-01,fail,yes,docs/reviews/math-grade-6/answer-key-math-grade-6-u08-2026-12-25.md,math-grade-6-u08-20270101-1,"not settled: s08-X157b, s08-X157e, s08-X157f"
 math-grade-6,8,key,2027-01-01,fail,yes,docs/reviews/math-grade-6/key-read-u8-20270101-a.md,math-grade-6-u08-20270101-2,not settled: s08-X146
 math-grade-6,8,key,2027-01-01,incomplete,yes,docs/reviews/math-grade-6/key-read-u8-20270101-b.md,math-grade-6-u08-20270101-1,
@@ -2004,9 +2009,6 @@ math-grade-6,2,key,2027-01-01,pass,yes,docs/reviews/math-grade-6/key-read-u2-202
 math-grade-7,3,key,2027-01-01,pass,yes,docs/reviews/math-grade-7/answer-key-math-grade-7-u03-2026-12-25.md,math-grade-7-u03-20270101-1,
 math-grade-7,3,key,2027-01-01,incomplete,yes,docs/reviews/math-grade-7/key-read-u3-20270101-a.md,math-grade-7-u03-20270101-1,
 math-grade-7,3,key,2027-01-01,pass,yes,docs/reviews/math-grade-7/key-read-u3-20270101-b.md,math-grade-7-u03-20270101-2,
-us-history-i,8,key,2027-01-01,incomplete,yes,docs/reviews/us-history-i/answer-key-us-history-i-u08-2026-12-25.md,us-history-i-u08-20270101-1,"not solved: s08-E7, s08-E8, s08-X130"
-us-history-i,8,key,2027-01-01,incomplete,yes,docs/reviews/us-history-i/key-read-u8-20270101-a.md,us-history-i-u08-20270101-1,
-us-history-i,8,key,2027-01-01,pass,yes,docs/reviews/us-history-i/key-read-u8-20270101-b.md,us-history-i-u08-20270101-2,
 biology,10,key,2027-01-01,pass,yes,docs/reviews/biology/answer-key-biology-u10-2026-12-25.md,biology-u10-20270101-1,
 biology,C,key,2027-01-01,fail,yes,docs/reviews/biology/answer-key-biology-uC-2026-12-25.md,biology-uc-20270101-1,"not settled: c1-R1, c3-P159-X2, c3-X159"
 biology,C,key,2027-01-01,fail,yes,docs/reviews/biology/key-read-uC-20270101-a.md,biology-uc-20270101-1,not settled: c3-E156b
@@ -2044,3 +2046,9 @@ english-language-arts-grade-7,C,key,2027-01-01,fail,yes,docs/reviews/english-lan
 english-language-arts-grade-7,C,key,2027-01-01,fail,yes,docs/reviews/english-language-arts-grade-7/key-read-uC-20270101-check2-r2.md,english-language-arts-grade-7-uc-20270101-2,not settled: sC-A109b
 english-language-arts-grade-7,C,key,2027-01-01,pass,yes,docs/reviews/english-language-arts-grade-7/key-read-uC-20270101-check2-r3.md,english-language-arts-grade-7-uc-20270101-3,
 world-history-i,C,key,2027-01-01,pass,yes,docs/reviews/world-history-i/key-read-uC-20270101-yearend.md,world-history-i-uc-20270101-1,
+us-history-i,9,key,2027-01-01,fail,yes,docs/reviews/us-history-i/key-read-u9-20270101-b.md,us-history-i-u09-20270101-1,"not settled: s09-E12, s09-E13, s09-E15, s09-E8, s09-X155"
+us-history-i,9,key,2027-01-01,fail,yes,docs/reviews/us-history-i/key-read-u9-20270101-a.md,us-history-i-u09-20270101-2,"not settled: s09-X145, s09-X148, s09-X150"
+us-history-i,9,key,2027-01-01,fail,yes,docs/reviews/us-history-i/key-read-u9-20270101-r2.md,us-history-i-u09-20270101-3,"not settled: s09-E15, s09-X153"
+us-history-i,C,key,2027-01-01,fail,yes,docs/reviews/us-history-i/key-read-uC-20270101-yearend.md,us-history-i-uc-20270101-1,not settled: C3-E3
+us-history-i,9,key,2027-01-01,pass,yes,docs/reviews/us-history-i/key-read-u9-20270101-r3.md,us-history-i-u09-20270101-4,
+us-history-i,C,key,2027-01-01,pass,yes,docs/reviews/us-history-i/key-read-uC-20270101-yearend-2.md,us-history-i-uc-20270101-2,

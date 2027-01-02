@@ -46,10 +46,10 @@ Counts: 6 FIRM, 1 SOFT
 
 **Data fixes for the lead:**
 
-- `items.csv`, `s08-P139-1` and `s08-P139-2`, amend `stem`, `steps`, `answer` and `samples` for omitted components. Revise the B and F answers in P139-2 and clarify C in P139-1. Update corresponding `wrongs.csv` notes.
-- `items.csv`, `s08-X139`, replace the Work answer and sample with the six-month applicant falling short of the twelve-month requirement. Require the application and narrowed conclusion in `steps`. Update the M row in `wrongs.csv` and the Work case description in `ledger.csv`.
-- `items.csv`, `s08-X136` and `s08-X137`, replace `stem` and `steps` with the requirements above. Expand `answer` and `samples` accordingly and mirror the minimum criteria in `wrongs.csv`.
-- `ledger.csv`, day 139 lettered revisions, replace the poll-tax reference with the registration-hours obstacle. Keep the existing F error letter.
+- `items.csv`, `s08-P139-1` and `s08-P139-2`: amend `stem`, `steps`, `answer` and `samples` for omitted components. Revise the B and F answers in P139-2 and clarify C in P139-1. Update corresponding `wrongs.csv` notes.
+- `items.csv`, `s08-X139`: replace the Work answer and sample with the six-month applicant falling short of the twelve-month requirement. Require the application and narrowed conclusion in `steps`. Update the M row in `wrongs.csv` and the Work case description in `ledger.csv`.
+- `items.csv`, `s08-X136` and `s08-X137`: replace `stem` and `steps` with the requirements above. Expand `answer` and `samples` accordingly and mirror the minimum criteria in `wrongs.csv`.
+- `ledger.csv`, day 139 lettered revisions: replace the poll-tax reference with the registration-hours obstacle. Keep the existing F error letter.
 - The E5 eligibility correction belongs in the invented evidence and its section-plan counterpart. The historical source rows need no change for that correction.
 
 **For the layer above:** `s08.md:70` should assign the 1911 treatment-claim holding to the [Supreme Court's Johnson opinion](https://www.law.cornell.edu/supremecourt/text/221/488), U8-73, and the 1938 device authority to the [federal history exhibit](https://www.fda.gov/about-fda/fda-history-exhibits/80-years-federal-food-drug-and-cosmetic-act), U8-138F. The exhibit does not supply the Johnson holding. The section already separates those sources correctly. Resolve the pending source decision recorded in `sources.csv:670`.
