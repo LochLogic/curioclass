@@ -10,9 +10,9 @@ credit: ours
 
 Name ____________________   Date __________
 
-Invented for practice. A. Warehouse parcel sled. Every trial starts from rest on the same surface. The net force is horizontal and includes resistance. Velocities in m/s are rounded to 0.1. Each series has one full trial, read at 0, 1 and 2 s, and two repeats read only at 2 s.
+Invented for practice. A. Warehouse parcel sled. Every trial starts from rest on the same surface. The net force is horizontal and includes resistance. Velocities in m/s are rounded to 0.1. Each series has one full trial, read at 0, 1 and 2 s, and two repeats read only at 2 s. A record that a reader can follow from readings to table to graph earns a point.
 
-Series A. Mass 3 kg. Net force +6 N. Full trial 0, 2.0 and 4.0. Repeats 3.8 and 4.2.
+Series A. Mass 3 kg. Net force +9 N. Full trial 0, 3.0 and 6.0. Repeats 5.8 and 6.2.
 
 Series B. Mass 3 kg. Net force +12 N. Full trial 0, 4.0 and 8.0. Repeats 7.8 and 8.2.
 

@@ -13,3 +13,7 @@ day,idea,kind,note
 12,One unknown,picture is enough,The two totals refer to different instants in the same frame.
 13,A moving observer,hidden,The same frame speed must be subtracted from both velocities at both times.
 14,Unequal acceleration,moves,Equal forces act for the same time on different masses.
+15,Repeat spread,many tries,One plotted point may hide differences between trials.
+16,Closed pair,hidden,A push can redistribute momentum while its sum stays zero.
+17,Contact followed by braking,hidden,The same boundary can have different exchanges in successive intervals.
+18,Outside exchange,hidden,A stopped object’s lost momentum has a recipient.

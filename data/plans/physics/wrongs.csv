@@ -28,7 +28,6 @@ s01-E1,B has acceleration 8 from its final velocity.,,,C,Acceleration equals a v
 s01-E1,Double mass doubles acceleration.,,,D,Greater mass gives greater acceleration at fixed net force.
 s01-E1,The report proves the motor caused it.,,,F,A correlation identifies its cause.
 s01-E1,Repeats prove exactness.,,,M,Repeated agreement proves a law exactly.
-s01-E1,Proof upgrades a law to a theory.,,,K,A proved law becomes a theory.
 s01-E2,Total 4 + 1.2 = 5.2 so velocity is 1.3 m/s.,,,G,Total momentum adds speed magnitudes.
 s01-E2,Each retains its momentum.,,,H,Each object's momentum stays constant during contact.
 s01-E2,Brake is internal to sled pair.,,,I,The boundary makes no difference to external forces.
@@ -110,3 +109,16 @@ s02-E1,Test the new tab at a lower speed and compare it with D.,,,F,Use only for
 s02-E1,Three closed trials prove that D will always stay closed.,,,G,Use only for the reasoning shown. Keep other gaps in words.
 s02-E1,"D’s average force is 24 N, the same as its peaks.",,,H,Use only for the reasoning shown. Keep other gaps in words.
 s02-E2,"I tested the new front more slowly and its force was lower, so the change worked.",,,F,Use only for the reasoning shown. Keep other gaps in words.
+s01-P15-1,"Keep the pull the same, and change the load.",,,F,Use only for the reasoning shown. Keep other gaps in words.
+s01-P15-2,The total is 0.20 because 0.10 + 0.10 = 0.20.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s01-P15-8,Every pair of carts always keeps exactly the same total.,,,M,Use only for the reasoning shown. Keep other gaps in words.
+s01-P15-6,"The claim is right, because the runs agree and that proves the value is exact.",,,M,Use only for the reasoning shown. Keep other gaps in words.
+s01-P16-2,"Yes. The readings agree, so 0.44 m/s² must be right.",,,M,Use only for the reasoning shown. Keep other gaps in words.
+s01-P16-3,"The left mount’s acceleration is −0.60 m/s², its last velocity.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s01-P16-4,The total is 2.40 kg·m/s.,,,G,Use only for the reasoning shown. Keep other gaps in words.
+s01-P16-6,"The left mount moved faster, so it got the bigger push.",,,B,Use only for the reasoning shown. Keep other gaps in words.
+s01-P18-2,The momentum is used up when the trolley stops.,,,J,Use only for the reasoning shown. Keep other gaps in words.
+s01-P18-6,"The slope is 0.40 m/s, the last velocity.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s01-P18-7,"The 0.15 N row and the 0.80 kg row, because both end near 0.25 m/s.",,,F,Use only for the reasoning shown. Keep other gaps in words.
+s01-P18-8,"Its momentum does not change, because momentum is conserved.",,,H,Use only for the reasoning shown. Keep other gaps in words.
+s01-P18-9,"The total stayed the same because it is a law, and laws are proved.",,,K,Use only for the reasoning shown. Keep other gaps in words.

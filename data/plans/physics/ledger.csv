@@ -237,22 +237,22 @@ physics,u01-3,13,model,"system-model: change the boundary and the constant-speed
 physics,u01-3,14,model,"skater revision: equal interaction arrows, unequal slopes and a signed balance",day 14,written,
 physics,u01-3,11,case,"door catch, rollers, colliding carts viewed from a moving frame, fixed brush slowing one cart","invented for practice or class records, days 11 to 13",written,
 physics,u01-3,,case,"E10 to E14: separating test pods, rebounding sliders, incoming buffer, moving belt and trays, backward parcel ejection","invented for practice, exits only",planned,
-physics,u01-4,,model,data-graph: add repeat limits and compare a middle point with the full set,day 15,planned,
-physics,u01-4,,routine,"write a graph comment, revise the claim once and keep one formative record",days 15 and 16,planned,
-physics,u01-4,,term,repeatability: how closely repeated measurements agree under the same conditions,"day 15, prepared through repeat spread on day 7",planned,yes
-physics,u01-4,,case,"paired graph analyses of cart pulls and collisions, bench mounts separating from rest","days 15 and 16, class records or invented for practice",planned,
-physics,u01-4,,text,illustrated push-off explanation for a classmate who knows velocity,"day 16, original practice",planned,
-physics,u01-4,,routine,"introduce the system, link signed evidence to the sketch and conclude from the boundary",day 16,planned,
-physics,u01-4,,case,E15 and E16: uncertain direction of momentum change and instrument floats with a timed push,"invented for practice, exits only",planned,
-physics,u01-4,,case,warehouse parcel sled trials and maintenance sled coupling followed by external braking,"invented for practice, assessment only",planned,
-physics,u01-4,,text,transfer sheets A and B with measurement note and illustrated explanation task,"day 17, original, assessment only",planned,
-physics,u01-4,,case,"gate and parcel trolley retrieval, cushioning versus attachment and stopping criteria","invented for practice, day 18",planned,
-physics,u01-4,,term,trade-off: gaining on one criterion and losing on another,review of science-grade-8 u01-4 day 21,planned,no
-physics,u01-4,,term,criteria for a gentle stop in limited space,"review of biology s09 (criteria), planned only",planned,no
-physics,u01-4,,skill,split a device task into cushioning and attachment,"review of chemistry s07 (sub-problem), planned only",planned,
-physics,u01-4,,routine,"use one priority component for group correction, independent revision and a withheld transfer",day 18,planned,
-physics,u01-4,,case,"X1 to X6: paddleboard, powered vehicle, robot, gliders, rolling case, scooter","invented for practice, day 18 fresh questions only",planned,
-physics,u01-4,,case,"X7 to X11: suitcase diagram, station wagons, rafts, coupled carts, boat and dock","invented for practice, day 18 fresh questions only",planned,
+physics,u01-4,15,model,data-graph: add repeat limits and compare a middle point with the full set,day 15,written,
+physics,u01-4,15,routine,"write a graph comment, revise the claim once and keep one formative record",days 15 and 16,written,
+physics,u01-4,15,term,repeatability: how closely repeated measurements agree under the same conditions,review of biology u01-2 day 7,written,yes
+physics,u01-4,15,case,"paired graph analyses of cart pulls and collisions, bench mounts separating from rest","days 15 and 16, class records or invented for practice",written,
+physics,u01-4,16,text,illustrated push-off explanation for a classmate who knows velocity,"day 16, original practice",written,
+physics,u01-4,16,routine,"introduce the system, link signed evidence to the sketch and conclude from the boundary",day 16,written,
+physics,u01-4,16,case,E15 and E16: uncertain direction of momentum change and instrument floats with a timed push,"invented for practice, exits only",written,
+physics,u01-4,17,case,warehouse parcel sled trials and maintenance sled coupling followed by external braking,"invented for practice, assessment only",written,
+physics,u01-4,17,text,transfer sheets A and B with measurement note and illustrated explanation task,"day 17, original, assessment only",written,
+physics,u01-4,18,case,"gate and parcel trolley retrieval, cushioning versus attachment and stopping criteria","invented for practice, day 18",written,
+physics,u01-4,18,term,trade-off: gaining on one criterion and losing on another,review of science-grade-8 u01-4 day 21,written,no
+physics,u01-4,18,term,criteria for a gentle stop in limited space,review of biology u09-1 day 125,written,no
+physics,u01-4,18,skill,split a device task into cushioning and attachment,review of chemistry u07-1 day 89 (sub-problem),written,
+physics,u01-4,18,routine,"use one priority component for group correction, independent revision and a withheld transfer",day 18,written,
+physics,u01-4,18,case,"X1 to X6: paddleboard, powered vehicle, robot, gliders, rolling case, scooter","invented for practice, day 18 fresh questions only",written,
+physics,u01-4,18,case,"X7 to X11: suitcase diagram, station wagons, rafts, coupled carts, boat and dock","invented for practice, day 18 fresh questions only",written,
 physics,u02-1,,term,collision: two things hit each other and push on each other,review of science-grade-8 u01-1 day 1,planned,no
 physics,u02-1,,term,Newton's third law: two touching objects push each other with equal and opposite forces,review of science-grade-8 u01-2 day 10,planned,no
 physics,u02-1,,term,"system boundary: the edge of the system you choose, where things can cross in or out",review of science-grade-7 u02-1 day 25,planned,no
