@@ -36,7 +36,7 @@ Numbers 1 to 11 in the first column are the record’s look-for numbers.
 
 **Scoring notes, after the revision.**
 
-- Frames 1 and 2: judge the two totals with the particles the student drew. A missing neutron costs one point, not two. If the incoming neutron is forgotten and the rest follows from it, take away the third point only. One labeled path out is enough for energy.
+- Frames 1 and 2: judge the two totals with the particles the student drew. A missing neutron costs one point, not two. If the incoming neutron is forgotten and the rest follows from it, take away the third point only. One labeled path out is enough for energy. Separate totals of protons and of neutrons score too, if each pair matches.
 - Frames 1 and 2: if the only mistake is that the two names are swapped, take away one point in all.
 - Picture A: a missing cluster costs the second point only. The total still earns its point when it counts everything the student drew.
 - Picture B: a shell electron costs the first point only.
