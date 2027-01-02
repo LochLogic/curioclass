@@ -14,7 +14,7 @@ Invented for practice, except the first line.
 
 About one six-gram fuel pellet releases about as much energy as one ton of coal.
 
-**1.** You need the same energy from each fuel. Which fuel needs more mass? Write your prediction.
+**1.** About how many pellets would replace five tons of coal? Which fuel needs more mass for the same energy, and how do you know?
 
 {small}
 
@@ -43,7 +43,7 @@ About one six-gram fuel pellet releases about as much energy as one ton of coal.
 
 **A proposal.** “Swap our coal for fuel pellets. Deliveries will take one hour instead of six. A few grams do the work of a ton, so our station will also have more power.”
 
-**4.** Which change lets the station use so much less fuel? Say what happens to the nuclei in each fuel.
+**4.** A reader says that the pellet just burns hotter than coal. Correct this reader. Use the nuclei in each fuel.
 
 {work}
 

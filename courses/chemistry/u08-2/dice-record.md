@@ -12,7 +12,7 @@ Name ____________________   Date __________
 
 Each die stands for one parent nucleus. Each round stands for one half-life. Roll all the dice that are left. Take out every die that shows an odd number. Count what stays.
 
-**1.** A population of 120 loses half in each equal interval. Write the next two totals. What stays the same each time?
+**1.** A population of 120 loses half in each equal interval. Write the next two totals. Is the number lost the same each time? Say why.
 
 {small}
 
@@ -31,6 +31,8 @@ Each die stands for one parent nucleus. Each round stands for one half-life. Rol
 
 {work}
 
+<div style="break-before:page"></div>
+
 **5.** Copy the class totals. Divide each total by the dice that started.
 
 | | Start | After round 1 | After round 2 | After round 3 |
@@ -40,7 +42,7 @@ Each die stands for one parent nucleus. Each round stands for one half-life. Rol
 | my group’s fraction left, both runs | 1 | | | |
 | ideal halving | 1 | 0.5 | 0.25 | 0.125 |
 
-**6.** Name one result that surprised you. Then name one way these rounds are not like real decay.
+**6.** Name one result that surprised you. Then name one way these rounds are like real decay.
 
 {work}
 

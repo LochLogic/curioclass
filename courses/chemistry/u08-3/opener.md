@@ -22,6 +22,6 @@ The class account should hold these links. Living things stop taking in carbon w
 
 **Day 111.** Two sheets, face down. Sheet one is Station displays. Sheet two is Linen and dose records. Clear notes, models and word cards. Read a question or a record aloud to anyone who asks, and explain nothing. That evening write a cue number and its question beside every gap. The first number sets the day 112 route and the strip. Give no points yet. The numbers and questions are in the section key.
 
-**Day 112.** Return both sheets with their cues. A student with no number on the sheets uses the one on the day 110 ticket. Four routes run at once from Repair routes. Collect both sheets before any fresh case comes out. Each student gets one fresh case. The readiness sheet is separate. It says nothing about nuclear work, so never mark a nuclear mistake from it.
+**Day 112.** Return both sheets with their cues. A student with no number on the sheets uses the one on the day 110 ticket. Four routes run at once from Repair routes. Students read a part, lay the sheet face down, and then write. Collect both sheets before any fresh case comes out. Each student gets one fresh case. The readiness sheet is separate. It says nothing about nuclear work, so never mark a nuclear mistake from it.
 
 **If a student was away on day 111.** Give the same sitting, fifty minutes with both sheets, before any key or repair is seen. Then give the same repair and revision time before scoring.

@@ -29,6 +29,6 @@ Before: ______   Daughter alone: ______   Inside your boundary: ______
 
 {small}
 
-**Everyone.** What does your strip show that your first answer left out?
+**Everyone.** What does your strip show that your first answer left out? If nothing was missing, write what the strip proves.
 
 {small}

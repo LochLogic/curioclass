@@ -22,8 +22,8 @@ Teacher copy. Never post or print for students. Full samples and look-fors are i
 | | Before | Small boundary | Big boundary |
 |---|---|---|---|
 | splitting | 234 | 143 + 90 = 233 | 234 |
-| joining | 5 | 4 | 5 |
+| joining | 3 + 3 = 6 | 4 | 4 + 2 = 6 |
 
-3. One free neutron crosses each small boundary. Energy leaves with moving products, and with radiation in the splitting frame. 4. The nuclei that went in are no longer there. New elements come out, so the atoms do not match. 5. The total of protons and neutrons.
+3. One free neutron crosses the small boundary in splitting, and two cross it in joining. Energy leaves with moving products, and with radiation in the splitting frame. 4. The nuclei that went in are no longer there. New elements come out, so the atoms do not match. 5. The total of protons and neutrons.
 
 **A mistake to listen for.** “A neutron was destroyed” after the small boundary is counted. Ask where it is now. Then draw the big boundary again.

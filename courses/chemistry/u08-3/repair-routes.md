@@ -9,7 +9,7 @@ teacher_note: Print one for every three students. Collect every copy before the 
 
 # Repair routes
 
-Invented for practice. Find the first number your teacher wrote, and start there. Use the other numbers when you revise.
+Invented for practice. Find the first number your teacher wrote, and start there. Use the other numbers when you revise. Read your part, lay this sheet face down, and then write.
 
 ## Structure
 
@@ -19,7 +19,7 @@ Invented for practice. Find the first number your teacher wrote, and start there
 
 When a bond changes, electrons rearrange and each nucleus stays whole. When a nucleus splits or joins, the nuclei that come out are new.
 
-**2. Did you count the travelers?** A frame from class started with 234 nucleons. Its two large products hold 230. Four free neutrons flew off. The whole “after” side holds 230 + 4 = 234.
+**2. Did you count the travelers?** A frame from class started with 234 nucleons, and that count holds the one neutron that went in. Its two large products hold 230. Four free neutrons flew off. The whole “after” side holds 230 + 4 = 234.
 
 ## Emissions
 
