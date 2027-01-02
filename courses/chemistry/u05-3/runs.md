@@ -17,7 +17,13 @@ Invented for practice. A warm tile, a cooler pad and a lining share one boundary
 | 1 | 11 | 7 | −83 | +51 | ______ |
 | 2 | 11 | 7 | −79 | +49 | ______ |
 
-My formula ________________________________
+My formula in words ________________________________
+
+My typed formula, cell by cell ________________________________
+
+What each cell stands for ________________________________
+
+Screen seen by ______
 
 **Test.** Change only the first input to 13 J. New prediction ______ J. Then set it back to 11 J.
 
@@ -42,4 +48,4 @@ One assumption that could explain the pattern, and how to test it
 
 **Day 72 revision.** Keep the first formula. Write the change and the evidence for it.
 
-{small}
+{work}

@@ -18,6 +18,8 @@ Draw one boundary around all three parts. Label each path.
 
 My formula for the cup’s change ________________________________
 
+My typed formula, cell by cell ________________________________
+
 | Test | In J | Out J | Spoon J | Water J | Cup J | Balance check |
 |---|---|---|---|---|---|---|
 | 1 | 16 | 8 | −96 | +73 | ______ | ______ |
