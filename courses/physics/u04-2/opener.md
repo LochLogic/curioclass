@@ -22,7 +22,7 @@ Days 52 to 56. Nothing moves, yet energy is stored. Students compare a raised lo
 
 **Before day 55.** Mount two weak covered magnets on two carts with like ends facing. Cut spacers of 2 cm and 4 cm, each with a pull tab. Put a block behind each cart, so that you can pull the spacer and then lift both blocks together. Try a release from 2 cm. Each cart must roll at least 2 cm before it stops. If not, use The magnet strip. We worked this out on paper and nobody has tried it. A 2 cm gap should open to about 6 to 10 cm. From 4 cm the carts may not move at all. Record that as a result.
 
-**Day 55.** Keep magnets away from medical devices, phones and cards. Say this before class to everyone, and don’t ask who it applies to. Anyone may use the strip with no reason given. No strong rare-earth magnets. Only you set the gap and release.
+**Day 55.** Keep magnets at least 15 cm (6 inches) from any medical device in or on the body, and away from phones and cards. Say this before class to everyone, and don’t ask who it applies to. Anyone may use the strip with no reason given. No strong rare-earth magnets. Only you set the gap and release.
 
 **Day 56.** The strip shows forces and warming that the class can’t see. Say where each fact comes from. Post the question “Does one account cover every transfer?” for day 58.
 

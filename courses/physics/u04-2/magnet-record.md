@@ -10,7 +10,7 @@ credit: ours
 
 Name ____________________   Date __________
 
-**Safety.** Wear eye protection with side shields until both carts are put away. Keep magnets away from medical devices, phones and cards. If you’d rather stand back or use the strip, tell your teacher. You don’t need to say why. Only your teacher sets the gap and lets go. Keep hands out of the guide. Stop if a cart jumps the guide, a magnet is loose or a stop moves, and tell your teacher.
+**Safety.** Wear eye protection with side shields until both carts are put away. Keep magnets at least 15 cm (6 inches) from any medical device in or on the body, and away from phones and cards. You may stay at your desk and use the strip. You don’t need to ask or say why. Only your teacher sets the gap and lets go. Keep hands out of the guide. Stop if a cart jumps the guide, a magnet is loose or a stop moves, and tell your teacher.
 
 **Predict.** Like ends face each other. Draw the force on each magnet. Which starting gap will push the carts farther, 2 cm or 4 cm?
 
