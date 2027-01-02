@@ -8,7 +8,7 @@ credit: ours
 
 # Course check 1 fresh cases
 
-Solve the case for the route you started on.
+Solve the case for the route you started on. If you started with the boundary task or row 19, solve route 2.
 
 [[c1-P65-5]]
 
