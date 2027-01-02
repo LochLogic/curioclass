@@ -19,7 +19,7 @@ When the pool is back, [pipeline/shared/lead-tools/RUN-CARD.md](pipeline/shared/
 (Lemay, 2026-12-31), until Lemay opens something else.
 
 <!-- progress:begin (scripts/progress.py writes this) -->
-**Lessons written: 6,766 of 16,747 (40.4 percent).** Core courses: 5,334 of 7,544 (70.7 percent). Counted 2027-01-02; the live count is on curioclass.org/ops.
+**Lessons written: 6,782 of 16,747 (40.4 percent).** Core courses: 5,350 of 7,544 (70.9 percent). Counted 2027-01-02; the live count is on curioclass.org/ops.
 <!-- progress:end -->
 
 47 courses are fully written and read by lesson. Grade 6 math and Biology joined them in the push, World History I and US History I on the evening after it, and Chemistry on 2027-01-02. Live counts are on curioclass.org/ops, not here.
@@ -36,7 +36,7 @@ When the pool is back, [pipeline/shared/lead-tools/RUN-CARD.md](pipeline/shared/
 | PE 3 to 5, library 5 | 22 of 240, 27 of 30 | 2.1 second look; days 28 to 30 |
 | ELD 3 to 5 | 21 days | section 1.1 is written; day 22 opens unit 2 and hands back X21 |
 | Computer science 4, health 3 to 5 | 18 of 32, 4 of 90 | sections 4.1 (day 23 is not written) and 5.1; section 2.1 |
-| Physics | 30 of 160 | units 1 and 2 are complete; unit 3 waits for its ledger gate (chemistry is written; check science grade 8) |
+| Physics | 46 of 160 | units 1 to 3 are complete; unit 4 is next: its data, then a ledger check (days 47 and 48 lean on potential energy, which science grade 8 does not teach by that name) |
 | Algebra II, ELA 11 | 5 each | probe sections only; they wait for earlier courses |
 
 **Read and still unpublished:** lessons whose unit is not whole yet stay on their lane and read branches. Main never takes a lane page
