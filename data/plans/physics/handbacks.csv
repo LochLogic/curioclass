@@ -40,4 +40,4 @@ from_day,to_day,what,where,minutes,error,note
 29,30,s02-E2,Groups: return and repair,2,,Private cue on the record.
 30,31,s02-X30a s02-X30b s02-X30c,Warm-up,1,,"Return only the assigned slip, after the hook."
 30,31,s03-R1 s03-R2 s03-R3 s03-R4,Warm-up,1,,Return after the hook. Groups use it on day 32.
-17,20,s01-E2,Warm-up,1,,"The five writing points and one circled link, in the folders with both papers. Read in two minutes of supervised study, or at home."
+17,20,s01-E2,Supervised study,2,,"The five writing points and one circled link, in the folders with both papers. Read in two minutes of supervised study, or at home."
