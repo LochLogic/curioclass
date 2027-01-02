@@ -2058,3 +2058,5 @@ chemistry,6,key,2027-01-02,pass,yes,docs/reviews/chemistry/answer-key-chemistry-
 physics,1,key,2027-01-02,pass,yes,docs/reviews/physics/answer-key-physics-u01-2027-01-02.md,physics-u01-20270102-1,
 physics,1,key,2027-01-02,fail,yes,docs/reviews/physics/answer-key-physics-u01-2027-01-02-2.md,physics-u01-20270102-2,not settled: s01-X18g
 physics,1,key,2027-01-02,pass,yes,docs/reviews/physics/answer-key-physics-u01-2027-01-02-3.md,physics-u01-20270102-3,
+physics,2,key,2027-01-02,fail,yes,docs/reviews/physics/answer-key-physics-u02-2027-01-02.md,physics-u02-20270102-1,"not settled: s02-E1, s02-X19"
+physics,2,key,2027-01-02,pass,yes,docs/reviews/physics/answer-key-physics-u02-2027-01-02-2.md,physics-u02-20270102-2,

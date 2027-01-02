@@ -45,7 +45,7 @@ D was made by changing C.
 
 1d.i Compare all four cushions with every limit. B has the lowest peaks. Should the laboratory choose it? Explain. D has one peak at the limit. Say what the reading steps and the three trials leave unsure.
 
-1d.ii Plan one more test that changes one feature of D. Say what you would keep the same and which limits you would check.
+1d.ii Plan one more test that changes one feature of D. Say what you would keep the same and how you would check every limit.
 
 1e.i Explain how D’s structure lowers the average force. Say how D’s average force differs from its peak readings.
 
