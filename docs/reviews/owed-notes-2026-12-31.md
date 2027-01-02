@@ -569,3 +569,11 @@ what does not fit.
   every check and practice question in 9.1 and 9.2, and the four 9.1 sheets (survey, islands, policies, voices) with both cases.
 - **US History I 9.3:** the day 143 question comes back on day 144, and no page collects it after that. The report's first day should.
 - **Serious faults in today's final reads:** 7 in 15 lessons, 0.47 a lesson. The last push had 1.44.
+
+## Year-end checks and ELA 7 course check 2 (2027-01-01, late evening)
+
+- **World History I and US History I are finished.** The lines above for World History I days 155 to 160 and US History I 9.1 to 9.4 are settled.
+- **World History I:** the 153-day route has no 45-minute plan.
+- **ELA 7 days 113 and 114 must return** the sC-X112 slip and the sC-P112-5 notes. Section 5.1 has no read on record.
+- **ELA 7 days 111 to 114** fall under the 40 percent floor for work alone in the day shape report.
+- **US History I, year-end check, small points left:** E2, E4, E6, E9, E12, X159 and X160, listed in docs/reviews/us-history-i/key-read-uC-20270101-yearend.md.

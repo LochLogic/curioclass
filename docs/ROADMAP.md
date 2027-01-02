@@ -27,8 +27,8 @@ course is finished to the bar; breadth is where the site ends up, not a reason t
 - **Arts and Music starts again from a new design** (Lemay, 2026-12-29): 51 shorter courses replace 20 band courses
   (docs/courses/arts/PROGRAM.md). Progressions, all 51 frames and the 14 K to 5 scopes are written and read; the first K to 5 unit
   plan and the grades 6 to 12 scopes come next.
-- **44 courses are written in full,** among them every core course from kindergarten
-  to grade 5. Another 17 are part written.
+- **46 courses are written in full,** among them every core course from kindergarten
+  to grade 5. Another 15 are part written.
 - **Codex writes, reads and fixes; Claude gives the final read** (docs/HANDOFF.md, "How the work runs now"). The core
   push of 2026-12-31 closed on 2027-01-01 with 138 new lessons; the next one can start when the Codex pool refills on 2027-01-07. Claude's final reads are the limit on speed.
 - **Every subject outside the core four runs as a course chain** built from the kit (AGENTS.md, "Course chain").
@@ -71,7 +71,7 @@ align up (AGENTS.md).
 
 | Subject | Done | Next |
 |---|---|---|
-| Social studies | Days K to 5 and World Geography I; part of World Geography II, civics, World History I and II, US History I | Finish the five part-written courses |
+| Social studies | Days K to 5, World Geography I, World History I and US History I; part of World Geography II, civics and World History II | Finish the three part-written courses |
 | Science | Days K to 8 and biology; part of chemistry | Chemistry; K to 3 to live (picture art, the owner's word) |
 | ELA | Days K to 6; part of grade 7 | Grade 7, which opens grade 8 and then 9 and 10 |
 | Math | Days K to 6; part of grade 7 | Grade 7, then grade 8 and algebra I as their gates open |
