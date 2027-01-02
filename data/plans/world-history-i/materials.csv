@@ -317,17 +317,17 @@ Folded exit 141,141,141 142,closed tray,student,Collect privately. Return in the
 Folded exit 142,142,142 143,closed tray,student,Collect privately. Return in the numbered folder on day 143.,no
 Folded exit 143,143,143 144,closed tray,student,Collect privately. Return in the numbered folder on day 144.,no
 Folded exit 144,144,144 145,closed tray,student,Collect privately. Return in the numbered folder on day 145.,no
-Folded exit 145,145,145,closed tray,student,Collect privately.,no
-Folded exit 146,146,146,closed tray,student,Collect privately.,no
-Folded exit 147,147,147,closed tray,student,Collect privately.,no
-Folded exit 148,148,148,closed tray,student,Collect privately.,no
-Folded exit 149,149,149,closed tray,student,Collect privately.,no
+Folded exit 145,145,145 146,closed tray,student,Collect privately. Return in the numbered folder on day 146.,no
+Folded exit 146,146,146 147,closed tray,student,Collect privately. Return in the numbered folder on day 147.,no
+Folded exit 147,147,147 148,closed tray,student,Collect privately. Return in the numbered folder on day 148.,no
+Folded exit 148,148,148 149,closed tray,student,Collect privately. Return in the numbered folder on day 149.,no
+Folded exit 149,149,149 150,closed tray,student,Collect privately. Return in the numbered folder on day 150.,no
 Folded exit 150,150,150 151,closed tray,student,Collect privately and return with the cue.,no
 Folded exit 151,151,151 152,closed tray,student,Collect privately and return with the cue.,no
 Folded exit 152,152,152 153,closed tray,student,Collect privately and return with the cue.,no
 Folded exit 153,153,153 155,closed tray,student,Collect privately and return with the cue.,no
 Folded exit 155,155,155 156,closed tray,student,Return privately before testing and file away immediately.,no
-Assessment panels,154,154,sealed packet,student,Collect privately.,no
+Assessment panels,154,154 155,sealed packet,student,Collect privately. Return marked on 155.,no
 Revised argument,150,150 153 154 155,closed folder,student,Score with revision record on 154 after feedback.,yes 154
 Final explanation,150,150 153 154 155,closed folder,student,Score fresh final only on 154.,yes 154
 Revised public account,153,153 154 155,closed folder,student,"Score with reflection on 154 after feedback. On 155 return oral accounts privately with final track, paper references, reflection and timestamped cue.",yes 154
@@ -340,15 +340,15 @@ Testing authority,143,143,folder,student,Collect privately.,no
 Arguments and open questions,144,144,folder,student,Collect privately.,no
 Offices and authority,145,145,folder,student,Collect privately.,no
 Paper and folders,138,138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155,desk,student,"Notebook, pencil, blank maps, timelines and comparison frames. Keep models closed for checks.",no
-Classroom masters,138,138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155,cabinet,room,"Board, markers, covers, optional display, blank unit 9 frames and private records. For copies on days 138 to 144, supply a copier and the teacher's paper cutter.",no
+Classroom masters,138,138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155,cabinet,room,"Board, markers, covers, optional display, blank unit 9 frames and private records. For copies on days 138 to 150, supply a copier and the teacher's paper cutter.",no
 Public accounts,138,138 151 152 153,closed folder,student,Show folder only on 138. Use bank on 151 if evidence is missing.,no
-Question display and city reading,146,146,board,room,Collect privately.,no
+Question display and city reading,146,146,board,room,Includes the numbered pottery records. Collect privately.,no
 Argument organizer and draft,146,146 147 148 149 150,folder,student,Collect privately.,no
 Chosen source sheet,147,147 148 149 150,folder,student,Collect privately.,no
 Explanation sources and practice,149,149 150,folder,student,Collect privately.,no
 Feedback forms,148,148 149 150 151 152 153,private folder,student,Collect privately.,no
-Account notes and draft,151,151 152 153,folder,student,Collect privately.,no
-Response variant,155,155,folder,student,One of four duplex sheets. Mark the assigned front and matching reverse. Keep the retry hidden until independent work. Write responses in notebooks. Collect sheets privately.,no
+Account notes and draft,151,151 152 153 154 155,folder,student,"Working notes stay with the writer. For an oral account the numbered reference page is filed with the final track on 153, marked with it and returned on 155.",no
+Response variant,155,155,folder,student,"One of four sheets, cut into row strips. Each writer gets the marked row with the retry folded back. Keep the retry hidden until independent work. Write responses in notebooks. Collect strips privately.",no
 Unit 9 parallel timeline continuation,134,134,classroom wall,class,Extend the parallel timeline begun on day 5. Use the Working copies lanes for sourced trade and astronomy entries on the same time scale. Cover before the exit.,no
 Recording kit,152,152 153 154 155,locked cabinet,student,"For oral accounts only. Numbered offline recorder with private microphone mask, headphones and separate tracks. Teacher holds it through marking. On 155 return the numbered final track privately with headphones and paper references. Lock the kit away after use.",no
-Unit 10 parallel timeline,155,155,numbered folder,student,Continue the parallel timeline begun on day 5 with the retained English and American lanes. Keep it away on 154. Open only for the dated addition and connection on 155. Close before retrieval and the exit.,no
+Unit 10 parallel timeline,145,145 155,numbered folder,student,"Copied on day 145 from the parallel timeline begun on day 5, with English and American lanes. Keep it away on 154. Open only for the dated addition and connection on 155. Close before retrieval and the exit.",no

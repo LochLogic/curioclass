@@ -9,7 +9,14 @@ credit: Curio Class. Original writing and summaries. See unit 10 source register
 
 S1. Parliament to crown and subjects, 1689. Suspending laws needs Parliament’s consent. Subjects may petition the monarch without punishment. Suspend means pause. Petition means formally request.
 
-Earlier ___ → ___ → ___ → ___ → ___ → ___ Later
+**1.** Fill the top row first, left to right.
+
+<table style="table-layout:fixed; break-inside:avoid">
+<tbody>
+<tr style="height:.8in"><td></td><td></td><td></td></tr>
+<tr style="height:.8in"><td></td><td></td><td></td></tr>
+</tbody>
+</table>
 
 ## S2
 
@@ -35,4 +42,4 @@ Enumeration means listing. Construe means interpret. Disparage means belittle.
 
 Article I §2, original representation count. “excluding Indians not taxed, three fifths of all other Persons”
 
-Historical tax label. The fraction concerned enslaved people. House voters faced state qualifications for the larger state chamber.
+“Indians not taxed” is 1787 wording, usually read as Native people living under their own nations’ governments. The fraction concerned enslaved people. House voters faced state qualifications for the larger state chamber.

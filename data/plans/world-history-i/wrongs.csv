@@ -1097,10 +1097,10 @@ s10-X151,Honoring the donor proves the donor did everything,,,K,Needed for has i
 s10-X152,Only someone who hates history would keep the plaque with a note,,,I,Needed for has it: decision fitting both facts | credible alternative weighed
 s10-X153,Applause proves the claim,,,L,Needed for has it: reception | transmission gap
 s10-X153,The dates alone explain the influence,,,H,Needed for has it: reception | transmission gap
-s10-X155,Useful workshops prove elected government,,,D,Needed for has it: possible benefit | final control
+s10-X155,Useful workshops prove elected government,,,D,"a judgment that residents do not control the ruler, because they cannot stop a closure | a fair concession about what residents gained"
 s10-A1,Everyone ruled continuously after execution.,,,A,"One point. War, execution of Charles I, Commonwealth then Protectorate, Restoration, William’s invasion and James’s flight, settlement. Accept equivalent grouping."
 s10-A1b,Universal voting triggered war.,,,A,One point. Revenue needs forced bargaining amid disputed royal authority or religious conflict. Link two pressures including finance.
-s10-A1c,The change ended kingship forever and all voted.,,,A,One point. Fears over James’s religious policy led opponents to invite William. Parliament secured legal limits. Monarchy continued. Require all three.
+s10-A1c,The change ended kingship forever and all voted.,,,A,One point. Fears over James’s religious policy led opponents to invite William. Parliament secured legal limits. Monarchy continued. Require all three. Accept new limits on Irish Catholics as the change.
 s10-A1d,The crown alone.,,,B,One point. Parliament had to grant them.
 s10-A1e,A king can pause any law alone.,,,J,One point. A royal order alone cannot pause a market law. Or the crown cannot jail a subject for requesting relief. Accept another concrete application.
 s10-A2,It always belongs to the heir.,,,C,One point. Worthiness grounds rule. Harmful conduct can cost a ruler the Mandate.
@@ -1112,13 +1112,13 @@ s10-A2f,Asking for advice conferred electoral control.,,,D,"Joint fifth point wi
 s10-A3,Everyone already agreed on rights.,,,E,One point. Scientific inquiry encouraged tests of authority. Religious conflict encouraged tolerance or cheap print spread ideas. Accept two linked origins.
 s10-A3b,Uniformity and automatic equality for everyone.,,,E,"One point. Reason, progress, liberty and natural rights or equivalents."
 s10-A3c,They all sought one identical system.,,,E,One point. Locke opposed arbitrary rule through rights and consent. Montesquieu challenged concentrated power by separating offices. Rousseau located sovereignty in the people instead of a ruler.
-s10-A3d,Majority decisions prove everyone proposed identical institutions.,,,E,One point. Locke requires majority decisions within the community. This differs in emphasis from dividing powers or locating sovereignty. Require evidence against uniformity.
+s10-A3d,Majority decisions prove everyone proposed identical institutions.,,,E,One point. A correction that uses S3’s majority decisions and one other thinker’s different idea about government.
 s10-A3e,Liberty language freed everyone.,,,E,One point. Wollstonecraft’s demand for rational education challenges unequal access. Accept Wheatley opposing enslavement or du Châtelet’s intellectual work against barriers. Connect the example to uneven inclusion.
 s10-A4,The Bill of Rights came before signing.,,,M,"One point. 1776 independence, intervening Articles, Constitution signed 1787, ratification threshold 1788, government 1789, Bill of Rights 1791. No Articles date required."
 s10-A4b,Equal freedom for all was inherited automatically.,,,F,One point. Divided powers constrain concentration or representative control over taxation limits unilateral action. Accept another accurate link.
 s10-A4c,All residents gained identical power.,,,F,One point. Congress could tax directly while states retained powers. Accept another accurate feature such as divided national offices in a republic.
 s10-A4d,Article V made amendments precede signing.,,,M,One point. Article V provides a way to amend through proposal and ratification. Or listing rights does not extinguish others.
-s10-A4e,Everyone gained the vote in 1787.,,,F,One point. The count increased slaveholding states’ representation without giving enslaved people a vote. Accept unequal voting under state qualifications or tax exclusion from the count with a precise limit.
+s10-A4e,Everyone gained the vote in 1787.,,,F,One point. The count increased slaveholding states’ representation without giving enslaved people a vote. Accept unequal voting under state qualifications or the exclusion of Native people called “not taxed” from the count. Do not credit a claim that the Constitution itself banned every such group from voting.
 s10-W,Only a fool disagrees.,,,I,"One point per criterion. Evidence from four named, located sources including two primary and competing readings | links from evidence to position | fair objection answered"
 s10-Wb,There is no serious rival.,,,I,One point per criterion. Precise significant claim | strengths and weaknesses on both sides
 s10-Wc,I added another citation so it must be true.,,,G,"One point per criterion. Dated first claim, contrary detail, justified revision or defense and response to feedback"
@@ -1197,10 +1197,9 @@ s10-P144-6,Everyone who wants freedom enslaves others.,,,E,identifies those dema
 s10-P144-7,Her reply proves every minister stopped enslaving people.,,,x,purpose tied to a supported claim and a specific limit of the passage
 s10-P146-1,Every resident now decides spending.,,,F,restraint and unresolved voice
 s10-P146-2,Mentioning local disputes proves every resident considered them most important.,,,G,"a detail linked to a claim, a plausible rival and a gap"
-s10-P146-3,Anyone who mentions molds dislikes the foreman.,,,I,a competing cause of speed
+s10-P146-3,Anyone who mentions molds dislikes the foreman.,,,I,4 and a competing cause of speed
 s10-P146-4,I will collect four names and keep the answer I started with.,,,G,"separate question and answer, significance, two leads and a possible challenge"
 s10-P146-5,A long heading is always a claim.,,,x,label and signal
-s10-P146-6,The amendments authorized the original signing.,,,M,signing before amendment ratification
 s10-P147-1,Two newsletters mean two witnesses to everyone on the dock.,,,G,one origin and a possible omission
 s10-P147-2,I trust whichever report has the most copies.,,,G,detail and reason for fit
 s10-P147-3,Skip the rival reading because it disagrees.,,,I,"four located details, disagreement, fair objection and evidence for the reply"
@@ -1210,30 +1209,52 @@ s10-P148-2,My rival has no reason worth considering.,,,I,a source relevant to a 
 s10-P148-3,I copied the four passages so the question is settled.,,,G,"significant position, four attributed sources, reasoning, strengths and limits on both sides and a reply"
 s10-P148-4,The number of citations is enough.,,,G,verified path or missing locator
 s10-P151-1,The notice proves that every resident came.,,,K,maker’s role in selecting the audience
-s10-P151-2,The planting entry shows visitors arrived.,,,K,a direct observation of entry
-s10-P151-3,Two printings of the same page always count as independent evidence.,,,G,"origin, one precise claim, two independent comparisons and a provisional judgment with a limit"
+s10-P151-2,The planting entry shows visitors arrived.,,,K,evidence of visitors inside | why the other record leaves entry open
+s10-P151-3,Two printings of the same page always count as independent evidence.,,,G,"why attendance alone gives no control under the voting rule, scope of the chosen claim, origin, one precise claim, a reason the records are independent or copied, two comparisons and a provisional judgment with a limit"
 s10-P151-4,The title of the whole collection locates everything.,,,x,a usable reference path
-s10-P152-1,The show must have gone ahead.,,,K,a claim within the maker’s knowledge
+s10-P152-1,The show must have gone ahead.,,,K,the plan the program supports | why the performance itself remains unverified
 s10-P152-2,The program settles what happened by itself.,,,K,a supported reason for preserving wording
 s10-P152-3,Anyone who wants to preserve the original is dishonest.,,,I,"origin, two independent tests, justified decision, weighed alternative, references, limit and safe reader"
 s10-P152-4,Keep the phone number for quick replies.,,,x,both personal details removed
 s10-P153-1,"The only question is how many times the text was printed, whatever the claim.",,,G,a focused question and matching evidence
 s10-P153-2,Any citation answers any question.,,,G,specific detail or gap linked to the question
-s10-P153-3,I dismissed the alternative without reading it.,,,I,an evidence-based edit responding to feedback and a real alternative
+s10-P153-3,I dismissed the alternative without reading it.,,,I,"an evidence-based edit responding to feedback, a real alternative and one uncertainty tied to a source limit"
 s10-P153-4,A friendly reply settles every remaining question.,,,L,"route, learning, strength and weakness grounded in the account"
 s10-P155-1,The title alone proves worthy rule.,,,C,descent or inheritance
 s10-P155-2,After a grant expires the ruler can renew it alone.,,,B,"evidence for the three decisions on each marked row, distinguishing order, cause, participation, tax grants, suspension authority or the three dated stages"
-s10-P155-3,Taking advice gives advisers control.,,,D,"three supported judgments per face about conduct and worthiness, authority and control or deliberation and accountability"
-s10-P155-4,Separation of offices means the people hold all authority.,,,E,three supported applications on each marked row linking the idea or provision to its purpose and reach
+s10-P155-3,Taking advice gives advisers control.,,,D,"one source matched to the front case with a reason | three supported judgments per face about conduct and worthiness, authority and control or deliberation and accountability"
+s10-P155-4,Separation of offices means the people hold all authority.,,,E,"supported applications for every case on the strip, linking the idea or provision to its purpose and reach"
 s10-P155-5,Earlier delivery proves immediate use.,,,H,"assigned source distinction, a supported competing explanation and the relevant change or limit"
 s10-P155-6,No reasonable person could disagree.,,,I,"a dated unit 10 entry in the correct lane, a connection to another lane, an earlier development, a relevant source detail and a fair rival"
 s10-P155-2,A merchants’ seat includes everyone.,,,A,"evidence for the three decisions on each marked row, distinguishing order, cause, participation, tax grants, suspension authority or the three dated stages"
 s10-P155-2,The Constitution was ratified at signing.,,,M,"evidence for the three decisions on each marked row, distinguishing order, cause, participation, tax grants, suspension authority or the three dated stages"
 s10-P155-2,The crown cannot announce even an authorized pause.,,,J,"evidence for the three decisions on each marked row, distinguishing order, cause, participation, tax grants, suspension authority or the three dated stages"
-s10-P155-3,An heir keeps the Mandate regardless of cruelty.,,,C,"three supported judgments per face about conduct and worthiness, authority and control or deliberation and accountability"
-s10-P155-4,The list alone erases every other liberty.,,,F,three supported applications on each marked row linking the idea or provision to its purpose and reach
-s10-P155-7,The fans prove every marcher heard it.,,,L,reception and a missing link tested against the diary
-s10-P155-7,The earlier song must have caused the march.,,,H,reception and a missing link tested against the diary
-s10-P155-8,The invitation proves everyone came.,,,K,"purpose and independent check, fair objection and bounded reply"
-s10-P155-8,Only a liar could think it was empty.,,,I,"purpose and independent check, fair objection and bounded reply"
+s10-P155-3,An heir keeps the Mandate regardless of cruelty.,,,C,"one source matched to the front case with a reason | three supported judgments per face about conduct and worthiness, authority and control or deliberation and accountability"
+s10-P155-4,The list alone erases every other liberty.,,,F,"supported applications for every case on the strip, linking the idea or provision to its purpose and reach"
+s10-P155-7,The fans prove every marcher heard it.,,,L,"what praise shows | evidence still missing that the song moved marchers, rechecked when the diary is read aloud"
+s10-P155-7,The earlier song must have caused the march.,,,H,"what praise shows | evidence still missing that the song moved marchers, rechecked when the diary is read aloud"
+s10-P155-8,The invitation proves everyone came.,,,K,the poster’s purpose and a record that could verify attendance | the strongest reason for empty and a reply limited to what the vendor saw
+s10-P155-8,Only a liar could think it was empty.,,,I,the poster’s purpose and a record that could verify attendance | the strongest reason for empty and a reply limited to what the vendor saw
 s10-P151-3,Every resident can vote because every resident can attend.,,,F,Separate attendance for all residents from voting by elected delegates alone.
+s10-P145-1,Nobody could ever object to a council.,,,x,a reason residents would believe the council has a right to decide
+s10-P145-2,The President makes the laws and the courts carry them out.,,,x,"three branches with jobs, one check and a reason for written limits"
+s10-P145-3,"Printers circled, with B",,,M,Congress circled and A
+s10-P145-4,"The claim is right, because a free press means free elections.",,,F,a limit on Congress kept apart from state voting rules
+s10-P145-5,Both plans let Congress collect taxes directly.,,,x,funding and approval under both plans
+s10-P145-6,Everything in the Constitution was new.,,,x,"one older idea other than the class model, one change and a detail from each passage"
+s10-P145-7,"Enslaved people were counted, so they had a say in the House.",,,F,"a separate detail for counting, voting and a nation acting for itself"
+s10-P145-8,"The passage number is there, so the claim must be right.",,,G,"supporting words found, or a citation repaired"
+s10-P145-9,The rule lets every reader in.,,,F,what is protected and what stays unknown
+s10-P145-10,"Yes, because everyone gets a turn.",,,F,a turn for members kept apart from a way in
+s10-P149-1,"The crew saw rust, so there can be no other reason.",,,I,another reason that could work and evidence that tests it
+s10-P149-2,"3, because the storm came first.",,,H,2 and a link from the hinge to the gate
+s10-P149-3,"The crew blames rust, so my other reason does not matter.",,,I,how the other reason weakens the rust account and what is unknown
+s10-P149-4,"Locke came first, so he caused everything after him.",,,H,five sources in order and one reasoned link
+s10-P149-5,First came the Bill of Rights. Then came Locke. Then came the Constitution.,,,H,"order, reasons, five sources, old and new, a strength and a weakness and a closing answer"
+s10-P150-1,My four sources cover everybody.,,,A,a particular missing voice
+s10-P150-2,"None, because every passage agrees with me.",,,I,a letter and the detail that challenges the claim
+s10-P150-3,"It sounds stronger with “everyone,” so I will keep it.",,,G,a phrase matched to what its passage shows
+s10-P150-4,"I fixed the spelling, so my revision is done.",,,G,"a dated first claim, a conflicting detail, a changed or defended claim with a reason and a response to the note"
+s10-P150-5,It happened next because it came after.,,,H,"a reason for the link, or a gap named"
+s10-P150-6,I copied my practice draft and made it shorter.,,,H,all six checks met in fresh words
+s10-P146-6,The amendments came first because rights matter most.,,,M,signing first and a reason
