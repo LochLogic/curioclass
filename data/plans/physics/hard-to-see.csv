@@ -13,3 +13,19 @@ day,idea,kind,note
 12,One unknown,picture is enough,The two totals refer to different instants in the same frame.
 13,A moving observer,hidden,The same frame speed must be subtracted from both velocities at both times.
 14,Unequal acceleration,moves,Equal forces act for the same time on different masses.
+15,Repeat spread,many tries,One plotted point may hide differences between trials.
+16,Closed pair,hidden,A push can redistribute momentum while its sum stays zero.
+17,Contact followed by braking,hidden,The same boundary can have different exchanges in successive intervals.
+18,Outside exchange,hidden,A stopped object’s lost momentum has a recipient.
+19,Two stops,moves,A front can fold as the load slows.
+20,Priorities,hidden,A benefit can violate another limit.
+21,Average force,hidden,A single height cannot represent the whole stop.
+22,Matched trials,many tries,A change of speed can mimic improvement.
+23,Alignment,picture is enough,A fold needs room to shorten along the motion.
+24,Contact window,moves,A brief impact occupies only part of a trip.
+25,Performance,many tries,A middle value can conceal a failed run.
+26,Mechanism,hidden,A longer stop only predicts less average force under matched changes.
+27,Ranges,many tries,Comparing only the best runs hides the cost of a change.
+28,Competing needs,hidden,The same change can help one user and cost another.
+29,Outside exchange,hidden,A boundary can hide the recipient of momentum.
+30,Comparing impulses,hidden,More stopping time may accompany a greater change.
