@@ -559,3 +559,13 @@ what does not fit.
 - **ELD K to 2, unit 18:** five prepared error rows (A to E) sit uncommitted in `S:\CurioClass\_work\lanes\sd-eld`, in
   data/plans/english-language-development-grades-k-to-2/errors.csv. The job stopped on 2026-12-30 before its checks. Keep them;
   review them when that lane opens again.
+
+## World History I unit 10 and US History I days 140 to 146 (2027-01-01, evening)
+
+- **World History I unit 10 (days 138 to 155) is done.** Every section had its final read and its sensitivity read. The blind key read passes, and
+  the key read lines above for unit 10 are settled. The practice questions were solved blind too.
+- **The course check must return the day 155 exit ticket and its retry,** on days 156 and 159.
+- **US History I days 140 to 146 are finished on `lane/us-history-i`.** They wait for the rest of unit 9. The unit's blind key read must cover
+  every check and practice question in 9.1 and 9.2, and the four 9.1 sheets (survey, islands, policies, voices) with both cases.
+- **US History I 9.3:** the day 143 question comes back on day 144, and no page collects it after that. The report's first day should.
+- **Serious faults in today's final reads:** 7 in 15 lessons, 0.47 a lesson. The last push had 1.44.

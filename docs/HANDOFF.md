@@ -19,7 +19,7 @@ When the pool is back, [pipeline/shared/lead-tools/RUN-CARD.md](pipeline/shared/
 (Lemay, 2026-12-31), until Lemay opens something else.
 
 <!-- progress:begin (scripts/progress.py writes this) -->
-**Lessons written: 6,584 of 16,747 (39.3 percent).** Core courses: 5,152 of 7,544 (68.2 percent). Counted 2027-01-01; the live count is on curioclass.org/ops.
+**Lessons written: 6,602 of 16,747 (39.4 percent).** Core courses: 5,170 of 7,544 (68.5 percent). Counted 2027-01-01; the live count is on curioclass.org/ops.
 <!-- progress:end -->
 
 44 courses are fully written and read by lesson; Grade 6 math and Biology joined them in this push. Live counts are on curioclass.org/ops, not here.
@@ -28,12 +28,12 @@ When the pool is back, [pipeline/shared/lead-tools/RUN-CARD.md](pipeline/shared/
 |---|---|---|
 | ELD K to 2 | 400 of 480 | days 401 to 403, then units 18 to 20 |
 | SEL K to 2 | 147 of 192 | days 148 and 149, then sections 15.1 to 15.3, written on lane/sel and in repair |
-| US History I | 139 of 160 | section 9.1 (days 140 to 143) goes through its checks |
-| World History I | 137 of 160 | days 145, 149, 150 and 154, then sections 10.4 to 10.6 |
-| Civics | 99 of 160 | section 7.6, then the unit 7 key read |
+| US History I | 139 of 160 | days 140 to 146 are finished on lane/us-history-i; days 147 to 155, then the unit 9 key read |
+| World History I | 155 of 160 | the course check, days 156 to 160 |
+| Civics | 119 of 160 | unit 8, from day 120 |
 | World Geography II | 101 of 160 | unit 9; its data is in, day 101 is the first to write |
-| ELA 7 | 86 of 160 | section 4.5, then the unit 4 key read |
-| World History II | 72 of 160 | section 6.1, then the unit 6 key read |
+| ELA 7 | 108 of 160 | the course check, days 109 to 112, then unit 5 |
+| World History II | 92 of 160 | unit 7, from day 93 |
 | Chemistry | 56 of 160 | unit 5; days 57 and 58 hand back c1-X56 and the readiness answers |
 | Math 7 | 46 of 160 | sections 4.2 and 4.3, then the rest of unit 4 |
 | PE 3 to 5, library 5 | 22 of 240, 27 of 30 | 2.1 second look; days 28 to 30 |
