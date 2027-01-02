@@ -23,16 +23,16 @@ Invented for practice. A community garden wants an evening signal that shows peo
 
 Each output was the same in three matched cycles. These are whole-cycle totals. At the end of a cycle, no extra energy stays inside the design.
 
-**Choice.** [[s07-T1b]]
+**Choice.** Use the Signal record. Choose one design, and show that it passes the cost and guard limits. Compare its output with the output the generator must supply. Divide output by input for your choice and for design A, and compare the two. Last, judge design D. Say whether its output is a good enough reason to choose it, and give your reason.
 
 {work}
 
-**Energy.** [[s07-T1c]]
+**Energy.** Draw one energy path for the design you chose. Start at the turning shaft and end where the light is used. Name the form of energy at each step, and every form that leaves the light. Find how much of the 2,000 J does not leave the generator as electrical energy. Say where that energy goes, and whether it still exists.
 
 {tall}
 
 {small}
 
-**Service.** [[s07-T1d]]
+**Service.** The garden group builds its own copy of your design. Describe how it should test the output so that it can trust the result. Next, say why people in the garden depend on the town’s network for light. Say what your design adds when the network is interrupted. Last, name one cost or risk of choosing it over design A.
 
 {work}

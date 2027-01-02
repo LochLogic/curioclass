@@ -764,3 +764,24 @@ s07-T1d,Test one copy with more input at the shaft.,,,C,Use only for this reason
 s07-T2b,Use D and leave out the guard job.,,,E,Use only for this reasoning. Count a carried error once.
 s07-T2c,"Every part passed, so the signal will work.",,,D,Use only for this reasoning. Count a carried error once.
 s07-T2c,"560 J leaves and another 560 J arrives, 1,120 J in all.",,,,Use only for this reasoning. Count a carried error once.
+s07-P88-5,No arrow leaves the box.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s07-P89-4,The energy fades away as the tray cools.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s07-P90-1,The energy goes out of the tile and stops.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s07-P91-5,The mirror makes the heat.,,,F,Use only for the reasoning shown. Keep other gaps in words.
+s07-P91-9,The rest was used up.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s07-P91-6,"Tray A, because it warms the water more.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s07-P92-1,"500 J, because the rise is the same.",,,B,Use only for the reasoning shown. Keep other gaps in words.
+s07-P92-7,"They gained the same, because both warmed by 4 °C.",,,B,Use only for the reasoning shown. Keep other gaps in words.
+s07-P93-1,"Nothing, because both parts passed.",,,D,Use only for the reasoning shown. Keep other gaps in words.
+s07-P93-6,"The cup beside the box gained less, so the rest of its energy is gone.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s07-P94-1,"The arrow is gone, because the energy was used up.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s07-P95-1,"The 1,900 J no longer exists.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s07-P95-7,The energy stops at the lining.,,,A,Use only for the reasoning shown. Keep other gaps in words.
+s07-P96-1,"Unchanged and both together, 130 J.",,,G,Use only for the reasoning shown. Keep other gaps in words.
+s07-P96-4,"They match, because both days were sunny.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s07-P96-7,"Pots 1 and 3, because pot 3 has everything.",,,G,Use only for the reasoning shown. Keep other gaps in words.
+s07-P97-1,"Choose the new plan, because it makes twice as much.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s07-P97-2,"Yes, because its water gained more.",,,C,Use only for the reasoning shown. Keep other gaps in words.
+s07-P97-5,"It could not, because all three passed.",,,D,Use only for the reasoning shown. Keep other gaps in words.
+s07-P97-6,"Shelf J, because it holds more books.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s07-P99-8,"It is close enough, so the model is right.",,,,Use only for the reasoning shown. Keep other gaps in words.
