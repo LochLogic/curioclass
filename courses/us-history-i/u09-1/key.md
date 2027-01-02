@@ -12,7 +12,7 @@ Keep private. Use the paper survey with one learner or thirty. Ask students to p
 
 1. Dominican officials could negotiate appointment terms while facing intervention pressure.
 2. Cuban officials faced limits on decisions about foreign bases.
-3. Workers faced unequal housing options under payroll rules. Residents also had interests in land use.
+3. West Indian workers faced lower pay and worse housing under payroll rules. Residents were forced from their towns. Accept a choice to stay or leave the work.
 4. Nicaraguan officials weighed access to money against discretion over revenues.
 5. Carranza could oppose a foreign pursuit while seeking Villa’s capture as a rival. Both aims could coexist.
 

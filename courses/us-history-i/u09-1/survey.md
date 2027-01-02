@@ -9,11 +9,11 @@ credit: Curio Class. Original summaries and diagrams. See course source list.
 
 Summaries from National Archives records.
 
-In 1897 Native Hawaiians organized a petition asking officials to reject annexation. Congress adopted a joint resolution for annexation in 1898. Mark the body that acted.
+In 1897 more than 21,000 Native Hawaiians signed a petition asking officials to reject annexation. Congress adopted a joint resolution for annexation in 1898. Mark the body that acted.
 
-Sugar producers gained political influence through trade with the US. In 1893 the Committee of Safety overthrew the monarchy with support from the American minister. Compare ʻIolani Palace, History.
+Sugar producers gained political influence through trade with the US. In 1893 non-Native businessmen overthrew Queen Liliʻuokalani with support from the US minister and Marines. Compare ʻIolani Palace, History.
 
-In 1867 the United States agreed to buy Alaska from Russia. Article III treated residents differently under the new rule. Underline the governments that made the agreement.
+In 1867 the United States agreed to buy Alaska from Russia. Article III denied citizenship rights to many Alaska Native peoples. In 1869 Tlingit leaders protested the sale (Sealaska Heritage Institute). Underline the governments that made the agreement.
 
 A Kodiak Alutiiq community history describes Alutiiq ancestors settling the island and Alutiiq life continuing today. How far does the agreement describe their choices?
 
