@@ -201,3 +201,37 @@ s08-X108,aedeb1f100932a17,5a4792d86e475373,chemistry-u08-20270102-1,2027-01-02,c
 s08-X109,f47e79724ffa3a4f,72271518aa5f073f,chemistry-u08-20270102-1,2027-01-02,courses/chemistry/u08-3/energy-cards.md=be3b0c44298fc1c14.30f5d9b5d48b697d; courses/chemistry/u08-3/exit-109.md=be3b0c44298fc1c14.30026c33b7f2fa4d
 s08-X110,1686fd6ac8e2a334,beb42af1130ef730,chemistry-u08-20270102-2,2027-01-02,courses/chemistry/u08-3/exit-110.md=be3b0c44298fc1c14.7a3f36e9daf17ee5
 s08-X112,94c87a49e8d4d0e0,dc473b7152928a8d,chemistry-u08-20270102-1,2027-01-02,courses/chemistry/u08-3/fresh-cases.md=be3b0c44298fc1c14.8f947cbbc544f786
+s09-R1,4da46bac5ae716ea,c9bb3a08baa28cee,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u08-3/readiness.md=be3b0c44298fc1c14.8c93f62c9562733a
+s09-R2,a5a70995d807b0ab,c6351337cf528118,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u08-3/readiness.md=be3b0c44298fc1c14.8c93f62c9562733a
+s09-R3,63a456ff90d60505,e32271d279ef7a95,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u08-3/readiness.md=be3b0c44298fc1c14.8c93f62c9562733a
+s09-R4,126676f8fc1ee7ef,cbbc9abdcec871fb,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u08-3/readiness.md=be3b0c44298fc1c14.8c93f62c9562733a
+s09-R5,4935a1f2d1b6bc27,5801913c7b1e3dea,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u08-3/readiness.md=be3b0c44298fc1c14.8c93f62c9562733a
+s09-T1a,64923eee0c597758,61296b2cfff3fae6,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-2/time-model.md=be3b0c44298fc1c14.fd229eb50edf9884; courses/chemistry/u09-4/d129.md=be3b0c44298fc1c14.3a98a9f0ee434d03
+s09-T1b,10bb6e70f4eb68e6,3c2c6fbc9dd1cb4e,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-4/catchment-and-ground.md=be3b0c44298fc1c14.dada2a967527c301
+s09-T1c,10307f882d57ae2e,9b2bc49d83a8818f,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-4/catchment-and-ground.md=be3b0c44298fc1c14.1c60e6cf6cde4af0
+s09-T1d,97ecc78adf31f372,cfae418278a55f36,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-4/catchment-and-ground.md=be3b0c44298fc1c14.e9e8c2ada42fb439
+s09-T1e,621e0f0b0e1c9b64,9a9b4fe7aeddfacc,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-4/catchment-and-ground.md=be3b0c44298fc1c14.7ff670b327dca0cf
+s09-T2b,d3e0ab32c8c354af,56a18338b2ae7a9a,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-4/catchment-and-ground.md=be3b0c44298fc1c14.32f649fbbc283881
+s09-T2c,2e10df1b256eb10a,53ff7440be951f59,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-4/catchment-and-ground.md=be3b0c44298fc1c14.3ce5e2b94b0d9e35
+s09-T2d,38e31567782f6c82,22e9e1507a2be62f,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-4/outlook.md=be3b0c44298fc1c14.d689398c5a4ef052
+s09-T3a,dd43fdbaf0fad652,6ed033bfce2ab1cd,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-4/d129.md=be3b0c44298fc1c14.3a98a9f0ee434d03; courses/chemistry/u09-4/sea-level-forecast.md=be3b0c44298fc1c14.197a7d11f00ed872
+s09-T3b,8e749a2fc96e6c66,7cc2d3c4ca62a6c0,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-4/outlook.md=be3b0c44298fc1c14.169fbf37b112e6a3
+s09-T3c,e1ff70a556e19dbd,6d121554c9c185f4,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-4/outlook.md=be3b0c44298fc1c14.b15d0e50c2d99d1e
+s09-T3d,e441e0caa7b600c7,67383cf68bb1462c,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-4/outlook.md=be3b0c44298fc1c14.bbb23a5c1302b294
+s09-T3e,96692a511da567a1,ccb951c6505e0f69,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-4/outlook.md=be3b0c44298fc1c14.994a1fbccde7b7aa
+s09-X113,c0f8270f806abc62,56e13c27471baf7b,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-1/ice-budget.md=be3b0c44298fc1c14.44a460c308f02baf; courses/chemistry/u09-1/ice-record.md=be3b0c44298fc1c14.3a40a1fcf0b65096
+s09-X114,17e4abd533e93287,e6034ea1e4ea0f91,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-1/exit-114.md=be3b0c44298fc1c14.71f718a3f5171d94; courses/chemistry/u09-1/moving-air.md=be3b0c44298fc1c14.636d8dd8d7be537f
+s09-X115,8155a95e0082b3fb,511e8a3f48759790,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-1/air-repair.md=be3b0c44298fc1c14.743fbbbc864f1a4b; courses/chemistry/u09-1/exit-115.md=be3b0c44298fc1c14.dc6242a9d1e9440f; courses/chemistry/u09-1/sun-and-light.md=be3b0c44298fc1c14.60df4e7aac6ddaab
+s09-X116,04cb5aed580a42e9,6b9dcfa083ef3114,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-1/ice-budget.md=be3b0c44298fc1c14.44a460c308f02baf; courses/chemistry/u09-1/reflection-table.md=be3b0c44298fc1c14.2c65fc0a25eaf09e
+s09-X117,3f61e55adfb3fa37,6bc36f677db6edad,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-2/exit-117.md=be3b0c44298fc1c14.3645a389e8c49136; courses/chemistry/u09-2/short-causes.md=be3b0c44298fc1c14.8ca57c4ded5b3550
+s09-X118,55febe04aa8b07a0,9edb7738e1eae271,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-2/exit-118.md=be3b0c44298fc1c14.75c69d676cda3190; courses/chemistry/u09-2/gas-table.md=be3b0c44298fc1c14.43de269e5645f625; courses/chemistry/u09-2/warming-records.md=be3b0c44298fc1c14.5325d4dfd70928d6
+s09-X119,a82573f8d810f533,e5d22239c7ac85f4,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-2/exit-119.md=be3b0c44298fc1c14.d6c40f562884ee61; courses/chemistry/u09-2/summer-sun-and-ice.md=be3b0c44298fc1c14.c3bfd82da9cf998d
+s09-X120,e2e9c10abeb3fae0,152e831e052d4ae3,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-2/exit-120.md=be3b0c44298fc1c14.2ec539433d3d90c4; courses/chemistry/u09-2/slow-carbon.md=be3b0c44298fc1c14.b089a7d551098d1c
+s09-X121,45ea21cc680d4a2c,f8a3a93797805aae,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-2/change-cards.md=be3b0c44298fc1c14.b70cf4755777863f; courses/chemistry/u09-2/exit-121.md=be3b0c44298fc1c14.af015809bedea511
+s09-X122,cd30dd4ffab922af,8290e0f2e39c0bb3,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-3/exit-122.md=be3b0c44298fc1c14.9483abc92b5bbfc3; courses/chemistry/u09-3/ice-and-temperature.md=be3b0c44298fc1c14.54dd269f5c5fb962
+s09-X123,e095a29d29e6c4d6,16cc460b59755eb9,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-3/exit-123.md=be3b0c44298fc1c14.db4bf4ed4f17b487; courses/chemistry/u09-3/hillside-and-dam.md=be3b0c44298fc1c14.ca16072ef8707f99
+s09-X124,874e594ce3f420db,a48d468b9d6a042f,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-3/exit-124.md=be3b0c44298fc1c14.c9dfa6eee0e90e0d
+s09-X125,b7a5bd35d7474a90,96261c48cd4b1785,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-4/exit-125.md=be3b0c44298fc1c14.0ebb7ce12102b806; courses/chemistry/u09-4/past-and-future.md=be3b0c44298fc1c14.75b7a3b669559b7a
+s09-X127,da2a75a7f8a591c9,0f476d44a19e126a,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-4/exit-127.md=be3b0c44298fc1c14.00a5facfe0ef161b
+s09-X128,dd362cea225405c9,adfbba19528acdaa,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-4/exit-128.md=be3b0c44298fc1c14.2440752909d727d9; courses/chemistry/u09-4/our-explanation.md=be3b0c44298fc1c14.0b3f99d44d4c670b
+s09-X130,11293bc7b8f0e5ca,3935cfe02c2881d9,chemistry-u09-20270102-1,2027-01-02,courses/chemistry/u09-4/fresh-cases.md=be3b0c44298fc1c14.c5feaa305f1db5b3
