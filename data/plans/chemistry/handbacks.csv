@@ -153,15 +153,16 @@ from_day,to_day,what,where,minutes,error,note
 69,70,s05-X69,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
 69,70,s05-X69,On your own,10,,Check outgoing signs on paper before device turns.
 70,71,s05-X70,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
-70,71,s05-X70,On your own,10,,Check which parts belong inside the boundary before device turns.
+70,71,s05-X70,On your own,3,,First three minutes. Error H names each part inside the boundary. Error I traces the outgoing path and points to its minus sign.
 71,72,s05-X71,Warm-up,3,,Return privately with a written cue. Correct one slip beside the first attempt.
-71,72,s05-X71,Together,8,,Model a missing path and a test of it.
-72,74,s05-X72,Groups: return and sort,1,,Give a private cue in supervised study before day 73 and take the ticket back before the check. Return the ticket here.
+71,72,s05-X71,Together,2,,Round 3 models a missing path and a test of it.
+72,74,s05-X72,Groups: return and sort,1,,Give nearly and not yet a private cue in supervised study before day 73 and take the ticket back before the check. Return every ticket here.
 65,66,investigation log,Warm-up,1,,Return for use in the spoon comparison. Collect it again with the tickets.
 70,71,formula record,Warm-up,1,,Return with one written cue. Students outside the repair group apply it in the first ten minutes alone.
 71,72,formula file printout,On your own,10,,Return in Warm-up with one written cue. Keep the first formula and mark the revision.
-73,74,energy drafts s05-T1 s05-T2b s05-T3b s05-T3c,Groups: return and repair,15,,"Give the first sheet first. Exchange it for the Glass ledgers, then those for the Donor panel. Score only after revision."
-73,74,scores for s05-T2a s05-T3a,Groups: return and sort,3,,Return the six earlier points privately. They do not change on day 74.
-74,75,s05-P74-1 s05-P74-2 s05-P74-3 s05-P74-4,opening,0,,Read in place and leave a cue on day 74. File with the scored folder and return privately before class.
-74,75,s05-X74,opening,0,,Return in the scored folder privately before class. Send the list of unresolved transfer links to the day 75 teacher file.
+73,74,energy drafts s05-T1 s05-T2b s05-T3b s05-T3c,Groups: return and repair,15,,Return all four papers together. Each missed point carries its repair row number. Corrections go on in On your own and the exit. Score only after revision.
+73,74,scores for s05-T2a s05-T3a,Groups: return and sort,1,,Return the six earlier points privately. They do not change on day 74.
+74,75,s05-P74-1 s05-P74-2 s05-P74-3 s05-P74-4,opening,0,,Read one sentence in place and mark one that does not fit. After class write a cue only where it still does not fit. File with the scored folder and return privately before class.
+74,75,s05-X74,opening,0,,Return in the scored folder privately before class. Send the day 75 teacher file a list that names the link each student still needs.
 66,67,s05-P66-1 s05-P66-2 s05-P66-3 s05-P66-4 s05-P66-5,On your own,10,,"Return the plan, Water log and Spoon log with one written piece of advice on the combined investigation. Students answer it in part 6 of the Thermal report."
+74,75,s05-P74-5 s05-P74-6 s05-P74-7 s05-P74-8 s05-P74-9 s05-P74-10,opening,0,,Checked in class with the check cards. The dated paper goes back in the scored folder privately before class.

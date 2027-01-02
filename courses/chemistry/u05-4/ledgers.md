@@ -11,7 +11,7 @@ teacher_note: Print on a half sheet. Students can use the back. Collect sheet on
 
 Name ____________________   Date __________
 
-Invented for practice. Both ledgers are for a glass part, water and a holder in a new carrier. Ledger B is a separate case. Neither ledger gives temperatures.
+Invented for practice. A new carrier holds a glass part, water and a holder. Ledger B is a separate case. No temperatures are given.
 
 | Ledger | In J | Out J | Water J | Holder J | Glass J |
 |---|---|---|---|---|---|
