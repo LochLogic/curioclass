@@ -14,7 +14,7 @@ Teacher copy. Never post or print for students. Sample answers for the tickets a
 
 **Two clocks.** A clock shows when the last piece was gone. Any reason for the difference is a possible cause.
 
-**Temperature plan notes.** Keep 52 s. Flag 38 to 44 s. Repeat the late stop, and repeat the trial with no starting temperature.
+**Temperature plan notes.** Keep 52 s. For the other three, accept flag or repeat, with a reason that fits.
 
 **Equal finish.** At 10 mL, read about 6 s warm and 14 s cool. Accept close readings at any height. The point at 20 s and 12.5 mL fits the cool curve.
 

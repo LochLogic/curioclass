@@ -16,14 +16,14 @@ Invented for practice.
 
 {small}
 
-**2. Predict, then check.** Use rise, fall, or stay for the amounts. Use forward, reverse or equal for the faster rate.
+**2. Predict, then check.** Use rise, fall, or stay for the amounts. Use forward, reverse or equal for the faster rate. In the “later” rows, give the rates at the end.
 
 | Run | Moment | N₂ | H₂ | NH₃ in the vessel | Faster rate |
 |---|---|---|---|---|---|
 | 1. Add nitrogen | just after | ______ | ______ | ______ | ______ |
-| 1. Add nitrogen | from then to later | ______ | ______ | ______ | ______ |
+| 1. Add nitrogen | from then to later | ______ | ______ | ______ | at the end ______ |
 | 2. Take ammonia out | just after | ______ | ______ | ______ | ______ |
-| 2. Take ammonia out | from then to later | ______ | ______ | ______ | ______ |
+| 2. Take ammonia out | from then to later | ______ | ______ | ______ | at the end ______ |
 
 In run 1, which reaction is faster at first? Why? ________________________________
 
@@ -34,6 +34,8 @@ In run 1, which reaction is faster at first? Why? ______________________________
 Trace A describes the ____________. Trace B describes the ____________.
 
 How can you tell? ________________________________
+
+________________________________________________________________
 
 Draw the line again so that it goes around both places. Which move no longer crosses it?
 

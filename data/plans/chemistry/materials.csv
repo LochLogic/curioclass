@@ -205,8 +205,8 @@ unit five record,57,57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74,class 
 check cards,74,74,class file,group,"Cut from key-check.md and kept face down. Two Row check cards per group. Three Boundary check cards, handed only to students on the boundary task.",no
 two clocks,75,75 85,class file,room,two-clocks.md. Use when there is no original recording. Uncover one cup at a time.,no
 factory shelf,75,75 76 81 85 87,folder,student,shelf.md. Display on day 75. Each student gets a copy on the back of the Temperature plan on day 76. Used again on the equilibrium days and for the day 87 boundary task.,no
-first collision model,75,75 80,folder,student,first-model.md. The dated first drawing goes with the synthesis on day 80.,no
-temperature plan,76,76 77,folder,student,temp-plan.md. The team agrees one plan on day 77.,no
+first collision model,75,75 80 82 86,folder,student,first-model.md. The dated first drawing goes with the synthesis on day 80.,no
+temperature plan,76,76 77,folder,student,temp-plan.md. The condition checker compares the tray with it on day 77.,no
 temperature log,77,77 78 79 80 82 83 86,folder,student,temp-log.md. Copy from the washable board before it is wiped. Keep raw readings.,yes 86
 clock strip,77,77 78,class file,room,clock-strip.md. Backup rows for a whole team. They never count as personal readings.,no
 equal finish,78,78,folder,student,"equal-finish.md. Use in Teach, Together and On your own.",no
@@ -226,7 +226,7 @@ exit back 84,84,84,class file,student,exit-84.md. Print behind the day 84 half s
 rate record,86,86 87,folder,student,rate-record.md. First sheet. Collect before the second opens.,no
 design record,86,86 87,folder,student,design-record.md. Second sheet.,no
 transfer drafts,86,86 87,folder,student,"Student answers on both records. Row numbers after day 86, scored after the day 87 revision.",yes 87
-rate and balance strips,87,87,folder,student,"parallel.md. One strip per learner, with the day 87 half slip behind it.",no
+rate and balance strips,87,87,folder,student,"parallel.md. Print one side only. One strip per learner, cut apart. The day 87 half slip is a separate paper.",no
 rate and balance repair cues,87,87,class file,student,repair.md. One copy each. Students find the row named on their own paper.,no
 warm cups sheet,87,87 89,folder,student,readiness.md. Second sheet. No help on insulation before it.,no
 advice slips for rates,77,77 78 80 82 85,folder,student,"Use the Advice slip from section 5.2, one for each piece of returned work.",no

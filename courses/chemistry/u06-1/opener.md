@@ -22,10 +22,10 @@ Send the family note. Ask “How do chemists speed up a reaction and get more of
 
 **Press the soda on day 78.** Dampen baking soda with a few drops of water. Press it lightly into a small measure, tap it out and dry it overnight. Weigh 0.23 to 0.27 g for each piece. Make about sixty. Day 79 needs forty-two, thirty-six for the trays and six for the pilot. A hard piece can take many minutes, so press lightly.
 
-**Day 79.** Only the teacher dilutes the vinegar. For 1.25 percent acid, mix one part of 5 percent vinegar with three parts water. For 2.5 percent, mix equal parts. Make 600 mL of each, 150 mL vinegar with 450 mL water and 300 mL of both. Leave both out overnight so they match the room. Each group gets six clear plastic cups about 4 cm across. Put 20 mL in each and start one weaker and one stronger cup together. The clock stops when the last solid is gone.
+**Day 79.** Only the teacher dilutes the vinegar. For 1.25 percent acid, mix one part of 5 percent vinegar with three parts water. For 2.5 percent, mix equal parts. Make 600 mL of each, 150 mL vinegar with 450 mL water and 300 mL of both. A 500 mL jug marked every 50 mL does this in four pours. Leave both out overnight so they match the room. Each group gets six clear plastic cups about 4 cm across. Put 20 mL in each and start one weaker and one stronger cup together. The clock stops when the last solid is gone.
 
 **Pilot three pairs first.** Use the class trial only if every cup finishes between 20 seconds and 3 minutes and the stronger cup is at least ten seconds ahead in all three. If the pieces are slow, press a new batch more lightly or use halves in every cup. The gap may be small. **If there is no clear difference,** say so, keep the readings and use Acid clock for the comparison.
 
-**Exits.** Cover the board, notes and sheets first. Calculators stay out. Sort thirty in ten minutes.
+**Exits.** Cover the board, notes and sheets first. Put calculators away. Sort thirty in ten minutes.
 
 **Cleanup.** Keep five minutes on days 77 and 79. Waste goes in the labeled container and trays are wiped before any goggles come off. Then clean goggles, take gear off safely and wash hands with soap. Copy readings to the clean log before the tray board is wiped.

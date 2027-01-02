@@ -28,7 +28,7 @@ Invented for practice. Work on dated paper. Each number beside your day 86 answe
 
 ## Boundary task
 
-Work this if your day 86 papers came back with no numbers.
+Work both parts if your day 86 papers say “boundary task.” If you have checked off all your numbers, work part 2.
 
 **1.** [[s06-P87-8]]
 

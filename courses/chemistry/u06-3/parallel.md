@@ -4,7 +4,7 @@ course: chemistry
 unit: 6.3
 version: draft
 credit: ours
-teacher_note: Cut apart so each learner gets one strip, folded. Route 1 takes strip 1, route 2 strip 2, route 3 strip 3 and route 4 strip 4. Students with no row numbers take strip 4.
+teacher_note: Print one side only. Cut apart so each learner gets one strip, folded. Route 1 takes strip 1, route 2 strip 2, route 3 strip 3 and route 4 strip 4. Students with the boundary task take strip 4.
 ---
 
 # Rate and balance strips
@@ -13,22 +13,22 @@ teacher_note: Cut apart so each learner gets one strip, folded. Route 1 takes st
 
 [[s06-P87-1]]
 
-{tall}
+{work}
 
 **Strip 2.**   Name ____________________
 
 [[s06-P87-2]]
 
-{tall}
+{work}
 
 **Strip 3.**   Name ____________________
 
 [[s06-P87-3]]
 
-{tall}
+{work}
 
 **Strip 4.**   Name ____________________
 
 [[s06-P87-4]]
 
-{tall}
+{work}
