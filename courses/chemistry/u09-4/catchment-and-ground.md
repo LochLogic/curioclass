@@ -43,7 +43,7 @@ Invented for practice. Which explains the warming best: the Sun, volcanoes or bu
 
 <div style="break-before:page"></div>
 
-Invented for practice. Use the catchment record. Explain each change. (a) There is more rain and less snow. (b) The glacier got smaller and trees now grow higher up. (c) The sea at the coast rose. Name two things that can raise the sea all over the world.
+Invented for practice. Use the catchment record. Explain each change. (a) There is more rain and less snow. (b) The glacier got smaller and trees now grow higher up. (c) The sea at the coast rose. Name two different ways that the sea can rise all over the world.
 
 {tall}
 
