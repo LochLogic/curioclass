@@ -195,21 +195,21 @@ Needed for has it: the two raids stated fairly and one limit on what they show.
 
 Needed for has it: a gap in the notes and a claim narrowed to payment.
 
-**Lake villages, 1.** The villages mostly governed their own fishing but not the lake as a whole. Their elected headwomen settled disputes for forty years. The duke still closed the lake once.
+**Lake villages, 1.** The villages mostly governed their own fishing but not the lake as a whole. For forty years a headwoman they elected settled fishing disputes. The duke still closed the lake once.
 
 Needed for has it: a claim that says how far, with two facts as evidence.
 
-**Lake villages, 2.** The headwomen were elected, so villagers chose who made decisions. They settled disputes for forty years, so this was a lasting practice and not a single event.
+**Lake villages, 2.** Villagers elected the headwoman, so they chose who made decisions. A headwoman settled disputes for forty years, so this was a lasting practice and not a single event.
 
-Needed for has it: two facts, each with a reason that links it to the claim.
+Needed for has it: two facts, each with a reason that links it to the claim. Two facts from one bullet count.
 
 **Lake villages, 3.** The duke took part of every catch and could close the lake. This is strong because it shows a power the villages could not refuse. It is limited because he closed the lake only once in forty years.
 
-Needed for has it: an opposing case from the facts, with a strength and a limit.
+Needed for has it: an opposing case from the duke’s share of the catch or his closing of the lake, with a strength and a limit.
 
-**Lake villages, 4.** No villager’s record survives, and the steward worked for the duke. A better claim is that the duke’s steward said the villagers obeyed.
+**Lake villages, 4.** No villager’s record survives, so we cannot know whether they were willing. The steward worked for the duke, so his word cannot fill that gap. A better claim is that the duke’s steward said the villagers obeyed.
 
-Needed for has it: the missing villagers’ view or the steward’s interest, and a narrower claim.
+Needed for has it: the missing villagers’ view named as the gap, and a claim narrowed to what the steward said or to what the records show.
 
 **Exit.** The guild chose its own leaders, but the prince controlled the price of cloth. So the guild did not run the trade alone. Accept another claim that fits both facts with a reason.
 
@@ -233,9 +233,9 @@ Needed for has it: both makers compared on how they could know, and the log chos
 
 Needed for has it: the form and timing of both records compared, and the bill chosen.
 
-**Flour.** The miller’s account book is best. It comes from a different person and could show how much flour was sold. The baker’s second letter repeats the same view.
+**Flour.** The miller’s account book is best. It comes from a different person and could show how much flour was sold. The baker’s second letter could add details, but it comes from the same person, so it cannot test the claim as well.
 
-Needed for has it: the account book chosen because it is independent and bears on the claim.
+Needed for has it: the account book chosen because it is independent and bears on the claim, and what the second letter could or could not add.
 
 **Crowd.** Why did the crowd’s size differ so much in the two records? A list of tickets or market stalls from that day could help.
 
@@ -247,7 +247,7 @@ Needed for has it: the daily count chosen and two checks applied to it.
 
 **Bridge, group 4.** The count shows fewer carts, while the law says farmers should cross free. Were farmers charged anyway? A farmer’s receipts could help answer that.
 
-Needed for has it: a question raised by two of the records and a believable further source.
+Needed for has it: two named records compared, a new question that grows from the comparison and a believable further source.
 
 **Exit.** B fits best. Its structure is a list of payments, so it can show what people paid. Also accept authority, because the clerk took the payments. The poster only promises a price.
 
