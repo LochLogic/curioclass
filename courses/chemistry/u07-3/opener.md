@@ -19,9 +19,9 @@ Model four moves on the class results before students write.
 3. Say what the extra credits buy, in joules.
 4. Test the joint. Ask how the water could stay cool even when the cover, the lining and the probe each passed alone.
 
-Then each student finishes any open line on the Retest record and writes the dated day 97 revision on the same Recommendation. The ranking needs a number and a need of the people who use it. A student whose ranking stays the same must give the evidence that kept it. Collect the reports. Keep the day 97 tickets for day 99.
+Then each student mends the Change record from its advice, finishes any open line on the Retest record and writes the dated day 97 revision on the same Recommendation. The ranking needs a number and a need of the people who use it. A student whose ranking stays the same must give the evidence that kept it. Collect the reports. Keep the day 97 tickets for day 99.
 
-**Before day 98.** Finish any owed build, retest or Recommendation under the section 7.2 rules. A supplied record supports an explanation but is not a student’s own build or test. Cover the board and close the folders.
+**Before day 98.** Finish any owed build, retest or Recommendation under the section 7.2 rules. A supplied record supports an explanation but is not a student’s own build or test. An open point is scored the day its test is done. Cover the board and close the folders.
 
 **Day 98.** Cover everything. Students may use approved reading and writing access. Put calculators away. The divisions can be done by hand.
 

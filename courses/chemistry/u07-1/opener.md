@@ -10,7 +10,7 @@ credit: ours
 
 Ask “How can we design a device that turns one form of energy into another, and how do we judge it fairly?” Days 88 to 91 are on paper. Every record is invented for practice. Say so as each one opens.
 
-**Ask for boxes now.** On day 88 ask for seven clean cardboard boxes about 30 cm wide and fourteen identical clear plastic cups. One box and two cups are for your own trial and must come by day 90. Keep the rest for day 92. Before day 92, one adult builds one box and runs the whole test once in the sun. The expected warming in section 7.2 is calculated. Nobody has tried it yet.
+**Ask for boxes now.** On day 88 ask for seven clean cardboard boxes, about 30 cm wide and 13 to 15 cm tall, and fourteen identical clear plastic cups no taller than 10 cm. Cut a taller box down yourself, because the probe must reach the water through the cover. Its stem must be at least 20 cm long. One box and two cups are for your own trial and must come by day 90. Keep the rest for day 92. Before day 92, one adult builds one box and runs the whole test once in the sun. The expected warming in section 7.2 is calculated. Nobody has tried it yet.
 
 **Day 88.** Return the scored unit 6 folder privately before class. Show Two heating scenes. They are drawings. We have no film of the box. Ask what the scenes can and cannot tell us. Then name **energy conversion**, a change from one form of energy to another. A steam engine changes thermal energy into motion. Each student draws a first box model. Keep it all unit.
 

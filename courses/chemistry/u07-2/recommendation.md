@@ -53,7 +53,9 @@ My energy model now. Redraw the part that changed.
 
 {tall}
 
-Water gain for a stated input: first test ____________   retest ____________
+Water gain for a stated input. Circle one. Our tests / The supplied pair, invented for practice
+
+First test ____________   Retest ____________
 
 How the tested parts work together, with the evidence for each joint
 

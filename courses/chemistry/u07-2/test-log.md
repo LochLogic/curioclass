@@ -19,8 +19,8 @@ The probe shows steps of ______ °C. In the same water, two readings differed by
 **The twelve minutes**
 
 1. At minute 0, slide the shade card off the box. At minute 1, slide the card off the cup beside it.
-2. Hold the probe by its dry grip. Slide it in through the gap until the tape stops it. Never open the cover or put a hand inside.
-3. Read and write for 45 seconds. Then draw the probe straight out, and slide it into the other cup until its own tape stops it.
+2. Hold the probe by its dry grip. Lean it in through the gap until the card on the stem stops it. Never open the cover or put a hand inside.
+3. Read and write for 45 seconds. Then draw the probe out the same way, and hold it in the other cup with its tape level with the rim.
 4. If the probe sticks, let go and signal stop.
 5. In the last minute, slide both shade cards back and step away.
 

@@ -28,6 +28,9 @@ Only C passes all three limits. It has 60 J to spare. It gives 160 J more than A
 **Scoring notes.**
 
 - A student who chose D misses the guard once, at the fourth point of the first answer. Give the first point for showing that D’s 5 tokens are within the limit.
+- For a student who chose A, the cheapest guarded design, 400 ÷ 2,000 = 0.20 earns the third point of the first answer. Any cost or risk of A, such as 100 J too little, counts in the service answer.
+- Accept energy numbers that fit either the first choice or the mended one.
+- Saying only that the joint is untested does not earn the last point of the Signal plan. The answer names what could go wrong.
 - Another sensible split into four jobs earns all four points when its jobs together catch motion, change it to electrical energy, store it and give light, and guard people. Parts 1 to 4, 5, 6 and 7 is one such split.
 - Count a misread need of 500 J once across both sheets.
 
@@ -39,7 +42,7 @@ Only C passes all three limits. It has 60 J to spare. It gives 160 J more than A
 |---|---|
 | 1 | The brake pads, the wheel and the air are warmer. The energy still exists. |
 | 2 | It started at the lamp. The lining sent it in a new direction. |
-| 3 | Light and thermal energy. |
+| 3 | Sound and thermal energy. |
 | 4 | 600 J. It went to the room and to the air around the pad. |
 | 5 | B gained more, 600 compared with 300. A had the bigger rise. |
 | 6 | M moves 0.4 units for one joule. N moves 0.25. |

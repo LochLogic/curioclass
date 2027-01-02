@@ -27,7 +27,6 @@ Change from first test to retest: 836 J for 2 more credits, with matched input. 
 | Source | Cup beside the box | Cup in the box |
 |---|---|---|
 | Clear midday sun | about 1 to 2 °C | about 2 to 4 °C |
-| Hazy sun | about 1 °C | about 1 to 2.5 °C |
 
 A lining may change the rise by less than 1 °C. That is why the probe must show 0.1 °C. When two rises differ by less than 0.4 °C, “no change seen” is right and earns full credit for the test.
 
@@ -36,3 +35,15 @@ A lining may change the rise by less than 1 °C. That is why the probe must show
 **A passing cloud.** Flag about minutes 5 to 7.
 
 **Heater pad, day 95.** 3,000 J goes in, 1,100 J warms the water and nothing else ends warmer. Then 1,900 J has gone to the room. It still exists.
+
+**The box, the cup and the probe.** The box is no taller than 15 cm, so that a 20 cm stem can reach. Cut a taller box down yourself. Cut the probe gap 1 cm outside the middle of one window edge. The cup’s middle stands 4 cm from the middle of the gap, toward the window. Write on the box how far that is from the two nearest walls. Then try the probe.
+
+1. Stand a cup with 100 mL of water in that place, and shut the cover.
+2. Lean the probe in through the gap until its tip is halfway down the water, not on the floor of the cup.
+3. Push a 4 cm square of card onto the stem until it rests on the gap, and tape it there. This card is the stop.
+4. Hold the probe at the same depth in the other cup. Wrap one thin band of tape level with the rim. The band must pass through the gap.
+5. Try both cups again. If the stem touches the rim of the cup in the box, move that cup 1 cm nearer the gap and start again.
+
+Dry each box afterward, and number each probe to match it. With no helper, cut the boxes a day earlier and try the probes yourself on the second afternoon. Replace a box that still fails before day 92. On the trial box, see which way to turn it so that the Sun reaches the cup, and mark that side on every box.
+
+**The owed test.** Give each student a fresh Test log and a fresh Retest record, and each group new input cards. Let the box cool between runs. Check it and write your initials and the date again after each change, before it goes back in the light. Allow one class period for each run, with part 4 of the Retest record filled in after the last one. Score the open point on the unit seven record that same day, or on day 98 if the test comes first.

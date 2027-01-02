@@ -14,7 +14,7 @@ Invented for practice. Work on dated paper. Each number beside your day 98 answe
 |---|---|---|---|---|
 | 1 | 1 | The brake | A bicycle wheel spins. Its brake pads stop it. Draw the energy path. | Where is the energy now? Does it still exist? |
 | 1 | 2 | The shiny lining | A lamp lights a shiny lining, and light reaches a cup. Follow one ray backward from the cup. | Where did that ray start? What did the lining do to it? |
-| 1 | 3 | Forms at the end | A toaster runs on electrical energy. It glows and warms the air. | Which two forms leave it? |
+| 1 | 3 | Forms at the end | A radio runs on electrical energy. You hear it, and its case gets warm. | Which two forms leave it? |
 | 1 | 4 | The rest of it | A heating pad gets 900 J. 300 J warms a bowl of water. Nothing else ends warmer. | How much went somewhere else? Where? |
 | 2 | 5 | Amount counts too | Portion A is 50 g and warms 6 °C. Portion B is 150 g and warms 4 °C. Multiply mass by rise for each. | Which water gained more? Which had the bigger rise? |
 | 2 | 6 | Same input first | Fan M moves 40 units of air for 100 J. Fan N moves 50 units for 200 J. | How many units does each move for one joule? |
