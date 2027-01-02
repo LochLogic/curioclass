@@ -16,6 +16,6 @@ Teacher copy. Never post or print for students.
 
 **Spoon record.** Spoon 16(23 − 37) = −224 J. Water 100(23 − 21) = +200 J. The 24 J difference could come from rounding, the cup or the room. It does not prove a loss.
 
-**Water heat capacity.** 100 mL is about 100 g, so about 418 J/°C.
+**Water heat capacity.** Each mL is about 1 g. 30 mL is about 125 J/°C, 90 mL about 376 J/°C and 100 mL about 418 J/°C.
 
 **Report.** Check the sign of each change, the prediction from the student’s own starts, and a revision tied to a reading.

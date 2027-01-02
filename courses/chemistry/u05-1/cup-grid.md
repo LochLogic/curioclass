@@ -29,6 +29,6 @@ Largest change from the start. Solution ______ °C   Pouch ______ °C
 
 {tall}
 
-What do these readings show? What can they not show about bonds?
+Which way did energy move between the reaction and the liquid around it? Which reading shows it? What can that reading not show about bonds?
 
 {small}

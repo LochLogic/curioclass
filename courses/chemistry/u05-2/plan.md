@@ -31,6 +31,8 @@ Draw the cup, both portions and the boundary. Mark what can cross the lid and th
 
 One choice that depends on whether the probes agree ________________________________
 
-**After day 64.** One change I will make, and the reading that led to it ________________________________
+**After day 65.** The problem, the one change I made and the readings that support it ________________________________
+
+________________________________
 
 ________________________________
