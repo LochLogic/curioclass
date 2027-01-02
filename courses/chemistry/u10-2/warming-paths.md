@@ -38,7 +38,7 @@ Name ____________________   Date __________
 
 <div style="break-before:page"></div>
 
-**Projected warming in °C for 2081 to 2100, compared with 1850 to 1900.** The middle number comes first. The likely range is in brackets.
+**Projected warming in °C for 2081 to 2100, compared with 1850 to 1900.** The middle number comes first. The very likely range is in brackets.
 
 | Region | Low path | High path |
 |---|---|---|

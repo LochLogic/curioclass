@@ -34,6 +34,8 @@ Teacher copy. Never post or print for students. Full samples and look-fors are i
 
 The numbers after each gap are the record’s look-for numbers.
 
+**Papers on day 142.** The carbon account is collected before Sheet one. The five systems drawing is out for (a) on Sheet two only, from minute 15 to minute 19.
+
 **Scoring notes, after the revision.**
 
 - Number 1 is five points, one for each numbered part of the account.

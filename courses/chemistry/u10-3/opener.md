@@ -12,7 +12,7 @@ Ask “Where does the carbon from burned fuel go, and what does it change on the
 
 **Day 141.** Some records count carbon, and some count carbon dioxide. A mass of carbon dioxide is about 3.7 times the mass of the carbon in it. Also check the years. A total since 1850 and a gain in one year are two different things. Yearly gains go up and down, often because the land takes up more in some years than in others.
 
-**Day 142.** Students find their carbon account and mark five places on it. Collect it before sheet two. They may use their own five systems drawing, and nothing else from the folder. Read any question aloud, and do not explain a link. Write cue questions after class, and no points yet on sheets one and two.
+**Day 142.** Students find their carbon account and mark five places on it. Collect it before sheet one. They may use their own five systems drawing for question (a) on sheet two, and then it is put away again. Nothing else comes out of the folder. Read any question aloud, and do not explain a link. Write cue questions after class, and no points yet on sheets one and two.
 
 The forest and shelf site is made up. The land chart, the sea table and the warming table are published. No study looked at our site.
 

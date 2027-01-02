@@ -11,7 +11,7 @@ teacher_note: Teacher only.
 
 Teacher copy. Never post or print for students. Full samples and look-fors are in the unit’s answer key.
 
-**pH and hydrogen ions.** 10,000 times. One tenth as much. 1.58, 2.0 and 10, and 0.3 is close to doubling. Box 2. Labrador Sea.
+**pH and hydrogen ions.** The drawing: two bicarbonate, and three carbonate left. 10,000 times. One tenth as much. 1.58, 2.0 and 10, and 0.3 is close to doubling. Box 2. Labrador Sea.
 
 **What could change for sea animals?** pH 8.6 has about 2 times as many. Order: warms, mixes less, fewer nutrients and less growth, less food. Burial keeps 1 unit out of the air.
 
@@ -19,7 +19,7 @@ Teacher copy. Never post or print for students. Full samples and look-fors are i
 
 **Warming on different paths.** 18 units. About 1.58 times. High minus low: 2.3, 3.2 and 2.8. Range widths: 0.8 and 2.4.
 
-**Class account on day 140.** With 9 into the ocean: air 312, ocean 930, total 2,340.
+**Practice account on day 140.** With 8 into the ocean: fuel 484, air 208, ocean 308, total 1,000.
 
 **Two claims, advice only.** Write one question for each claim.
 

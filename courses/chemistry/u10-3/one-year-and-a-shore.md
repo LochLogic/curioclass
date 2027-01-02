@@ -46,7 +46,7 @@ Invented for practice. A student says, “All ten units from the fuel are still 
 
 **What people saw over twenty years.** Invented for practice. The air got warmer. The shrubs grew faster, mostly where the soil was wet and rich. The top of the frozen ground now thaws deeper each summer. The ice on the hills is smaller. Carbon dioxide from towns and trucks far away keeps arriving.
 
-**Land chart, 2002 to 2014, measured and estimated.** Grams of carbon for each square meter in a year. Below zero, the land took in more than it gave off.
+**Land chart, 2002 to 2014, measured and estimated.** Grams of carbon for each square meter in a year. Below zero, the land took in more than it gave off. The brackets show the spread for each method.
 
 | Place | Scaled up from sites | From the air above | From land models |
 |---|---|---|---|
@@ -59,7 +59,7 @@ Invented for practice. A student says, “All ten units from the fuel are still 
 |---|---|---|
 | Increase in acidity | about 35 percent | about 125 percent |
 
-**Warming table, projected for 2081 to 2100, compared with 1850 to 1900, in °C.** The likely range is in brackets.
+**Warming table, projected for 2081 to 2100, compared with 1850 to 1900, in °C.** The very likely range is in brackets.
 
 | | Low path | High path |
 |---|---|---|

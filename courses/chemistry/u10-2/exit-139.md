@@ -11,7 +11,7 @@ teacher_note: Two copies, behind two half-page tickets for day 139. Keep it cove
 
 **Projected warming, middle path.** In °C for 2081 to 2100, compared with 1850 to 1900. The path assumes that emissions stay near today’s level and fall after 2050.
 
-| Place | Middle number | Likely range |
+| Place | Middle number | Very likely range |
 |---|---|---|
 | the world | 2.7 | 2.1 to 3.5 |
 | Ontario | 4.7 | 3.5 to 6.0 |
@@ -21,7 +21,7 @@ Canada’s Changing Climate Report 2026, chapter 3, Government of Canada.
 
 **Projected warming, middle path.** In °C for 2081 to 2100, compared with 1850 to 1900. The path assumes that emissions stay near today’s level and fall after 2050.
 
-| Place | Middle number | Likely range |
+| Place | Middle number | Very likely range |
 |---|---|---|
 | the world | 2.7 | 2.1 to 3.5 |
 | Ontario | 4.7 | 3.5 to 6.0 |

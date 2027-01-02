@@ -306,7 +306,7 @@ from_day,to_day,what,where,minutes,error,note
 130,131,s09-P130-1 s09-P130-2 s09-P130-3 s09-P130-4 s09-P130-5 s09-P130-6 s09-X130,opening,0,,"Return in the scored folder privately before class, with a next step for any gap. No points."
 112,114,s09-R1 s09-R2 s09-R3 support,On your own,30,,"Three ten-minute rounds, one for each answer: pressure and rising air, the returning flow, then weather against climate. Students who showed it work on the other questions."
 112,115,s09-R4 s09-R5 support,On your own,20,,Ten minutes for the orbit and ten for light at a surface. Students who showed it work on the other questions.
-130,136,s10-R1 s10-R2,Launch,20,,Ten minutes for each missed part. Comparison and direction are kept apart.
+130,136,s10-R1 s10-R2,Launch,20,,Eight minutes for each missed part. Comparison and direction are kept apart.
 131,132,s10-X131,Warm-up,2,K,Return privately. Match both ends of one arrow.
 132,133,s10-X132,Warm-up,3,A,Return privately. Sort a stock label and a rate label.
 133,134,s10-X133,Warm-up,1,A,Return privately. Put the years back beside a rate.
@@ -333,8 +333,8 @@ from_day,to_day,what,where,minutes,error,note
 140,141,two claims sheet revision,On your own,10,,Students mend the weakest link in each claim. No points.
 141,142,s10-X141,opening,0,,"Return face down and privately before class. Close it before selection, with no talk."
 141,143,s10-X141,Groups: return and repair,1,,Check the day 143 repair against the cue on this ticket.
-142,143,scores for s10-T1a,Groups: return and sort,1,,Return the scored carbon account privately.
-142,143,carbon papers s10-T1b s10-T1c s10-T1d s10-T2a s10-T2b s10-T2c s10-T2d s10-T2e s10-T2f s10-T2g s10-T2h s10-T2i s10-T2j,Groups: return and sort,2,,Return both sheets with a cue number and its question beside the first gap in each question. The first number sets the route. Give no points yet.
+142,143,scores for s10-T1a,Groups: return and sort,0,,"Twenty seconds, after the cues are read. Return the scored carbon account privately."
+142,143,carbon papers s10-T1b s10-T1c s10-T1d s10-T2a s10-T2b s10-T2c s10-T2d s10-T2e s10-T2f s10-T2g s10-T2h s10-T2i s10-T2j,Groups: return and sort,1,,Seventy-five seconds to read the cues and circle the first number. Return both sheets with a cue number and its question beside the first gap in each question. The first number sets the route. Give no points yet.
 142,143,carbon papers s10-T1b s10-T1c s10-T1d s10-T2a s10-T2b s10-T2c s10-T2d s10-T2e s10-T2f s10-T2g s10-T2h s10-T2i s10-T2j,Groups: return and repair,5,,Start with the contrast for the first number.
 142,143,carbon papers s10-T1b s10-T1c s10-T1d s10-T2a s10-T2b s10-T2c s10-T2d s10-T2e s10-T2f s10-T2g s10-T2h s10-T2i s10-T2j,On your own: revision,10,,Mend each gap beside the first answer. Collect both sheets before any fresh case opens. Score once after class.
 143,144,scores for s10-T1b s10-T1c s10-T1d s10-T2a s10-T2b s10-T2c s10-T2d s10-T2e s10-T2f s10-T2g s10-T2h s10-T2i s10-T2j,opening,0,,Return the scored folder privately before class.

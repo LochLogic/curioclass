@@ -1152,7 +1152,6 @@ s10-P133-7,"Number 1, because you multiply first.",,,A,Use only for the reasonin
 s10-P133-8,24 units enter each year.,,,A,Use only for the reasoning shown. Keep other gaps in words.
 s10-P133-9,Ocean: 800 + 12.,,,A,Use only for the reasoning shown. Keep other gaps in words.
 s10-P133-10,"You are right, because the change is near zero.",,,,Use only for the reasoning shown. Keep other gaps in words.
-s10-P133-11,21 units per year.,,,A,Use only for the reasoning shown. Keep other gaps in words.
 s10-X133,"60 + 9 × 3 − 5 × 3, because everything is for three years.",,,A,Use only for the reasoning shown. Keep other gaps in words.
 s10-X133,60 + 9 − 5 = 64.,,,A,Use only for the reasoning shown. Keep other gaps in words.
 s10-P134-1,All three.,,,,Use only for the reasoning shown. Keep other gaps in words.
@@ -1179,13 +1178,12 @@ s10-P136-2,"10⁻⁴, 10⁻⁵, 10⁻⁸, and it is 2 times as large, because 8 
 s10-P136-3,"Larger, because 9 is more than 8.",,,,Use only for the reasoning shown. Keep other gaps in words.
 s10-P136-4,"0.2, 0.3 and 1.",,,,Use only for the reasoning shown. Keep other gaps in words.
 s10-P136-5,"Box 1, because 3 is lower than 9.",,,D,Use only for the reasoning shown. Keep other gaps in words.
-s10-P136-6,The hydrogen ion and the carbonate both disappear.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s10-P136-8,The water will be acid in 2100.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s10-P136-9,It has 10 times as many.,,,D,Use only for the reasoning shown. Keep other gaps in words.
 s10-X136,"B has fewer hydrogen ions, because its pH is lower.",,,D,Use only for the reasoning shown. Keep other gaps in words.
 s10-X136,"Water must go below 7, because above 7 it is a base.",,,E,Use only for the reasoning shown. Keep other gaps in words.
 s10-P137-1,All of it was measured.,,,F,Use only for the reasoning shown. Keep other gaps in words.
-s10-P137-2,"The pH 8.9 sample, because 8.9 is more.",,,E,Use only for the reasoning shown. Keep other gaps in words.
+s10-P137-2,"The pH 8.9 sample, because 8.9 is more.",,,D,Use only for the reasoning shown. Keep other gaps in words.
 s10-P137-3,They describe 1990 to 1999.,,,F,Use only for the reasoning shown. Keep other gaps in words.
 s10-P137-4,"The groups are the same, because both are 8.",,,I,Use only for the reasoning shown. Keep other gaps in words.
 s10-P137-5,They changed the animals.,,,F,Use only for the reasoning shown. Keep other gaps in words.
@@ -1223,7 +1221,6 @@ s10-X139,Every region warms by 2.7.,,,H,Use only for the reasoning shown. Keep o
 s10-X139,These temperatures were measured.,,,F,Use only for the reasoning shown. Keep other gaps in words.
 s10-P140-1,Both were measured.,,,F,Use only for the reasoning shown. Keep other gaps in words.
 s10-P140-2,Nothing is missing.,,,F,Use only for the reasoning shown. Keep other gaps in words.
-s10-P140-3,"Air 314, ocean 930, and the total is 2,342.",,,K,Use only for the reasoning shown. Keep other gaps in words.
 s10-P140-4,"Yes, because it is one path.",,,H,Use only for the reasoning shown. Keep other gaps in words.
 s10-P140-5,Science says so.,,,,Use only for the reasoning shown. Keep other gaps in words.
 s10-P140-6,"The sea is acid, so the fish are dead.",,,I,Use only for the reasoning shown. Keep other gaps in words.
@@ -1236,7 +1233,7 @@ s10-P141-2,The 11 units are gone.,,,K,Use only for the reasoning shown. Keep oth
 s10-P141-3,Both show carbon.,,,A,Use only for the reasoning shown. Keep other gaps in words.
 s10-P141-4,"Yes, because the bars are not equal.",,,,Use only for the reasoning shown. Keep other gaps in words.
 s10-P141-5,"Yes, because 40 is almost four times 11.",,,,Use only for the reasoning shown. Keep other gaps in words.
-s10-P141-6,"The carbon burns up, and the sea turns to acid.",,,B,Use only for the reasoning shown. Keep other gaps in words.
+s10-P141-6,"The carbon burns up, and the sea turns to acid.",,,C,Use only for the reasoning shown. Keep other gaps in words.
 s10-P141-7,Is carbon bad?,,,,Use only for the reasoning shown. Keep other gaps in words.
 s10-P141-8,Carbon graph,,,,Use only for the reasoning shown. Keep other gaps in words.
 s10-X141,The air gains all twelve.,,,B,Use only for the reasoning shown. Keep other gaps in words.
@@ -1274,3 +1271,6 @@ s10-P133-5,"7 units after 1 year, and 7 units after 4 years.",,,A,Use only for t
 s10-P136-7,"The North Pacific station, because its record is longer.",,,,Use only for the reasoning shown. Keep other gaps in words.
 s10-P138-5,Nothing else. More leaves always means more stored carbon.,,,G,Use only for the reasoning shown. Keep other gaps in words.
 s10-P139-11,"Nothing is wrong, because the line shows the carbon dioxide in the air.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s10-P133-11,"Stream 1 brings 30 units, and stream 2 brings 100 units.",,,A,Use only for the reasoning shown. Keep other gaps in words.
+s10-P136-6,"The hydrogen ions stay by themselves, and all five carbonate ions are left.",,,,Use only for the reasoning shown. Keep other gaps in words.
+s10-P140-3,"Air 211, ocean 308, and the total is 1,003.",,,K,Use only for the reasoning shown. Keep other gaps in words.

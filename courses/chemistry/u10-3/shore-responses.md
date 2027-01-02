@@ -4,14 +4,14 @@ course: chemistry
 unit: 10.3
 version: draft
 credit: ours
-teacher_note: Day 142, sheet two. Print on both sides and issue face down after the carbon accounts are collected.
+teacher_note: Day 142, sheet two. Print on both sides and issue face down after the carbon accounts are collected. The five systems drawing is out for (a) only.
 ---
 
 # Sheet two
 
 Name ____________________   Date __________
 
-Use the northern shore page and your own five systems drawing. You may draw, label or write short notes.
+Use the northern shore page. You may draw, label or write short notes. Your five systems drawing is for (a) only. Put it away after (a).
 
 **(a)** Invented for practice. Finish the drawing. Draw one line around the system that you will explain. Show one thing that crosses your line. Then write what the land, the frozen ground and the water are like at the start.
 

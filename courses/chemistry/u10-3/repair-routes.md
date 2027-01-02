@@ -4,7 +4,7 @@ course: chemistry
 unit: 10.3
 version: draft
 credit: ours
-teacher_note: Print one for every two students. Students write on blank paper. Collect every copy before the fresh cases.
+teacher_note: Print one for every two students, and two spare. Students write on blank paper. Collect every copy before the fresh cases.
 ---
 
 # Repair routes
@@ -37,7 +37,7 @@ Invented for practice. Find the first number your teacher wrote, and start there
 
 ## Output
 
-**10. Has it happened yet?** Look at the years. If they are in the future, a model made the number from assumed emissions.
+**10. Has it happened yet?** Look at the years. If they are in the future, what had to be assumed to get the number?
 
 **11. One place or the world?** An average hides differences. Look for the region’s own number.
 

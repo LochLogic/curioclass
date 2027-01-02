@@ -47,7 +47,7 @@ Name ____________________   Date __________
 
 {work}
 
-**If you finish early.** [[s10-P132-9]]
+[[s10-P132-9]]
 
 {work}
 
