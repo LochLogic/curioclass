@@ -210,3 +210,7 @@ from_day,to_day,what,where,minutes,error,note
 100,101,first draft,Warm-up,1,,Return with written feedback before revision or reuse.
 101,102,completed draft,Warm-up,1,,Return with written feedback before revision or reuse.
 103,104,sentence record,Warm-up,1,,Return with written feedback before revision or reuse.
+109,111,sC-A109a sC-A109b sC-A109c sC-A109d sC-A109e,Groups,6,,"Return answers with both articles, one cue and a group number for the day 111 tasks."
+110,112,sC-A110a sC-A110b sC-A110c sC-A110d sC-A110e sC-A110f sC-A110g sC-A110h sC-A110i,Groups,4,,"Return the sheet, answers and word file with one cue and a group number for the day 112 tasks."
+111,112,sC-X111,Groups,1,,Return in the same folder as the day 110 check. Read one cue and fix one line on the slip.
+112,113,sC-X112,warm-up,1,,"Each reader fixes one word clue or one description marked on the slip, inside the day 113 warm-up."
